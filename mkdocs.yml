@@ -1,0 +1,25 @@
+site_name: Excalibur Docs
+repo_name: excalibur-enterprise/docs
+repo_url: https://github.com/excalibur-enterprise/docs
+
+# Copyright
+copyright: Copyright &copy; 2020 Excalibur
+
+nav:
+    - V3: 'v3/index-v3.md'
+    - Cloud: 'cloud/index-cloud.md'
+    - 'Tools and tips': 'tips/index-tips.md'
+    
+theme: 
+  name: material
+  logo: images/logo.svg
+  #features:
+  #  - tabs
+  palette:
+    scheme: slate
+    primary: indigo
+    accent: indigo
+extra:
+  social:
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/excalibur-enterprise/docs
