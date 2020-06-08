@@ -1,25 +1,69 @@
 site_name: Excalibur Docs
+site_url: https://vitro.xclbr.com/docs/
 repo_name: excalibur-enterprise/docs
 repo_url: https://github.com/excalibur-enterprise/docs
 
 # Copyright
-copyright: Copyright &copy; 2020 Excalibur
+copyright: Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
 
-nav:
-    - V3: 'v3/index-v3.md'
-    - Cloud: 'cloud/index-cloud.md'
-    - 'Tools and tips': 'tips/index-tips.md'
-    
 theme: 
   name: material
   logo: images/logo.svg
-  #features:
-  #  - tabs
+  features:
+    - tabs
   palette:
     scheme: slate
     primary: indigo
     accent: indigo
+
 extra:
   social:
     - icon: fontawesome/brands/github-alt
       link: https://github.com/excalibur-enterprise/docs
+
+markdown_extensions:
+  - markdown.extensions.admonition
+  - markdown.extensions.attr_list
+  - markdown.extensions.codehilite:
+      guess_lang: false
+  - markdown.extensions.def_list
+  - markdown.extensions.footnotes
+  - markdown.extensions.meta
+  - markdown.extensions.toc:
+      permalink: true
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+  # - pymdownx.highlight:
+  #     linenums_style: pymdownx-inline
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      repo_url_shorthand: true
+      user: squidfunk
+      repo: mkdocs-material
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+nav:
+    - Home: 
+        - 'index.md'
+        - 'Tools and tips': 'tips/index-tips.md'
+    - V3:
+      - 'v3/index-v3.md'
+    - Cloud: 
+      - 'cloud/index-cloud.md'
+    
