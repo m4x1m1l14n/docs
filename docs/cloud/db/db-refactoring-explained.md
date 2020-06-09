@@ -19,12 +19,7 @@ First big change was prefering **hard delete** over soft delete.
 | Unique Index              | :heavy_check_mark: | | Composite unique indexes |
 | Cascading                 | :heavy_check_mark: | | Makes imposible to use ON CASCADE feature |
 
-There are some possible problems with hard delete in terms of relation integrity when table A references table B and record B is deleted but records A is cant be.
-But as far as I know only sessions table whould have such problem. And only if there is queried multiple records.
-Therefore I suppose this table to be
-  - left without FKs 
-  - extended additional columns that are required for getting data for table
-  - when requesting client/token/account detail it will be covered with functionality that first looks to reference table, then to audit table - in best case there will be just one select, otherwise and audit record must be reconstructed
+There are some issues with sessions table, see later in [sessions section](#sessions)
 
 From each reference table will be removed columns as
   - active
@@ -77,14 +72,21 @@ But beside that what a great benefit it is to perfomance when quering data for t
 
 #### Related data
 
-I am proposing adding some additional columns to table since these data are queried with sessions. 
-Consider following scenario:
+Since data from sessions references clients/tokens/accounts, there are some possible problems with hard delete in terms of relation integrity. 
+
+Example: *When sessions refenreces client that is about to be removed but session cannot be removed, the operation fails on FK violation.*
+
+But as far as I know only sessions table whould have such problem. And only if there is queried multiple records.
+Therefore I suppose this table to be
+  - left without FKs 
+  - extended additional columns that are required for getting data for UI table  
+  - when requesting client/token/account detail it will be covered with functionality that first looks to reference table, then to audit table - in best case there will be just one select, otherwise and audit record must be reconstructed
+
+Adding additional columns have additional benefit. Consider following scenario:
 
 *An user changes his role to B allowing him for some operation on client, and right after that he changes his role back to A. When quering current data for sessions we get his current data (role A), but he made those changes in sessions with role B.*
 
-This can be recostructed from audit tables and date but very hardly and it is not very easy to see. Therefore it would be nice to have such information directly in sessions table. As bonus queries will be much simpler therefore faster.
-
-Currently there are queried additional data for client (name, os), account (username), recordings.
+This can be recostructed from audit tables and date but very hardly and it is not very easy to see. Therefore it would be nice to have such information directly in sessions table. As bonus queries will be much simpler therefore faster. Currently there are queried additional data for client (name, os), account (username), recordings.
 
 ## Server
 
