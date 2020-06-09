@@ -19,6 +19,13 @@ First big change was prefering **hard delete** over soft delete.
 | Unique Index              | :heavy_check_mark: | | Composite unique indexes |
 | Cascading                 | :heavy_check_mark: | | Makes imposible to use ON CASCADE feature |
 
+There are some possible problems with hard delete in terms of relation integrity when table A references table B and record B is deleted but records A is cant be.
+But as far as I know only sessions table whould have such problem. And only if there is queried multiple records.
+Therefore I suppose this table to be
+  - left without FKs 
+  - extended additional columns that are required for getting data for table
+  - when requesting client/token/account detail it will be covered with functionality that first looks to reference table, then to audit table - in best case there will be just one select, otherwise and audit record must be reconstructed
+
 From each reference table will be removed columns as
   - active
   - created
@@ -83,4 +90,4 @@ Currently there are queried additional data for client (name, os), account (user
 
 Audit logic will be moved to repository where audit records will be automatically created. Therefore we want to get rid of **set** method.
 
-Also generating PK will be moved to DB. I am strongly against such functionality to be convered by application logic. Some unimportant tables will have autoincrement. For important tables an random PK will be generated via triggers.
+Also generating PK will be moved to DB. I am strongly against such functionality to be covered by application logic. Some unimportant tables will have autoincrement. For important tables an random PK will be generated via triggers.
