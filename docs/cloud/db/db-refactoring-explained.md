@@ -8,16 +8,16 @@ First big change was prefering **hard delete** over soft delete.
 
 | operation     | hard | soft | short description |
 |:--------------|:----:|:----:|:------------------|
-| Setup                     | - | + | Involves just setting a *active* flag to 0 |
-| Restoring                 | - | + | Involves just setting a *active* flag to 1 |
-| Querying for active data  | + | - | Need to provide *WHERE active = 1* everywhere, easy to forget |
-| Querying for audit data   | - | + | Data needs to be reconstructed, but since it's less often so it's ok I suppose |
-| View Simplicity           | + | - | WYSIWYG - What you see is what you get |
-| FK integrity              | - | + | Sometimes not all related data can be deleted at together (sessions FKs) |
-| CRUD operation            | - | + | Update is a bit faster than delete + additional insert to audit table |
-| QUERY Performance         | + | - | Smaller table, no *WHERE active = 0* |
-| Unique Index              | + | - | Composite unique indexes |
-| Cascading                 | + | - | Makes imposible to use ON CASCADE feature |
+| Setup                     | | :heavy_check_mark: | Involves just setting a *active* flag to 0 |
+| Restoring                 | | :heavy_check_mark: | Involves just setting a *active* flag to 1 |
+| Querying for active data  | :heavy_check_mark: | | Need to provide *WHERE active = 1* everywhere, easy to forget |
+| Querying for audit data   | | :heavy_check_mark: | Data needs to be reconstructed, but since it's less often so it's ok I suppose |
+| View Simplicity           | :heavy_check_mark: | | WYSIWYG - What you see is what you get |
+| FK integrity              | | :heavy_check_mark: | Sometimes not all related data can be deleted at together (sessions FKs) |
+| CRUD operation            | | :heavy_check_mark: | Update is a bit faster than delete + additional insert to audit table |
+| QUERY Performance         | :heavy_check_mark: | | Smaller table, no *WHERE active = 0* |
+| Unique Index              | :heavy_check_mark: | | Composite unique indexes |
+| Cascading                 | :heavy_check_mark: | | Makes imposible to use ON CASCADE feature |
 
 From each reference table will be removed columns as
   - active
