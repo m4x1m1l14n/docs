@@ -28,6 +28,10 @@ From each reference table will be removed columns as
 
 See more in **liqd-ql** [audit documentation](https://github.com/excalibur-enterprise/liqd-ql/blob/feature/audit/doc/audit.md)
 
+## Relations
+
+FKs will be added to ensure data integrity since currently there is none. There is one exception and that is sessions table.
+
 ## Tables
 
 I propose some following changes to some tables.
