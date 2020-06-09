@@ -46,7 +46,7 @@ As I mentioned earlier, geofences table is great candidate for codelist. To my s
 
 <img alt="DB_refactoring_Groups" src="images/DB_refactoring_Groups.jpg" width="640">
 
-Suppose this was ment to be N:M for groups but currently this behaviour is covered by **group_members** which can contain eighter user, client or group.
+Suppose this was ment to be N:M for groups but currently this behaviour is covered by **group_members** which can contain multiple users, clients or groups.
 
 ### Sessions
 
@@ -57,8 +57,8 @@ Data from sessions table will not be deleting in temrs of audit, since table its
 But...
 
 This table will definetely contains the most records. And when considering this table is read quite often, it coud lead to performance problems because: 
-  -	Table is queried for each time token reconnects
-  -	Also this is run for each organization containing given user
+  -	Table is queried for **each** time token **reconnects**
+  -	Also this is run for **each organization** containing given user
 
 #### Active vs Historical
 
