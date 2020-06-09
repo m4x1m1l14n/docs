@@ -2,6 +2,10 @@
 
 ### Components
 
+#### DB
+
+  - [refactoring explained](db/db-refactoring-explained.md)
+
 #### [CA](https://github.com/excalibur-enterprise/excalibur-cloud-ca)  
 Excalibur Certificate Authority issues certificates to other Excalibur components for security reasons
 
