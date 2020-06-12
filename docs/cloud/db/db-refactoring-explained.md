@@ -38,12 +38,6 @@ FKs will be added to ensure data integrity since currently there is none. There 
 
 I propose some following changes to some tables.
 
-### Geofences
-
-<img alt="DB_refactoring_Geofences" src="images/DB_refactoring_Geofences.jpg" width="640">
-
-As I mentioned earlier, geofences table is great candidate for codelist. To my surprise, I found out that there was considered similar behavior but in this way it will be rather simpler and sufficient.
-
 ### Groups
 
 <img alt="DB_refactoring_Groups" src="images/DB_refactoring_Groups.jpg" width="640">
