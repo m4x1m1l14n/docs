@@ -59,11 +59,29 @@ markdown_extensions:
   - pymdownx.tilde
 
 nav:
-    - Home: 
-        - 'index.md'
-        - 'Tools and tips': 'tips/index-tips.md'
-    - V3:
-      - 'v3/index-v3.md'
-    - Cloud: 
-      - 'cloud/index-cloud.md'
-    
+    - Home: 'README.md'
+
+    - Version specific docs:
+      - 'V3': 'v3/README.md'
+      - 'V3.5': 'v3.5/README.md'
+      - 'V4' : 'v4/README.md'
+
+    - 'Schemes and diagrams':
+      - diagrams/README.md
+
+    - Customers:
+      - customers/README.md
+
+    - 'Tools, tips, links':
+      - tips/README.md
+
+    - Infrastructure:
+      - infrastructure/README.md
+
+    - Public:
+      - public/README.md
+
+    - Playground:
+      - playground/README.md
+      - 'Excalibur Client Installation Manual Version 3.3.3': v3/xclbr-client-installation-manual-EN-v1.0/README.md
+      - 'Excalibur Enterprise Roles Description Version 1.4': v3/xclbr-enterprise-roles-description-EN-v1.4/README.md
