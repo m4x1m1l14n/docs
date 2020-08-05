@@ -62,26 +62,26 @@ nav:
     - Home: 'README.md'
 
     - Version specific docs:
-      - 'V3': 'v3/README.md'
-      - 'V3.5': 'v3.5/README.md'
-      - 'V4' : 'v4/README.md'
+      - 'V3': 'public/docs/v3/README.md'
+      - 'V3.5': 'private/docs/v3.5/README.md'
+      - 'V4' : 'private/docs/v4/README.md'
 
     - 'Schemes and diagrams':
-      - diagrams/README.md
+      - private/docs/diagrams/README.md
 
     - Customers:
-      - customers/README.md
+      - private/docs/customers/README.md
 
     - 'Tools, tips, links':
-      - tips/README.md
+      - private/docs/tips/README.md
 
     - Infrastructure:
-      - infrastructure/README.md
+      - private/docs/infrastructure/README.md
 
     - Public:
-      - public/README.md
+      - private/docs/public/README.md
 
     - Playground:
-      - playground/README.md
-      - 'Excalibur Client Installation Manual Version 3.3.3': v3/xclbr-client-installation-manual-EN-v1.0/README.md
-      - 'Excalibur Enterprise Roles Description Version 1.4': v3/xclbr-enterprise-roles-description-EN-v1.4/README.md
+      - private/docs/playground/README.md
+      - 'Excalibur Client Installation Manual Version 3.3.3': private/docs/v3/xclbr-client-installation-manual-EN-v1.0/README.md
+      - 'Excalibur Enterprise Roles Description Version 1.4': private/docs/v3/xclbr-enterprise-roles-description-EN-v1.4/README.md
