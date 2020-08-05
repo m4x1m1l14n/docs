@@ -232,13 +232,12 @@ Resources:
     1. [Adding SP metadata to Excalibur IDP](#add-service-provider-sp)
 
 
-Notes:  
-
- - Certificate CN does **not** have to be the same as `entityID` of IDP
- - SAML idp name needs to be same as `entityID` of IDP
- - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
- - SAML responses have limited time validity
- - Self signed *signing* certificate should be enough for SAML
+!!! note "Notes"
+    - Certificate CN does **not** have to be the same as `entityID` of IDP
+    - SAML idp name needs to be same as `entityID` of IDP
+    - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
+    - SAML responses have limited time validity
+    - Self signed *signing* certificate should be enough for SAML
 
 --- 
 
