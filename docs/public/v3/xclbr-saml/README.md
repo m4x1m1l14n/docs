@@ -78,7 +78,8 @@ You will be prompted to confirm your action:
 
 ## Configurations
 ### Fortigate configuration
-Resources:
+Resources:  
+
 - [Fortigate as SP](https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/563096/configuring-a-downstream-fortigate-as-an-sp)
 - [SSL VPN (6.2.3)](https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/559546/ssl-vpn-full-tunnel-for-remote-user)
 - [SAML SSO with AZURE as IDP (6.2.0)](https://docs.fortinet.com/document/fortigate/6.2.0/azure-cookbook/584456/configuring-saml-sso-login-for-ssl-vpn-web-mode-with-azure-ad-acting-as-saml-idp)

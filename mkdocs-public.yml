@@ -46,7 +46,7 @@ markdown_extensions:
   - markdown.extensions.meta
   - markdown.extensions.toc:
       permalink: true
-      separator: '_'
+      separator: '-'
   - pymdownx.arithmatex
   - pymdownx.betterem:
       smart_enable: all
