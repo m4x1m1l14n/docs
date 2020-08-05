@@ -5,6 +5,11 @@ site_url: https://docs.xclbr.com/
 repo_name: excalibur-enterprise/docs
 repo_url: https://github.com/excalibur-enterprise/docs
 
+# Google Analytics
+google_analytics:
+  - UA-174553902-1
+  - auto
+
 # Copyright
 copyright: Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
 
