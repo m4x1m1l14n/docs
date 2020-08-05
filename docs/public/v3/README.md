@@ -21,6 +21,9 @@
 
 [Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual](xclbr-citrix-netscaller-integration)
 
+## SAML Integration
+[Excalibur SAML Integration manual](xclbr-saml/README.md)
+
 ## Users Readme
 [EXC USER README EN](xclbr-readme/README.md)
 
