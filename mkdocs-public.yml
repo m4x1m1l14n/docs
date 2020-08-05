@@ -1,13 +1,23 @@
 site_name: Excalibur Docs
-site_url: https://vitro.xclbr.com/docs/
+site_description: Official Excalibur Documentation
+site_url: https://docs.xclbr.com/
+
 repo_name: excalibur-enterprise/docs
 repo_url: https://github.com/excalibur-enterprise/docs
 
 # Copyright
 copyright: Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
 
+doc_dir: 'docs/public'
+
 theme: 
   name: material
+  language: 'en'
+  shortcuts:
+    help: 191    # ?
+    next: 78     # n
+    previous: 80 # p
+    search: 83   # s
   logo: images/logo.svg
   features:
     - tabs
@@ -31,6 +41,7 @@ markdown_extensions:
   - markdown.extensions.meta
   - markdown.extensions.toc:
       permalink: true
+      separator: '_'
   - pymdownx.arithmatex
   - pymdownx.betterem:
       smart_enable: all
@@ -58,6 +69,12 @@ markdown_extensions:
       custom_checkbox: true
   - pymdownx.tilde
 
+plugins:
+  - search:
+      separator: '[\s\-\.]+'
+      lang:
+        - en
+        
 nav:
     - Home: 'README.md'
 

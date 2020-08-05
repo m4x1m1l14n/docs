@@ -1,1 +1,4 @@
-Public part is available in [docs/README.MD](docs/README.md)
+# Excalibur Public Documentation
+Ambition of this repository is to share public info.
+
+* [Excalibur v3](v3/README.md)
