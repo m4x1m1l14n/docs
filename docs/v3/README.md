@@ -5,6 +5,23 @@
 
 
 ## Manuals
-[Excalibur Client Installation Manual EN v1.0](xclbr-client-installation-manual-EN-v1.0/README.md)
+[Excalibur Client Installation Manual](xclbr-client-installation-manual-EN-v1.0/README.md)
 
-[Excalibur Enterprise Roles Description EN v1.4](xclbr-enterprise-roles-description-EN-v1.4/README.md)
+[Excalibur Enterprise Roles Description](xclbr-enterprise-roles-description-EN-v1.4/README.md)
+
+[Excalibur Security Policies Management](xclbr-security-policy/README.md)
+
+[Excalibur User’s Manual](xclbr-user-manual/README.md)
+
+[Excalibur AD Facade Manual](xclbr-ad-facade-manual/README.md)
+
+
+## Citrix integration
+[Excalibur Citrix StoreFront (1912) - Installation Manual](xclbr-citrix-integration-manual-1912/README.md)
+
+[Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual](xclbr-citrix-netscaller-integration)
+
+## Users Readme
+[EXC USER README EN](xclbr-readme/README.md)
+
+[Excalibur FAQ](xclbr-faq/README.md)

@@ -7,7 +7,6 @@ Excalibur acts as security token for passwordless authentication using your mobi
 To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with 2. Registration
 
 <img align="center" src="images/image001.png" style="margin:0 auto; display: block;">
-*****
 
 ### Excalibur login screen
 
@@ -24,7 +23,6 @@ From login screen you may:
 7.  Open built-in Help section for better User Experience
 
 <img align="center" src="images/image002.png" style="margin:0 auto; display: block;">
-*****
 
 ## Registration
 
@@ -33,7 +31,6 @@ Registration is a process of creating a unique link between the phone (identity)
 <img align="center" src="images/image5.png" style="margin:0 auto; display: block;" width="30%">
 
 Registration is done by self-registration from a computer with Excalibur login screen
-*****
 
 ### Self-Registration from the PC Login screen
 
@@ -44,7 +41,6 @@ Registration is done by self-registration from a computer with Excalibur login s
 5.  Continue to 2.2 Setting factors
 
 <img align="center" src="images/image003.png" style="margin:0 auto; display: block;">
-*****
 
 ### Setting factors
 
@@ -57,7 +53,6 @@ As a part of a registration, you are required to set your authentication factors
 <img align="center" src="images/image47.png" width="30%">
 <img align="center" src="images/image32.png" width="30%">
 <img align="center" src="images/image62.png" width="30%"></p>
-*****
 
 ## Login
 
@@ -78,7 +73,6 @@ Excalibur enables you to do multiple types of logins:
 If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen
 
 <img align="center" src="images/image004.png" style="margin:0 auto; display: block;">
-*****
 
 ### Online Login
 
@@ -92,7 +86,6 @@ When both your computer and your phone are online Excalibur executes Online Logi
     3. Continue to 3.2 OTP Login if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
 
 <img align="center" src="images/image001.png" style="margin:0 auto; display: block;">
-*****
 
 #### Static password
 
@@ -104,7 +97,6 @@ that case:
 3.  Computer should log you in automatically
 
 <img align="center" src="images/image005.png" style="margin:0 auto; display: block;">
-*****
 
 #### Expired password
 
@@ -116,7 +108,6 @@ When your password is expired due to your company’s password policy Excalibur 
 4.  Computer should log you in automatically
 
 <img align="center" src="images/image006.png" style="margin:0 auto; display: block;">
-*****
 
 ### OTP Login
 
@@ -126,7 +117,6 @@ When your phone or your PC is offline, the Excalibur application might generate 
 2.  Confirm by pressing “ENTER” key on your keyboard or click on confirmation button
 
 <img align="center" src="images/image007.png" style="margin:0 auto; display: block;">
-*****
 
 ### Login without Phone
 
@@ -139,8 +129,6 @@ When you forget your phone you might still log into the computer using Excalibur
 5.  Based on user’s policy, verifiers have the option to select period on theirs tokens  during which the user can logs without further verification. User just types username, PIN and the reason in this selected period.
 
 <img align="center" src="images/image008.png" style="margin:0 auto; display: block;">
-
-*****
 
 ## Confirming action
 
@@ -156,8 +144,6 @@ When accessing services like VPN, SIP clients, or websites Excalibur might ask y
 <img align="center" src="images/image063.png" width="30%">
 </p>
 
-*****
-
 ## Phone application 
 
 <img align="center" src="images/image009.png" width="30%" style="margin:0 auto; display: block;">
@@ -165,7 +151,6 @@ When accessing services like VPN, SIP clients, or websites Excalibur might ask y
 Excalibur application lets you log into computers and confirm actions without password just by using authentication factors
 
 Application entry point is map screen with phone’s current location and list of active sessions. In case of no active sessions, QR scanner is started automatically.
-*****
 
 ### Main Application Menu:
 
@@ -174,7 +159,6 @@ Application entry point is map screen with phone’s current location and list o
 ![](images/image24.png)Scanner - scanner for all supported QRs (login, register, …)
 
 ![](images/image3.png)Settings - list of all registered companies (identities) with appropriate actions (5.3)
-*****
 
 ### Session termination (lock/logout)
 
@@ -199,7 +183,6 @@ For the unlock/logout just:
 
 
 Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.
-*****
 
 ### Sessions history
 
@@ -210,7 +193,6 @@ Excalibur lets you inspect your session history
 1.  Click on the Session History button on the left side of bottom panel <img align="center" src="images/image16.png" width="24px%">
 2.  Scroll through your session history or change the month
 3.  Select specific session to see it on map and see session details
-*****
 
 ### Reset PIN
 
@@ -230,7 +212,6 @@ When you want to change your PIN code simply:
 </p>
 
 If it is necessary to reset PIN, then it is also necessary to provide all required verification’s factors /Fingerprint or FaceID/ and PIN. In some cases both factors can be required.
-*****
 
 ### Show password
 
@@ -251,7 +232,6 @@ Excalibur application provides to display your password on your registered phone
 <img align="center" src="images/image20.png" width="30%">
 <img align="center" src="images/image36.png" width="30%">
 </p>
-*****
 
 ### Home locations
 
@@ -283,7 +263,6 @@ If company's policy limits the number of defined Home geofences and the user tri
 <img align="center" src="images/image39.png" width="30%">
 <img align="center" src="images/image23.png" width="30%">
 </p>
-*****
 
 ### Report a problem
 
@@ -301,7 +280,6 @@ If you have any problem with Excalibur application, you have an option to send r
 <img align="center" src="images/image50.png" width="30%">
 <img align="center" src="images/image050.png" width="30%">
 </p>
-*****
 
 ### Usage & Diagnostics
 
@@ -315,8 +293,6 @@ If some eroor occurred, applications allows to sent Token's logs to vedndor.
 <img align="center" src="images/image052.png" width="30%">
 <img align="center" src="images/image30.png" width="30%">
 </p>
-
-*****
 
 ### Map Theme
 
@@ -334,7 +310,6 @@ Since version 3.2.7, Excalibur application provides option to set the colour of 
 <img align="center" src="images/image43.png" width="30%">
 <img align="center" src="images/image61.png" width="30%">
 </p>
-*****
 
 ### Run on background & Vibration
 
@@ -363,7 +338,6 @@ Note: Run on background improves better app speed when launches. App doesn’t c
 <img align="center" src="images/image30.png" width="30%">
 <img align="center" src="images/image46.png" width="30%">
 </p>
-*****
 
 ### Termination of App
 
@@ -377,7 +351,6 @@ To close application follow steps
 <img align="center" src="images/image27.png" width="30%">
 <img align="center" src="images/image10.png" width="30%">
 <img align="center" src="images/image31.png" width="30%"></p>
-*****
 
 ## Verifying co-workers
 
