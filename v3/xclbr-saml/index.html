@@ -716,7 +716,8 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 </ol>
 </li>
 </ol>
-<p>Notes:  </p>
+<div class="admonition note">
+<p class="admonition-title">Notes</p>
 <ul>
 <li>Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP</li>
 <li>SAML idp name needs to be same as <code>entityID</code> of IDP</li>
@@ -724,6 +725,7 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 <li>SAML responses have limited time validity</li>
 <li>Self signed <em>signing</em> certificate should be enough for SAML</li>
 </ul>
+</div>
 <hr />
 <h3 id="rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa-saml-test-service-provider-configuration" title="Permanent link">&para;</a></h3>
 <p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>  </p>
