@@ -1,25 +1,26 @@
 # Excalibur SAML Integration
 Excalibur SAML Integration manual
 
-## How to`s
 To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:
+
 ![SAML GUI](images/saml.png)
 
 ### Get Excalibur IDP Metadata
- - Download metadata file:
+- Download metadata file:
     
     You can download Excalibur SAML IDP metadata by clicking on `SAML IDP Metadata`:
     
     ![Download IDP Metadata](images/get-saml-configuration.png)
     
- - Show metadata in browser:
+- Show metadata in browser:
  
     Go to `https://xclbr.com/saml/metadata`, where `xclbr.com` is Excalibur server domain name
     
     Example:
+
     ```
-   <EntityDescriptor entityID="xclbr.com">
+    <EntityDescriptor entityID="xclbr.com">
     <IDPSSODescriptor WantAuthnRequestsSigned="false" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
     <KeyDescriptor use="signing">
     <ds:KeyInfo>
@@ -45,7 +46,7 @@ Excalibur Dashboard SAML user interface:
     </IDPSSODescriptor>
     </EntityDescriptor>
     ```
- 
+
 ### Get Excalibur IDP Certificates
  - Download Signing Certificate:
     Used for signing SAML messages / assertions if Service Provider is configured that way.
@@ -59,6 +60,7 @@ Excalibur Dashboard SAML user interface:
 ### Managing Service providers (SPs)
 #### Add Service provider (SP)
 Service providers are managed using SAML SP Metadata.
+
 ![Add Service Provider](images/add-sp.png)
 
 #### Edit Service provider (SP)
@@ -139,9 +141,9 @@ end
 
 ### Pulse configuration
 #### Configuring SAML
- - create new Metadata Provider in System -> Configuration -> SAML -> New Metadata Provider
- - create new Authentication Server in Authentication -> Auth. Servers -> New Server
- - change auth. server in User Realms -> your user group -> Authentication drop down
+- create new Metadata Provider in System -> Configuration -> SAML -> New Metadata Provider
+- create new Authentication Server in Authentication -> Auth. Servers -> New Server
+- change auth. server in User Realms -> your user group -> Authentication drop down
  
 #### Metadata
 Service Provider Metadata can be downloaded from Auth Servers -> SAML Server -> Settings -> Download Metadata 
@@ -150,18 +152,21 @@ Service Provider Metadata can be downloaded from Auth Servers -> SAML Server -> 
 
 ### Cisco ASA Configuration
 Resources:
- - [Cisco ASA Series VPN CLI Configuration Guide](https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html)
- - [Configure Clientless SSL VPN (WebVPN) on the ASA](https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html)
- - [Cisco ASA VPN SAML-authentication - some tips and tricks](https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks)
+- [Cisco ASA Series VPN CLI Configuration Guide](https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html)
+- [Configure Clientless SSL VPN (WebVPN) on the ASA](https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html)
+- [Cisco ASA VPN SAML-authentication - some tips and tricks](https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks)
  
  **Configuration steps with example values**:
  1. ##### Set time synchronization between the IdP and the ASA(SP): 
     
-    `ciscoasa(config)# ntp server 209.244.0.4`
+    ```
+    ciscoasa(config)# ntp server 209.244.0.4
+    ```
     
  1. ##### Import the IdP's signing certificate into a trustpoint:
     - [How to get Excalibur Signing certificate](#get-excalibur-idp-certificates)
-     ```
+
+    ```
     ciscoasa(config)# crypto ca trustpoint exc-tp
     ciscoasa(config-ca-trustpoint)# enrollment terminal
     ciscoasa(config-ca-trustpoint)# no ca-check
@@ -178,10 +183,12 @@ Resources:
     
  1. ##### Add a SAML IdP: 
     
-    `ciscoasa(config-webvpn)# saml idp xclbr`
+    ```
+    ciscoasa(config-webvpn)# saml idp xclbr
+    ```
     
     where `xclbr` is `entityID` of Excalibur IDP from metadata.
- 
+    
  1. ##### Configure attributes under saml-idp sub-mode: 
     - [How to get Excalibur IDP Metadata](#get-excalibur-idp-certificates)
     
@@ -194,7 +201,7 @@ Resources:
     ciscoasa(config-webvpn-saml-idp)# signature rsa-sha256
     ciscoasa(config-webvpn-saml-idp)# timeout assertion 7200
     ``` 
-    where: 
+    where:
     - `xclbr.com` is Excalibur server domain name (FQDN)
     - `exp-tp` is truspoint with imported Excalibur signing cert from [step 2](#import-the-idps-signing-certificate-into-a-trustpoint).
     - `asa_saml_sp` is ASA trustpoint with certificates imported
@@ -213,13 +220,13 @@ Resources:
     where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
     
  1. ##### Add Cisco ASA SP Metadata to Excalibur IDP:
-    1. You can get the ASA's SAML SP metadata from ` https://vpn.asa.com/saml/sp/metadata/idp_exc`, where:
+    1. You can get the ASA's SAML SP metadata from ` https://vpn.asa.com/saml/sp/metadata/idp_exc`, where:  
         - `vpn.asa.com` is ASA domain name (FQDN)
         - `idp_exc` is `tunnel-group` configured in [step 6](#configure-an-idp-for-a-tunnel-group-and-enable-saml-authentication)
     1. [Adding SP metadata to Excalibur IDP](#add-service-provider-sp)
 
 
-Notes:
+Notes:  
  - Certificate CN does **not** have to be the same as `entityID` of IDP
  - SAML idp name needs to be same as `entityID` of IDP
  - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
@@ -228,9 +235,9 @@ Notes:
  
 --- 
 
-
 ### RSA SAML Test Service Provider configuration
-https://sptest.iamshowcase.com/
+https://sptest.iamshowcase.com/  
+
 1. Go to `https://sptest.iamshowcase.com/instructions` and download SP metadata
 1. [Add SP metadata to Excalibur IDP](#add-service-provider-sp)
 1. [Download IDP metadata](#get-excalibur-idp-metadata)
