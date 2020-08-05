@@ -4,6 +4,7 @@ site_url: https://docs.xclbr.com/
 
 repo_name: excalibur-enterprise/docs
 repo_url: https://github.com/excalibur-enterprise/docs
+edit_url: https://github.com/excalibur-enterprise/docs/edit/master/docs/public
 
 # Google Analytics
 google_analytics:
