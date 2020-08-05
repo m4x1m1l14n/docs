@@ -1,0 +1,793 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Official Excalibur Documentation">
+      
+      
+        <link rel="canonical" href="https://docs.xclbr.com/v3/xclbr-saml/">
+      
+      
+      <link rel="shortcut icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-5.5.3">
+    
+    
+      
+        <title>Excalibur SAML Integration - Excalibur Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.947af8d5.min.css">
+      
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.7f672a1f.min.css">
+      
+      
+        
+        
+        <meta name="theme-color" content="#3f51b5">
+      
+    
+    
+    
+      
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
+        <style>body,input{font-family:"Roboto",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}code,kbd,pre{font-family:"Roboto Mono",SFMono-Regular,Consolas,Menlo,monospace}</style>
+      
+    
+    
+    
+    
+      
+        
+<script>window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)},ga.l=+new Date,ga("create","UA-174553902-1","auto"),ga("set","anonymizeIp",!0),ga("send","pageview"),document.addEventListener("DOMContentLoaded",function(){document.forms.search&&document.forms.search.query.addEventListener("blur",function(){if(this.value){var e=document.location.pathname;ga("send","pageview",e+"?q="+this.value)}})}),document.addEventListener("DOMContentSwitch",function(){ga("send","pageview",document.location.pathname)})</script>
+<script async src="https://www.google-analytics.com/analytics.js"></script>
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#excalibur_saml_integration" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <header class="md-header" data-md-component="header">
+  <nav class="md-header-nav md-grid" aria-label="Header">
+    <a href="https://docs.xclbr.com/" title="Excalibur Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Docs">
+      
+  <img src="../../images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header-nav__button md-icon" for="__drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
+    </label>
+    <div class="md-header-nav__title" data-md-component="header-title">
+      
+        <div class="md-header-nav__ellipsis">
+          <span class="md-header-nav__topic md-ellipsis">
+            Excalibur Docs
+          </span>
+          <span class="md-header-nav__topic md-ellipsis">
+            
+              Excalibur SAML Integration
+            
+          </span>
+        </div>
+      
+    </div>
+    
+      <label class="md-header-nav__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      </label>
+      
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active">
+      <label class="md-search__icon md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </label>
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" data-md-component="search-reset" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header-nav__source">
+        
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+        
+      
+      
+        
+          
+
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-tabs__inner md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  <li class="md-tabs__item">
+    
+      <a href="../.." class="md-tabs__link md-tabs__link--active">
+        Home
+      </a>
+    
+  </li>
+
+      
+        
+  
+  
+    <li class="md-tabs__item">
+      
+        <a href="../" class="md-tabs__link">
+          Version specific docs
+        </a>
+      
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://docs.xclbr.com/" title="Excalibur Docs" class="md-nav__button md-logo" aria-label="Excalibur Docs">
+      
+  <img src="../../images/logo.svg" alt="logo">
+
+    </a>
+    Excalibur Docs
+  </label>
+  
+    <div class="md-nav__source">
+      
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+
+  <li class="md-nav__item">
+    <a href="../.." title="Home" class="md-nav__link">
+      Home
+    </a>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2">
+    
+    <label class="md-nav__link" for="nav-2">
+      Version specific docs
+      <span class="md-nav__icon md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.59 16.58L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.42z"/></svg>
+      </span>
+    </label>
+    <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
+      <label class="md-nav__title" for="nav-2">
+        <span class="md-nav__icon md-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+        </span>
+        Version specific docs
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../" title="V3" class="md-nav__link">
+      V3
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how_tos" class="md-nav__link">
+    How to`s
+  </a>
+  
+    <nav class="md-nav" aria-label="How to`s">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get_excalibur_idp_metadata" class="md-nav__link">
+    Get Excalibur IDP Metadata
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#get_excalibur_idp_certificates" class="md-nav__link">
+    Get Excalibur IDP Certificates
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#managing_service_providers_sps" class="md-nav__link">
+    Managing Service providers (SPs)
+  </a>
+  
+    <nav class="md-nav" aria-label="Managing Service providers (SPs)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add_service_provider_sp" class="md-nav__link">
+    Add Service provider (SP)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit_service_provider_sp" class="md-nav__link">
+    Edit Service provider (SP)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#remove_service_provider_sp" class="md-nav__link">
+    Remove Service Provider (SP)
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#configurations" class="md-nav__link">
+    Configurations
+  </a>
+  
+    <nav class="md-nav" aria-label="Configurations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fortigate_configuration" class="md-nav__link">
+    Fortigate configuration
+  </a>
+  
+    <nav class="md-nav" aria-label="Fortigate configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#example_configurations" class="md-nav__link">
+    Example configurations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pulse_configuration" class="md-nav__link">
+    Pulse configuration
+  </a>
+  
+    <nav class="md-nav" aria-label="Pulse configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#configuring_saml" class="md-nav__link">
+    Configuring SAML
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#metadata" class="md-nav__link">
+    Metadata
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cisco_asa_configuration" class="md-nav__link">
+    Cisco ASA Configuration
+  </a>
+  
+    <nav class="md-nav" aria-label="Cisco ASA Configuration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#import_the_idps_signing_certificate_into_a_trustpoint" class="md-nav__link">
+    Import the IdP's signing certificate into a trustpoint:
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_a_saml_idp" class="md-nav__link">
+    Add a SAML IdP:
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configure_attributes_under_saml-idp_sub-mode" class="md-nav__link">
+    Configure attributes under saml-idp sub-mode:
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configure_an_idp_for_a_tunnel_group_and_enable_saml_authentication" class="md-nav__link">
+    Configure an IdP for a tunnel group and enable SAML authentication:
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add_cisco_asa_sp_metadata_to_excalibur_idp" class="md-nav__link">
+    Add Cisco ASA SP Metadata to Excalibur IDP:
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rsa_saml_test_service_provider_configuration" class="md-nav__link">
+    RSA SAML Test Service Provider configuration
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                  <a href="https://github.com/excalibur-enterprise/docs/edit/master/docs/v3/xclbr-saml/README.md" title="Edit this page" class="md-content__button md-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25z"/></svg>
+                  </a>
+                
+                
+                  
+                
+                
+                <h1 id="excalibur_saml_integration">Excalibur SAML Integration<a class="headerlink" href="#excalibur_saml_integration" title="Permanent link">&para;</a></h1>
+<p>Excalibur SAML Integration manual</p>
+<h2 id="how_tos">How to`s<a class="headerlink" href="#how_tos" title="Permanent link">&para;</a></h2>
+<p>To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
+Excalibur Dashboard SAML user interface:
+<img alt="SAML GUI" src="images/saml.png" /></p>
+<h3 id="get_excalibur_idp_metadata">Get Excalibur IDP Metadata<a class="headerlink" href="#get_excalibur_idp_metadata" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Download metadata file:</p>
+<p>You can download Excalibur SAML IDP metadata by clicking on <code>SAML IDP Metadata</code>:</p>
+<p><img alt="Download IDP Metadata" src="images/get-saml-configuration.png" /></p>
+</li>
+<li>
+<p>Show metadata in browser:</p>
+<p>Go to <code>https://xclbr.com/saml/metadata</code>, where <code>xclbr.com</code> is Excalibur server domain name</p>
+<p>Example:
+<code>&lt;EntityDescriptor entityID="xclbr.com"&gt;
+&lt;IDPSSODescriptor WantAuthnRequestsSigned="false" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol"&gt;
+&lt;KeyDescriptor use="signing"&gt;
+&lt;ds:KeyInfo&gt;
+&lt;ds:X509Data&gt;
+&lt;ds:X509Certificate&gt;
+MIIFWzCCA0OgAwIBAgIUBxMfRNk3gvc1AAEFHQ1d8beC2+gwDQYJKoZIhvcNAQELBQAwPTELMAkGA1UEBhMCQVUxCzAJBgNVBAgMAlNLMSEwHwYDVQQKDBhJbnRlcm5ldCBXaWRnaXRzIFB0eSBMdGQwHhcNMjAwNzA4MTAwNzExWhcNMzAwNzA2MTAwNzExWjA9MQswCQYDVQQGEwJBVTELMAkGA1UECAwCU0sxITAfBgNVBAoMGEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBALTRhAnTQ1Kc4BSIt2KyEwUXaYV4mUtJqBf6xQOIz6DNV1onZKrMfJIx/1geNK+DaNc3qu/KRi9JShzX9W9aD7bTqb0o6kgr8H9vFjgca4oW5Q35P2m8Af1AeSHCLpx7jzIovyyazkQdNOOBpZBl+n0qarQtN65J5EdKd9/t6WU/OTcu5IMM9ekdhSh1srEoxBdXRFY+VI38Yn/z2ZIRFKuVEAyGYdQGx6jUvzwqevUa6L+KoQ7MMdQbDl6c24iIwdhPWs58xibk42AUrUNhzncU6R6kVlDTpz4nNTpGSPKqLuGZXmufgI7YjSRJ+h1uYMeIE8xqym2s7VUGO5wDg6nHcG/IWiKjRzYMJkIgV3qZZnd4XPWatgckHK8T4ikW/URFGlFAoAutvP9tC5pzbHeShEW1WLHmla4I+7j9rLVDTO7FeH93pLYrzu8XvqmwhpsOoiMC2l9uQ96gdKqwLMo1byZt5zWdvx5iOi5wGXOIdBwRf5V66CE+cjMurVgRhc+s1HoiYAaehadsRNzr3EU8q/T5JRInimDYVadXZ9cxSlfQtC/94l5lGbTwa18lELt2YZKCjktXYw2rE7d6RtZ097EbuRs9fne6KBp9l61vJP05y8wCokRgB35tlnBrh8rsLNqHjgLrukfUyOq/26oPhojEthjBmXzdnfJCVBJDAgMBAAGjUzBRMB0GA1UdDgQWBBTDaLh/T/fF2Y9ts9oQRwpP9crMkDAfBgNVHSMEGDAWgBTDaLh/T/fF2Y9ts9oQRwpP9crMkDAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3DQEBCwUAA4ICAQAtnEffqsJyYJ3oLFH5JIFFRkBNIFW3loEJR64bcU7NEBJi4kpwJYS7w/ANHMJhv46pAE1gfdGL4CrxiFQfvregVvXF0b74aI/Dr5OD2lnpmS1q/odp2QOz1HI7kyfj/q/DruBa9/WfvStD4aUmI+pYKAWVeBGSiGJQnUi9ePNMAT9XoSb59262ZSWNPWF52o32MwouKZpz0fYtof1iYQJau4/yYGdGJnaDKLZKilOBvgD4uVfeNyF/YZFag4H+xcdD26bStkFNZ8kAaI/5cp4YKnZiSDadcr/fxNlp+PK9U21NihcHFkguce67EtAlN8KSz/d9V/8LhoUT3QcN6x6uWXxjTb9KUAZoEhMBr32HlLYI8MDMxhe7r/SbE+MgeZ+/cl+bhrBWoA51wrCXKXlnI3qYzxOf97QoqlA3JwVZQ8qtQjOSHXn6PYPbjP+AUKJ+284w+B/2bN8akpY4kR1/VQEl58+bSe+2IGqmKfASKHD69G/BcjZy2zv5HI3y3o61bY2exMN926xIFhqIEQnbsirsOyMpZ+8fSAQ/euWEbJ09AwJxrS/rGqNbP4azwCY+XOKqXTxjKEk6MwsgewQD7AUT4GiUM0DqjnaP+Qyl7XzjCdRK1/L/NLUcgtgOK0yKiVvpEqXP3huDfZg5rgWP8cgf9GJhwBnJlAJ4KdyUoQ==
+&lt;/ds:X509Certificate&gt;
+&lt;/ds:X509Data&gt;
+&lt;/ds:KeyInfo&gt;
+&lt;/KeyDescriptor&gt;
+&lt;NameIDFormat&gt;
+urn:oasis:names:tc:SAML:2.0:nameid-format:persistent
+&lt;/NameIDFormat&gt;
+&lt;NameIDFormat&gt;
+urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress
+&lt;/NameIDFormat&gt;
+&lt;NameIDFormat&gt;
+urn:oasis:names:tc:SAML:2.0:nameid-format:transient
+&lt;/NameIDFormat&gt;
+&lt;SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://xclbr.com/saml/login"/&gt;
+&lt;SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://xclbr.com/saml/login-post"/&gt;
+&lt;SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://xclbr.com/saml/logout"/&gt;
+&lt;/IDPSSODescriptor&gt;
+&lt;/EntityDescriptor&gt;</code></p>
+</li>
+</ul>
+<h3 id="get_excalibur_idp_certificates">Get Excalibur IDP Certificates<a class="headerlink" href="#get_excalibur_idp_certificates" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Download Signing Certificate:
+    Used for signing SAML messages / assertions if Service Provider is configured that way.</p>
+<p><img alt="Download Signing Certificate" src="images/get-saml-configuration.png" /></p>
+</li>
+<li>
+<p>Download Encryption Certificate:
+ If Excalibur IDP is configured to encrypt messages/assertion encryption certificate should be located in 
+ Excalibur Dashboard in the same place as <a href="#get-excalibur-idp-certificates">signing certificate</a>.</p>
+</li>
+</ul>
+<h3 id="managing_service_providers_sps">Managing Service providers (SPs)<a class="headerlink" href="#managing_service_providers_sps" title="Permanent link">&para;</a></h3>
+<h4 id="add_service_provider_sp">Add Service provider (SP)<a class="headerlink" href="#add_service_provider_sp" title="Permanent link">&para;</a></h4>
+<p>Service providers are managed using SAML SP Metadata.
+<img alt="Add Service Provider" src="images/add-sp.png" /></p>
+<h4 id="edit_service_provider_sp">Edit Service provider (SP)<a class="headerlink" href="#edit_service_provider_sp" title="Permanent link">&para;</a></h4>
+<p>Editing is done the same way as adding new Service provider but with edited metadata.
+When editing SP confirmation dialog will be displayed:</p>
+<p><img alt="Edit Service Provider" src="images/edit-sp.png" /></p>
+<h4 id="remove_service_provider_sp">Remove Service Provider (SP)<a class="headerlink" href="#remove_service_provider_sp" title="Permanent link">&para;</a></h4>
+<p>Just click the cross button next to SP you want to delete.
+You will be prompted to confirm your action:</p>
+<p><img alt="Edit Service Provider" src="images/delete-sp.png" /></p>
+<h2 id="configurations">Configurations<a class="headerlink" href="#configurations" title="Permanent link">&para;</a></h2>
+<h3 id="fortigate_configuration">Fortigate configuration<a class="headerlink" href="#fortigate_configuration" title="Permanent link">&para;</a></h3>
+<p>Resources:
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/563096/configuring-a-downstream-fortigate-as-an-sp">Fortigate as SP</a>
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/559546/ssl-vpn-full-tunnel-for-remote-user">SSL VPN (6.2.3)</a>
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.0/azure-cookbook/584456/configuring-saml-sso-login-for-ssl-vpn-web-mode-with-azure-ad-acting-as-saml-idp">SAML SSO with AZURE as IDP (6.2.0)</a>
+- <a href="https://kb.fortinet.com/kb/php/search.do?cmd=displayKC&amp;docType=kc&amp;externalId=FD45699&amp;sliceId=1&amp;docTypeID=DT_KCARTICLE_1_1&amp;dialogID=124732442&amp;stateId=1%200%20124730913%27">SAML SSO with AZURE as IDP</a></p>
+<h4 id="example_configurations">Example configurations<a class="headerlink" href="#example_configurations" title="Permanent link">&para;</a></h4>
+<p>For SSL VPN:
+<div class="highlight"><pre><span></span><code>config user saml
+    edit &quot;XCLBR-SAML&quot;
+        set cert &quot;Fortinet_Factory&quot;
+        set entity-id &quot;https://10.67.56.24/remote/saml/metadata&quot;
+        set single-sign-on-url &quot;https://10.67.56.24/remote/saml/login&quot;
+        set single-logout-url &quot;https://10.67.56.24/remote/saml/logout&quot;
+        set idp-entity-id &quot;https://staging.xclbr.com&quot;
+        set idp-single-sign-on-url &quot;https://staging.xclbr.com/saml/login&quot;
+        set idp-single-logout-url &quot;https://staging.xclbr.com/saml/logout&quot;
+        set idp-cert &quot;REMOTE_Cert_1&quot;
+    next
+end
+
+config user group
+    edit &quot;SAML-SSLVPN&quot;
+        set member &quot;XCLBR-SAML&quot;
+    next
+end
+
+config firewall policy
+    edit 8
+        set name &quot;SSLVPN&quot;
+        set srcintf &quot;ssl.root&quot;
+        set dstintf &quot;any&quot;
+        set srcaddr &quot;all&quot;
+        set dstaddr &quot;all&quot;
+        set action accept
+        set schedule &quot;always&quot;
+        set service &quot;ALL&quot;
+        set logtraffic all
+        set groups &quot;SAML-SSLVPN&quot;
+    next
+end
+</code></pre></div>
+Just for Admin login:
+<div class="highlight"><pre><span></span><code>config system saml
+    set status enable
+    set role service-provider
+    set default-login-page normal
+    set default-profile &quot;super_admin&quot;
+    set cert &#39;&#39;
+    set idp-entity-id &quot;https://excaliburmfa.intertech.com.tr&quot;
+    set idp-single-sign-on-url &quot;https://excaliburmfa.intertech.com.tr/saml/login&quot;
+    set idp-single-logout-url &quot;https://excaliburmfa.intertech.com.tr/saml/logout&quot;
+    set idp-cert &quot;REMOTE_Cert_2&quot;
+    set server-address &quot;10.140.140.76&quot;
+end
+</code></pre></div></p>
+<hr />
+<h3 id="pulse_configuration">Pulse configuration<a class="headerlink" href="#pulse_configuration" title="Permanent link">&para;</a></h3>
+<h4 id="configuring_saml">Configuring SAML<a class="headerlink" href="#configuring_saml" title="Permanent link">&para;</a></h4>
+<ul>
+<li>create new Metadata Provider in System -&gt; Configuration -&gt; SAML -&gt; New Metadata Provider</li>
+<li>create new Authentication Server in Authentication -&gt; Auth. Servers -&gt; New Server</li>
+<li>change auth. server in User Realms -&gt; your user group -&gt; Authentication drop down</li>
+</ul>
+<h4 id="metadata">Metadata<a class="headerlink" href="#metadata" title="Permanent link">&para;</a></h4>
+<p>Service Provider Metadata can be downloaded from Auth Servers -&gt; SAML Server -&gt; Settings -&gt; Download Metadata </p>
+<hr />
+<h3 id="cisco_asa_configuration">Cisco ASA Configuration<a class="headerlink" href="#cisco_asa_configuration" title="Permanent link">&para;</a></h3>
+<p>Resources:
+ - <a href="https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html">Cisco ASA Series VPN CLI Configuration Guide</a>
+ - <a href="https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html">Configure Clientless SSL VPN (WebVPN) on the ASA</a>
+ - <a href="https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks">Cisco ASA VPN SAML-authentication - some tips and tricks</a></p>
+<p><strong>Configuration steps with example values</strong>:
+ 1. ##### Set time synchronization between the IdP and the ASA(SP): </p>
+<div class="codehilite"><pre><span></span><code>`ciscoasa(config)# ntp server 209.244.0.4`
+</code></pre></div>
+
+
+<ol>
+<li>
+<h5 id="import_the_idps_signing_certificate_into_a_trustpoint">Import the IdP's signing certificate into a trustpoint:<a class="headerlink" href="#import_the_idps_signing_certificate_into_a_trustpoint" title="Permanent link">&para;</a></h5>
+<ul>
+<li><a href="#get-excalibur-idp-certificates">How to get Excalibur Signing certificate</a>
+ <code>ciscoasa(config)# crypto ca trustpoint exc-tp
+ciscoasa(config-ca-trustpoint)# enrollment terminal
+ciscoasa(config-ca-trustpoint)# no ca-check
+ciscoasa(config-ca-trustpoint)# crypto ca authenticate exc-tp
+Enter the base 64 encoded CA certificate.
+End with the word "quit" on a line by itself
+quit
+INFO: Certificate has the following attributes:
+Fingerprint:     85de3781 07388f5b d92d9d14 1e22a549
+Do you accept this certificate? [yes/no]: yes
+Trustpoint CA certificate accepted.
+% Certificate successfully imported</code></li>
+</ul>
+</li>
+<li>
+<h5 id="add_a_saml_idp">Add a SAML IdP:<a class="headerlink" href="#add_a_saml_idp" title="Permanent link">&para;</a></h5>
+<p><code>ciscoasa(config-webvpn)# saml idp xclbr</code></p>
+<p>where <code>xclbr</code> is <code>entityID</code> of Excalibur IDP from metadata.</p>
+</li>
+<li>
+<h5 id="configure_attributes_under_saml-idp_sub-mode">Configure attributes under saml-idp sub-mode:<a class="headerlink" href="#configure_attributes_under_saml-idp_sub-mode" title="Permanent link">&para;</a></h5>
+<ul>
+<li><a href="#get-excalibur-idp-certificates">How to get Excalibur IDP Metadata</a></li>
+</ul>
+<p><div class="highlight"><pre><span></span><code>ciscoasa(config-webvpn-saml-idp)# url sign-in https://xclbr.com/saml/login
+ciscoasa(config-webvpn-saml-idp)# url sign-out https://xclbr.com/saml/logout
+ciscoasa(config-webvpn-saml-idp)# trustpoint idp exc-tp
+ciscoasa(config-webvpn-saml-idp)# trustpoint sp asa_saml_sp
+ciscoasa(config-webvpn-saml-idp)# base-url https://vpn.asa.com      
+ciscoasa(config-webvpn-saml-idp)# signature rsa-sha256
+ciscoasa(config-webvpn-saml-idp)# timeout assertion 7200
+</code></pre></div>
+where: 
+- <code>xclbr.com</code> is Excalibur server domain name (FQDN)
+- <code>exp-tp</code> is truspoint with imported Excalibur signing cert from <a href="#import-the-idps-signing-certificate-into-a-trustpoint">step 2</a>.
+- <code>asa_saml_sp</code> is ASA trustpoint with certificates imported
+- <code>vpn.asa.com</code> is ASA domain name (FQDN)</p>
+</li>
+<li>
+<h5 id="configure_an_idp_for_a_tunnel_group_and_enable_saml_authentication">Configure an IdP for a tunnel group and enable SAML authentication:<a class="headerlink" href="#configure_an_idp_for_a_tunnel_group_and_enable_saml_authentication" title="Permanent link">&para;</a></h5>
+<div class="codehilite"><pre><span></span><code>```
+ciscoasa(config)# webvpn
+ciscoasa(config-webvpn)# tunnel-group-list enable
+ciscoasa(config)# tunnel-group idp_exc type remote-access
+ciscoasa(config)# tunnel-group idp_exc webvpn-attributes
+ciscoasa(config-tunnel-webvpn)# authentication saml
+ciscoasa(config-tunnel-webvpn)# group-alias Excalibur enable
+ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
+```
+where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
+</code></pre></div>
+
+
+</li>
+<li>
+<h5 id="add_cisco_asa_sp_metadata_to_excalibur_idp">Add Cisco ASA SP Metadata to Excalibur IDP:<a class="headerlink" href="#add_cisco_asa_sp_metadata_to_excalibur_idp" title="Permanent link">&para;</a></h5>
+<ol>
+<li>You can get the ASA's SAML SP metadata from <code>https://vpn.asa.com/saml/sp/metadata/idp_exc</code>, where:<ul>
+<li><code>vpn.asa.com</code> is ASA domain name (FQDN)</li>
+<li><code>idp_exc</code> is <code>tunnel-group</code> configured in <a href="#configure-an-idp-for-a-tunnel-group-and-enable-saml-authentication">step 6</a></li>
+</ul>
+</li>
+<li><a href="#add-service-provider-sp">Adding SP metadata to Excalibur IDP</a></li>
+</ol>
+</li>
+</ol>
+<p>Notes:
+ - Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP
+ - SAML idp name needs to be same as <code>entityID</code> of IDP
+ - Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)
+ - SAML responses have limited time validity
+ - Self signed <em>signing</em> certificate should be enough for SAML</p>
+<hr />
+<h3 id="rsa_saml_test_service_provider_configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa_saml_test_service_provider_configuration" title="Permanent link">&para;</a></h3>
+<p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>
+1. Go to <code>https://sptest.iamshowcase.com/instructions</code> and download SP metadata
+1. <a href="#add-service-provider-sp">Add SP metadata to Excalibur IDP</a>
+1. <a href="#get-excalibur-idp-metadata">Download IDP metadata</a>
+1. Upload IDP metadata to <code>https://sptest.iamshowcase.com/instructions</code>
+1. Try login using Excalibur from generated url</p>
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+      </main>
+      
+        
+<footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+          </div>
+        
+        Made with
+        <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+          Material for MkDocs
+        </a>
+      </div>
+      
+  <div class="md-footer-social">
+    
+      
+      
+        
+        
+      
+      <a href="https://github.com/excalibur-enterprise/docs" target="_blank" rel="noopener" title="github.com" class="md-footer-social__link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
+      </a>
+    
+  </div>
+
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    
+      <script src="../../assets/javascripts/vendor.c3dc8c49.min.js"></script>
+      <script src="../../assets/javascripts/bundle.f9edbbd5.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents"}</script>
+      
+      <script>
+        app = initialize({
+          base: "../..",
+          features: ["tabs"],
+          search: Object.assign({
+            worker: "../../assets/javascripts/worker/search.8e2cddea.min.js"
+          }, typeof search !== "undefined" && search)
+        })
+      </script>
+      
+    
+  </body>
+</html>
