@@ -3,5 +3,9 @@
      <loc>https://docs.xclbr.com/</loc>
      <lastmod>2020-08-05</lastmod>
      <changefreq>daily</changefreq>
+    </url><url>
+     <loc>https://docs.xclbr.com/v3/</loc>
+     <lastmod>2020-08-05</lastmod>
+     <changefreq>daily</changefreq>
     </url>
 </urlset>
