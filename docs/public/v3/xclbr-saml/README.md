@@ -152,13 +152,15 @@ Service Provider Metadata can be downloaded from Auth Servers -> SAML Server -> 
 
 ### Cisco ASA Configuration
 Resources:  
+
 - [Cisco ASA Series VPN CLI Configuration Guide](https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html)
 - [Configure Clientless SSL VPN (WebVPN) on the ASA](https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html)
 - [Cisco ASA VPN SAML-authentication - some tips and tricks](https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks)
  
  **Configuration steps with example values**:  
+
  1. ##### Set time synchronization between the IdP and the ASA(SP):  
-    
+
     ```
     ciscoasa(config)# ntp server 209.244.0.4
     ```
