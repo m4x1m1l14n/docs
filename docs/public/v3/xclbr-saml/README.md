@@ -156,9 +156,9 @@ Resources:
 - [Configure Clientless SSL VPN (WebVPN) on the ASA](https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html)
 - [Cisco ASA VPN SAML-authentication - some tips and tricks](https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks)
  
- **Configuration steps with example values**:
+ **Configuration steps with example values**:  
  1. ##### Set time synchronization between the IdP and the ASA(SP):  
-
+    
     ```
     ciscoasa(config)# ntp server 209.244.0.4
     ```
@@ -202,12 +202,14 @@ Resources:
     ciscoasa(config-webvpn-saml-idp)# timeout assertion 7200
     ``` 
     where:  
+
     - `xclbr.com` is Excalibur server domain name (FQDN)
     - `exp-tp` is truspoint with imported Excalibur signing cert from [step 2](#import-the-idps-signing-certificate-into-a-trustpoint).
     - `asa_saml_sp` is ASA trustpoint with certificates imported
     - `vpn.asa.com` is ASA domain name (FQDN)
     
  1. ##### Configure an IdP for a tunnel group and enable SAML authentication:
+
     ```
     ciscoasa(config)# webvpn
     ciscoasa(config-webvpn)# tunnel-group-list enable
@@ -217,6 +219,7 @@ Resources:
     ciscoasa(config-tunnel-webvpn)# group-alias Excalibur enable
     ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
     ```
+
     where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
     
  1. ##### Add Cisco ASA SP Metadata to Excalibur IDP:
@@ -227,11 +230,12 @@ Resources:
 
 
 Notes:  
-- Certificate CN does **not** have to be the same as `entityID` of IDP
-- SAML idp name needs to be same as `entityID` of IDP
-- Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
-- SAML responses have limited time validity
-- Self signed *signing* certificate should be enough for SAML
+
+ - Certificate CN does **not** have to be the same as `entityID` of IDP
+ - SAML idp name needs to be same as `entityID` of IDP
+ - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
+ - SAML responses have limited time validity
+ - Self signed *signing* certificate should be enough for SAML
 
 --- 
 
