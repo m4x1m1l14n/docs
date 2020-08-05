@@ -299,28 +299,20 @@
     <ul class="md-nav__list" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#how_tos" class="md-nav__link">
-    How to`s
-  </a>
-  
-    <nav class="md-nav" aria-label="How to`s">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#get_excalibur_idp_metadata" class="md-nav__link">
     Get Excalibur IDP Metadata
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#get_excalibur_idp_certificates" class="md-nav__link">
     Get Excalibur IDP Certificates
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
+      
+        <li class="md-nav__item">
   <a href="#managing_service_providers_sps" class="md-nav__link">
     Managing Service providers (SPs)
   </a>
@@ -346,11 +338,6 @@
   <a href="#remove_service_provider_sp" class="md-nav__link">
     Remove Service Provider (SP)
   </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
         
@@ -496,10 +483,9 @@
                 
                 <h1 id="excalibur_saml_integration">Excalibur SAML Integration<a class="headerlink" href="#excalibur_saml_integration" title="Permanent link">&para;</a></h1>
 <p>Excalibur SAML Integration manual</p>
-<h2 id="how_tos">How to`s<a class="headerlink" href="#how_tos" title="Permanent link">&para;</a></h2>
 <p>To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
-Excalibur Dashboard SAML user interface:
-<img alt="SAML GUI" src="images/saml.png" /></p>
+Excalibur Dashboard SAML user interface:</p>
+<p><img alt="SAML GUI" src="images/saml.png" /></p>
 <h3 id="get_excalibur_idp_metadata">Get Excalibur IDP Metadata<a class="headerlink" href="#get_excalibur_idp_metadata" title="Permanent link">&para;</a></h3>
 <ul>
 <li>
@@ -510,10 +496,10 @@ Excalibur Dashboard SAML user interface:
 <li>
 <p>Show metadata in browser:</p>
 <p>Go to <code>https://xclbr.com/saml/metadata</code>, where <code>xclbr.com</code> is Excalibur server domain name</p>
-<p>Example:
-<code>&lt;EntityDescriptor entityID="xclbr.com"&gt;
-&lt;IDPSSODescriptor WantAuthnRequestsSigned="false" protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol"&gt;
-&lt;KeyDescriptor use="signing"&gt;
+<p>Example:</p>
+<div class="highlight"><pre><span></span><code>&lt;EntityDescriptor entityID=&quot;xclbr.com&quot;&gt;
+&lt;IDPSSODescriptor WantAuthnRequestsSigned=&quot;false&quot; protocolSupportEnumeration=&quot;urn:oasis:names:tc:SAML:2.0:protocol&quot;&gt;
+&lt;KeyDescriptor use=&quot;signing&quot;&gt;
 &lt;ds:KeyInfo&gt;
 &lt;ds:X509Data&gt;
 &lt;ds:X509Certificate&gt;
@@ -531,11 +517,13 @@ urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress
 &lt;NameIDFormat&gt;
 urn:oasis:names:tc:SAML:2.0:nameid-format:transient
 &lt;/NameIDFormat&gt;
-&lt;SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://xclbr.com/saml/login"/&gt;
-&lt;SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" Location="https://xclbr.com/saml/login-post"/&gt;
-&lt;SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="https://xclbr.com/saml/logout"/&gt;
+&lt;SingleSignOnService Binding=&quot;urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect&quot; Location=&quot;https://xclbr.com/saml/login&quot;/&gt;
+&lt;SingleSignOnService Binding=&quot;urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST&quot; Location=&quot;https://xclbr.com/saml/login-post&quot;/&gt;
+&lt;SingleLogoutService Binding=&quot;urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect&quot; Location=&quot;https://xclbr.com/saml/logout&quot;/&gt;
 &lt;/IDPSSODescriptor&gt;
-&lt;/EntityDescriptor&gt;</code></p>
+&lt;/EntityDescriptor&gt;
+</code></pre></div>
+
 </li>
 </ul>
 <h3 id="get_excalibur_idp_certificates">Get Excalibur IDP Certificates<a class="headerlink" href="#get_excalibur_idp_certificates" title="Permanent link">&para;</a></h3>
@@ -553,8 +541,8 @@ urn:oasis:names:tc:SAML:2.0:nameid-format:transient
 </ul>
 <h3 id="managing_service_providers_sps">Managing Service providers (SPs)<a class="headerlink" href="#managing_service_providers_sps" title="Permanent link">&para;</a></h3>
 <h4 id="add_service_provider_sp">Add Service provider (SP)<a class="headerlink" href="#add_service_provider_sp" title="Permanent link">&para;</a></h4>
-<p>Service providers are managed using SAML SP Metadata.
-<img alt="Add Service Provider" src="images/add-sp.png" /></p>
+<p>Service providers are managed using SAML SP Metadata.</p>
+<p><img alt="Add Service Provider" src="images/add-sp.png" /></p>
 <h4 id="edit_service_provider_sp">Edit Service provider (SP)<a class="headerlink" href="#edit_service_provider_sp" title="Permanent link">&para;</a></h4>
 <p>Editing is done the same way as adding new Service provider but with edited metadata.
 When editing SP confirmation dialog will be displayed:</p>
@@ -633,12 +621,14 @@ end
 <hr />
 <h3 id="cisco_asa_configuration">Cisco ASA Configuration<a class="headerlink" href="#cisco_asa_configuration" title="Permanent link">&para;</a></h3>
 <p>Resources:
- - <a href="https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html">Cisco ASA Series VPN CLI Configuration Guide</a>
- - <a href="https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html">Configure Clientless SSL VPN (WebVPN) on the ASA</a>
- - <a href="https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks">Cisco ASA VPN SAML-authentication - some tips and tricks</a></p>
+- <a href="https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html">Cisco ASA Series VPN CLI Configuration Guide</a>
+- <a href="https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html">Configure Clientless SSL VPN (WebVPN) on the ASA</a>
+- <a href="https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks">Cisco ASA VPN SAML-authentication - some tips and tricks</a></p>
 <p><strong>Configuration steps with example values</strong>:
  1. ##### Set time synchronization between the IdP and the ASA(SP): </p>
-<div class="codehilite"><pre><span></span><code>`ciscoasa(config)# ntp server 209.244.0.4`
+<div class="codehilite"><pre><span></span><code>```
+ciscoasa(config)# ntp server 209.244.0.4
+```
 </code></pre></div>
 
 
@@ -646,24 +636,28 @@ end
 <li>
 <h5 id="import_the_idps_signing_certificate_into_a_trustpoint">Import the IdP's signing certificate into a trustpoint:<a class="headerlink" href="#import_the_idps_signing_certificate_into_a_trustpoint" title="Permanent link">&para;</a></h5>
 <ul>
-<li><a href="#get-excalibur-idp-certificates">How to get Excalibur Signing certificate</a>
- <code>ciscoasa(config)# crypto ca trustpoint exc-tp
+<li><a href="#get-excalibur-idp-certificates">How to get Excalibur Signing certificate</a></li>
+</ul>
+<div class="highlight"><pre><span></span><code>ciscoasa(config)# crypto ca trustpoint exc-tp
 ciscoasa(config-ca-trustpoint)# enrollment terminal
 ciscoasa(config-ca-trustpoint)# no ca-check
 ciscoasa(config-ca-trustpoint)# crypto ca authenticate exc-tp
 Enter the base 64 encoded CA certificate.
-End with the word "quit" on a line by itself
+End with the word &quot;quit&quot; on a line by itself
 quit
 INFO: Certificate has the following attributes:
 Fingerprint:     85de3781 07388f5b d92d9d14 1e22a549
 Do you accept this certificate? [yes/no]: yes
 Trustpoint CA certificate accepted.
-% Certificate successfully imported</code></li>
-</ul>
+% Certificate successfully imported
+</code></pre></div>
+
 </li>
 <li>
 <h5 id="add_a_saml_idp">Add a SAML IdP:<a class="headerlink" href="#add_a_saml_idp" title="Permanent link">&para;</a></h5>
-<p><code>ciscoasa(config-webvpn)# saml idp xclbr</code></p>
+<div class="highlight"><pre><span></span><code>ciscoasa(config-webvpn)# saml idp xclbr
+</code></pre></div>
+
 <p>where <code>xclbr</code> is <code>entityID</code> of Excalibur IDP from metadata.</p>
 </li>
 <li>
@@ -679,7 +673,7 @@ ciscoasa(config-webvpn-saml-idp)# base-url https://vpn.asa.com
 ciscoasa(config-webvpn-saml-idp)# signature rsa-sha256
 ciscoasa(config-webvpn-saml-idp)# timeout assertion 7200
 </code></pre></div>
-where: 
+where:
 - <code>xclbr.com</code> is Excalibur server domain name (FQDN)
 - <code>exp-tp</code> is truspoint with imported Excalibur signing cert from <a href="#import-the-idps-signing-certificate-into-a-trustpoint">step 2</a>.
 - <code>asa_saml_sp</code> is ASA trustpoint with certificates imported
@@ -704,7 +698,7 @@ where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
 <li>
 <h5 id="add_cisco_asa_sp_metadata_to_excalibur_idp">Add Cisco ASA SP Metadata to Excalibur IDP:<a class="headerlink" href="#add_cisco_asa_sp_metadata_to_excalibur_idp" title="Permanent link">&para;</a></h5>
 <ol>
-<li>You can get the ASA's SAML SP metadata from <code>https://vpn.asa.com/saml/sp/metadata/idp_exc</code>, where:<ul>
+<li>You can get the ASA's SAML SP metadata from <code>https://vpn.asa.com/saml/sp/metadata/idp_exc</code>, where:  <ul>
 <li><code>vpn.asa.com</code> is ASA domain name (FQDN)</li>
 <li><code>idp_exc</code> is <code>tunnel-group</code> configured in <a href="#configure-an-idp-for-a-tunnel-group-and-enable-saml-authentication">step 6</a></li>
 </ul>
@@ -713,7 +707,7 @@ where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
 </ol>
 </li>
 </ol>
-<p>Notes:
+<p>Notes:<br />
  - Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP
  - SAML idp name needs to be same as <code>entityID</code> of IDP
  - Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)
@@ -721,12 +715,14 @@ where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
  - Self signed <em>signing</em> certificate should be enough for SAML</p>
 <hr />
 <h3 id="rsa_saml_test_service_provider_configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa_saml_test_service_provider_configuration" title="Permanent link">&para;</a></h3>
-<p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>
-1. Go to <code>https://sptest.iamshowcase.com/instructions</code> and download SP metadata
-1. <a href="#add-service-provider-sp">Add SP metadata to Excalibur IDP</a>
-1. <a href="#get-excalibur-idp-metadata">Download IDP metadata</a>
-1. Upload IDP metadata to <code>https://sptest.iamshowcase.com/instructions</code>
-1. Try login using Excalibur from generated url</p>
+<p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>  </p>
+<ol>
+<li>Go to <code>https://sptest.iamshowcase.com/instructions</code> and download SP metadata</li>
+<li><a href="#add-service-provider-sp">Add SP metadata to Excalibur IDP</a></li>
+<li><a href="#get-excalibur-idp-metadata">Download IDP metadata</a></li>
+<li>Upload IDP metadata to <code>https://sptest.iamshowcase.com/instructions</code></li>
+<li>Try login using Excalibur from generated url</li>
+</ol>
                 
               
               
