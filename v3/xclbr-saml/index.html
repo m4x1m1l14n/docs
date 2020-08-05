@@ -620,12 +620,12 @@ end
 <p>Service Provider Metadata can be downloaded from Auth Servers -&gt; SAML Server -&gt; Settings -&gt; Download Metadata </p>
 <hr />
 <h3 id="cisco_asa_configuration">Cisco ASA Configuration<a class="headerlink" href="#cisco_asa_configuration" title="Permanent link">&para;</a></h3>
-<p>Resources:
+<p>Resources:<br />
 - <a href="https://www.cisco.com/c/en/us/td/docs/security/asa/asa97/configuration/vpn/asa-97-vpn-config/webvpn-configure-users.html">Cisco ASA Series VPN CLI Configuration Guide</a>
 - <a href="https://www.cisco.com/c/en/us/support/docs/security-vpn/webvpn-ssl-vpn/119417-config-asa-00.html">Configure Clientless SSL VPN (WebVPN) on the ASA</a>
 - <a href="https://www.wiresandwi.fi/blog/asa-vpn-saml-authentication-some-tips-and-tricks">Cisco ASA VPN SAML-authentication - some tips and tricks</a></p>
 <p><strong>Configuration steps with example values</strong>:
- 1. ##### Set time synchronization between the IdP and the ASA(SP): </p>
+ 1. ##### Set time synchronization between the IdP and the ASA(SP):  </p>
 <div class="codehilite"><pre><span></span><code>```
 ciscoasa(config)# ntp server 209.244.0.4
 ```
@@ -673,7 +673,7 @@ ciscoasa(config-webvpn-saml-idp)# base-url https://vpn.asa.com
 ciscoasa(config-webvpn-saml-idp)# signature rsa-sha256
 ciscoasa(config-webvpn-saml-idp)# timeout assertion 7200
 </code></pre></div>
-where:
+where:<br />
 - <code>xclbr.com</code> is Excalibur server domain name (FQDN)
 - <code>exp-tp</code> is truspoint with imported Excalibur signing cert from <a href="#import-the-idps-signing-certificate-into-a-trustpoint">step 2</a>.
 - <code>asa_saml_sp</code> is ASA trustpoint with certificates imported
@@ -708,11 +708,11 @@ where `xclbr` is saml idp name from [step 4](#add-a-saml-idp).
 </li>
 </ol>
 <p>Notes:<br />
- - Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP
- - SAML idp name needs to be same as <code>entityID</code> of IDP
- - Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)
- - SAML responses have limited time validity
- - Self signed <em>signing</em> certificate should be enough for SAML</p>
+- Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP
+- SAML idp name needs to be same as <code>entityID</code> of IDP
+- Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)
+- SAML responses have limited time validity
+- Self signed <em>signing</em> certificate should be enough for SAML</p>
 <hr />
 <h3 id="rsa_saml_test_service_provider_configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa_saml_test_service_provider_configuration" title="Permanent link">&para;</a></h3>
 <p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>  </p>
