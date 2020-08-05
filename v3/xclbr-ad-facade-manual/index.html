@@ -66,7 +66,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#excalibur_ad_facade_manual" class="md-skip">
+        <a href="#excalibur-ad-facade-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -326,7 +326,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#excalibur_ad_facade_installation" class="md-nav__link">
+  <a href="#excalibur-ad-facade-installation" class="md-nav__link">
     Excalibur AD Facade installation
   </a>
   
@@ -334,7 +334,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#installation_on_active_directory_domain_controller" class="md-nav__link">
+  <a href="#installation-on-active-directory-domain-controller" class="md-nav__link">
     Installation on Active Directory Domain Controller
   </a>
   
@@ -342,7 +342,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#installation_on_domain_joined_computer" class="md-nav__link">
+  <a href="#installation-on-domain-joined-computer" class="md-nav__link">
     Installation on domain joined computer
   </a>
   
@@ -350,14 +350,14 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#installation_under_domain_account" class="md-nav__link">
+  <a href="#installation-under-domain-account" class="md-nav__link">
     Installation under domain account
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#installation_under_group_managed_service_account" class="md-nav__link">
+  <a href="#installation-under-group-managed-service-account" class="md-nav__link">
     Installation under Group Managed Service Account
   </a>
   
@@ -365,28 +365,28 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#installing_active_directory_module_for_windows_powershell_on_active_directory_server" class="md-nav__link">
+  <a href="#installing-active-directory-module-for-windows-powershell-on-active-directory-server" class="md-nav__link">
     Installing Active Directory module for Windows PowerShell on Active Directory server
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#creating_group_managed_service_account_in_active_directory" class="md-nav__link">
+  <a href="#creating-group-managed-service-account-in-active-directory" class="md-nav__link">
     Creating Group Managed Service Account in Active Directory
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#configure_required_permissions_for_group_managed_service_account" class="md-nav__link">
+  <a href="#configure-required-permissions-for-group-managed-service-account" class="md-nav__link">
     Configure required permissions for Group Managed Service Account
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#installing_group_managed_service_account_on_target_computer" class="md-nav__link">
+  <a href="#installing-group-managed-service-account-on-target-computer" class="md-nav__link">
     Installing Group Managed Service Account on target computer
   </a>
   
@@ -415,14 +415,14 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#facade_runs_but_doesnt_connect" class="md-nav__link">
+  <a href="#facade-runs-but-doesnt-connect" class="md-nav__link">
     Facade runs but doesn’t connect
   </a>
   
 </li>
         
           <li class="md-nav__item">
-  <a href="#enable_disable_interactive_ctrlaltdel_logon" class="md-nav__link">
+  <a href="#enable-disable-interactive-ctrlaltdel-logon" class="md-nav__link">
     Enable / Disable interactive Ctrl+Alt+Del logon
   </a>
   
@@ -430,7 +430,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#global_enabling_disabling" class="md-nav__link">
+  <a href="#global-enabling-disabling" class="md-nav__link">
     Global enabling / disabling
   </a>
   
@@ -466,7 +466,7 @@
                   
                 
                 
-                <h1 id="excalibur_ad_facade_manual">Excalibur AD Facade Manual<a class="headerlink" href="#excalibur_ad_facade_manual" title="Permanent link">&para;</a></h1>
+                <h1 id="excalibur-ad-facade-manual">Excalibur AD Facade Manual<a class="headerlink" href="#excalibur-ad-facade-manual" title="Permanent link">&para;</a></h1>
 <p>Version 1.3</p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <h3 id="glossary">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h3>
@@ -488,9 +488,9 @@
 <p>Excalibur Active Directory Facade (Excalibur AD Facade) is one of Excalibur product components, which is deeply integrated into Active Directory (AD), through LDAP v3 protocol and Microsoft Directory Replication Service (DRS) Remote Protocol.</p>
 <p>Excalibur AD Facade connects to Excalibur Server via secure mutually authenticated WebSocket channel. Thus, there is no security risk of malicious software to connect to Facade and compromise Active Directory. Excalibur Server cannot connect to Excalibur AD Facade, only Excalibur AD Facade to Excalibur Server - notice the one-directionality.</p>
 <p>Excalibur AD Facade provides ability to query basic information about AD Users, Computers and their Groups for Excalibur. Facade does not manipulate data in AD in any way. No create, modify or delete operations are possible. Facade performs verification of information received in requests against AD (such as user / computer name, Sid, objectGUID etc.) and finally - performs cryptographic (PKI multi-signature) operations essential for Excalibur to work properly, guaranteeing overall system soundness and integrity.</p>
-<h2 id="excalibur_ad_facade_installation">Excalibur AD Facade installation<a class="headerlink" href="#excalibur_ad_facade_installation" title="Permanent link">&para;</a></h2>
+<h2 id="excalibur-ad-facade-installation">Excalibur AD Facade installation<a class="headerlink" href="#excalibur-ad-facade-installation" title="Permanent link">&para;</a></h2>
 <p>Excalibur AD Facade is shipped as signed Windows installer package (*.msi), which is preconfigured for each company. When installing Excalibur AD Facade installer package must be run under account with elevated privileges (domain Administrator) and on a computer, that is domain joined.</p>
-<h3 id="installation_on_active_directory_domain_controller">Installation on Active Directory Domain Controller<a class="headerlink" href="#installation_on_active_directory_domain_controller" title="Permanent link">&para;</a></h3>
+<h3 id="installation-on-active-directory-domain-controller">Installation on Active Directory Domain Controller<a class="headerlink" href="#installation-on-active-directory-domain-controller" title="Permanent link">&para;</a></h3>
 <p>Simplest solution is to install Excalibur AD Facade directly on the Active Directory server running Microsoft Windows Server 2008 R2 or newer. In that case Excalibur AD Facade service is running under Local System account with all required permissions, thus no additional configuration is necessary.</p>
 <p><img align="center" src="images/image34.png" style="margin:0 auto; display: block;"></p>
 <p>After running Excalibur AD Facade installer package, familiar “Welcome” dialog will pop-up. Simply proceed to the next step by clicking on the “Next” button.</p>
@@ -500,8 +500,8 @@
 <p>In the next step choose “Local System Account” option and click “Next” button.</p>
 <p><img align="center" src="images/image16.png" style="margin:0 auto; display: block;"> </p>
 <p>After this step, dialog with installation progress is displayed. After installation Excalibur AD Facade is installed and running already.</p>
-<h4 id="installation_on_domain_joined_computer">Installation on domain joined computer<a class="headerlink" href="#installation_on_domain_joined_computer" title="Permanent link">&para;</a></h4>
-<h5 id="installation_under_domain_account">Installation under domain account<a class="headerlink" href="#installation_under_domain_account" title="Permanent link">&para;</a></h5>
+<h4 id="installation-on-domain-joined-computer">Installation on domain joined computer<a class="headerlink" href="#installation-on-domain-joined-computer" title="Permanent link">&para;</a></h4>
+<h5 id="installation-under-domain-account">Installation under domain account<a class="headerlink" href="#installation-under-domain-account" title="Permanent link">&para;</a></h5>
 <p>Excalibur AD Facade can in theory be installed on domain joined computer, under domain account, in a similar manner as under Managed Service Account, but it is not recommended due to the following reasons:</p>
 <ul>
 <li>When using a normal domain account as a service log on account, every time password is expired, Administrator must set a new password for account and login again with new password into domain joined computer running Excalibur AD Facade. Meanwhile Excalibur AD Facade will not work properly.</li>
@@ -510,7 +510,7 @@
 </ul>
 <p>We strongly recommend installing Excalibur AD Facade with Group Managed Service Account configured as its logon account.</p>
 <p>When installing Excalibur AD Facade to log on as a regular domain account, account must have Log on as a Service right.</p>
-<h5 id="installation_under_group_managed_service_account">Installation under Group Managed Service Account<a class="headerlink" href="#installation_under_group_managed_service_account" title="Permanent link">&para;</a></h5>
+<h5 id="installation-under-group-managed-service-account">Installation under Group Managed Service Account<a class="headerlink" href="#installation-under-group-managed-service-account" title="Permanent link">&para;</a></h5>
 <p>To avoid security issues mentioned in the previous section, Microsoft has introduced Active Directory Group Managed Service Accounts (gMSA’s), which are some sort of combination of computer and user account.</p>
 <p>Key features of gMSA are:</p>
 <ul>
@@ -521,7 +521,7 @@
 <p><img align="center" src="images/image20.png" style="margin:0 auto; display: block;"></p>
 <p>Installing Excalibur AD Facade on domain joined computer, which is not Active Directory Domain Controller (DC), under Managed Service Account requires few additional configuration steps. In this scenario the target computer must be running Microsoft Windows Server 2008 R2 or Microsoft Windows 7 SP1 Professional / Enterprise edition and newer.  </p>
 <p>For gMSA creation no GUI exists. Instead Windows PowerShell command prompt must be used. To create AD gMSA for Excalibur AD Facade on an AD server, Active Directory module for Windows PowerShell (part of Remote Server Administration Tools (RSAT)) must be installed first. If already installed, you can skip the next step.</p>
-<h6 id="installing_active_directory_module_for_windows_powershell_on_active_directory_server">Installing Active Directory module for Windows PowerShell on Active Directory server<a class="headerlink" href="#installing_active_directory_module_for_windows_powershell_on_active_directory_server" title="Permanent link">&para;</a></h6>
+<h6 id="installing-active-directory-module-for-windows-powershell-on-active-directory-server">Installing Active Directory module for Windows PowerShell on Active Directory server<a class="headerlink" href="#installing-active-directory-module-for-windows-powershell-on-active-directory-server" title="Permanent link">&para;</a></h6>
 <p>On Microsoft Windows Server 2016 open <strong>Server Manager</strong> application. In application menu click <strong>“Manage”</strong> and in submenu click <strong>“Add roles and features”</strong> </p>
 <p><img align="center" src="images/image24.png" style="margin:0 auto; display: block;"> </p>
 <p>In the <strong>“Add roles and features Wizard”</strong> click on the <strong>“Next”</strong> button until on the “Features”  page. On the “Features” page make sure <strong>“Active Directory module for Windows PowerShell”</strong> (under Remote Server Administration Tools -> AD DS and AD LDS Tools) is checked.</p>
@@ -534,7 +534,7 @@
 <p>Check the installation result for success.</p>
 <p>To install this feature on Windows Server which is not Windows Server 2016, follow instructions on Microsoft support page:</p>
 <p><a href="https://www.google.com/url?q=https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems&amp;sa=D&amp;ust=1596446730092000&amp;usg=AOvVaw3BzcMkNGVxQFJ3zlFIcZPs">https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems</a> </p>
-<h6 id="creating_group_managed_service_account_in_active_directory">Creating Group Managed Service Account in Active Directory<a class="headerlink" href="#creating_group_managed_service_account_in_active_directory" title="Permanent link">&para;</a></h6>
+<h6 id="creating-group-managed-service-account-in-active-directory">Creating Group Managed Service Account in Active Directory<a class="headerlink" href="#creating-group-managed-service-account-in-active-directory" title="Permanent link">&para;</a></h6>
 <p>As mentioned earlier in this manual, gMSA’s can be created only by using Windows PowerShell command prompt. Command prompt must be run under elevated privileges (domain Administrator).</p>
 <p>Before creating gMSA on AD DC, importing Active Directory module for Windows PowerShell is required with the following command.</p>
 <p><img alt="" src="images/image13.png" /> </p>
@@ -547,7 +547,7 @@
 <li><strong>Enabled</strong> flag simply tells cmdlet to enable gMSA after creation</li>
 </ul>
 <p>Whole documentation to the New-ADServiceAccount cmdlet can be found <a href="https://www.google.com/url?q=https://docs.microsoft.com/en-us/powershell/module/addsadministration/new-adserviceaccount&amp;sa=D&amp;ust=1596446730096000&amp;usg=AOvVaw1rYJPmJ_I5YqrrModfbB35">here</a>.</p>
-<h6 id="configure_required_permissions_for_group_managed_service_account">Configure required permissions for Group Managed Service Account<a class="headerlink" href="#configure_required_permissions_for_group_managed_service_account" title="Permanent link">&para;</a></h6>
+<h6 id="configure-required-permissions-for-group-managed-service-account">Configure required permissions for Group Managed Service Account<a class="headerlink" href="#configure-required-permissions-for-group-managed-service-account" title="Permanent link">&para;</a></h6>
 <p>Excalibur AD Facade requires permissions for replicating changes from AD. Replicating changes enables Excalibur AD Facade to collect information about organizational units, where user objects are stored and about user groups as well. This information is sent to Excalibur Server and subsequently used in Excalibur Dashboard for inviting users, creating groups, policies etc. It is necessary for Excalibur to work properly thus it is a must.</p>
 <p>Excalibur AD Facade also requires permission to replicate all changes from AD. This permission is used during validating account credentials. Instead of passwords, NTLM hashes are sent to facade and are compared against replicated NTLM hashes from AD. NTLM hashes are NOT stored by facade. Hashes are replicated only for time required to validate an account.</p>
 <p>To configure these permissions for gMSA, open Active Directory Users and Computers administrative tool on AD DC. After launch, make sure “Advanced Features” under “View” menu is checked for advanced features became available during configuration.</p>
@@ -571,7 +571,7 @@
 <p>Scroll permissions list down and check allow on “Replicating Directory Changes” and “Replicating Directory Changes All” permissions as well. </p>
 <p><img align="center" src="images/image9.png" style="margin:0 auto; display: block;"></p>
 <p>Click on the “Apply” button then click “OK”. Created gMSA will now have sufficient rights for Excalibur AD Facade to work properly.</p>
-<h6 id="installing_group_managed_service_account_on_target_computer">Installing Group Managed Service Account on target computer<a class="headerlink" href="#installing_group_managed_service_account_on_target_computer" title="Permanent link">&para;</a></h6>
+<h6 id="installing-group-managed-service-account-on-target-computer">Installing Group Managed Service Account on target computer<a class="headerlink" href="#installing-group-managed-service-account-on-target-computer" title="Permanent link">&para;</a></h6>
 <p>Before installing gMSA on the target computer, Active Directory module for Windows PowerShell (RSAT) must be installed.</p>
 <p>Before installing gMSA, importing Active Directory module for Windows PowerShell in PowerShell command prompt is required with the following command.</p>
 <p><img alt="" src="images/image13.png" /> </p>
@@ -592,10 +592,10 @@
 <p><img align="center" src="images/image29.png" style="margin:0 auto; display: block;"> </p>
 <p>At this moment, when installation was successful, Excalibur AD Facade is installed and running. This can be checked in “Services” tool, that Excalibur AD Facade service is installed, in running state and logged on as created gMSA.</p>
 <p><img align="center" src="images/image23.png" style="margin:0 auto; display: block;"></p>
-<h3 id="facade_runs_but_doesnt_connect">Facade runs but doesn’t connect<a class="headerlink" href="#facade_runs_but_doesnt_connect" title="Permanent link">&para;</a></h3>
+<h3 id="facade-runs-but-doesnt-connect">Facade runs but doesn’t connect<a class="headerlink" href="#facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. To resolve this problem, reboot the facade.</p>
-<h3 id="enable_disable_interactive_ctrlaltdel_logon">Enable / Disable interactive Ctrl+Alt+Del logon<a class="headerlink" href="#enable_disable_interactive_ctrlaltdel_logon" title="Permanent link">&para;</a></h3>
-<h4 id="global_enabling_disabling">Global enabling / disabling<a class="headerlink" href="#global_enabling_disabling" title="Permanent link">&para;</a></h4>
+<h3 id="enable-disable-interactive-ctrlaltdel-logon">Enable / Disable interactive Ctrl+Alt+Del logon<a class="headerlink" href="#enable-disable-interactive-ctrlaltdel-logon" title="Permanent link">&para;</a></h3>
+<h4 id="global-enabling-disabling">Global enabling / disabling<a class="headerlink" href="#global-enabling-disabling" title="Permanent link">&para;</a></h4>
 <p>To globally enable / disable of required Ctrl+Alt+Del logon, login to server and launch Server manager.</p>
 <p><img align="center" src="images/image27.png" style="margin:0 auto; display: block;"></p>
 <p>Click on the Tools on right side and select Group Policy Management</p>
