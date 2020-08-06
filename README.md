@@ -1,1 +1,1 @@
-Ambition of this repository is to consolidate every available documentation and describe every part of development process. See [docs/README.MD](docs/README.md) for furher info.
+Ambition of this repository is to consolidate every available documentation and describe every part of development process. Documentation is divided to Public and Private Part, see [docs/README.MD](docs/README.md) for furher info.
