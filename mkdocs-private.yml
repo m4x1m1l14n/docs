@@ -1,4 +1,4 @@
-site_name: Excalibur Docs
+site_name: Excalibur Private Docs
 site_url: https://vitro.xclbr.com/docs/
 repo_name: excalibur-enterprise/docs
 repo_url: https://github.com/excalibur-enterprise/docs
@@ -8,7 +8,7 @@ copyright: Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
 
 theme: 
   name: material
-  logo: images/logo.svg
+  logo: private/images/logo.svg
   features:
     - tabs
   palette:
@@ -62,26 +62,26 @@ nav:
     - Home: 'README.md'
 
     - Version specific docs:
-      - 'V3': 'public/docs/v3/README.md'
-      - 'V3.5': 'private/docs/v3.5/README.md'
-      - 'V4' : 'private/docs/v4/README.md'
+      - 'V3 (Public)': 'public/v3/README.md'
+      - 'V3.5': 'private/v3.5/README.md'
+      - 'V4' : 'private/v4/README.md'
 
     - 'Schemes and diagrams':
-      - private/docs/diagrams/README.md
+      - private/diagrams/README.md
 
     - Customers:
-      - private/docs/customers/README.md
+      - private/customers/README.md
 
     - 'Tools, tips, links':
-      - private/docs/tips/README.md
+      - private/tips/README.md
 
     - Infrastructure:
-      - private/docs/infrastructure/README.md
+      - private/infrastructure/README.md
 
     - Public:
-      - private/docs/public/README.md
+      - private/public/README.md
 
     - Playground:
-      - private/docs/playground/README.md
-      - 'Excalibur Client Installation Manual Version 3.3.3': private/docs/v3/xclbr-client-installation-manual-EN-v1.0/README.md
-      - 'Excalibur Enterprise Roles Description Version 1.4': private/docs/v3/xclbr-enterprise-roles-description-EN-v1.4/README.md
+      - private/playground/README.md
+      - 'Excalibur Client Installation Manual Version 3.3.3': private/v3/xclbr-client-installation-manual-EN-v1.0/README.md
+      - 'Excalibur Enterprise Roles Description Version 1.4': private/v3/xclbr-enterprise-roles-description-EN-v1.4/README.md

@@ -18,8 +18,11 @@ Following document contains XCLBR infrastructure documents regarding infrastruct
 * [Logger (logger.xclbr.com)](https://logger.xclbr.com/login)
 * [Kibana (vitro.xclbr.com)](https://vitro.xclbr.com/cloud/kibana)
 * [Grafana (vitro.xclbr.com)](https://vitro.xclbr.com/cloud/grafana/login)
-* [MkDocs (vitro.xclbr.com)](https://vitro.xclbr.com/docs/)
 
+## Documentation
+* [Git repo](https://github.com/excalibur-enterprise/docs)
+* [MkDocs Private (vitro.xclbr.com)](https://vitro.xclbr.com/docs/)
+* [MkDocs Public](https://docs.xclbr.com/)
 
 ## Customers
 * [Tatrabanka](https://excalibur.tatrabanka.sk/login)
