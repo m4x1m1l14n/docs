@@ -1,4 +1,4 @@
 #!/bin/sh
 
 MKDOC_CONFIG="mkdocs-private.yml"
-docker run -v $(pwd):/docs squidfunk/mkdocs-material build -c -f ${MKDOC_CONFIG}
+docker run -v $(pwd):/docs -v $(pwd)/lightgallery-markdown/lightgallery.py:/usr/local/lib/python3.8/lightgallery.py squidfunk/mkdocs-material build -c -f ${MKDOC_CONFIG}
