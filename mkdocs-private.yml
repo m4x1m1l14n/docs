@@ -15,6 +15,8 @@ theme:
     scheme: slate
     primary: indigo
     accent: indigo
+  custom_dir: 'theme'
+
 
 extra:
   social:

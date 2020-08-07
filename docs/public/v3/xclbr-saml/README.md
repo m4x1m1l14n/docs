@@ -4,7 +4,7 @@ Excalibur SAML Integration manual
 To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:
 
-![SAML GUI](images/saml.png)
+![!SAML GUI](images/saml.png)
 
 ### Get Excalibur IDP Metadata
 - Download metadata file:

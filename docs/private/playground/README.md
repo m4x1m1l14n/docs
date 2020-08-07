@@ -2,6 +2,22 @@
 This document shows some examples of how to create content in MD, it also contains some notes as room for improvement.
 
 
+## Example of using lightgallery-markdown plugin
+[lightgallery-markdown](https://github.com/mementum/lightgallery-markdown) is used to create zoomable pictures
+
+MD format
+![!Description](https://unsplash.it/1200/768.jpg)
+
+HTML format created from MD
+<p>
+  <div class="lightgallery">
+    <a href="https://unsplash.it/1200/768.jpg?image=250">
+      <img alt="!Description" src="https://unsplash.it/300.jpg?image=250" />
+    </a>
+  </div>
+</p>
+
+
 ## Examples of TOC & linking
 Following shows some content linking
 
