@@ -18,7 +18,7 @@ Ambition of this repository is to share public info.
 
 ## PAM
 
-[Excalibur PAM - RDP connection setup](xclbr-pam-rdp-configuration)
+[Excalibur PAM - RDP connection setup](v3/xclbr-pam-rdp-configuration)
 
 ## Citrix integration
 [Excalibur Citrix StoreFront (1912) - Installation Manual](v3/xclbr-citrix-integration-manual-1912/README.md)
