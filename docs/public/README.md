@@ -16,6 +16,9 @@ Ambition of this repository is to share public info.
 
 [Excalibur AD Facade Manual](v3/xclbr-ad-facade-manual/README.md)
 
+## PAM
+
+[Excalibur PAM - RDP connection setup](xclbr-pam-rdp-configuration)
 
 ## Citrix integration
 [Excalibur Citrix StoreFront (1912) - Installation Manual](v3/xclbr-citrix-integration-manual-1912/README.md)
