@@ -15,6 +15,9 @@
 
 [Excalibur AD Facade Manual](xclbr-ad-facade-manual/README.md)
 
+## PAM
+
+[Excalibur PAM - RDP connection setup](xclbr-pam-rdp-configuration)
 
 ## Citrix integration
 [Excalibur Citrix StoreFront (1912) - Installation Manual](xclbr-citrix-integration-manual-1912/README.md)
