@@ -2,11 +2,15 @@
 Following document contains XCLBR infrastructure documents regarding infrastructure (IPs, DNS names, servers, dashboards, etc.)
 
 ## XCLBR HQ
-* [Microosft Windows Server 2016 Datacenter](rdp://192.168.1.47)
 * [NAS](192.168.1.62)
 * [rhel-dev](192.168.1.183)
 * [reverseproxy](192.168.1.67)
 
+### Staging ADs
+* [Microosft Windows Server 2016 Datacenter](rdp://192.168.1.47)
+* [Microosft Windows Server 2016 Standard](rdp://192.168.1.177)
+* [Microosft Windows Server 2019 Standard](rdp://192.168.1.220)
+* [Microosft Windows Server 2016 Standard](rdp://192.168.1.230)
 
 ## Hetzner
 * [vitro.xclbr.com - 78.46.68.188](vitro.xclbr.com)
