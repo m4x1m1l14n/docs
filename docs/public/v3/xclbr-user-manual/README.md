@@ -6,7 +6,13 @@ Excalibur acts as security token for passwordless authentication using your mobi
 
 To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with 2. Registration
 
-<img align="center" src="images/image001.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image001.png">
+      <img alt="!Description" src="images/image001.png" />
+    </a>
+  </div>
+</p>
 
 ### Excalibur login screen
 
@@ -22,13 +28,25 @@ From login screen you may:
 6.  Switch keyboard settings
 7.  Open built-in Help section for better User Experience
 
-<img align="center" src="images/image002.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image002.png">
+      <img alt="!Description" src="images/image002.png" />
+    </a>
+  </div>
+</p>
 
 ## Registration
 
 Registration is a process of creating a unique link between the phone (identity) and Excalibur server (company). Setting authentication factors (such as PIN, biometric factors or location) is part of a registration process.
 
-<img align="center" src="images/image5.png" style="margin:0 auto; display: block;" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 Registration is done by self-registration from a computer with Excalibur login screen
 
@@ -40,7 +58,13 @@ Registration is done by self-registration from a computer with Excalibur login s
 4.  Confirm registration on your phone by clicking “Register”
 5.  Continue to 2.2 Setting factors
 
-<img align="center" src="images/image003.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image003.png">
+      <img alt="!Description" src="images/image003.png" />
+    </a>
+  </div>
+</p>
 
 ### Setting factors
 
@@ -49,10 +73,20 @@ As a part of a registration, you are required to set your authentication factors
 1.  Scan your fingerprint or provide Face ID (if available)
 2.  Create your PIN code which will be used to confirm actions using
     Excalibur
-<p style="text-align:center;">
-<img align="center" src="images/image47.png" width="30%">
-<img align="center" src="images/image32.png" width="30%">
-<img align="center" src="images/image62.png" width="30%"></p>
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image47.png">
+      <img alt="!Description" src="images/image47.png" width="30%" />
+    </a>
+      <a href="images/image32.png">
+      <img alt="!Description" src="images/image32.png" width="30%" />
+    </a>
+      <a href="images/image62.png">
+      <img alt="!Description" src="images/image62.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 ## Login
 
@@ -72,7 +106,14 @@ Excalibur enables you to do multiple types of logins:
 
 If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen
 
-<img align="center" src="images/image004.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image004.png">
+      <img alt="!Description" src="images/image004.png" />
+    </a>
+  </div>
+</p>
+
 
 ### Online Login
 
@@ -85,7 +126,14 @@ When both your computer and your phone are online Excalibur executes Online Logi
     2. Continue to 3.1.2 Expired Password, if your password is expired and Excalibur asks for a new password
     3. Continue to 3.2 OTP Login if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
 
-<img align="center" src="images/image001.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image001.png">
+      <img alt="!Description" src="images/image001.png" />
+    </a>
+  </div>
+</p>
+
 
 #### Static password
 
@@ -96,7 +144,14 @@ that case:
 2.  Click the “Login” button
 3.  Computer should log you in automatically
 
-<img align="center" src="images/image005.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image005.png">
+      <img alt="!Description" src="images/image005.png" />
+    </a>
+  </div>
+</p>
+
 
 #### Expired password
 
@@ -107,7 +162,14 @@ When your password is expired due to your company’s password policy Excalibur 
 3.  Confirm by clicking the “Change” button
 4.  Computer should log you in automatically
 
-<img align="center" src="images/image006.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image006.png">
+      <img alt="!Description" src="images/image006.png" />
+    </a>
+  </div>
+</p>
+
 
 ### OTP Login
 
@@ -116,7 +178,14 @@ When your phone or your PC is offline, the Excalibur application might generate 
 1.  Retype the OTP code into OTP field of your computer’s screen
 2.  Confirm by pressing “ENTER” key on your keyboard or click on confirmation button
 
-<img align="center" src="images/image007.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image007.png">
+      <img alt="!Description" src="images/image007.png" />
+    </a>
+  </div>
+</p>
+
 
 ### Login without Phone
 
@@ -128,7 +197,14 @@ When you forget your phone you might still log into the computer using Excalibur
 4.  Wait for the Administrator, Service Desk operator, peer or your superior to confirm the Login
 5.  Based on user’s policy, verifiers have the option to select period on theirs tokens  during which the user can logs without further verification. User just types username, PIN and the reason in this selected period.
 
-<img align="center" src="images/image008.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image008.png">
+      <img alt="!Description" src="images/image008.png" />
+    </a>
+  </div>
+</p>
+
 
 ## Confirming action
 
@@ -138,15 +214,29 @@ When accessing services like VPN, SIP clients, or websites Excalibur might ask y
 2.  Confirm or cancel the action
 3.  Provide required authentication factors (PIN, fingerprint or Face ID)
 
-<p style="text-align:center;">
-<img align="center" src="images/image054.png" width="30%">
-<img align="center" src="images/image029.png" width="30%">
-<img align="center" src="images/image063.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image054.png">
+      <img alt="!Description" src="images/image054.png" width="30%" />
+    </a>
+      <a href="images/image029.png">
+      <img alt="!Description" src="images/image029.png" width="30%" />
+    </a>
+      <a href="images/image063.png">
+      <img alt="!Description" src="images/image063.png" width="30%" />
+    </a>
+  </div>
 </p>
 
 ## Phone application 
 
-<img align="center" src="images/image009.png" width="30%" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image009.png">
+      <img alt="!Description" src="images/image009.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 Excalibur application lets you log into computers and confirm actions without password just by using authentication factors
 
@@ -170,11 +260,20 @@ For the lock/logout just:
 2.  Click on <img align="center" src="images/image6.png" width="15px"> button
 3.  Select “Lock” or “Logout”
 
-<p style="text-align:center;">
-<img align="center" src="images/image25.png" width="30%">
-<img align="center" src="images/image40.png" width="30%">
-<img align="center" src="images/image28.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image25.png">
+      <img alt="!Description" src="images/image25.png" width="30%" />
+    </a>
+      <a href="images/image40.png">
+      <img alt="!Description" src="images/image40.png" width="30%" />
+    </a>
+      <a href="images/image28.png">
+      <img alt="!Description" src="images/image28.png" width="30%" />
+    </a>
+  </div>
 </p>
+
 For the unlock/logout just:
 
 4.  Choose the session from session list
@@ -186,7 +285,13 @@ Unlock option is only available at the location of last performed login. In case
 
 ### Sessions history
 
-<img align="center" src="images/image07.png" width="30%" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image07.png">
+      <img alt="!Description" src="images/image07.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 Excalibur lets you inspect your session history
 
@@ -203,12 +308,21 @@ When you want to change your PIN code simply:
 3.  Confirm by providing required authentication factors (PIN, fingerprint, Face ID)
 4.  Enter your new PIN code
 
-<p style="text-align:center;">
-<img align="center" src="images/image30.png" width="30%">
-<img align="center" src="images/image38.png" width="30%">
-<img align="center" src="images/image21.png" width="30%"></p>
-<p style="text-align:center;">
-<img align="center" src="images/image59.png" width="30%"> 
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+      <a href="images/image38.png">
+      <img alt="!Description" src="images/image38.png" width="30%" />
+    </a>
+      <a href="images/image21.png">
+      <img alt="!Description" src="images/image21.png" width="30%" />
+    </a>
+      <a href="images/image59.png">
+      <img alt="!Description" src="images/image59.png" width="30%" />
+    </a>
+  </div>
 </p>
 
 If it is necessary to reset PIN, then it is also necessary to provide all required verification’s factors /Fingerprint or FaceID/ and PIN. In some cases both factors can be required.
@@ -223,15 +337,26 @@ Excalibur application provides to display your password on your registered phone
 4.  Select “Show password”
 5.  Provide authentication factors
 
-<p style="text-align:center;">
-<img align="center" src="images/image30.png" width="30%">
-<img align="center" src="images/image22.png" width="30%">
-<img align="center" src="images/image14.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+      <a href="images/image22.png">
+      <img alt="!Description" src="images/image22.png" width="30%" />
+    </a>
+      <a href="images/image14.png">
+      <img alt="!Description" src="images/image14.png" width="30%" />
+    </a>
+      <a href="images/image20.png">
+      <img alt="!Description" src="images/image20.png" width="30%" />
+    </a>
+      <a href="images/image36.png">
+      <img alt="!Description" src="images/image36.png" width="30%" />
+    </a>
+  </div>
 </p>
-<p style="text-align:center;">
-<img align="center" src="images/image20.png" width="30%">
-<img align="center" src="images/image36.png" width="30%">
-</p>
+
 
 ### Home locations
 
@@ -245,10 +370,18 @@ Add Locations
 4.  Tap on selected place and confirm by “Add geofence”.
 5.  Provide required factors
 
-<p style="text-align:center;">
-<img align="center" src="images/image58.png" width="30%">
-<img align="center" src="images/image52.png" width="30%">
-<img align="center" src="images/image53.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image58.png">
+      <img alt="!Description" src="images/image58.png" width="30%" />
+    </a>
+      <a href="images/image52.png">
+      <img alt="!Description" src="images/image52.png" width="30%" />
+    </a>
+      <a href="images/image53.png">
+      <img alt="!Description" src="images/image53.png" width="30%" />
+    </a>
+  </div>
 </p>
 
  Remove Locations
@@ -258,10 +391,19 @@ Add Locations
 3.  For confirm click on “Remove geofence”
 
 If company's policy limits the number of defined Home geofences and the user tries to define more than allowed a warning will be displayed.
-<p style="text-align:center;">
-<img align="center" src="images/image11.png" width="30%">
-<img align="center" src="images/image39.png" width="30%">
-<img align="center" src="images/image23.png" width="30%">
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image11.png">
+      <img alt="!Description" src="images/image11.png" width="30%" />
+    </a>
+      <a href="images/image39.png">
+      <img alt="!Description" src="images/image39.png" width="30%" />
+    </a>
+      <a href="images/image23.png">
+      <img alt="!Description" src="images/image23.png" width="30%" />
+    </a>
+  </div>
 </p>
 
 ### Report a problem
@@ -275,10 +417,18 @@ If you have any problem with Excalibur application, you have an option to send r
 5.  Describe your problem and send report with “Send” button at right top.
 6.  To send a report, "Usage & Diagnostics" has to be enabled.  If not, application asks you to allow it. 
 
-<p style="text-align:center;">
-<img align="center" src="images/image19.png" width="30%">
-<img align="center" src="images/image50.png" width="30%">
-<img align="center" src="images/image050.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image19.png">
+      <img alt="!Description" src="images/image19.png" width="30%" />
+    </a>
+      <a href="images/image50.png">
+      <img alt="!Description" src="images/image50.png" width="30%" />
+    </a>
+      <a href="images/image050.png">
+      <img alt="!Description" src="images/image050.png" width="30%" />
+    </a>
+  </div>
 </p>
 
 ### Usage & Diagnostics
@@ -288,10 +438,18 @@ If some eroor occurred, applications allows to sent Token's logs to vedndor.
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> button
 2.  Click on "Usage & Diagnostics" and enable it
 
-<p style="text-align:center;">
-<img align="center" src="images/image051.png" width="30%">
-<img align="center" src="images/image052.png" width="30%">
-<img align="center" src="images/image30.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image051.png">
+      <img alt="!Description" src="images/image051.png" width="30%" />
+    </a>
+      <a href="images/image052.png">
+      <img alt="!Description" src="images/image052.png" width="30%" />
+    </a>
+      <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+  </div>
 </p>
 
 ### Map Theme
@@ -302,14 +460,26 @@ Since version 3.2.7, Excalibur application provides option to set the colour of 
 2.  Click on Map Theme
 3.  Select required theme
 
-<p style="text-align:center;">
-<img align="center" src="images/image42.png" width="30%">
-<img align="center" src="images/image30.png" width="30%">
-<img align="center" src="images/image66.png" width="30%"></p>
-<p style="text-align:center;">
-<img align="center" src="images/image43.png" width="30%">
-<img align="center" src="images/image61.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image42.png">
+      <img alt="!Description" src="images/image42.png" width="30%" />
+    </a>
+      <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+      <a href="images/image66.png">
+      <img alt="!Description" src="images/image66.png" width="30%" />
+    </a>
+      <a href="images/image43.png">
+      <img alt="!Description" src="images/image43.png" width="30%" />
+    </a>
+      <a href="images/image61.png">
+      <img alt="!Description" src="images/image61.png" width="30%" />
+    </a>
+  </div>
 </p>
+
 
 ### Run on background & Vibration
 
@@ -321,10 +491,19 @@ Run on background
 2.  Click on “Background running” button
 3.  Click on Disable
 
-<p style="text-align:center;">
-<img align="center" src="images/image30.png" width="30%">
-<img align="center" src="images/image13.png" width="30%">
-<img align="center" src="images/image68.png" width="30%"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+      <a href="images/image13.png">
+      <img alt="!Description" src="images/image13.png" width="30%" />
+    </a>
+      <a href="images/image68.png">
+      <img alt="!Description" src="images/image68.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 
 Vibrations
@@ -334,9 +513,15 @@ Vibrations
 
 Note: Run on background improves better app speed when launches. App doesn’t collect any data on background.
 
-<p style="text-align:center;">
-<img align="center" src="images/image30.png" width="30%">
-<img align="center" src="images/image46.png" width="30%">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" width="30%" />
+    </a>
+      <a href="images/image46.png">
+      <img alt="!Description" src="images/image46.png" width="30%" />
+    </a>
+      </div>
 </p>
 
 ### Termination of App
@@ -347,10 +532,19 @@ To close application follow steps
 2.  Click on “Exit App” button
 3.  Confirm Exit
 
-<p style="text-align:center;">
-<img align="center" src="images/image27.png" width="30%">
-<img align="center" src="images/image10.png" width="30%">
-<img align="center" src="images/image31.png" width="30%"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image27.png">
+      <img alt="!Description" src="images/image27.png" width="30%" />
+    </a>
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" width="30%" />
+    </a>
+      <a href="images/image31.png">
+      <img alt="!Description" src="images/image31.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 ## Verifying co-workers
 
@@ -358,15 +552,23 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
 
 1.  Scan the QR code generated by your co-worker
 2.  Verify his identity, executed action and click “Verify”
-3.  Confirm by providing required authentication factors (PIN,
-    fingerprint, Face ID)
+3.  Confirm by providing required authentication factors (PIN, fingerprint, Face ID) PIN verification was successful.
 
-<p style="text-align:center;">
-<img align="center" src="images/image010.png" width="30%">
-<img align="center" src="images/image011.png" width="30%">
-<img align="center" src="images/image012.png" width="30%"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image010.png">
+      <img alt="!Description" src="images/image010.png" width="30%" />
+    </a>
+      <a href="images/image011.png">
+      <img alt="!Description" src="images/image011.png" width="30%" />
+    </a>
+      <a href="images/image012.png">
+      <img alt="!Description" src="images/image012.png" width="30%" />
+    </a>
+  </div>
+</p>
 
-PIN verification was successful.
+
 
 ### Peer verification
 
