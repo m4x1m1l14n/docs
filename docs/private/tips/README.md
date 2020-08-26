@@ -24,3 +24,28 @@ http://127.0.0.1:8000
 
 ### ESLint
 Setting ESLint is described in [this](ESLint/README.md) page
+
+
+### GitHub API example
+
+```shell
+#!/bin/bash
+# https://developer.github.com/v3/
+
+TOKEN="REPO_OWNER_TOKEN_GOES_HERE"
+
+REPO_OWNER="excalibur-enterprise" # USER OR ORGANIZATION
+REPO_NAME="liqd-option"
+COLLABORATOR="chlastaldo" 
+
+
+# List all collaborators of repository
+curl -H "Authorization: token ${TOKEN}" https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/collaborators
+
+# Add admin access to user
+curl -X PUT -d '{"permission":"admin"}' -H "Authorization: token ${TOKEN}" https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/collaborators/${COLLABORATOR} 
+
+# Delete user access
+curl -X DELETE -H "Authorization: token ${TOKEN}" https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/collaborators/${COLLABORATOR}
+```
+
