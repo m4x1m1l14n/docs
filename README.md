@@ -1,1 +1,10 @@
-Ambition of this repository is to consolidate every available documentation and describe every part of development process. Documentation is divided to Public and Private Part, see [docs/README.MD](docs/README.md) for furher info.
+# heroku
+
+ENV Variables
+```
+PORT - injected from heroku env
+SESSION_SECRET
+GH_CLIENT_ID
+GH_CLIENT_SECRET
+GH_CB_URL
+```
