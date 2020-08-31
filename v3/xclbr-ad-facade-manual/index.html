@@ -492,13 +492,41 @@
 <p>Excalibur AD Facade is shipped as signed Windows installer package (*.msi), which is preconfigured for each company. When installing Excalibur AD Facade installer package must be run under account with elevated privileges (domain Administrator) and on a computer, that is domain joined.</p>
 <h3 id="installation-on-active-directory-domain-controller">Installation on Active Directory Domain Controller<a class="headerlink" href="#installation-on-active-directory-domain-controller" title="Permanent link">&para;</a></h3>
 <p>Simplest solution is to install Excalibur AD Facade directly on the Active Directory server running Microsoft Windows Server 2008 R2 or newer. In that case Excalibur AD Facade service is running under Local System account with all required permissions, thus no additional configuration is necessary.</p>
-<p><img align="center" src="images/image34.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image34.png">
+      <img alt="!Description" src="images/image34.png" />
+    </a>
+     </div>
+</p>
+
 <p>After running Excalibur AD Facade installer package, familiar “Welcome” dialog will pop-up. Simply proceed to the next step by clicking on the “Next” button.</p>
-<p><img align="center" src="images/image3.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the next step accepting license agreement is required, before continuing. To proceed next in the installation process, choose “I accept the terms in the license agreement” and click “Next”.</p>
-<p><img align="center" src="images/image2.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the next step choose “Local System Account” option and click “Next” button.</p>
-<p><img align="center" src="images/image16.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image16.png">
+      <img alt="!Description" src="images/image16.png" />
+    </a>
+     </div>
+</p>
+
 <p>After this step, dialog with installation progress is displayed. After installation Excalibur AD Facade is installed and running already.</p>
 <h4 id="installation-on-domain-joined-computer">Installation on domain joined computer<a class="headerlink" href="#installation-on-domain-joined-computer" title="Permanent link">&para;</a></h4>
 <h5 id="installation-under-domain-account">Installation under domain account<a class="headerlink" href="#installation-under-domain-account" title="Permanent link">&para;</a></h5>
@@ -518,18 +546,47 @@
 <li>gMSA’s cannot be used for interactive logons.</li>
 <li>gMSA can be used only with the set of computers specified during its creation.</li>
 </ul>
-<p><img align="center" src="images/image20.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image20.png">
+      <img alt="!Description" src="images/image20.png" />
+    </a>
+     </div>
+</p>
+
 <p>Installing Excalibur AD Facade on domain joined computer, which is not Active Directory Domain Controller (DC), under Managed Service Account requires few additional configuration steps. In this scenario the target computer must be running Microsoft Windows Server 2008 R2 or Microsoft Windows 7 SP1 Professional / Enterprise edition and newer.  </p>
 <p>For gMSA creation no GUI exists. Instead Windows PowerShell command prompt must be used. To create AD gMSA for Excalibur AD Facade on an AD server, Active Directory module for Windows PowerShell (part of Remote Server Administration Tools (RSAT)) must be installed first. If already installed, you can skip the next step.</p>
 <h6 id="installing-active-directory-module-for-windows-powershell-on-active-directory-server">Installing Active Directory module for Windows PowerShell on Active Directory server<a class="headerlink" href="#installing-active-directory-module-for-windows-powershell-on-active-directory-server" title="Permanent link">&para;</a></h6>
 <p>On Microsoft Windows Server 2016 open <strong>Server Manager</strong> application. In application menu click <strong>“Manage”</strong> and in submenu click <strong>“Add roles and features”</strong> </p>
-<p><img align="center" src="images/image24.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image24.png">
+      <img alt="!Description" src="images/image24.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the <strong>“Add roles and features Wizard”</strong> click on the <strong>“Next”</strong> button until on the “Features”  page. On the “Features” page make sure <strong>“Active Directory module for Windows PowerShell”</strong> (under Remote Server Administration Tools -> AD DS and AD LDS Tools) is checked.</p>
-<p><img align="center" src="images/image25.png" style="margin:0 auto; display: block;"> </p>
-<p><img align="center" src="images/image33.png" style="margin:0 auto; display: block;"> </p>
-<p><img align="center" src="images/image35.png" style="margin:0 auto; display: block;"> </p>
-<p><img align="center" src="images/image19.png" style="margin:0 auto; display: block;"> </p>
-<p><img align="center" src="images/image21.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image25.png">
+      <img alt="!Description" src="images/image25.png" />
+    </a>
+      <a href="images/image33.png">
+      <img alt="!Description" src="images/image33.png" />
+    </a>
+      <a href="images/image35.png">
+      <img alt="!Description" src="images/image35.png" />
+    </a>
+      <a href="images/image19.png">
+      <img alt="!Description" src="images/image19.png" />
+    </a>
+      <a href="images/image21.png">
+      <img alt="!Description" src="images/image21.png" />
+    </a>
+  </div>
+</p>
+
 <p>To install this feature, proceed with the <strong>“Next”</strong> button to the <strong>“Confirmation”</strong> page and commit with the <strong>“Install”</strong> button.</p>
 <p>Check the installation result for success.</p>
 <p>To install this feature on Windows Server which is not Windows Server 2016, follow instructions on Microsoft support page:</p>
@@ -551,25 +608,87 @@
 <p>Excalibur AD Facade requires permissions for replicating changes from AD. Replicating changes enables Excalibur AD Facade to collect information about organizational units, where user objects are stored and about user groups as well. This information is sent to Excalibur Server and subsequently used in Excalibur Dashboard for inviting users, creating groups, policies etc. It is necessary for Excalibur to work properly thus it is a must.</p>
 <p>Excalibur AD Facade also requires permission to replicate all changes from AD. This permission is used during validating account credentials. Instead of passwords, NTLM hashes are sent to facade and are compared against replicated NTLM hashes from AD. NTLM hashes are NOT stored by facade. Hashes are replicated only for time required to validate an account.</p>
 <p>To configure these permissions for gMSA, open Active Directory Users and Computers administrative tool on AD DC. After launch, make sure “Advanced Features” under “View” menu is checked for advanced features became available during configuration.</p>
-<p><img align="center" src="images/image18.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image18.png">
+      <img alt="!Description" src="images/image18.png" />
+    </a>
+     </div>
+</p>
+
 <p>Next invoke context menu by right-clicking on the root of your domain and select “Properties”.</p>
-<p><img align="center" src="images/image10.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the “Properties” dialog navigate to the “Security” tab and click on “Add…” button.</p>
-<p><img align="center" src="images/image11.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image11.png">
+      <img alt="!Description" src="images/image11.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the displayed dialog for selecting security objects click “Object Types…” button.  </p>
-<p><img align="center" src="images/image5.png" style="margin:0 auto; display: block;"></p>
+<p><p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+     </div>
+</p> </p>
 <p>In dialog “Object Types” make sure “Service Accounts” is checked. And confirm with the “OK” button. This will ensure that in the next step checking names will search specified account name in service accounts as well.</p>
-<p><img align="center" src="images/image32.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image32.png">
+      <img alt="!Description" src="images/image32.png" />
+    </a>
+     </div>
+</p>
+
 <p>Next, write the name of the created gMSA into “Enter the object names to select” field (in this manual we created gMSA with name “Excalibur”) and click on “Check Names” button.</p>
-<p><img align="center" src="images/image6.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image6.png">
+      <img alt="!Description" src="images/image6.png" />
+    </a>
+     </div>
+</p>
+
 <p>After “Check Names” is clicked, name of gMSA should be automatically changed to one found, in this case “Excalibur$”. Make sure gMSA account is suffixed with dollar sign, as mentioned before, this is the identifier for managed service accounts and dollar sign is automatically suffixed during account creation.</p>
 <p>In case multiple accounts with a name similar to “Excalibur” is found, following dialog should appear.</p>
-<p><img align="center" src="images/image30.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image30.png">
+      <img alt="!Description" src="images/image30.png" />
+    </a>
+     </div>
+</p>
+
 <p>Just make sure to select one with a dollar sign suffixed Logon Name and click on the “OK” button.</p>
 <p>After success gMSA should appear in the security object list. Select gMSA within the list and in Permissions list below make sure to check Allow on “Read” permission.</p>
-<p><img align="center" src="images/image15.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image15.png">
+      <img alt="!Description" src="images/image15.png" />
+    </a>
+     </div>
+</p>
+
 <p>Scroll permissions list down and check allow on “Replicating Directory Changes” and “Replicating Directory Changes All” permissions as well. </p>
-<p><img align="center" src="images/image9.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+     </div>
+</p>
+
 <p>Click on the “Apply” button then click “OK”. Created gMSA will now have sufficient rights for Excalibur AD Facade to work properly.</p>
 <h6 id="installing-group-managed-service-account-on-target-computer">Installing Group Managed Service Account on target computer<a class="headerlink" href="#installing-group-managed-service-account-on-target-computer" title="Permanent link">&para;</a></h6>
 <p>Before installing gMSA on the target computer, Active Directory module for Windows PowerShell (RSAT) must be installed.</p>
@@ -581,32 +700,106 @@
 <p><img alt="" src="images/image14.png" /> </p>
 <h6 class="c22" id="h.489dwmfo7imu">Running Excalibur AD Facade installer package<a class="headerlink" href="#h.489dwmfo7imu" title="Permanent link">&para;</a></h6>
 <p>After running Excalibur AD Facade installer package on target machine, familiar dialog will pop-up. Simply proceed to the next step by clicking on the “Next” button.</p>
-<p><img align="center" src="images/image3.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+     </div>
+</p>
+
 <p>In the next step accepting license agreement is required, before continuing. To proceed to the next in installation process, choose “I accept the terms in the license agreement” and click on the “Next”. </p>
-<p><img align="center" src="images/image2.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>
+
 <p>On the next dialog choose the “Group Managed Service Account” option. Enter gMSA name (down-level logon name in form DOMAIN\Account$) into “Account name” field. Don’t forget to write gMSA name suffixed with $ (dollar sign). Double check gMSA name is correct and proceed with the“Next” button to the next dialog.</p>
-<p><img align="center" src="images/image7.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image7.png">
+      <img alt="!Description" src="images/image7.png" />
+    </a>
+     </div>
+</p>
+
 <p>Step over this dialog by hitting “Install” button.</p>
-<p><img align="center" src="images/image12.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image12.png">
+      <img alt="!Description" src="images/image12.png" />
+    </a>
+     </div>
+</p>
+
 <p>After successful installation “Completed” dialog will appear with information about successful installation. To close the wizard, click on the “Finish” button.</p>
-<p><img align="center" src="images/image29.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image29.png">
+      <img alt="!Description" src="images/image29.png" />
+    </a>
+     </div>
+</p>
+
 <p>At this moment, when installation was successful, Excalibur AD Facade is installed and running. This can be checked in “Services” tool, that Excalibur AD Facade service is installed, in running state and logged on as created gMSA.</p>
-<p><img align="center" src="images/image23.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image23.png">
+      <img alt="!Description" src="images/image23.png" />
+    </a>
+     </div>
+</p>
+
 <h3 id="facade-runs-but-doesnt-connect">Facade runs but doesn’t connect<a class="headerlink" href="#facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. To resolve this problem, reboot the facade.</p>
 <h3 id="enable-disable-interactive-ctrlaltdel-logon">Enable / Disable interactive Ctrl+Alt+Del logon<a class="headerlink" href="#enable-disable-interactive-ctrlaltdel-logon" title="Permanent link">&para;</a></h3>
 <h4 id="global-enabling-disabling">Global enabling / disabling<a class="headerlink" href="#global-enabling-disabling" title="Permanent link">&para;</a></h4>
 <p>To globally enable / disable of required Ctrl+Alt+Del logon, login to server and launch Server manager.</p>
-<p><img align="center" src="images/image27.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image27.png">
+      <img alt="!Description" src="images/image27.png" />
+    </a>
+     </div>
+</p>
+
 <p>Click on the Tools on right side and select Group Policy Management</p>
-<p><img align="center" src="images/image22.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image22.png">
+      <img alt="!Description" src="images/image22.png" />
+    </a>
+     </div>
+</p>
+
 <p>Find the Default Domain policy of your domain on the left side, right click on Default Domain policy and select Edit. New window shows up.</p>
-<p><img align="center" src="images/image31.png" style="margin:0 auto; display: block;"></p>
-<p><img align="center" src="images/image8.png" style="margin:0 auto; display: block;"> </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image31.png">
+      <img alt="!Description" src="images/image31.png" />
+    </a>
+      <a href="images/image8.png">
+      <img alt="!Description" src="images/image8.png" />
+    </a>
+     </div>
+</p>
+
 <p>Execute double click on Computers Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options  </p>
 <p>There is a list of security options. Find “Interactive logon: Do not require Ctrl+Alt+Del” and open it. If it is necessary to disable Ctrl+Alt+Del logon, set it for Enable. If it is necessary to enable Ctrl+Alt+Del logon, set it Disable.</p>
-<p><img align="center" src="images/image1.png" style="margin:0 auto; display: block;"></p>
-<p><img align="center" src="images/image17.png" style="margin:0 auto; display: block;"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image1.png">
+      <img alt="!Description" src="images/image1.png" />
+    </a>
+      <a href="images/image17.png">
+      <img alt="!Description" src="images/image17.png" />
+    </a>
+     </div>
+</p>
+
 <p>By default, changes will be applied after reboot of server / pc client. If is necessary to apply changes without reboot, launch command prompt on server, and run the following command:</p>
 <p><em>“gpupdate /force”</em></p>
 <p>After successful loading of policies, run this command on the PC client too.</p>

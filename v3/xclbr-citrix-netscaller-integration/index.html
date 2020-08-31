@@ -358,8 +358,13 @@
 <li><strong>Service url</strong>: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:<br />
 [<a href="https://NETSCALER_SERVER_URL/vpn/index.html">https://NETSCALER_SERVER_URL/vpn/index.html</a>]</li>
 </ul>
-<p style="text-align:center;">
-<img align="center"src="images/image2.png"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>
 
 <p>If it is necessary to edit this component, hover over component or click on component in the components list. Click on the edit <img alt="" src="images/image1.png" /> button, and edit desired fields. Confirm changes by pressing the Save button. If it is necessary to delete this component, click on the “x” button and confirm it. </p>
 <h2 id="installation-on-netscaler-appliance">Installation on NetScaler appliance<a class="headerlink" href="#installation-on-netscaler-appliance" title="Permanent link">&para;</a></h2>
@@ -390,8 +395,13 @@
 
 <p><div class="highlight"><pre><span></span><code>head.appendChild(websdk); 
 </code></pre></div>
-<p style="text-align:center;">
-<img src="images/image5.png" width="100%"></p></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+     </div>
+</p></p>
 <p>This will not persist after reboot! We have to store modifications and add copying of changes on reboot. Create a new directory <em>/var/excalibur</em>   a copy modified file <em>login.js</em> into that directory: </p>
 <div class="highlight"><pre><span></span><code># mkdir /var/excalibur
 </code></pre></div>
@@ -407,8 +417,13 @@
 <div class="highlight"><pre><span></span><code>cp /var/excalibur/login.js /netscaler/ns_gui/vpn/login.js
 </code></pre></div>
 
-<p style="text-align:center;">
-<img align="center"src="images/image4.png"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
+    </a>
+     </div>
+</p>
 
 <p>Change file mode with following command: </p>
 <div class="highlight"><pre><span></span><code># chmod 777 /nsconfig/rc.netscaler 
