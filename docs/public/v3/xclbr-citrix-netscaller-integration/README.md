@@ -19,8 +19,13 @@ Under the Component section click on the “+” button on the top right side an
 - **Service url**: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  
 [https://NETSCALER_SERVER_URL/vpn/index.html]
 
-<p style="text-align:center;">
-<img align="center"src="images/image2.png"></p>  
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>  
 
 If it is necessary to edit this component, hover over component or click on component in the components list. Click on the edit ![](images/image1.png) button, and edit desired fields. Confirm changes by pressing the Save button. If it is necessary to delete this component, click on the “x” button and confirm it. 
 
@@ -64,8 +69,13 @@ websdk.setAttribute('src','https:/EXCALIBUR_SERVER_URL/websdk/netscaler.js');
 ```
 head.appendChild(websdk); 
 ```
-<p style="text-align:center;">
-<img src="images/image5.png" width="100%"></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+     </div>
+</p>
 
 This will not persist after reboot! We have to store modifications and add copying of changes on reboot. Create a new directory */var/excalibur*   a copy modified file *login.js* into that directory: 
 
@@ -89,8 +99,13 @@ Add following snippet to file *rc.netscaler* and **make sure there are no blank 
 cp /var/excalibur/login.js /netscaler/ns_gui/vpn/login.js
 ``` 
 
-<p style="text-align:center;">
-<img align="center"src="images/image4.png"></p> 
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
+    </a>
+     </div>
+</p>
 
  Change file mode with following command: 
 

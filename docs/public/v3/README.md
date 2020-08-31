@@ -1,9 +1,9 @@
 # Excalibur v3
 
 ## White Papers
-[Excalibur White Paper](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
+[Excalibur White Paper .pdf](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
 
-[Excalibur Tresk White Paper](https://drive.google.com/file/d/1UlQR_BPEFa5sRIDMDEppT4NuearRFXj3/view?usp=sharing)
+[Excalibur Tresk White Paper .pdf](https://drive.google.com/file/d/1UlQR_BPEFa5sRIDMDEppT4NuearRFXj3/view?usp=sharing)
 
 
 ## Manuals
@@ -20,7 +20,7 @@
 [Excalibur Administrator’s Manual with PAM .pdf](https://drive.google.com/file/d/1rZvx_WsSj-jqdPZ9sie_K0X8DgFOOqto/view?usp=sharing)
 
 ## PAM
-[Excalibur PAM Manual .pdf](https://drive.google.com/file/d/1i6uq6_ehrAemGYi9L-F22e8HaDKnXhOV/view?usp=sharing)
+[Excalibur PAM Manual](xclbr-pam-manual/README.md)
 
 [Excalibur PAM - RDP connection setup](xclbr-pam-rdp-configuration)
 

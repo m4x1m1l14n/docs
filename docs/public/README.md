@@ -2,9 +2,9 @@
 Ambition of this repository is to share public info.
 
 ## White Papers
-[Excalibur White Paper](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
+[Excalibur White Paper .pdf](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
 
-[Excalibur Tresk White Paper](https://drive.google.com/file/d/1UlQR_BPEFa5sRIDMDEppT4NuearRFXj3/view?usp=sharing)
+[Excalibur Tresk White Paper .pdf](https://drive.google.com/file/d/1UlQR_BPEFa5sRIDMDEppT4NuearRFXj3/view?usp=sharing)
 
 ## Manuals
 [Excalibur Client Installation Manual](v3/xclbr-client-installation-manual-EN-v1.0/README.md)
@@ -17,10 +17,10 @@ Ambition of this repository is to share public info.
 
 [Excalibur AD Facade Manual](v3/xclbr-ad-facade-manual/README.md)
 
-[Excalibur Administrator’s Manual with PAM](https://drive.google.com/file/d/1rZvx_WsSj-jqdPZ9sie_K0X8DgFOOqto/view?usp=sharing)
+[Excalibur Administrator’s Manual with PAM .pdf](https://drive.google.com/file/d/1rZvx_WsSj-jqdPZ9sie_K0X8DgFOOqto/view?usp=sharing)
 
 ## PAM
-[Excalibur PAM Manual .pdf](https://drive.google.com/file/d/1i6uq6_ehrAemGYi9L-F22e8HaDKnXhOV/view?usp=sharing)
+[Excalibur PAM Manual](v3/xclbr-pam-manual/README.md)
 
 [Excalibur PAM - RDP connection setup](v3/xclbr-pam-rdp-configuration)
 
