@@ -682,29 +682,26 @@
 </code></pre></div></p>
 <p>Stop all running containers
 <div class="highlight"><pre><span></span><code>docker stop $(docker ps -a -q)
+</code></pre></div></p>
+<p>Logs
+<div class="highlight"><pre><span></span><code>docker service logs excalibur-4-router
 
-Logs
-</code></pre></div>
-docker service logs excalibur-4-router</p>
-<p>docker logs --since 24h --timestamps [CONTAINER NAME/ID]
+docker logs --since 24h --timestamps [CONTAINER NAME/ID]
 docker logs --tail 50 --follow --timestamps [CONTAINER NAME/ID]
-<div class="highlight"><pre><span></span><code>Attach container bash (Detach with CTRL+D or CTRL+P+Q)
-</code></pre></div>
-docker exec -it [CONTAINER NAME/ID] /bin/bash
-<div class="highlight"><pre><span></span><code>CLI connect to DB service
+</code></pre></div></p>
+<p>Attach container bash (Detach with CTRL+D or CTRL+P+Q)
+<div class="highlight"><pre><span></span><code>docker exec -it [CONTAINER NAME/ID] /bin/bash
+</code></pre></div></p>
+<p>CLI connect to DB service
 v3.3.X db
-</code></pre></div>
-docker exec -ti exc_exc-db.1.<span><span class="MathJax_Preview">(docker service ps -f 'name=exc_exc-db' exc_exc-db -q --no-trunc | head -n1) /bin/bash
-<div class="highlight"><pre><span></span><code>v3.5 db
-</code></pre></div>
-docker exec -ti exc_excalibur-35-db.1.</span><script type="math/tex">(docker service ps -f 'name=exc_exc-db' exc_exc-db -q --no-trunc | head -n1) /bin/bash
-<div class="highlight"><pre><span></span><code>v3.5 db
-</code></pre></div>
-docker exec -ti exc_excalibur-35-db.1.</script></span>(docker service ps -f 'name=exc_excalibur-35-db' exc_excalibur-35-db -q --no-trunc | head -n1) /bin/bash
-<div class="highlight"><pre><span></span><code>mysql CLI *(ask devops guys for DB password)*
-</code></pre></div>
-mysql -uroot -p
-```</p>
+<div class="highlight"><pre><span></span><code>docker exec -ti exc_exc-db.1.$(docker service ps -f &#39;name=exc_exc-db&#39; exc_exc-db -q --no-trunc | head -n1) /bin/bash
+</code></pre></div></p>
+<p>v3.5 db
+<div class="highlight"><pre><span></span><code>docker exec -ti exc_excalibur-35-db.1.$(docker service ps -f &#39;name=exc_excalibur-35-db&#39; exc_excalibur-35-db -q --no-trunc | head -n1) /bin/bash
+</code></pre></div></p>
+<p>mysql CLI <em>(ask devops guys for DB password)</em>
+<div class="highlight"><pre><span></span><code>mysql -uroot -p
+</code></pre></div></p>
                 
               
               
