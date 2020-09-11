@@ -13,6 +13,7 @@ docker rm $(docker ps -a -q)
 Stop all running containers
 ```
 docker stop $(docker ps -a -q)
+```
 
 Logs
 ```
