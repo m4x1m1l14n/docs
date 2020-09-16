@@ -249,6 +249,7 @@ Resources:
 
 
 #### Notes:
+
 - Certificate CN does **not** have to be the same as `entityID` of IDP
 - SAML idp name needs to be same as `entityID` of IDP
 - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
@@ -267,13 +268,16 @@ If the user is not created in Alliance Web Platform, authentication will fail.
 Steps:
 
 1. ##### Get Excalibur Identity Server Metadata
+
     - [Get Excalibur IDP Metadata](#get-excalibur-idp-metadata)
     - Save them on your local pc.
     
 1. ##### Generate Metadata for Identity Providers (`admin1`):
+
     In **User Management** tab choose **Identity Provider Servers** and click `Generate Metadata` button. Save this metadata.
     
 1. ##### Add an Identity Provider Server (`admin1`)
+
     1. On the **Identity Provider Servers** page, the first user clicks `Add`.
     1. In the **Server Name** field, type a name for the identity provider server.
     1. In the **Description** field, type a description for the identity provider server.
@@ -286,6 +290,7 @@ Steps:
 
     This must be done by an administrator other than the one who added the Identity Provider Server. 
     So if `admin1` added Identity Provider Server, `admin2` needs to enable it.
+    
     - From the **Identity Provider Servers** page, select the check box next to the identity server that you want to modify and click `Enable`.
     - Alternatively, from the **Identity Provider Servers** page, click the identity server that you want to modify. 
     The **Identity Provider Server Details** window opens. Then click `Enable`.
@@ -301,16 +306,19 @@ Steps:
     1. In the **External Identifier** field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.
     1. Click `Save`.
     
-        The new user is created with a status of Disabled.
+    The new user is created with a status of Disabled.
         
 1. ##### Enable users (`admin2`)
+
     - Either on the **Users** page or the **Users Details** page, the Administrator selects the user and clicks `Enable`.
     
 1. ##### Add Service Provider to Excalibur
+
     - [Add Service Provider to Excalibur](#add-service-provider-sp)
     - Use metadata generated in [step 2](#generate-metadata-for-identity-providers-admin1)
 
 #### Notes:
+
 - SWIFT Online Help is quite useful.
 - All users needs to be manually created. 
 If the user is not created in the Alliance Web Platform, authentication will fail, even if it will suceed on the Excalibur side.
