@@ -840,6 +840,13 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#get-excalibur-identity-server-metadata" class="md-nav__link">
+    Get Excalibur Identity Server Metadata
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#generate-metadata-for-identity-providers-admin1" class="md-nav__link">
     Generate Metadata for Identity Providers (admin1):
   </a>
@@ -940,10 +947,12 @@
                 
                 
                 <h1 id="excalibur-saml-integration">Excalibur SAML Integration<a class="headerlink" href="#excalibur-saml-integration" title="Permanent link">&para;</a></h1>
-<p>Excalibur SAML Integration manual consists of 2 parts:
-- <a href="#dashboard">Dashboard</a> - Manual for managing Service providers on Identity Provider (Excalibur) side
-- <a href="#configurations">Configurations</a> - Guide for configuring specific services like (O365, Cisco ASA, ...). 
-List of supported services can be found <a href="#supported-services">here</a>.</p>
+<p>Excalibur SAML Integration manual consists of 2 parts:</p>
+<ul>
+<li><a href="#dashboard">Dashboard</a> - Manual for managing Service providers on Identity Provider (Excalibur) side</li>
+<li><a href="#configurations">Configurations</a> - Guide for configuring specific services like (O365, Cisco ASA, ...). 
+List of supported services can be found <a href="#supported-services">here</a>.</li>
+</ul>
 <h2 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h2>
 <p>To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:</p>
@@ -1194,14 +1203,21 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 This guide will use keywords <code>admin1</code> and <code>admin2</code> as placeholders.</p>
 <p>Administrator needs to create each user, that should have access to Alliance Web Platform via SAML login.
 If the user is not created in Alliance Web Platform, authentication will fail.</p>
-<p>Steps:
-1. ##### Get Excalibur Identity Server Metadata
-    - <a href="#get-excalibur-idp-metadata">Get Excalibur IDP Metadata</a>
-    - Save them on your local pc.</p>
+<p>Steps:</p>
 <ol>
 <li>
+<h5 id="get-excalibur-identity-server-metadata">Get Excalibur Identity Server Metadata<a class="headerlink" href="#get-excalibur-identity-server-metadata" title="Permanent link">&para;</a></h5>
+<ul>
+<li><a href="#get-excalibur-idp-metadata">Get Excalibur IDP Metadata</a></li>
+<li>Save them on your local pc.</li>
+</ul>
+</li>
+<li>
 <h5 id="generate-metadata-for-identity-providers-admin1">Generate Metadata for Identity Providers (<code>admin1</code>):<a class="headerlink" href="#generate-metadata-for-identity-providers-admin1" title="Permanent link">&para;</a></h5>
-<p>In <strong>User Management</strong> tab choose <strong>Identity Provider Servers</strong> and click <code>Generate Metadata</code> button. Save this metadata.</p>
+<div class="codehilite"><pre><span></span><code>In **User Management** tab choose **Identity Provider Servers** and click `Generate Metadata` button. Save this metadata.
+</code></pre></div>
+
+
 </li>
 <li>
 <h5 id="add-an-identity-provider-server-admin1">Add an Identity Provider Server (<code>admin1</code>)<a class="headerlink" href="#add-an-identity-provider-server-admin1" title="Permanent link">&para;</a></h5>
@@ -1216,35 +1232,26 @@ If the user is not created in Alliance Web Platform, authentication will fail.</
 </li>
 <li>
 <h5 id="enable-identity-provider-server-admin2">Enable Identity Provider Server (<code>admin2</code>)<a class="headerlink" href="#enable-identity-provider-server-admin2" title="Permanent link">&para;</a></h5>
-<div class="codehilite"><pre><span></span><code>This must be done by an administrator other than the one who added the Identity Provider Server. 
-So if `admin1` added Identity Provider Server, `admin2` needs to enable it.
-</code></pre></div>
-
-
-<ul>
-<li>From the <strong>Identity Provider Servers</strong> page, select the check box next to the identity server that you want to modify and click <code>Enable</code>.</li>
-<li>Alternatively, from the <strong>Identity Provider Servers</strong> page, click the identity server that you want to modify. 
-The <strong>Identity Provider Server Details</strong> window opens. Then click <code>Enable</code>.</li>
-</ul>
+<p>This must be done by an administrator other than the one who added the Identity Provider Server. 
+So if <code>admin1</code> added Identity Provider Server, <code>admin2</code> needs to enable it.
+- From the <strong>Identity Provider Servers</strong> page, select the check box next to the identity server that you want to modify and click <code>Enable</code>.
+- Alternatively, from the <strong>Identity Provider Servers</strong> page, click the identity server that you want to modify. 
+The <strong>Identity Provider Server Details</strong> window opens. Then click <code>Enable</code>.</p>
 </li>
 <li>
 <h5 id="add-users-admin1">Add users (<code>admin1</code>)<a class="headerlink" href="#add-users-admin1" title="Permanent link">&para;</a></h5>
-<div class="codehilite"><pre><span></span><code>For each user you want to add:
+<p>For each user you want to add:
+1. On the <strong>Users</strong> page, <code>admin1</code> clicks <code>Add</code> to create a new Alliance Web Platform Server-Embedded user.
+1. In the <strong>Name</strong> field, type the name of the user.
+1. In the <strong>Role</strong> field, select the role of the user from the drop-down menu.
+1. In the <strong>Authentication Type</strong> field, select <code>Identity Provider</code>.
+1. In the <strong>E-mail Address</strong> field, type the e-mail address associated with the user.
+1. In the <strong>External Identifier</strong> field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.
+1. Click <code>Save</code>.</p>
+<div class="codehilite"><pre><span></span><code>The new user is created with a status of Disabled.
 </code></pre></div>
 
 
-<ol>
-<li>On the <strong>Users</strong> page, <code>admin1</code> clicks <code>Add</code> to create a new Alliance Web Platform Server-Embedded user.</li>
-<li>In the <strong>Name</strong> field, type the name of the user.</li>
-<li>In the <strong>Role</strong> field, select the role of the user from the drop-down menu.</li>
-<li>In the <strong>Authentication Type</strong> field, select <code>Identity Provider</code>.</li>
-<li>In the <strong>E-mail Address</strong> field, type the e-mail address associated with the user.</li>
-<li>In the <strong>External Identifier</strong> field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.</li>
-<li>
-<p>Click <code>Save</code>.</p>
-<p>The new user is created with a status of Disabled.</p>
-</li>
-</ol>
 </li>
 <li>
 <h5 id="enable-users-admin2">Enable users (<code>admin2</code>)<a class="headerlink" href="#enable-users-admin2" title="Permanent link">&para;</a></h5>
