@@ -1,6 +1,11 @@
 # Excalibur SAML Integration
-Excalibur SAML Integration manual
+Excalibur SAML Integration manual consists of 2 parts:
+- [Dashboard](#dashboard) - Manual for managing Service providers on Identity Provider (Excalibur) side
+- [Configurations](#configurations) - Guide for configuring specific services like (O365, Cisco ASA, ...). 
+List of supported services can be found [here](#supported-services).
 
+
+## Dashboard
 To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:
 
@@ -76,9 +81,20 @@ You will be prompted to confirm your action:
 
 
 ## Configurations
+#### Supported services:
+- [Fortinet Fortigate](#fortigate-configuration)
+- [Pulse Secure](#pulse-configuration)
+- [Cisco ASA](#cisco-asa-configuration)
+- [Office 365](#office-365)
+- [Google](#google)
+- [Alliance Web Platform (SWIFT)](#alliance-web-platform-swift)
+- [RSA SAML Test Service Provider configuration](#rsa-saml-test-service-provider-configuration)
+
+Excalibur as SAML Identity Provider should also work with all standard SAML Service Providers, but we <ins>do not</ins> actively test and maintain it to stay it that way.
+All of the supported services will also have configuration manual here.
+
 ### Fortigate configuration
 Resources:  
-
 - [Fortigate as SP](https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/563096/configuring-a-downstream-fortigate-as-an-sp)
 - [SSL VPN (6.2.3)](https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/559546/ssl-vpn-full-tunnel-for-remote-user)
 - [SAML SSO with AZURE as IDP (6.2.0)](https://docs.fortinet.com/document/fortigate/6.2.0/azure-cookbook/584456/configuring-saml-sso-login-for-ssl-vpn-web-mode-with-azure-ad-acting-as-saml-idp)
@@ -231,12 +247,69 @@ Resources:
     1. [Adding SP metadata to Excalibur IDP](#add-service-provider-sp)
 
 
-!!! note "Notes"
-    - Certificate CN does **not** have to be the same as `entityID` of IDP
-    - SAML idp name needs to be same as `entityID` of IDP
-    - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
-    - SAML responses have limited time validity
-    - Self signed *signing* certificate should be enough for SAML
+#### Notes:
+- Certificate CN does **not** have to be the same as `entityID` of IDP
+- SAML idp name needs to be same as `entityID` of IDP
+- Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
+- SAML responses have limited time validity
+- Self signed *signing* certificate should be enough for SAML
+
+--- 
+
+### Alliance Web Platform (SWIFT)
+For configuring SAML in Alliance Web Platform you will need 2 admin accounts. 
+This guide will use keywords `admin1` and `admin2` as placeholders.
+
+Administrator needs to create each user, that should have access to Alliance Web Platform via SAML login.
+If the user is not created in Alliance Web Platform, authentication will fail.
+
+Steps:
+1. ##### Get Excalibur Identity Server Metadata
+    - [Get Excalibur IDP Metadata](#get-excalibur-idp-metadata)
+    - Save them on your local pc.
+    
+1. ##### Generate Metadata for Identity Providers (`admin1`):
+    In **User Management** tab choose **Identity Provider Servers** and click `Generate Metadata` button. Save this metadata.
+    
+1. ##### Add an Identity Provider Server (`admin1`)
+    1. On the **Identity Provider Servers** page, the first user clicks `Add`.
+    1. In the **Server Name** field, type a name for the identity provider server.
+    1. In the **Description** field, type a description for the identity provider server.
+    1. In the **Identity Provider Metadata** field, click `Browse` to select the metadata file to use. Use metadata downloaded in [step 1](#get-excalibur-identity-server-metadata)
+    1. Click `Save`.
+
+    The new identity provider server is created with a status of Disabled.
+    
+1. ##### Enable Identity Provider Server (`admin2`)
+    This must be done by an administrator other than the one who added the Identity Provider Server. 
+    So if `admin1` added Identity Provider Server, `admin2` needs to enable it.
+    - From the **Identity Provider Servers** page, select the check box next to the identity server that you want to modify and click `Enable`.
+    - Alternatively, from the **Identity Provider Servers** page, click the identity server that you want to modify. 
+    The **Identity Provider Server Details** window opens. Then click `Enable`.
+
+1. ##### Add users (`admin1`)
+    For each user you want to add:
+    1. On the **Users** page, `admin1` clicks `Add` to create a new Alliance Web Platform Server-Embedded user.
+    1. In the **Name** field, type the name of the user.
+    1. In the **Role** field, select the role of the user from the drop-down menu.
+    1. In the **Authentication Type** field, select `Identity Provider`.
+    1. In the **E-mail Address** field, type the e-mail address associated with the user.
+    1. In the **External Identifier** field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.
+    1. Click `Save`.
+    
+        The new user is created with a status of Disabled.
+        
+1. ##### Enable users (`admin2`)
+    - Either on the **Users** page or the **Users Details** page, the Administrator selects the user and clicks `Enable`.
+    
+1. ##### Add Service Provider to Excalibur
+    - [Add Service Provider to Excalibur](#add-service-provider-sp)
+    - Use metadata generated in [step 2](#generate-metadata-for-identity-providers-admin1)
+
+#### Notes:
+- SWIFT Online Help is quite useful.
+- All users needs to be manually created. 
+If the user is not created in the Alliance Web Platform, authentication will fail, even if it will suceed on the Excalibur side.
 
 --- 
 
@@ -248,3 +321,16 @@ https://sptest.iamshowcase.com/
 1. [Download IDP metadata](#get-excalibur-idp-metadata)
 1. Upload IDP metadata to `https://sptest.iamshowcase.com/instructions`
 1. Try login using Excalibur from generated url
+
+### Office 365
+TODO:
+To be added.
+
+--- 
+
+### Google
+TODO:
+To be added.
+
+--- 
+
