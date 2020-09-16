@@ -299,20 +299,28 @@
     <ul class="md-nav__list" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    Dashboard
+  </a>
+  
+    <nav class="md-nav" aria-label="Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#get-excalibur-idp-metadata" class="md-nav__link">
     Get Excalibur IDP Metadata
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#get-excalibur-idp-certificates" class="md-nav__link">
     Get Excalibur IDP Certificates
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#managing-service-providers-sps" class="md-nav__link">
     Managing Service providers (SPs)
   </a>
@@ -345,6 +353,11 @@
     </nav>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#configurations" class="md-nav__link">
@@ -353,6 +366,13 @@
   
     <nav class="md-nav" aria-label="Configurations">
       <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#supported-services" class="md-nav__link">
+    Supported services:
+  </a>
+  
+</li>
         
           <li class="md-nav__item">
   <a href="#fortigate-configuration" class="md-nav__link">
@@ -451,6 +471,75 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    Notes:
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alliance-web-platform-swift" class="md-nav__link">
+    Alliance Web Platform (SWIFT)
+  </a>
+  
+    <nav class="md-nav" aria-label="Alliance Web Platform (SWIFT)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#generate-metadata-for-identity-providers-admin1" class="md-nav__link">
+    Generate Metadata for Identity Providers (admin1):
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add-an-identity-provider-server-admin1" class="md-nav__link">
+    Add an Identity Provider Server (admin1)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enable-identity-provider-server-admin2" class="md-nav__link">
+    Enable Identity Provider Server (admin2)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add-users-admin1" class="md-nav__link">
+    Add users (admin1)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#enable-users-admin2" class="md-nav__link">
+    Enable users (admin2)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#add-service-provider-to-excalibur" class="md-nav__link">
+    Add Service Provider to Excalibur
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notes_1" class="md-nav__link">
+    Notes:
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -459,6 +548,20 @@
           <li class="md-nav__item">
   <a href="#rsa-saml-test-service-provider-configuration" class="md-nav__link">
     RSA SAML Test Service Provider configuration
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#office-365" class="md-nav__link">
+    Office 365
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#google" class="md-nav__link">
+    Google
   </a>
   
 </li>
@@ -489,7 +592,11 @@
                 
                 
                 <h1 id="excalibur-saml-integration">Excalibur SAML Integration<a class="headerlink" href="#excalibur-saml-integration" title="Permanent link">&para;</a></h1>
-<p>Excalibur SAML Integration manual</p>
+<p>Excalibur SAML Integration manual consists of 2 parts:
+- <a href="#dashboard">Dashboard</a> - Manual for managing Service providers on Identity Provider (Excalibur) side
+- <a href="#configurations">Configurations</a> - Guide for configuring specific services like (O365, Cisco ASA, ...). 
+List of supported services can be found <a href="#supported-services">here</a>.</p>
+<h2 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h2>
 <p>To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:</p>
 <p><div class="lightgallery"><a href="images/saml.png"><img alt="!SAML GUI" src="images/saml.png" /></a></div></p>
@@ -558,14 +665,24 @@ When editing SP confirmation dialog will be displayed:</p>
 You will be prompted to confirm your action:</p>
 <p><img alt="Edit Service Provider" src="images/delete-sp.png" /></p>
 <h2 id="configurations">Configurations<a class="headerlink" href="#configurations" title="Permanent link">&para;</a></h2>
-<h3 id="fortigate-configuration">Fortigate configuration<a class="headerlink" href="#fortigate-configuration" title="Permanent link">&para;</a></h3>
-<p>Resources:  </p>
+<h4 id="supported-services">Supported services:<a class="headerlink" href="#supported-services" title="Permanent link">&para;</a></h4>
 <ul>
-<li><a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/563096/configuring-a-downstream-fortigate-as-an-sp">Fortigate as SP</a></li>
-<li><a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/559546/ssl-vpn-full-tunnel-for-remote-user">SSL VPN (6.2.3)</a></li>
-<li><a href="https://docs.fortinet.com/document/fortigate/6.2.0/azure-cookbook/584456/configuring-saml-sso-login-for-ssl-vpn-web-mode-with-azure-ad-acting-as-saml-idp">SAML SSO with AZURE as IDP (6.2.0)</a></li>
-<li><a href="https://kb.fortinet.com/kb/php/search.do?cmd=displayKC&amp;docType=kc&amp;externalId=FD45699&amp;sliceId=1&amp;docTypeID=DT_KCARTICLE_1_1&amp;dialogID=124732442&amp;stateId=1%200%20124730913%27">SAML SSO with AZURE as IDP</a></li>
+<li><a href="#fortigate-configuration">Fortinet Fortigate</a></li>
+<li><a href="#pulse-configuration">Pulse Secure</a></li>
+<li><a href="#cisco-asa-configuration">Cisco ASA</a></li>
+<li><a href="#office-365">Office 365</a></li>
+<li><a href="#google">Google</a></li>
+<li><a href="#alliance-web-platform-swift">Alliance Web Platform (SWIFT)</a></li>
+<li><a href="#rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration</a></li>
 </ul>
+<p>Excalibur as SAML Identity Provider should also work with all standard SAML Service Providers, but we <ins>do not</ins> actively test and maintain it to stay it that way.
+All of the supported services will also have configuration manual here.</p>
+<h3 id="fortigate-configuration">Fortigate configuration<a class="headerlink" href="#fortigate-configuration" title="Permanent link">&para;</a></h3>
+<p>Resources:<br />
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/563096/configuring-a-downstream-fortigate-as-an-sp">Fortigate as SP</a>
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.3/cookbook/559546/ssl-vpn-full-tunnel-for-remote-user">SSL VPN (6.2.3)</a>
+- <a href="https://docs.fortinet.com/document/fortigate/6.2.0/azure-cookbook/584456/configuring-saml-sso-login-for-ssl-vpn-web-mode-with-azure-ad-acting-as-saml-idp">SAML SSO with AZURE as IDP (6.2.0)</a>
+- <a href="https://kb.fortinet.com/kb/php/search.do?cmd=displayKC&amp;docType=kc&amp;externalId=FD45699&amp;sliceId=1&amp;docTypeID=DT_KCARTICLE_1_1&amp;dialogID=124732442&amp;stateId=1%200%20124730913%27">SAML SSO with AZURE as IDP</a></p>
 <h4 id="example-configurations">Example configurations<a class="headerlink" href="#example-configurations" title="Permanent link">&para;</a></h4>
 <p>For SSL VPN:
 <div class="highlight"><pre><span></span><code>config user saml
@@ -715,8 +832,7 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 </ol>
 </li>
 </ol>
-<div class="admonition note">
-<p class="admonition-title">Notes</p>
+<h4 id="notes">Notes:<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h4>
 <ul>
 <li>Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP</li>
 <li>SAML idp name needs to be same as <code>entityID</code> of IDP</li>
@@ -724,7 +840,84 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 <li>SAML responses have limited time validity</li>
 <li>Self signed <em>signing</em> certificate should be enough for SAML</li>
 </ul>
-</div>
+<hr />
+<h3 id="alliance-web-platform-swift">Alliance Web Platform (SWIFT)<a class="headerlink" href="#alliance-web-platform-swift" title="Permanent link">&para;</a></h3>
+<p>For configuring SAML in Alliance Web Platform you will need 2 admin accounts. 
+This guide will use keywords <code>admin1</code> and <code>admin2</code> as placeholders.</p>
+<p>Administrator needs to create each user, that should have access to Alliance Web Platform via SAML login.
+If the user is not created in Alliance Web Platform, authentication will fail.</p>
+<p>Steps:
+1. ##### Get Excalibur Identity Server Metadata
+    - <a href="#get-excalibur-idp-metadata">Get Excalibur IDP Metadata</a>
+    - Save them on your local pc.</p>
+<ol>
+<li>
+<h5 id="generate-metadata-for-identity-providers-admin1">Generate Metadata for Identity Providers (<code>admin1</code>):<a class="headerlink" href="#generate-metadata-for-identity-providers-admin1" title="Permanent link">&para;</a></h5>
+<p>In <strong>User Management</strong> tab choose <strong>Identity Provider Servers</strong> and click <code>Generate Metadata</code> button. Save this metadata.</p>
+</li>
+<li>
+<h5 id="add-an-identity-provider-server-admin1">Add an Identity Provider Server (<code>admin1</code>)<a class="headerlink" href="#add-an-identity-provider-server-admin1" title="Permanent link">&para;</a></h5>
+<ol>
+<li>On the <strong>Identity Provider Servers</strong> page, the first user clicks <code>Add</code>.</li>
+<li>In the <strong>Server Name</strong> field, type a name for the identity provider server.</li>
+<li>In the <strong>Description</strong> field, type a description for the identity provider server.</li>
+<li>In the <strong>Identity Provider Metadata</strong> field, click <code>Browse</code> to select the metadata file to use. Use metadata downloaded in <a href="#get-excalibur-identity-server-metadata">step 1</a></li>
+<li>Click <code>Save</code>.</li>
+</ol>
+<p>The new identity provider server is created with a status of Disabled.</p>
+</li>
+<li>
+<h5 id="enable-identity-provider-server-admin2">Enable Identity Provider Server (<code>admin2</code>)<a class="headerlink" href="#enable-identity-provider-server-admin2" title="Permanent link">&para;</a></h5>
+<div class="codehilite"><pre><span></span><code>This must be done by an administrator other than the one who added the Identity Provider Server. 
+So if `admin1` added Identity Provider Server, `admin2` needs to enable it.
+</code></pre></div>
+
+
+<ul>
+<li>From the <strong>Identity Provider Servers</strong> page, select the check box next to the identity server that you want to modify and click <code>Enable</code>.</li>
+<li>Alternatively, from the <strong>Identity Provider Servers</strong> page, click the identity server that you want to modify. 
+The <strong>Identity Provider Server Details</strong> window opens. Then click <code>Enable</code>.</li>
+</ul>
+</li>
+<li>
+<h5 id="add-users-admin1">Add users (<code>admin1</code>)<a class="headerlink" href="#add-users-admin1" title="Permanent link">&para;</a></h5>
+<div class="codehilite"><pre><span></span><code>For each user you want to add:
+</code></pre></div>
+
+
+<ol>
+<li>On the <strong>Users</strong> page, <code>admin1</code> clicks <code>Add</code> to create a new Alliance Web Platform Server-Embedded user.</li>
+<li>In the <strong>Name</strong> field, type the name of the user.</li>
+<li>In the <strong>Role</strong> field, select the role of the user from the drop-down menu.</li>
+<li>In the <strong>Authentication Type</strong> field, select <code>Identity Provider</code>.</li>
+<li>In the <strong>E-mail Address</strong> field, type the e-mail address associated with the user.</li>
+<li>In the <strong>External Identifier</strong> field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.</li>
+<li>
+<p>Click <code>Save</code>.</p>
+<p>The new user is created with a status of Disabled.</p>
+</li>
+</ol>
+</li>
+<li>
+<h5 id="enable-users-admin2">Enable users (<code>admin2</code>)<a class="headerlink" href="#enable-users-admin2" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Either on the <strong>Users</strong> page or the <strong>Users Details</strong> page, the Administrator selects the user and clicks <code>Enable</code>.</li>
+</ul>
+</li>
+<li>
+<h5 id="add-service-provider-to-excalibur">Add Service Provider to Excalibur<a class="headerlink" href="#add-service-provider-to-excalibur" title="Permanent link">&para;</a></h5>
+<ul>
+<li><a href="#add-service-provider-sp">Add Service Provider to Excalibur</a></li>
+<li>Use metadata generated in <a href="#generate-metadata-for-identity-providers-admin1">step 2</a></li>
+</ul>
+</li>
+</ol>
+<h4 id="notes_1">Notes:<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h4>
+<ul>
+<li>SWIFT Online Help is quite useful.</li>
+<li>All users needs to be manually created. 
+If the user is not created in the Alliance Web Platform, authentication will fail, even if it will suceed on the Excalibur side.</li>
+</ul>
 <hr />
 <h3 id="rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa-saml-test-service-provider-configuration" title="Permanent link">&para;</a></h3>
 <p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>  </p>
@@ -735,6 +928,14 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 <li>Upload IDP metadata to <code>https://sptest.iamshowcase.com/instructions</code></li>
 <li>Try login using Excalibur from generated url</li>
 </ol>
+<h3 id="office-365">Office 365<a class="headerlink" href="#office-365" title="Permanent link">&para;</a></h3>
+<p>TODO:
+To be added.</p>
+<hr />
+<h3 id="google">Google<a class="headerlink" href="#google" title="Permanent link">&para;</a></h3>
+<p>TODO:
+To be added.</p>
+<hr />
                 
               
               
