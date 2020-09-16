@@ -1,5 +1,6 @@
 # Excalibur SAML Integration
 Excalibur SAML Integration manual consists of 2 parts:
+
 - [Dashboard](#dashboard) - Manual for managing Service providers on Identity Provider (Excalibur) side
 - [Configurations](#configurations) - Guide for configuring specific services like (O365, Cisco ASA, ...). 
 List of supported services can be found [here](#supported-services).
@@ -264,6 +265,7 @@ Administrator needs to create each user, that should have access to Alliance Web
 If the user is not created in Alliance Web Platform, authentication will fail.
 
 Steps:
+
 1. ##### Get Excalibur Identity Server Metadata
     - [Get Excalibur IDP Metadata](#get-excalibur-idp-metadata)
     - Save them on your local pc.
@@ -281,6 +283,7 @@ Steps:
     The new identity provider server is created with a status of Disabled.
     
 1. ##### Enable Identity Provider Server (`admin2`)
+
     This must be done by an administrator other than the one who added the Identity Provider Server. 
     So if `admin1` added Identity Provider Server, `admin2` needs to enable it.
     - From the **Identity Provider Servers** page, select the check box next to the identity server that you want to modify and click `Enable`.
@@ -288,6 +291,7 @@ Steps:
     The **Identity Provider Server Details** window opens. Then click `Enable`.
 
 1. ##### Add users (`admin1`)
+
     For each user you want to add:
     1. On the **Users** page, `admin1` clicks `Add` to create a new Alliance Web Platform Server-Embedded user.
     1. In the **Name** field, type the name of the user.
