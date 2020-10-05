@@ -769,19 +769,20 @@ Už nerobíme Proof of Concepts, robíme systém, ktorý bude reálne strážiť
  - lock_session
  - fetch_logs
  - play_session_recording
- - basically all Dashboard actions</p>
+ - basically all Dashboard actions
+ - set home geofence -- from token</p>
 <h3 id="public-actions">Public Actions<a class="headerlink" href="#public-actions" title="Permanent link">&para;</a></h3>
 <p>Should be read-only and no authentication is necessary:
  - ping?</p>
 <h2 id="system-initiated-actions">System initiated actions<a class="headerlink" href="#system-initiated-actions" title="Permanent link">&para;</a></h2>
-<ul>
-<li>user logged out (client, server - SSO)</li>
-<li>user logged in (client, server)</li>
-<li>user changed password (facade)</li>
-<li>new user discovered (facade)</li>
-<li>new target discovered (facade)</li>
-<li>target no longer available (server)</li>
-</ul>
+<p>Any component (service) can listen to these actions:
+ - user logged out (client, server - SSO)
+ - user logged in (client, server)
+ - user changed password (facade)
+ - new user discovered (facade)
+ - new target discovered (facade)
+ - target no longer available (server)
+ - get QR (client, token - verify)</p>
 <p>Iba užívateľ vyvolá akciu, žiadna akcia v Excalibur-e sa nestane bez toho, aby užívateľ niečo stlačil/napísal, išiel na nejakú IP, ...
 Každá akcia by mala byť autorizovaná.</p>
 <p><strong><em>Akcie podľa komponentov (ktorý komponent má aké práva)</em></strong>:</p>
