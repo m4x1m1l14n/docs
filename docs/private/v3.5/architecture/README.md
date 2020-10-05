@@ -91,18 +91,21 @@ These actions do not need authorization if the user is already logged in:
  - fetch_logs
  - play_session_recording
  - basically all Dashboard actions
+ - set home geofence -- from token
 
 ### Public Actions
 Should be read-only and no authentication is necessary:
  - ping?
 
 ## System initiated actions
+Any component (service) can listen to these actions:
  - user logged out (client, server - SSO)
  - user logged in (client, server)
  - user changed password (facade)
  - new user discovered (facade)
  - new target discovered (facade)
  - target no longer available (server)
+ - get QR (client, token - verify)
 
 Iba užívateľ vyvolá akciu, žiadna akcia v Excalibur-e sa nestane bez toho, aby užívateľ niečo stlačil/napísal, išiel na nejakú IP, ...
 Každá akcia by mala byť autorizovaná.
