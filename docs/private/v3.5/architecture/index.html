@@ -687,64 +687,64 @@
 Ak by sa niečo niekomu nezdalo, alebo si myslí, že sa to takto nedá, kričte!
 Veci, ktoré sú jasné a odkazy na iné linky píšem už po anglicky, to na čom sa ešte budeme <a href="#diskusia">dohadovať</a> je po slovensky.</p>
 <hr />
-<h3 id="components">Components<a class="headerlink" href="#components" title="Permanent link">&para;</a></h3>
-<h4 id="client">Client<a class="headerlink" href="#client" title="Permanent link">&para;</a></h4>
+<h2 id="components">Components<a class="headerlink" href="#components" title="Permanent link">&para;</a></h2>
+<h3 id="client">Client<a class="headerlink" href="#client" title="Permanent link">&para;</a></h3>
 <p>Client je hocičo, čo dokáže držať nejaký stav a prevádzať základné kryptografické operácie (sign, verify).
 V našom prípade to bude asi:
 - Windows Client
 - Dashboard</p>
 <p>Teoreticky to môže byť rozšírené na WebSDK, Samba, Guacamole, RDP proxy, TRESK, ...</p>
-<h4 id="facade">Facade<a class="headerlink" href="#facade" title="Permanent link">&para;</a></h4>
+<h3 id="facade">Facade<a class="headerlink" href="#facade" title="Permanent link">&para;</a></h3>
 <p>Integruje AD.</p>
-<h4 id="token">Token<a class="headerlink" href="#token" title="Permanent link">&para;</a></h4>
+<h3 id="token">Token<a class="headerlink" href="#token" title="Permanent link">&para;</a></h3>
 <p>Smartphone IOS/Android.</p>
 <hr />
-<h3 id="list-of-ports-links-and-services">List of ports, links and services<a class="headerlink" href="#list-of-ports-links-and-services" title="Permanent link">&para;</a></h3>
+<h2 id="list-of-ports-links-and-services">List of ports, links and services<a class="headerlink" href="#list-of-ports-links-and-services" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="services/#proxy">Proxy wiki</a></li>
 </ul>
 <hr />
-<h3 id="external-interfaces">External interfaces<a class="headerlink" href="#external-interfaces" title="Permanent link">&para;</a></h3>
+<h2 id="external-interfaces">External interfaces<a class="headerlink" href="#external-interfaces" title="Permanent link">&para;</a></h2>
 <p>Tu budú všetky možnosti ako komunikovať s Excalibur serverom.
 Všetky z nich budú <code>router</code>, keďže predpokládame, že bude viac inštancií externého clienta, aj <code>servisu</code>, s ktorým bude komunikovať.
 Čiže komunikácia <code>n:m</code>, kde <code>n</code> je počet externých klientov a <code>m</code> je počet servisov daného typu.</p>
-<h5 id="dolezite"><strong>Dôležité!</strong><a class="headerlink" href="#dolezite" title="Permanent link">&para;</a></h5>
+<h4 id="dolezite"><strong>Dôležité!</strong><a class="headerlink" href="#dolezite" title="Permanent link">&para;</a></h4>
 <p>Je veľmi dôležité sa dohodnúť natom, ktorý komponent čo môže a ako ich budeme zabezpečovať.
 Nezabezpečené/slabo zabezpečené API je najľahší spôsob ako narušiť bezpečnosť.
 Už nerobíme Proof of Concepts, robíme systém, ktorý bude reálne strážiť milióny €, musíme to spraviť dobre, aj keď to bude veľa práce a občas to bude pre nás, vývojárov nepríjemné.</p>
-<h4 id="facade-router">Facade Router<a class="headerlink" href="#facade-router" title="Permanent link">&para;</a></h4>
-<h4 id="token-router">Token Router<a class="headerlink" href="#token-router" title="Permanent link">&para;</a></h4>
-<h4 id="client-router">Client Router<a class="headerlink" href="#client-router" title="Permanent link">&para;</a></h4>
+<h3 id="facade-router">Facade Router<a class="headerlink" href="#facade-router" title="Permanent link">&para;</a></h3>
+<h3 id="token-router">Token Router<a class="headerlink" href="#token-router" title="Permanent link">&para;</a></h3>
+<h3 id="client-router">Client Router<a class="headerlink" href="#client-router" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Tu patrí aj Dashboard(WebSDK, static files, …), každé volanie musí byť zabezpečené.</li>
 </ul>
-<h4 id="private-api-router">Private API Router<a class="headerlink" href="#private-api-router" title="Permanent link">&para;</a></h4>
+<h3 id="private-api-router">Private API Router<a class="headerlink" href="#private-api-router" title="Permanent link">&para;</a></h3>
 <ul>
 <li>API volania, ktoré musia byť zabezpečené(napr. JWT token).</li>
 <li>Použité napr. na získanie statických súborov, alebo iných informácii prihláseného užívateľa.</li>
 </ul>
-<h4 id="public-api-router">Public API Router<a class="headerlink" href="#public-api-router" title="Permanent link">&para;</a></h4>
+<h3 id="public-api-router">Public API Router<a class="headerlink" href="#public-api-router" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Jediný nezabezpečený externý komponent.</li>
 <li><code>/ping</code>, ...</li>
 </ul>
 <p><strong>Žiadny iný spôsob ako volať komponenty Excalibur-u by nemal byť možný!</strong></p>
 <hr />
-<h3 id="inter-service-communication">Inter-Service Communication<a class="headerlink" href="#inter-service-communication" title="Permanent link">&para;</a></h3>
+<h2 id="inter-service-communication">Inter-Service Communication<a class="headerlink" href="#inter-service-communication" title="Permanent link">&para;</a></h2>
 <p>Tu môžme dať všetky servisy a popísať, ktoré môžu komunikovať ským.</p>
-<h4 id="service-router">Service Router<a class="headerlink" href="#service-router" title="Permanent link">&para;</a></h4>
-<h4 id="db-service">DB Service<a class="headerlink" href="#db-service" title="Permanent link">&para;</a></h4>
+<h3 id="service-router">Service Router<a class="headerlink" href="#service-router" title="Permanent link">&para;</a></h3>
+<h3 id="db-service">DB Service<a class="headerlink" href="#db-service" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Všetky volania databázy by mali ísť výhradne cez tento servis.
  Ostatné servisy by nemali mať prístup k <code>db connectoru</code>. </li>
 <li>Metódy by mali byť všeobecné, aby boli znovupoužiteľné.</li>
 <li>Všeobecnosť metód zabezpečí aj menej chýb, keďže je ľahšie otestovať pár funkcií, ktoré budú používať všetci.</li>
 <li>Ak požadovaná metóda neexistuje je samozrejme možné ju dopísať priamo do tohto servisu.
- ##### Repository</li>
+ #### Repository</li>
 <li><a href="https://martinfowler.com/eaaCatalog/repository.html">Repository</a> je návrhový vzor, ktorý vytvára abstrakciu nad volaniami databáze.</li>
 <li>Servis, ktorý volá repository nemusí vedieť aká DB sa používa, ako sa vytvára connector a podobne.</li>
 </ul>
-<h4 id="core"><strong>CORE</strong><a class="headerlink" href="#core" title="Permanent link">&para;</a></h4>
+<h3 id="core"><strong>CORE</strong><a class="headerlink" href="#core" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Veľmi hrubý náčrt volaní <strong>core</strong> servisu sú v súbore <a href="core.dart">core.dart</a>.
  Je to písané v Dart-e, ale berte to ako pseudokód.</li>
@@ -755,7 +755,7 @@ Už nerobíme Proof of Concepts, robíme systém, ktorý bude reálne strážiť
 <h3 id="security-actions">Security Actions<a class="headerlink" href="#security-actions" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Registration (who: user)</li>
-<li>Authorize (who: user, where: client) -- where is some client (token is also client, because show password)</li>
+<li>Authorize (who: user, where: client) -- just for login, token is also client, because of show password</li>
 <li>Verify (who: user, whom: user, on what: securityAction) -- Who verified whom on which <a href="#security-actions">security action</a></li>
 </ul>
 <h4 id="common-subactions">Common subactions<a class="headerlink" href="#common-subactions" title="Permanent link">&para;</a></h4>
@@ -764,16 +764,20 @@ Už nerobíme Proof of Concepts, robíme systém, ktorý bude reálne strážiť
 <li>policies?</li>
 </ul>
 <h3 id="loggedin-actions-who">LoggedIn Actions (who)<a class="headerlink" href="#loggedin-actions-who" title="Permanent link">&para;</a></h3>
-<p>These actions do not need authorization if the user is already logged in:
- - terminate_session
- - lock_session
- - fetch_logs
- - play_session_recording
- - basically all Dashboard actions
- - set home geofence -- from token</p>
+<p>These actions do not need authorization if the user is already logged in:</p>
+<ul>
+<li>terminate_session</li>
+<li>lock_session</li>
+<li>fetch_logs</li>
+<li>play_session_recording</li>
+<li>basically all Dashboard actions</li>
+<li>set home geofence -- from token</li>
+</ul>
 <h3 id="public-actions">Public Actions<a class="headerlink" href="#public-actions" title="Permanent link">&para;</a></h3>
-<p>Should be read-only and no authentication is necessary:
- - ping?</p>
+<p>Should be read-only and no authentication is necessary:</p>
+<ul>
+<li>ping?</li>
+</ul>
 <h2 id="system-initiated-actions">System initiated actions<a class="headerlink" href="#system-initiated-actions" title="Permanent link">&para;</a></h2>
 <p>Any component (service) can listen to these actions:
  - user logged out (client, server - SSO)
@@ -783,39 +787,8 @@ Už nerobíme Proof of Concepts, robíme systém, ktorý bude reálne strážiť
  - new target discovered (facade)
  - target no longer available (server)
  - get QR (client, token - verify)</p>
-<p>Iba užívateľ vyvolá akciu, žiadna akcia v Excalibur-e sa nestane bez toho, aby užívateľ niečo stlačil/napísal, išiel na nejakú IP, ...
-Každá akcia by mala byť autorizovaná.</p>
-<p><strong><em>Akcie podľa komponentov (ktorý komponent má aké práva)</em></strong>:</p>
-<h3 id="client_1">Client<a class="headerlink" href="#client_1" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Get QR / Send push</li>
-<li>Login (Reconstruct credentials)</li>
-<li>Register</li>
-<li>Lock / Logout</li>
-</ul>
-<h3 id="token_1">Token<a class="headerlink" href="#token_1" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Get QR (Verification) / Send push</li>
-<li>Authorize - Registration / Login / Verification QR or push notification</li>
-<li>Login (Show password == Reconstruct credentials)</li>
-<li>Set Home Geofences (2?)</li>
-<li>Reset PIN</li>
-<li>Fingerprint / Face unlock changes</li>
-</ul>
-<h3 id="facade_1">Facade<a class="headerlink" href="#facade_1" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Authorize - súčasť authorize flowu</li>
-<li>User / Resource discovery</li>
-<li>Password change</li>
-<li>...</li>
-</ul>
-<h3 id="public-api">Public API<a class="headerlink" href="#public-api" title="Permanent link">&para;</a></h3>
-<ul>
-<li><code>ping</code></li>
-<li>...</li>
-</ul>
-<p><strong><em>List of actions</em></strong>:
- ### Registration 
+<h1 id="list-of-actions">List of actions:<a class="headerlink" href="#list-of-actions" title="Permanent link">&para;</a></h1>
+<p>### Registration 
   - Account/user registration
   - Token registration
  ### Get QR / Send push
@@ -826,28 +799,28 @@ Každá akcia by mala byť autorizovaná.</p>
   - Authorize some action by providing factors (FP/Face, PIN, location, ...) 
   - Can be invoked by scanning QR code or receiving push notification.</p>
 <hr />
-<h3 id="services">Services<a class="headerlink" href="#services" title="Permanent link">&para;</a></h3>
+<h2 id="services">Services<a class="headerlink" href="#services" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Information about concrete service can be found here: <a href="services/">Services</a></li>
 </ul>
 <hr />
-<h3 id="qr-codes">QR codes<a class="headerlink" href="#qr-codes" title="Permanent link">&para;</a></h3>
-<h4 id="types">Types<a class="headerlink" href="#types" title="Permanent link">&para;</a></h4>
+<h2 id="qr-codes">QR codes<a class="headerlink" href="#qr-codes" title="Permanent link">&para;</a></h2>
+<h3 id="types">Types<a class="headerlink" href="#types" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Registration QR</li>
 <li>Authentication QR</li>
 <li>Verification QR</li>
 </ul>
-<h4 id="scheme">Scheme<a class="headerlink" href="#scheme" title="Permanent link">&para;</a></h4>
-<h5 id="private-repo-qr-codes-wiki-page"><a href="https://github.com/excalibur-enterprise/excalibur-server-v3.5/wiki/QR-codes">Private repo QR Codes wiki page</a><a class="headerlink" href="#private-repo-qr-codes-wiki-page" title="Permanent link">&para;</a></h5>
+<h3 id="scheme">Scheme<a class="headerlink" href="#scheme" title="Permanent link">&para;</a></h3>
+<h4 id="private-repo-qr-codes-wiki-page"><a href="https://github.com/excalibur-enterprise/excalibur-server-v3.5/wiki/QR-codes">Private repo QR Codes wiki page</a><a class="headerlink" href="#private-repo-qr-codes-wiki-page" title="Permanent link">&para;</a></h4>
 <hr />
-<h3 id="todo">TODO:<a class="headerlink" href="#todo" title="Permanent link">&para;</a></h3>
+<h2 id="todo">TODO:<a class="headerlink" href="#todo" title="Permanent link">&para;</a></h2>
 <ul>
 <li>mutual TLS service &harr; service router</li>
 <li>mutual TLS external component &harr; router</li>
 </ul>
 <hr />
-<h2 id="diskusia">Diskusia<a class="headerlink" href="#diskusia" title="Permanent link">&para;</a></h2>
+<h1 id="diskusia">Diskusia<a class="headerlink" href="#diskusia" title="Permanent link">&para;</a></h1>
 <p>Vaše postrehy, nápady a otázky:
  - <a href="#private-api-router">Private API Router</a> | potrebujeme to vôbec? 
  Ja by som to pridal ku <a href="#client-router">Client routru</a>, lebo je to v podstate to isté.
