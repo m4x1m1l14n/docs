@@ -73,7 +73,37 @@ Tu môžme dať všetky servisy a popísať, ktoré môžu komunikovať ským.
 
 ---
 
-## Excalibur actions
+# Excalibur actions
+## User Initiated Actions
+### Security Actions
+ - Registration (who: user)
+ - Authorize (who: user, where: client) -- where is some client (token is also client, because show password)
+ - Verify (who: user, whom: user, on what: securityAction) -- Who verified whom on which [security action](#security-actions)
+ 
+#### Common subactions
+ - set factors
+ - policies?
+
+### LoggedIn Actions (who) 
+These actions do not need authorization if the user is already logged in:
+ - terminate_session
+ - lock_session
+ - fetch_logs
+ - play_session_recording
+ - basically all Dashboard actions
+
+### Public Actions
+Should be read-only and no authentication is necessary:
+ - ping?
+
+## System initiated actions
+ - user logged out (client, server - SSO)
+ - user logged in (client, server)
+ - user changed password (facade)
+ - new user discovered (facade)
+ - new target discovered (facade)
+ - target no longer available (server)
+
 Iba užívateľ vyvolá akciu, žiadna akcia v Excalibur-e sa nestane bez toho, aby užívateľ niečo stlačil/napísal, išiel na nejakú IP, ...
 Každá akcia by mala byť autorizovaná.
 
