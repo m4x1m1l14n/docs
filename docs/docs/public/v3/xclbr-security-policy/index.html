@@ -1,0 +1,1318 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/xclbr-security-policy/">
+      
+      
+      <link rel="shortcut icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.0.2">
+    
+    
+      
+        <title>Excalibur Security Policies Management - Excalibur Private Docs</title>
+      
+    
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.38780c08.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.3f72e892.min.css">
+        
+          
+          
+          <meta name="theme-color" content="#4051b5">
+        
+      
+    
+    <link rel="stylesheet" href="../../../css/lightgallery.min.css">
+
+    
+    
+    <script src="../../../js/lightgallery.min.js"></script>
+
+    
+      
+        
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
+        <style>body,input{font-family:"Roboto",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}code,kbd,pre{font-family:"Roboto Mono",SFMono-Regular,Consolas,Menlo,monospace}</style>
+      
+    
+    
+    
+    
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+      
+  
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#excalibur-security-policies-management" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <header class="md-header" data-md-component="header">
+  <nav class="md-header-nav md-grid" aria-label="Header">
+    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Private Docs">
+      
+  <img src="../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header-nav__button md-icon" for="__drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
+    </label>
+    <div class="md-header-nav__title" data-md-component="header-title">
+      
+        <div class="md-header-nav__ellipsis">
+          <span class="md-header-nav__topic md-ellipsis">
+            Excalibur Private Docs
+          </span>
+          <span class="md-header-nav__topic md-ellipsis">
+            
+              Excalibur Security Policies Management
+            
+          </span>
+        </div>
+      
+    </div>
+    
+      <label class="md-header-nav__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      </label>
+      
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active">
+      <label class="md-search__icon md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </label>
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" data-md-component="search-reset" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header-nav__source">
+        
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs">
+      
+  <img src="../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    Excalibur Private Docs
+  </label>
+  
+    <div class="md-nav__source">
+      
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+
+  <li class="md-nav__item">
+    <a href="../../.." class="md-nav__link">
+      Home
+    </a>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2">
+    
+    <label class="md-nav__link" for="nav-2">
+      Version specific docs
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
+      <label class="md-nav__title" for="nav-2">
+        <span class="md-nav__icon md-icon"></span>
+        Version specific docs
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../" class="md-nav__link">
+      V3 (Public)
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3.5/" class="md-nav__link">
+      V3.5
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v4/" class="md-nav__link">
+      V4
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-3" type="checkbox" id="nav-3">
+    
+    <label class="md-nav__link" for="nav-3">
+      Schemes and diagrams
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Schemes and diagrams" data-md-level="1">
+      <label class="md-nav__title" for="nav-3">
+        <span class="md-nav__icon md-icon"></span>
+        Schemes and diagrams
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/diagrams/" class="md-nav__link">
+      Shemes and Diagrams
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-4" type="checkbox" id="nav-4">
+    
+    <label class="md-nav__link" for="nav-4">
+      Customers
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Customers" data-md-level="1">
+      <label class="md-nav__title" for="nav-4">
+        <span class="md-nav__icon md-icon"></span>
+        Customers
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/customers/" class="md-nav__link">
+      Customers
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-5" type="checkbox" id="nav-5">
+    
+    <label class="md-nav__link" for="nav-5">
+      Tools, tips, links
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Tools, tips, links" data-md-level="1">
+      <label class="md-nav__title" for="nav-5">
+        <span class="md-nav__icon md-icon"></span>
+        Tools, tips, links
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/tips/" class="md-nav__link">
+      Tools, tips, links
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-6" type="checkbox" id="nav-6">
+    
+    <label class="md-nav__link" for="nav-6">
+      Infrastructure
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Infrastructure" data-md-level="1">
+      <label class="md-nav__title" for="nav-6">
+        <span class="md-nav__icon md-icon"></span>
+        Infrastructure
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/infrastructure/" class="md-nav__link">
+      XCLBR infrastructure
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-7" type="checkbox" id="nav-7">
+    
+    <label class="md-nav__link" for="nav-7">
+      Public
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Public" data-md-level="1">
+      <label class="md-nav__title" for="nav-7">
+        <span class="md-nav__icon md-icon"></span>
+        Public
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/public/" class="md-nav__link">
+      Excalibur Public
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-8" type="checkbox" id="nav-8">
+    
+    <label class="md-nav__link" for="nav-8">
+      Playground
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Playground" data-md-level="1">
+      <label class="md-nav__title" for="nav-8">
+        <span class="md-nav__icon md-icon"></span>
+        Playground
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/playground/" class="md-nav__link">
+      Playground
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3/xclbr-client-installation-manual-EN-v1.0/" class="md-nav__link">
+      Excalibur Client Installation Manual Version 3.3.3
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3/xclbr-enterprise-roles-description-EN-v1.4/" class="md-nav__link">
+      Excalibur Enterprise Roles Description Version 1.4
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#policies-and-factors" class="md-nav__link">
+    Policies and Factors
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security-policies-management" class="md-nav__link">
+    Security Policies Management
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sections-summary" class="md-nav__link">
+    Sections Summary
+  </a>
+  
+    <nav class="md-nav" aria-label="Sections Summary">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#removing-existing-security-policy" class="md-nav__link">
+    Removing existing Security policy
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-new-security-policy" class="md-nav__link">
+    Adding new Security policy
+  </a>
+  
+    <nav class="md-nav" aria-label="Adding new Security policy">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    Authentication
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authorization" class="md-nav__link">
+    Authorization
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#verification" class="md-nav__link">
+    Verification
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#registration" class="md-nav__link">
+    Registration
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#factor-reset" class="md-nav__link">
+    Factor Reset
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tokenless-authentication" class="md-nav__link">
+    Tokenless Authentication
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#show-password" class="md-nav__link">
+    Show Password
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#set-geofence" class="md-nav__link">
+    Set geofence
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-create-copy-of-policy" class="md-nav__link">
+    How to create copy of policy
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-edit-security-policy" class="md-nav__link">
+    How to edit Security policy
+  </a>
+  
+    <nav class="md-nav" aria-label="How to edit Security policy">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-add-a-new-set-of-rules" class="md-nav__link">
+    How to add a new set of rules
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-delete-set-of-rules" class="md-nav__link">
+    How to delete set of rules
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disable-set-of-rules" class="md-nav__link">
+    How to disable set of rules
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#security-policy-history" class="md-nav__link">
+    Security policy history
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-add-a-group-of-users-to-security-policy" class="md-nav__link">
+    How to add a Group of Users to Security policy
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                  <a href="https://github.com/excalibur-enterprise/docs/edit/master/docs/public/v3/xclbr-security-policy/README.md" title="Edit this page" class="md-content__button md-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25z"/></svg>
+                  </a>
+                
+                
+                <h1 id="excalibur-security-policies-management">Excalibur Security Policies Management<a class="headerlink" href="#excalibur-security-policies-management" title="Permanent link">&para;</a></h1>
+<p>Version 3.3.3</p>
+<h2 id="policies-and-factors">Policies and Factors<a class="headerlink" href="#policies-and-factors" title="Permanent link">&para;</a></h2>
+<p>Policy is a set of rules specified for an action performed by Excalibur User which needs to be fulfilled to allow the action. Policy can specify which factors need to be provided by the user, allows the action to be performed just on some subset of clients, inside specified set of geofences, and / or at the right time and day of the week.</p>
+<p>Policies can contain any of the following rules and their combinations:</p>
+<ol>
+<li><strong>Factors</strong><ol>
+<li>Fingerprint</li>
+<li>PIN</li>
+</ol>
+</li>
+<li><strong>Geofences</strong> - subset of geofences where user must be physically located to perform the action</li>
+<li><strong>Clients</strong> - subset of clients on which the action is allowed to be performed</li>
+<li><strong>Time of day</strong></li>
+<li><strong>Day of week</strong></li>
+<li><strong>IP address of the client</strong></li>
+<li><strong>IP address for the token</strong></li>
+<li><strong>Additional verification by Manager / Peer / Service Desk / Administrator</strong></li>
+<li><strong>New geofence scope</strong></li>
+<li><strong>New geofence type</strong></li>
+</ol>
+<p>By default, Excalibur has predefined a Default policy which is assigned to each registered user.</p>
+<h2 id="security-policies-management">Security Policies Management<a class="headerlink" href="#security-policies-management" title="Permanent link">&para;</a></h2>
+<p>Administrator may view, add or edit existing Security policies from Excalibur Dashboard. Policies with Excalibur can be widely adjusted to assure the highest possible level of security with the best user experience for its users.  For more information about Excalibur dashboard please refer to Excalibur Dashboard Administrator Manual.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image7.png">
+      <img alt="!Description" src="images/image7.png" />
+    </a>
+     </div>
+</p>
+
+<p>Security policies section contains the list of all Excalibur Security policies in a company. Policies are listed by their names and by clicking on an individual policy detailed information shows up.</p>
+<p><strong>!!! Please be aware of manipulating by Security policies in Excalibur Dashboard. Any issues with Security policies may cause harm or possible security threats in your company !!!</strong></p>
+<h2 id="sections-summary">Sections Summary<a class="headerlink" href="#sections-summary" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Roles</strong>         List of all roles from the company's Active Directory.</li>
+<li><strong>Security policies</strong>           Page to view, edit, add or remove individual policies.</li>
+<li><strong>Incidents</strong>         Lists of all registered incidents in Excalibur.</li>
+<li><strong>Verifications</strong>         List of all verifications that happened or are currently happening in Excalibur.</li>
+<li><strong>Geofences</strong>         Page which serves to manage existing and create new geofences in Excalibur.</li>
+<li><strong>Audit</strong>        Page with changes which have occured. Audit is divided to Roles, Policies, PAM, Group users, Group computers, Group geofences, Geofences, Locations and Components.</li>
+</ul>
+<h3 id="removing-existing-security-policy">Removing existing Security policy<a class="headerlink" href="#removing-existing-security-policy" title="Permanent link">&para;</a></h3>
+<p>Administrator may remove any existing Security policy from the list of all policies. By hovering the mouse over policy x button will appear. Administrator is asked by clicking on the button to delete the selected policy.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image20.png">
+      <img alt="!Description" src="images/image20.png" />
+    </a>
+     </div>
+</p>
+
+<h3 id="adding-new-security-policy">Adding new Security policy<a class="headerlink" href="#adding-new-security-policy" title="Permanent link">&para;</a></h3>
+<p>Administrator may create new Security policy by clicking on the + button located at the top of the policies list. A new window with policy settings shows up.  </p>
+<p>Firstly, there is a need to fill Policy name which will be distinguished from others policies in a company. Once it is done Administrator can start with setting of desired policy by clicking on the + button.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image6.png">
+      <img alt="!Description" src="images/image6.png" />
+    </a>
+     </div>
+</p>
+
+<p>Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to <strong>Excalibur Dashboard Administrator Manual.</strong></p>
+<h4 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image24.png">
+      <img alt="!Description" src="images/image24.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Authentication</strong> policy Administrator may set:</p>
+<ul>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Phone status<ul>
+<li>Online</li>
+<li>Offline</li>
+</ul>
+</li>
+<li>Computer IP</li>
+<li>Computer status<ul>
+<li>Online</li>
+<li>Offline</li>
+</ul>
+</li>
+<li>Computer Group</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="authorization">Authorization<a class="headerlink" href="#authorization" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image19.png">
+      <img alt="!Description" src="images/image19.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Authorization</strong> policy Administrator may set:</p>
+<ul>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="verification">Verification<a class="headerlink" href="#verification" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image26.png">
+      <img alt="!Description" src="images/image26.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Verification</strong> policy Administrator may set:</p>
+<ul>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>User Group</li>
+<li>Action<ul>
+<li>Factor Reset</li>
+<li>Verification</li>
+<li>Authentication</li>
+<li>Authorization</li>
+<li>Registration</li>
+<li>Tokenless Authentication</li>
+<li>Change policy</li>
+<li>Change geofence</li>
+<li>Manual login</li>
+</ul>
+</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="registration">Registration<a class="headerlink" href="#registration" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image16.png">
+      <img alt="!Description" src="images/image16.png" />
+    </a>
+     </div>
+</p>
+
+<p>Factors on <strong>Registration</strong> policy are predefined and is not possible to change them. When setting rules for new Registration policy Administrator may set:</p>
+<ul>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="factor-reset">Factor Reset<a class="headerlink" href="#factor-reset" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image14.png">
+      <img alt="!Description" src="images/image14.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Factor Reset policy</strong> Administrator may set:</p>
+<ul>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="tokenless-authentication">Tokenless Authentication<a class="headerlink" href="#tokenless-authentication" title="Permanent link">&para;</a></h4>
+<p>&lt;<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image22.png">
+      <img alt="!Description" src="images/image22.png" />
+    </a>
+     </div>
+</p></p>
+<p>When setting rules for new <strong>Tokenless Authentication</strong> policy Administrator may set:</p>
+<ul>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Duration<ul>
+<li>Day</li>
+<li>8 hours</li>
+<li>Hour</li>
+</ul>
+</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+<li>Computer Group</li>
+<li>Computer IP</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<p><strong>Duration</strong></p>
+<p>Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason.</p>
+<p><strong>For instance:</strong></p>
+<p>Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.</p>
+<p>In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.</p>
+<h4 id="show-password">Show Password<a class="headerlink" href="#show-password" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image11.png">
+      <img alt="!Description" src="images/image11.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Show Password</strong> policy Administrator may set:</p>
+<ul>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<h4 id="set-geofence">Set geofence<a class="headerlink" href="#set-geofence" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image13.png">
+      <img alt="!Description" src="images/image13.png" />
+    </a>
+     </div>
+</p>
+
+<p>When setting rules for new <strong>Set geofence</strong> policy Administrator may set:</p>
+<ul>
+<li>New geofence type<ul>
+<li>Geofence</li>
+<li>Office</li>
+<li>Home</li>
+<li>Temporary</li>
+</ul>
+</li>
+<li>New geofence scope<ul>
+<li>All - User can set location for all users in their Location tabs in Dashboard.</li>
+<li>Subordinates - User can set location only for subordinates in Dashboard. /If Manager want to set home location for subordinate, Manager will click on selected subordinate and set home location in subordinate's Location tab/</li>
+<li>Self - User can set location only for own account in Dashboard. /If User want to set home location, User will set home location in Location tab/</li>
+</ul>
+</li>
+<li>Factors<ul>
+<li>PIN code</li>
+<li>Phone Biometry</li>
+</ul>
+</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence</li>
+<li>or you may choose from list of geofences created by Administrator</li>
+<li>User location</li>
+</ul>
+</li>
+<li>Day<ul>
+<li>Monday</li>
+<li>Tuesday</li>
+<li>Wednesday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+<li>Sunday</li>
+</ul>
+</li>
+<li>Time</li>
+<li>Phone IP</li>
+<li>Verification<ul>
+<li>Service desk</li>
+<li>Administrator</li>
+<li>Manager /Person who manage subordinates/</li>
+<li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /</li>
+</ul>
+</li>
+</ul>
+<p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
+<p>Once done with creating a new Security policy click on the <strong>Save</strong> button, a policy will appear in a list of existing policies. By clicking on policy detailed information will show up together with a list of all <strong>Users Groups</strong> using that policy.</p>
+<h3 id="how-to-create-copy-of-policy">How to create copy of policy<a class="headerlink" href="#how-to-create-copy-of-policy" title="Permanent link">&para;</a></h3>
+<p>The simplest way how to create policies with the same settings is to create a copy of the policy. Excalibur dashboard provides the option to create a copy of policy if it is needed. If you want to make a copy of the policy, hover with mouse cursor over selected policy and click on <img alt="" src="images/image17.png" />  button. Set the new name of policy and save it.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image21.png">
+      <img alt="!Description" src="images/image21.png" />
+    </a>
+     </div>
+</p>
+
+<h3 id="how-to-edit-security-policy">How to edit Security policy<a class="headerlink" href="#how-to-edit-security-policy" title="Permanent link">&para;</a></h3>
+<p><img alt="" src="images/image18.png" /></p>
+<p>Administrator can edit existing policy or add a new set of rules if needed. By clicking on desired policy, the window with detailed information will appear. There is the edit button located in the top right corner of the window.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+     </div>
+</p>
+
+<h4 id="how-to-add-a-new-set-of-rules">How to add a new set of rules<a class="headerlink" href="#how-to-add-a-new-set-of-rules" title="Permanent link">&para;</a></h4>
+<p>Let's say that the Administrator wants to add a new set of rules for Authentication Action.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image23.png">
+      <img alt="!Description" src="images/image23.png" />
+    </a>
+     </div>
+</p>
+
+<p>Choose the desired tab from the list of available Actions, click on the OR button and set new rules for Security policy. Once done confirm new rules by saving the policy.    </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image15.png">
+      <img alt="!Description" src="images/image15.png" />
+    </a>
+     </div>
+</p>
+
+<h4 id="how-to-delete-set-of-rules">How to delete set of rules<a class="headerlink" href="#how-to-delete-set-of-rules" title="Permanent link">&para;</a></h4>
+<p>On the other hand, Administrator may also delete existing sets of rules by clicking on the x button in the top right corner.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image8.png">
+      <img alt="!Description" src="images/image8.png" />
+    </a>
+     </div>
+</p>
+
+<h4 id="how-to-disable-set-of-rules">How to disable set of rules<a class="headerlink" href="#how-to-disable-set-of-rules" title="Permanent link">&para;</a></h4>
+<p>Excalibur has an option to disable any action when it is needed. For instance: When a company wants to forbid access for action Show password. Select desired action tab in selected policy to disable action. Check Disable field and save changes  </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+     </div>
+</p>
+
+<h3 id="security-policy-history">Security policy history<a class="headerlink" href="#security-policy-history" title="Permanent link">&para;</a></h3>
+<p>Administrator may also review all changes of policy from the History tab. All administrators can see there a name of the Administrator who made a change, timestamp and changes of rules.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image27.png">
+      <img alt="!Description" src="images/image27.png" />
+    </a>
+     </div>
+</p>
+
+<h3 id="how-to-add-a-group-of-users-to-security-policy">How to add a Group of Users to Security policy<a class="headerlink" href="#how-to-add-a-group-of-users-to-security-policy" title="Permanent link">&para;</a></h3>
+<p>After setting a Security policy, Administrator may assign the policy to a group of Excalibur Users. Select the policy and click on + button in the top right corner.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+     </div>
+</p>
+
+<p>Administrator may also see a list of already assigned groups and if needed, administrator can also remove a group from the list by clicking on <strong>-</strong> button.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>
+
+<p>Administrator may assign a group of users and also to select multiple groups at the same time. To confirm selection, click on the Add button.</p>
+<p>Groups are managed in the “Groups section” and for more information please read Excalibur Dashboard Administrator Manual.</p>
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+      </main>
+      
+        
+<footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+          </div>
+        
+        Made with
+        <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+          Material for MkDocs
+        </a>
+      </div>
+      
+  <div class="md-footer-social">
+    
+      
+      
+        
+        
+      
+      <a href="https://github.com/excalibur-enterprise/docs" target="_blank" rel="noopener" title="github.com" class="md-footer-social__link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
+      </a>
+    
+  </div>
+
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    
+    
+      <script src="../../../assets/javascripts/vendor.77e55a48.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.9554a270.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      
+      <script>
+        app = initialize({
+          base: "../../..",
+          features: ['tabs'],
+          search: Object.assign({
+            worker: "../../../assets/javascripts/worker/search.4ac00218.min.js"
+          }, typeof search !== "undefined" && search)
+        })
+      </script>
+      
+    
+    <script>
+    var elements = document.getElementsByClassName("lightgallery");
+    for(var i=0; i<elements.length; i++) {
+       lightGallery(elements[i]);
+    }
+    </script>
+
+  </body>
+</html>
