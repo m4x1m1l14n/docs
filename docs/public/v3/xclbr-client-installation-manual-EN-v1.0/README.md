@@ -82,5 +82,29 @@ To uninstall Excalibur client there is no special step. Go to Apps / Programs in
     </div>
 </p>
 
+## How to check port listening
+
+Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
+
+*Test-NetConnection -Port 6000 -ComputerName 127.0.0.1*
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+    </div>
+</p>
+
+*Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess*
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+    </div>
+</p>
+
 ##  Further materials
 [Excalibur User Manual EN v1.10](../xclbr-user-manual/README.md)
