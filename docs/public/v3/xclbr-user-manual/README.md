@@ -546,6 +546,40 @@ To close application follow steps
   </div>
 </p>
 
+### Detection of mock location
+
+When Excalibur detects mock location the app shows an information dialogue on main screen as well as on each action screen when factors are checked. 
+Following funcionalities are limited:
+
+1.  User can not see own position on the map.
+2.  Set Home location is blocked. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image112.png">
+      <img alt="!Description" src="images/image112.png" width="30%" />
+    </a>
+      <a href="images/image111.png">
+      <img alt="!Description" src="images/image111.png" width="30%" />
+      </a>
+  </div>
+</p>
+
+### Detection of rooted devices
+
+Application contains detection of rooted devices
+When device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its  actual position on the map. Another functionalities are enabled.
+While you see this information dialogue, check your device please. Your data may be corrupted!!
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image113.png">
+      <img alt="!Description" src="images/image113.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+
 ## Verifying co-workers
 
 When you need to verify your co-worker e.g. in case of PIN reset or login:
