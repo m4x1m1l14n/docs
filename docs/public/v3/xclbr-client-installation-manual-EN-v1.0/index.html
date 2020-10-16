@@ -584,6 +584,13 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#how-to-check-port-listening" class="md-nav__link">
+    How to check port listening
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#further-materials" class="md-nav__link">
     Further materials
   </a>
@@ -681,6 +688,26 @@ Now, Excalibur is prepared for use. Lock or Log Out the computer, the Excalibur 
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image8.png">
       <img alt="!Description" src="images/image8.png" />
+    </a>
+    </div>
+</p>
+
+<h2 id="how-to-check-port-listening">How to check port listening<a class="headerlink" href="#how-to-check-port-listening" title="Permanent link">&para;</a></h2>
+<p>Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  </p>
+<p><em>Test-NetConnection -Port 6000 -ComputerName 127.0.0.1</em></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+    </div>
+</p>
+
+<p><em>Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess</em></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
     </a>
     </div>
 </p>
