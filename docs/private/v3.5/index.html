@@ -11,7 +11,7 @@
       
       
       <link rel="shortcut icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.0.2">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.0">
     
     
       
@@ -20,10 +20,10 @@
     
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.38780c08.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.bc7e593a.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.3f72e892.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab28b872.min.css">
         
           
           
@@ -77,7 +77,9 @@
       
     </div>
     
-      <header class="md-header" data-md-component="header">
+      
+
+<header class="md-header" data-md-component="header">
   <nav class="md-header-nav md-grid" aria-label="Header">
     <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Private Docs">
       
@@ -161,7 +163,9 @@
               <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
-                    <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+                    
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs">
       
@@ -270,6 +274,13 @@
     <ul class="md-nav__list" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#running-services-in-production-mode" class="md-nav__link">
+    Running services in 'production' mode
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#excalibur-architecture" class="md-nav__link">
     Excalibur architecture
   </a>
@@ -280,6 +291,26 @@
   <a href="#security-audit" class="md-nav__link">
     Security Audit
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#best-practices" class="md-nav__link">
+    Best practices
+  </a>
+  
+    <nav class="md-nav" aria-label="Best practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expressjs" class="md-nav__link">
+    expressjs
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -583,6 +614,13 @@
     <ul class="md-nav__list" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#running-services-in-production-mode" class="md-nav__link">
+    Running services in 'production' mode
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#excalibur-architecture" class="md-nav__link">
     Excalibur architecture
   </a>
@@ -593,6 +631,26 @@
   <a href="#security-audit" class="md-nav__link">
     Security Audit
   </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#best-practices" class="md-nav__link">
+    Best practices
+  </a>
+  
+    <nav class="md-nav" aria-label="Best practices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#expressjs" class="md-nav__link">
+    expressjs
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -614,8 +672,15 @@
                 
                 
                 <h1 id="excalibur-v35">Excalibur v3.5<a class="headerlink" href="#excalibur-v35" title="Permanent link">&para;</a></h1>
+<h2 id="running-services-in-production-mode">Running services in 'production' mode<a class="headerlink" href="#running-services-in-production-mode" title="Permanent link">&para;</a></h2>
+<p>To start any service in 'production' mode set node's environment variable to 'production'. If missing, service is running in development mode.</p>
+<div class="highlight"><pre><span></span><code>$ <span class="nv">NODE_ENV</span><span class="o">=</span>production node dist/service.js
+</code></pre></div>
 <h2 id="excalibur-architecture"><a href="architecture/">Excalibur architecture</a><a class="headerlink" href="#excalibur-architecture" title="Permanent link">&para;</a></h2>
 <h2 id="security-audit"><a href="security_audit/">Security Audit</a><a class="headerlink" href="#security-audit" title="Permanent link">&para;</a></h2>
+<h2 id="best-practices">Best practices<a class="headerlink" href="#best-practices" title="Permanent link">&para;</a></h2>
+<h3 id="expressjs">expressjs<a class="headerlink" href="#expressjs" title="Permanent link">&para;</a></h3>
+<p><a href="https://expressjs.com/en/advanced/best-practice-performance.html">https://expressjs.com/en/advanced/best-practice-performance.html</a></p>
                 
               
               
@@ -700,8 +765,8 @@
     </div>
     
     
-      <script src="../../assets/javascripts/vendor.77e55a48.min.js"></script>
-      <script src="../../assets/javascripts/bundle.9554a270.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      <script src="../../assets/javascripts/vendor.6a3d08fc.min.js"></script>
+      <script src="../../assets/javascripts/bundle.71201edf.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
       
       <script>
         app = initialize({

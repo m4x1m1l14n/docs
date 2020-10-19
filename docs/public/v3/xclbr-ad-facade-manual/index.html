@@ -11,7 +11,7 @@
       
       
       <link rel="shortcut icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.0.2">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.0">
     
     
       
@@ -20,10 +20,10 @@
     
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.38780c08.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.bc7e593a.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.3f72e892.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab28b872.min.css">
         
           
           
@@ -77,7 +77,9 @@
       
     </div>
     
-      <header class="md-header" data-md-component="header">
+      
+
+<header class="md-header" data-md-component="header">
   <nav class="md-header-nav md-grid" aria-label="Header">
     <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Private Docs">
       
@@ -161,7 +163,9 @@
               <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
-                    <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+                    
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs">
       
@@ -742,7 +746,6 @@
     </a>
      </div>
 </p>
-
 <p>In the next step accepting license agreement is required, before continuing. To proceed next in the installation process, choose “I accept the terms in the license agreement” and click “Next”.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -751,7 +754,6 @@
     </a>
      </div>
 </p>
-
 <p>In the next step choose “Local System Account” option and click “Next” button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -760,7 +762,6 @@
     </a>
      </div>
 </p>
-
 <p>After this step, dialog with installation progress is displayed. After installation Excalibur AD Facade is installed and running already.</p>
 <h4 id="installation-on-domain-joined-computer">Installation on domain joined computer<a class="headerlink" href="#installation-on-domain-joined-computer" title="Permanent link">&para;</a></h4>
 <h5 id="installation-under-domain-account">Installation under domain account<a class="headerlink" href="#installation-under-domain-account" title="Permanent link">&para;</a></h5>
@@ -799,7 +800,6 @@
     </a>
      </div>
 </p>
-
 <p>In the <strong>“Add roles and features Wizard”</strong> click on the <strong>“Next”</strong> button until on the “Features”  page. On the “Features” page make sure <strong>“Active Directory module for Windows PowerShell”</strong> (under Remote Server Administration Tools -> AD DS and AD LDS Tools) is checked.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -849,7 +849,6 @@
     </a>
      </div>
 </p>
-
 <p>Next invoke context menu by right-clicking on the root of your domain and select “Properties”.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -858,7 +857,6 @@
     </a>
      </div>
 </p>
-
 <p>In the “Properties” dialog navigate to the “Security” tab and click on “Add…” button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -867,15 +865,14 @@
     </a>
      </div>
 </p>
-
 <p>In the displayed dialog for selecting security objects click “Object Types…” button.  </p>
-<p><p>
+<p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image5.png">
       <img alt="!Description" src="images/image5.png" />
     </a>
      </div>
-</p> </p>
+</p>
 <p>In dialog “Object Types” make sure “Service Accounts” is checked. And confirm with the “OK” button. This will ensure that in the next step checking names will search specified account name in service accounts as well.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -884,7 +881,6 @@
     </a>
      </div>
 </p>
-
 <p>Next, write the name of the created gMSA into “Enter the object names to select” field (in this manual we created gMSA with name “Excalibur”) and click on “Check Names” button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -893,7 +889,6 @@
     </a>
      </div>
 </p>
-
 <p>After “Check Names” is clicked, name of gMSA should be automatically changed to one found, in this case “Excalibur$”. Make sure gMSA account is suffixed with dollar sign, as mentioned before, this is the identifier for managed service accounts and dollar sign is automatically suffixed during account creation.</p>
 <p>In case multiple accounts with a name similar to “Excalibur” is found, following dialog should appear.</p>
 <p>
@@ -903,7 +898,6 @@
     </a>
      </div>
 </p>
-
 <p>Just make sure to select one with a dollar sign suffixed Logon Name and click on the “OK” button.</p>
 <p>After success gMSA should appear in the security object list. Select gMSA within the list and in Permissions list below make sure to check Allow on “Read” permission.</p>
 <p>
@@ -913,7 +907,6 @@
     </a>
      </div>
 </p>
-
 <p>Scroll permissions list down and check allow on “Replicating Directory Changes” and “Replicating Directory Changes All” permissions as well. </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -922,7 +915,6 @@
     </a>
      </div>
 </p>
-
 <p>Click on the “Apply” button then click “OK”. Created gMSA will now have sufficient rights for Excalibur AD Facade to work properly.</p>
 <h6 id="installing-group-managed-service-account-on-target-computer">Installing Group Managed Service Account on target computer<a class="headerlink" href="#installing-group-managed-service-account-on-target-computer" title="Permanent link">&para;</a></h6>
 <p>Before installing gMSA on the target computer, Active Directory module for Windows PowerShell (RSAT) must be installed.</p>
@@ -941,7 +933,6 @@
     </a>
      </div>
 </p>
-
 <p>In the next step accepting license agreement is required, before continuing. To proceed to the next in installation process, choose “I accept the terms in the license agreement” and click on the “Next”. </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -950,7 +941,6 @@
     </a>
      </div>
 </p>
-
 <p>On the next dialog choose the “Group Managed Service Account” option. Enter gMSA name (down-level logon name in form DOMAIN\Account$) into “Account name” field. Don’t forget to write gMSA name suffixed with $ (dollar sign). Double check gMSA name is correct and proceed with the“Next” button to the next dialog.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -959,7 +949,6 @@
     </a>
      </div>
 </p>
-
 <p>Step over this dialog by hitting “Install” button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -968,7 +957,6 @@
     </a>
      </div>
 </p>
-
 <p>After successful installation “Completed” dialog will appear with information about successful installation. To close the wizard, click on the “Finish” button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -977,7 +965,6 @@
     </a>
      </div>
 </p>
-
 <p>At this moment, when installation was successful, Excalibur AD Facade is installed and running. This can be checked in “Services” tool, that Excalibur AD Facade service is installed, in running state and logged on as created gMSA.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -986,7 +973,6 @@
     </a>
      </div>
 </p>
-
 <h3 id="facade-runs-but-doesnt-connect">Facade runs but doesn’t connect<a class="headerlink" href="#facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. To resolve this problem, reboot the facade.</p>
 <h3 id="enable-disable-interactive-ctrlaltdel-logon">Enable / Disable interactive Ctrl+Alt+Del logon<a class="headerlink" href="#enable-disable-interactive-ctrlaltdel-logon" title="Permanent link">&para;</a></h3>
@@ -999,7 +985,6 @@
     </a>
      </div>
 </p>
-
 <p>Click on the Tools on right side and select Group Policy Management</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1008,7 +993,6 @@
     </a>
      </div>
 </p>
-
 <p>Find the Default Domain policy of your domain on the left side, right click on Default Domain policy and select Edit. New window shows up.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1020,7 +1004,6 @@
     </a>
      </div>
 </p>
-
 <p>Execute double click on Computers Configuration > Policies > Windows Settings > Security Settings > Local Policies > Security Options  </p>
 <p>There is a list of security options. Find “Interactive logon: Do not require Ctrl+Alt+Del” and open it. If it is necessary to disable Ctrl+Alt+Del logon, set it for Enable. If it is necessary to enable Ctrl+Alt+Del logon, set it Disable.</p>
 <p>
@@ -1033,7 +1016,6 @@
     </a>
      </div>
 </p>
-
 <p>By default, changes will be applied after reboot of server / pc client. If is necessary to apply changes without reboot, launch command prompt on server, and run the following command:</p>
 <p><em>“gpupdate /force”</em></p>
 <p>After successful loading of policies, run this command on the PC client too.</p>
@@ -1086,8 +1068,8 @@
     </div>
     
     
-      <script src="../../../assets/javascripts/vendor.77e55a48.min.js"></script>
-      <script src="../../../assets/javascripts/bundle.9554a270.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      <script src="../../../assets/javascripts/vendor.6a3d08fc.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.71201edf.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
       
       <script>
         app = initialize({
