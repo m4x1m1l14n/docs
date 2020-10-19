@@ -8,6 +8,9 @@ To start any service in 'production' mode set node's environment variable to 'pr
 $ NODE_ENV=production node dist/service.js
 ```
 
+### Reference
+- [https://flaviocopes.com/node-difference-dev-prod/](https://flaviocopes.com/node-difference-dev-prod/)
+
 ## [Excalibur architecture](architecture/README.md)
 
 ## [Security Audit](security_audit/README.md)
