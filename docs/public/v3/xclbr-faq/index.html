@@ -7,11 +7,12 @@
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
       
+      
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/xclbr-faq/">
       
       
       <link rel="shortcut icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.0">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.4">
     
     
       
@@ -20,10 +21,10 @@
     
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.bc7e593a.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.358818c7.min.css">
       
         
-        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab28b872.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.f0267088.min.css">
         
           
           
@@ -755,6 +756,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#317-how-to-check-client-port-listening" class="md-nav__link">
+    3.17. How to check client port listening
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -815,7 +823,8 @@
     3.14. <a href="#WhatistheExcaliburPAM">What is the Excalibur PAM?</a>
     3.15. <a href="#AreExcaliburPAMsessionsrecorded">Are Excalibur PAM sessions recorded?</a>
     3.16. <a href="#CanItransferfilesviaPAM">Can I transfer files via PAM?</a>
-    3.17. <a href="#Facaderunsbutdoesntconnect">Facade runs but doesn’t connect</a></li>
+    3.17. <a href="#Facaderunsbutdoesntconnect">Facade runs but doesn’t connect</a>
+    3.18. <a href="#Howtocheckclientportlistening">How to check client port listening</a></li>
 <li><a href="#Furthermaterials">Further materials</a></li>
 </ol>
 <!-- vscode-markdown-toc-config
@@ -956,6 +965,26 @@
 <p>Excalibur PAM provides an option to upload files from client to target or download files from target. The files can be transferred via RDP or SSH session. For further information about files transfer, read the PAM manual please.</p>
 <h3 id="317-facade-runs-but-doesnt-connect">3.17. <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect<a class="headerlink" href="#317-facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. <strong>To resolve this problem, reboot the facade</strong>.</p>
+<h3 id="317-how-to-check-client-port-listening">3.17. <a name='Howtocheckclientportlistening'></a>How to check client port listening<a class="headerlink" href="#317-how-to-check-client-port-listening" title="Permanent link">&para;</a></h3>
+<p>Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  </p>
+<p><em>Test-NetConnection -Port 6000 -ComputerName 127.0.0.1</em></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+    </div>
+</p>
+
+<p><em>Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess</em></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+    </div>
+</p>
+
 <h2 id="4-further-materials">4. <a name='Furthermaterials'></a>Further materials<a class="headerlink" href="#4-further-materials" title="Permanent link">&para;</a></h2>
 <p><a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <p><a href="../xclbr-user-dashboard-manual/">Excalibur User’s Dashboard Manual with PAM</a></p>
@@ -1009,8 +1038,8 @@
     </div>
     
     
-      <script src="../../../assets/javascripts/vendor.6a3d08fc.min.js"></script>
-      <script src="../../../assets/javascripts/bundle.71201edf.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      <script src="../../../assets/javascripts/vendor.7e0ee788.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.b3a72adc.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
       
       <script>
         app = initialize({
