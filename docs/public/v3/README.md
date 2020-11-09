@@ -17,7 +17,9 @@
 
 [Excalibur AD Facade Manual](xclbr-ad-facade-manual/README.md)
 
-[Excalibur Administrator’s Manual with PAM .pdf](https://drive.google.com/file/d/1rZvx_WsSj-jqdPZ9sie_K0X8DgFOOqto/view?usp=sharing)
+[Excalibur Administrator’s Dashboard Manual with PAM](xclbr-administrator-dashboard-manual/README.md)
+
+[Excalibur Users’s Dashboard Manual with PAM](xclbr-user-dashboard-manual/README.md)
 
 ## PAM
 [Excalibur PAM Manual](xclbr-pam-manual/README.md)

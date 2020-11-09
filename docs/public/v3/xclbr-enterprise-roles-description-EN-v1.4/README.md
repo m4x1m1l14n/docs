@@ -102,7 +102,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 **Overview**
 
 * Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval.
-* Users- List of all subordinates who are assigned to manager.
+* Users- List of all subordinates who are assigned to manager. Manager sees name of geofence fromwhere is user logged.
 * Timeline- Summary view of subordinates activity during a given day.
 * Actions- List of all actions took by subordinates.
 * Sessions- List of all managers and subordinates logged, active, and manual sessions, as well as their history.
@@ -128,7 +128,7 @@ Administrator is a person in the company who has access to all settings at Excal
 **Overview**
 
 * Overview - Page with statistics, which provides information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a tab with server information too. Server can be rebooted from this place and show Logs from Active Directory Facade .
-* Users- List of all Active Directory users with their registered Tokens.
+* Users- List of all Active Directory users with their registered Tokens. Administrator sees name of geofence fromwhere is user logged.
 * Timeline- Summary view of users activity during a given day.
 * Actions- List of all actions took by every user.
 * Sessions- List of all logged, active, and manual sessions, as well as their history.
@@ -165,7 +165,7 @@ Some companies can require a role for a person who will control the settings of 
 **Overview**
 
 * Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information and Facade logs too.
-* Users- List of all Active Directory users with their registered Tokens..
+* Users- List of all Active Directory users with their registered Tokens. Auditor sees name of geofence fromwhere is user logged.
 * Timeline- Summary view of users activity during a given day.
 * Actions- List of all actions took by every user.
 * Sessions- List of all logged, active, and manual sessions, as well astheir history.
@@ -201,7 +201,7 @@ Service desk has same access to Excalibur dashboard like Administrator, but Serv
 **Overview**
 
 * Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information too. Server can be restarted from this place and show Logs from Active Directory Facade .
-* Users- List of all Active Directory users with Excalibur app installed and registered into Excalibur.
+* Users- List of all Active Directory users with Excalibur app installed and registered into Excalibur. Service desk sees that geofence fromwhere is user logged is checked.
 * Timeline- Summary view of users activity during a given day.
 * Actions- List of all actions took by every user.
 * Sessions- List of all logged, active, and manual sessions, as well as their history.
