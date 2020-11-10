@@ -74,90 +74,223 @@ PAM - List of all PAM resources, which are available for users
 
 ### Sessions 
 
-<img align="center" src="images/image2.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+    </div>
+</p>
 
 Personal Overview contains User’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles, Subordinates and Locations organized in tabs. In the Sessions tab, all User’s sessions with start and end times are listed.
 
 ### Actions 
 
-<img align="center" src="images/image21.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image21.png">
+      <img alt="!Description" src="images/image21.png" />
+    </a>
+    </div>
+</p>
 
 Actions tab shows all actions the User took or is currently taking, such as: Authentication, Authorization, Verification, Registration and Factor reset. Clicking on an individual Action detailed information with Verified factors, Token Used policy shows up. 
 
-<img align="center" src="images/image13.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image13.png">
+      <img alt="!Description" src="images/image13.png" />
+    </a>
+    </div>
+</p>
 
-### Incidents {#h.yw9kon9s0kkf .c6 .c21}
+### Incidents
 
-<img align="center" src="images/image15.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image15.png">
+      <img alt="!Description" src="images/image15.png" />
+    </a>
+    </div>
+</p>
 
 Incidents tab provides a list of all User’s Security Incidents (like Invalid credentials) for a review. Clicking on an individual Incident detailed information with Incident data shows up. Factors that failed are shown red so User may find out what was the reason for his / hers failed action.   
 
-<img align="center" src="images/image11.png" style="margin:0 auto; display: block;">
+<<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image11.png">
+      <img alt="!Description" src="images/image11.png" />
+    </a>
+    </div>
+</p>
 
 ### Tokens 
 
-<img align="center" src="images/image20.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image20.png">
+      <img alt="!Description" src="images/image20.png" />
+    </a>
+    </div>
+</p>
 
 Tokens tab shows all registered tokens which the User has. A color dot next to the device name represents the token's online / offline state, and below it a mobile app version could be found.
 
 ### Computers 
 
-<img align="center" src="images/image28.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image28.png">
+      <img alt="!Description" src="images/image28.png" />
+    </a>
+    </div>
+</p>
 
 Computers tab contains all computers where the User was or is logged in. If the User is currently connected, status connected is indicated in green. If the User is already logged out, the last time of logout is shown in grey. By clicking on the computer name, the Computer detail page shows up.
 
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image028.png">
+      <img alt="!Description" src="images/image028.png" />
+    </a>
+      <a href="images/image0028.png">
+      <img alt="!Description" src="images/image0028.png" />
+    </a>
+      <a href="images/image00028.png">
+      <img alt="!Description" src="images/image00028.png" />
+    </a>
+      <a href="images/image000028.png">
+      <img alt="!Description" src="images/image000028.png" />
+    </a>
+      <a href="images/image0000028.png">
+      <img alt="!Description" src="images/image0000028.png" />
+    </a>
+    </div>
+</p>
+
 ### PAM 
 
-<img align="center" src="images/image7.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image7.png">
+      <img alt="!Description" src="images/image7.png" />
+    </a>
+    </div>
+</p>
 
 PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on the icon or name of the PAM resource, PAM resource details show up. By clicking on ![](images/image32.png)button, PAM resource opens.
 
 ### Accounts  
 
-<img align="center" src="images/image31.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image31.png">
+      <img alt="!Description" src="images/image31.png" />
+    </a>
+    </div>
+</p>
 
 Accounts tab represents User’s Active Directory / LDAP account details as Excalibur sees them.
 
 ### Policies  
 
-<img align="center" src="images/image10.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+    </div>
+</p>
 
 Policies tab serves to review security policies assigned to the User for every type of Action. With Excalibur, a different set of authentication factors or geofence rules could be set for every Excalibur Action.
 
 ### Groups & Roles
 
-<img align="center" src="images/image43.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image43.png">
+      <img alt="!Description" src="images/image43.png" />
+    </a>
+    </div>
+</p>
 
 Groups show every group the User belongs to.
 
-<img align="center" src="images/image36.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image36.png">
+      <img alt="!Description" src="images/image36.png" />
+    </a>
+    </div>
+</p>
 
 Roles lists all roles assigned to the User.
 
 ### Subordinates  
 
-<img align="center" src="images/image4.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
+    </a>
+    </div>
+</p>
 
 Subordinates tab lists all User’s subordinates in the company hierarchy
 if User has some.
 
 ### Locations  
 
-<img align="center" src="images/image9.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+      <a href="images/image09.png">
+      <img alt="!Description" src="images/image09.png" />
+    </a>
+    </div>
+</p>
 
-Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes are confirmed via push notification which is received on token or by scanning the QR code    
+Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    
+
+*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day.*
+
+![](images/image90.png) Edit location 
+
+![](images/image5.png) Change date
+
+![](images/image301.png) Remove location
 
 ## Actions 
 
-<img align="center" src="images/image34.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image34.png">
+      <img alt="!Description" src="images/image34.png" />
+    </a>
+    </div>
+</p>
 
 Actions page lists all actions took by User, such as Authentication, Authorization, Verification, Registration, Factor reset and Tokenless Authentication. By clicking on an individual Action, detailed information shows up. 
 
-<img align="center" src="images/image16.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image16.png">
+      <img alt="!Description" src="images/image16.png" />
+    </a>
+    </div>
+</p>
 
 Filter in the top right corner enables a selection of a specific Status or Time of Action.
 
-<img align="center" src="images/image33.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image33.png">
+      <img alt="!Description" src="images/image33.png" />
+    </a>
+    </div>
+</p>
 
 ### Registration 
 
@@ -197,11 +330,23 @@ Each user who uses Excalibur has an option to set own home or temporary location
 
 ## Sessions 
 
-<img align="center" src="images/image37.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image37.png">
+      <img alt="!Description" src="images/image37.png" />
+    </a>
+    </div>
+</p>
 
 In Sessions, all Logged, Active, and Manual sessions are located, as well as their History.
 
-<img align="center" src="images/image40.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image40.png">
+      <img alt="!Description" src="images/image40.png" />
+    </a>
+    </div>
+</p>
 
 It’s also possible to filter Sessions by Computer, Status or Start time in the top right corner.
 
@@ -215,64 +360,140 @@ For detailed information about PAM please see Excalibur PAM Manual document.
 
 ### Resources  
 
-<img align="center" src="images/image42.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image42.png">
+      <img alt="!Description" src="images/image42.png" />
+    </a>
+    </div>
+</p>
 
 Resources tab - shows all Applications which are assigned to the user's account. By clicking on the desired icon, the selected connection will be opened in a new tab.
 
 ### List  
 
-<img align="center" src="images/image41.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image41.png">
+      <img alt="!Description" src="images/image41.png" />
+    </a>
+    </div>
+</p>
 
 List tab - shows all assigned resources and their type. If user clicks on ![](images/image32.png) button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
 
 ### List: Sessions 
 
-<img align="center" src="images/image29.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image29.png">
+      <img alt="!Description" src="images/image29.png" />
+    </a>
+      <a href="images/image029.png">
+      <img alt="!Description" src="images/image029.png" />
+    </a>
+    </div>
+</p>
 
 Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <img width="22" src="images/image8.png" align="bottom">button shows up. Click on <img width="22" src="images/image8.png" align="bottom">to play the session.
 
-<img align="center" src="images/image26.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image26.png">
+      <img alt="!Description" src="images/image26.png" />
+    </a>
+    </div>
+</p>
 
 On the right hand are informations about connection of PAM application
 
-<img align="center" src="images/image39.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image39.png">
+      <img alt="!Description" src="images/image39.png" />
+    </a>
+    </div>
+</p>
 
 It’s also possible to filter Sessions by Account, Computer, Status or Start time in the top right corner.
 
 ### List: Actions & Incidents  
 
-<img align="center" src="images/image3.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+    </div>
+</p>
 
 Actions tab lists all actions if the PAM resource requires some actions. By clicking on the action, the action details show up.
 
-<img align="center" src="images/image17.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image17.png">
+      <img alt="!Description" src="images/image17.png" />
+    </a>
+    </div>
+</p>
 
 Incidents tab lists all incidents which occurred during opening the PAM application. By clicking on the incident, the incident details show up.
 
 ### List: Users  
 
-<img align="center" src="images/image6.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image6.png">
+      <img alt="!Description" src="images/image6.png" />
+    </a>
+    </div>
+</p>
 
 Users tab lists all users' details who use the PAM application. By clicking on the user, the user's details show up. By clicking on the token, the token's details show up. By clicking on account, the account's details show up. If the PAM session is active, then the sessions column shows the duration of session.
 
 ### List: Groups 
 
-<img align="center" src="images/image45.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image45.png">
+      <img alt="!Description" src="images/image45.png" />
+    </a>
+    </div>
+</p>
 
 Group tab lists groups where PAM resources are assigned. By clicking on the group, the group details show up.
 
 ### File transfers 
 
-<img align="center" src="images/image22.png" style="margin:0 auto; display: block;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image22.png">
+      <img alt="!Description" src="images/image22.png" />
+    </a>
+    </div>
+</p>
 
 Excalibur PAM displays all transferred files by users in PAM sessions. Each role has presetted rules to show transferred files. Users have access to their own files only. By clicking on the specific file or ![](images/image38.png),![](images/image44.png)button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
 
 ### Full Text search  
-<img align="center" src="images/image24.png" style="margin:0 auto; display: block;">
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image24.png">
+      <img alt="!Description" src="images/image24.png" />
+    </a>
+    </div>
+</p>
 
 Excalibur PAM allows to find a full word which is inserted by the user during the PAM session. Each role has presetted rules of searching. Users can search in own sessions only. Type required word to search bar and  sessions with required word are shown immediately. Hover by mouse cursor over required session and click on the <img width="22" src="images/image8.png" align="bottom"> button, to run the required session.
 
-![](images/image27.png)
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image27.png">
+      <img alt="!Description" src="images/image27.png" />
+    </a>
+    </div>
+</p>
 
 Blue highlighted interval on the timeline is the place of the required keyword you search.
 

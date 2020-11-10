@@ -30,6 +30,7 @@
 	3.15. [Are Excalibur PAM sessions recorded?](#AreExcaliburPAMsessionsrecorded)
 	3.16. [Can I transfer files via PAM?](#CanItransferfilesviaPAM)
 	3.17. [Facade runs but doesn’t connect](#Facaderunsbutdoesntconnect)
+	3.18. [How to check client port listening](#Howtocheckclientportlistening)
 4. [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -266,6 +267,30 @@ Excalibur PAM provides an option to upload files from client to target or downlo
 ###  3.17. <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect
 
 Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. **To resolve this problem, reboot the facade**.
+
+### 3.17. <a name='Howtocheckclientportlistening'></a>How to check client port listening
+
+Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
+
+*Test-NetConnection -Port 6000 -ComputerName 127.0.0.1*
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+    </div>
+</p>
+
+*Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess*
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+    </div>
+</p>
 
 ##  4. <a name='Furthermaterials'></a>Further materials
 

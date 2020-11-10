@@ -1,6 +1,6 @@
 # Excalibur Security Policies Management
 
-Version 3.3.3
+Version 3.3.5
 
 ## Policies and Factors
 
@@ -24,6 +24,10 @@ Policies can contain any of the following rules and their combinations:
 
 By default, Excalibur has predefined a Default policy which is assigned to each registered user.
 
+Required steps to assign policy:
+1.  **Create policy** - Described in this document
+2.  **Greate a User group with users** - Desribed in [Excalibur Administrator’s Dashboard Manual with PAM](v3/xclbr-administrator-dashboard-manual/README.md)
+3.  **Assign policy to User group** - Described in this document
 
 ##  Security Policies Management
 
