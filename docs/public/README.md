@@ -17,7 +17,9 @@ Ambition of this repository is to share public info.
 
 [Excalibur AD Facade Manual](v3/xclbr-ad-facade-manual/README.md)
 
-[Excalibur Administrator’s Manual with PAM .pdf](https://drive.google.com/file/d/1rZvx_WsSj-jqdPZ9sie_K0X8DgFOOqto/view?usp=sharing)
+[Excalibur Administrator’s Dashboard Manual with PAM](v3/xclbr-administrator-dashboard-manual/README.md)
+
+[Excalibur Users’s Dashboard Manual with PAM](v3/xclbr-user-dashboard-manual/README.md)
 
 ## PAM
 [Excalibur PAM Manual](v3/xclbr-pam-manual/README.md)

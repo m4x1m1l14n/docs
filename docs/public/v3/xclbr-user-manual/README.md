@@ -568,7 +568,9 @@ Following funcionalities are limited:
 ### Detection of rooted devices
 
 Application contains detection of rooted devices
+
 When device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its  actual position on the map. Another functionalities are enabled.
+
 While you see this information dialogue, check your device please. Your data may be corrupted!!
 
 <p>
@@ -579,6 +581,23 @@ While you see this information dialogue, check your device please. Your data may
     </div>
 </p>
 
+### About app
+
+Since version 3.4.2 the app shows information about app and of libraries of third parts whichare used.
+
+1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> and scroll down
+2.  Click on “About App” button
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image72.png">
+      <img alt="!Description" src="images/image72.png" width="30%" />
+    </a>
+      <a href="images/image71.png">
+      <img alt="!Description" src="images/image71.png" width="30%" />
+    </a>
+    </div>
+</p>
 
 ## Verifying co-workers
 
