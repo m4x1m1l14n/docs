@@ -14,7 +14,7 @@
       
       
       <link rel="shortcut icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.4">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.5">
     
     
       
@@ -23,10 +23,10 @@
     
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.358818c7.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.21aed14c.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.f0267088.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.196e0c26.min.css">
         
           
           
@@ -119,7 +119,7 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
       <label class="md-search__icon md-icon" for="__search">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
@@ -216,8 +216,7 @@
 
   <li class="md-nav__item md-nav__item--nested">
     
-      <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2">
-    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2" >
     <label class="md-nav__link" for="nav-2">
       Version specific docs
       <span class="md-nav__icon md-icon"></span>
@@ -467,10 +466,18 @@
 <li><strong>New geofence type</strong></li>
 </ol>
 <p>By default, Excalibur has predefined a Default policy which is assigned to each registered user.</p>
-<p>Required steps to assign policy:
-1.  <strong>Create policy</strong> - Described in this document
-2.  <strong>Greate a User group with users</strong> - Desribed in <a href="v3/xclbr-administrator-dashboard-manual/README.md">Excalibur Administrator’s Dashboard Manual with PAM</a>
-3.  <strong>Assign policy to User group</strong> - Described in this document</p>
+<p>Required steps to assign policy:</p>
+<ol>
+<li>
+<p><strong>Create policy</strong> - Described in this document</p>
+</li>
+<li>
+<p><strong>Greate a User group with users</strong> - Desribed in <a href="v3/xclbr-administrator-dashboard-manual/README.md">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
+</li>
+<li>
+<p><strong>Assign policy to User group</strong> - Described in this document</p>
+</li>
+</ol>
 <h2 id="security-policies-management">Security Policies Management<a class="headerlink" href="#security-policies-management" title="Permanent link">&para;</a></h2>
 <p>Administrator may view, add or edit existing Security policies from Excalibur Dashboard. Policies with Excalibur can be widely adjusted to assure the highest possible level of security with the best user experience for its users.  For more information about Excalibur dashboard please refer to Excalibur Dashboard Administrator Manual.</p>
 <p>
@@ -530,10 +537,10 @@
 <li>Phone Biometry</li>
 </ul>
 </li>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -585,10 +592,10 @@
 <li>Phone Biometry</li>
 </ul>
 </li>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -628,10 +635,10 @@
 <li>Phone Biometry</li>
 </ul>
 </li>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -679,10 +686,10 @@
 
 <p>Factors on <strong>Registration</strong> policy are predefined and is not possible to change them. When setting rules for new Registration policy Administrator may set:</p>
 <ul>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -722,10 +729,10 @@
 <li>Phone Biometry</li>
 </ul>
 </li>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -809,10 +816,10 @@
 <li>Phone Biometry</li>
 </ul>
 </li>
-<li>Geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
@@ -837,6 +844,7 @@
 </ul>
 <p>By clicking on the <strong>OR</strong> button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the <strong>x</strong> button, administrator may delete the existing set of rules.</p>
 <h4 id="set-geofence">Set geofence<a class="headerlink" href="#set-geofence" title="Permanent link">&para;</a></h4>
+<p>Set geofence’s policy provides options to set rules to set new geofence or location. Each user who uses Excalibur has an option to set its own home or temporary location by token or dashboard. Administrator can create geofences and GeofencesGroup.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image13.png">
@@ -847,14 +855,14 @@
 
 <p>When setting rules for new <strong>Set geofence</strong> policy Administrator may set:</p>
 <ul>
-<li>New geofence type<ul>
+<li>New geofence type - Type of geofence which user can create<ul>
 <li>Geofence</li>
 <li>Office</li>
 <li>Home</li>
 <li>Temporary</li>
 </ul>
 </li>
-<li>New geofence scope<ul>
+<li>New geofence scope - Defines range of users for who can user create a geofence.  <ul>
 <li>All - User can set location for all users in their Location tabs in Dashboard.</li>
 <li>Subordinates - User can set location only for subordinates in Dashboard. /If Manager want to set home location for subordinate, Manager will click on selected subordinate and set home location in subordinate's Location tab/</li>
 <li>Self - User can set location only for own account in Dashboard. /If User want to set home location, User will set home location in Location tab/</li>
@@ -866,9 +874,9 @@
 </ul>
 </li>
 <li>Geofence - Location where user have to be located, when user wants to set new geofence<ul>
-<li>Any Geofence</li>
-<li>or you may choose from list of geofences created by Administrator</li>
-<li>User location</li>
+<li>Any Geofence - Select specific geofence created in Geofences section</li>
+<li>Geofence Group - Select a group of geofences</li>
+<li>User location - Home, Temporary</li>
 </ul>
 </li>
 <li>Day<ul>
