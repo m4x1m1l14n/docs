@@ -86,7 +86,7 @@ Firstly, there is a need to fill Policy name which will be distinguished from ot
      </div>
 </p>
 
-Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to **Excalibur Dashboard Administrator Manual.**
+Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ####  Authentication
 

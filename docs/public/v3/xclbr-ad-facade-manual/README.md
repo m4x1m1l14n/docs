@@ -1,6 +1,6 @@
 # Excalibur AD Facade Manual
 
-Version 1.3
+Version 3.3.2
 
 ## Introduction 
 

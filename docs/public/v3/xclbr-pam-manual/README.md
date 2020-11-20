@@ -1,6 +1,6 @@
 # Excalibur PAM Manual
 
-Version 1.7
+Version 3.3.5
 
 
 ## Introduction 
@@ -675,8 +675,8 @@ Excalibur PAM allows use the keyboard shortcuts (CTRL+C, CTRL+X, CTRL+V) to tran
 
 [User manual](https://docs.xclbr.com/v3/xclbr-user-manual/)
 
-[User Dashboard manual](https://www.google.com/url?q=https://drive.google.com/open?id%3D1k-N-dmYUf0CTqnN216qboLIL7_KlwJUu&sa=D&ust=1598363730544000&usg=AOvVaw04sO2eQcHSsvjrv4aLYFqy)
+[Excalibur Users’s Dashboard Manual with PAM](xclbr-user-dashboard-manual/README.md)
 
-[Administrator Dashboard manual](https://www.google.com/url?q=https://drive.google.com/open?id%3D1goe9idt8rvJ9F5QNMcZSSkQmLkYiIpPB&sa=D&ust=1598363730545000&usg=AOvVaw3PlF-av_N8-4TBzMVJK8qQ)
+[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 [White paper](https://www.google.com/url?q=https://docs.google.com/document/d/1ED6J9_ZfHFogt0ROhAXssrbaUCoa-B5U5VjHCgnnCJM&sa=D&ust=1598363730545000&usg=AOvVaw3AoeTvHg0Dfz7CsF3teyxl)

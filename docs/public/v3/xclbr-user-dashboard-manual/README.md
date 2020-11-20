@@ -254,7 +254,7 @@ if User has some.
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day.*
+*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
 
 ![](images/image90.png) Edit location 
 
@@ -497,3 +497,13 @@ Excalibur PAM allows to find a full word which is inserted by the user during th
 
 Blue highlighted interval on the timeline is the place of the required keyword you search.
 
+
+## Further dokumentation
+
+[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+
+[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+
+[EXC USER README EN](..xclbr-readme/README.md)
+
+[Excalibur FAQ](..xclbr-faq/README.md)

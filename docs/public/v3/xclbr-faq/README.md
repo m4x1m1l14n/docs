@@ -31,6 +31,10 @@
 	3.16. [Can I transfer files via PAM?](#CanItransferfilesviaPAM)
 	3.17. [Facade runs but doesn’t connect](#Facaderunsbutdoesntconnect)
 	3.18. [How to check client port listening](#Howtocheckclientportlistening)
+	3.19. [Which locations can I group? Must be geofence in the Group?](#WhichlocationscanIgroupMustbegeofenceintheGroup)
+	3.20. [Which rules of policy are used if I set multiple rules for action](#WhichrulesofpolicyareusedifIsetmultiplerulesforaction)
+	3.21. [I miss session on token when I am logged manually](#ImisssessionontokenwhenIamloggedmanually)
+	3.22. [I see the same sessions on token](#Iseethesamesessionsontoken)
 4. [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -268,7 +272,7 @@ Excalibur PAM provides an option to upload files from client to target or downlo
 
 Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. **To resolve this problem, reboot the facade**.
 
-### 3.17. <a name='Howtocheckclientportlistening'></a>How to check client port listening
+### 3.18. <a name='Howtocheckclientportlistening'></a>How to check client port listening
 
 Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
 
@@ -291,6 +295,37 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
     </a>
     </div>
 </p>
+
+### 3.19. <a name='WhichlocationscanIgroupMustbegeofenceintheGroup'></a>Which locations can I group? Must be geofence in the Group?
+
+Administrator may group only geofences which were created in the Geofences section. Home and Temporary locations is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better add geofence to group. 
+
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+
+## 3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?
+
+If administrator sets multiple rules with OR operator, then rules that are met as first, are used. For example:
+
+If Authentication action has rules: 
+
+1. Factors: PIN/Biometry, Day: Monday, Verification: Peer
+2. Factors: PIN/Biometry
+
+Then second rules are used as first.
+
+For further information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+
+### 3.21. <a name='ImisssessionontokenwhenIamloggedmanually'></a>I miss session on token when I am logged manually
+
+Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees session on token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due this reason, User does not see session on token after manual login. After next succesfull online login, the session is displayed on token. If you wish to process manual session in another time, launch the Night mode. 
+
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+
+## 3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token
+
+Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days or you can try launch the Night mode. If Night mode does not help, wait few days that Excalibur closes invalid sessions.
+
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ##  4. <a name='Furthermaterials'></a>Further materials
 

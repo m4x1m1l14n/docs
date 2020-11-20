@@ -451,7 +451,7 @@ Subordinates tab contains all User’s subordinates in the company hierarchy. Cl
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logged into PC. User or Administrator may define different locations like Home or Temporary location. Locations may be used to create a Security policy for specific User to allow login only from Company’s Office premises, Home in case of a home office or Temporary location in case of a business trip. For Temporary location date until location will be valid might be specified. Locations can be added by clicking on the “+” button in the top right corner and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home location can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s / Administrator’s token by confirming push notification on token or by scanning the QR code.
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day.*
+*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
 
 ![](images/image90.png) Edit location 
 
@@ -1421,3 +1421,11 @@ Select the API access which you want to use and click on the Regenerate token bu
 </p>
 
 Syslog is a tool which provides recording of logs which have occured. To add a new Logger type, click on the “+” button, and type the name of the Logger and save it. If it is necessary to delete or rename the Syslog, click on “x” or <img alt="!Description" src="images/image5.png" height="19px"/> button and make the changes or delete it. Syslog can be set up for all Levels of logs and Logs are filtered by Value. Change of log level is posssible without Server restart. Logs can be saved and exported in file to selected path.  
+
+[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+
+[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+
+[EXC USER README EN](..xclbr-readme/README.md)
+
+[Excalibur FAQ](..xclbr-faq/README.md)

@@ -1,6 +1,6 @@
 # Excalibur PAM - RDP connection setup
 
-Version 1.1
+Version 3.3.5
 
 ## Default Settings 
 

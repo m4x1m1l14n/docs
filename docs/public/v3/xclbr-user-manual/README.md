@@ -186,6 +186,7 @@ When your phone or your PC is offline, the Excalibur application might generate 
   </div>
 </p>
 
+Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days.
 
 ### Login without Phone
 
@@ -626,3 +627,11 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
 ### Peer verification
 
 Peer verification is special type of action when two peers confirm action of theirs colleague and can be used for each action of Excalibur.
+
+## Further documentation
+
+[Excalibur Users’s Dashboard Manual with PAM](../xclbr-user-dashboard-manual/README.md)
+
+[EXC USER README EN](..xclbr-readme/README.md)
+
+[Excalibur FAQ](..xclbr-faq/README.md)
