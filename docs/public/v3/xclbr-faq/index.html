@@ -12,7 +12,7 @@
       
       
       <link rel="shortcut icon" href="../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.5">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.6">
     
     
       
@@ -21,7 +21,7 @@
     
     
     
-      <link rel="stylesheet" href="../../../assets/stylesheets/main.21aed14c.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.6910b76c.min.css">
       
         
         <link rel="stylesheet" href="../../../assets/stylesheets/palette.196e0c26.min.css">
@@ -763,18 +763,12 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
+          <li class="md-nav__item">
   <a href="#320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action" class="md-nav__link">
     3.20 Which rules of policy are used if I set multiple rules for action?
   </a>
   
-    <nav class="md-nav" aria-label="3.20 Which rules of policy are used if I set multiple rules for action?">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#321-i-miss-session-on-token-when-i-am-logged-manually" class="md-nav__link">
@@ -783,15 +777,29 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
+          <li class="md-nav__item">
   <a href="#322-i-see-the-same-sessions-on-token" class="md-nav__link">
     3.22. I see the same sessions on token
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#323-i-am-trying-to-set-location-but-excalibur-blocks-my-attempt" class="md-nav__link">
+    3.23. I am trying to set location but Excalibur blocks my attempt
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#324-unsuccessfull-tokenless-login-on-local-account" class="md-nav__link">
+    3.24. Unsuccessfull Tokenless login on local account
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -855,7 +863,9 @@
     3.19. <a href="#WhichlocationscanIgroupMustbegeofenceintheGroup">Which locations can I group? Must be geofence in the Group?</a>
     3.20. <a href="#WhichrulesofpolicyareusedifIsetmultiplerulesforaction">Which rules of policy are used if I set multiple rules for action</a>
     3.21. <a href="#ImisssessionontokenwhenIamloggedmanually">I miss session on token when I am logged manually</a>
-    3.22. <a href="#Iseethesamesessionsontoken">I see the same sessions on token</a></li>
+    3.22. <a href="#Iseethesamesessionsontoken">I see the same sessions on token</a>
+    3.23. <a href="#Iamtryingtosetlocation">I am trying to set location but Excalibur blocks my attempt</a>
+    3.24. <a href="#UnsuccessfullTokenlessloginonlocalaccount">Unsuccessfull Tokenless login on local account</a></li>
 <li><a href="#Furthermaterials">Further materials</a></li>
 </ol>
 <!-- vscode-markdown-toc-config
@@ -990,10 +1000,12 @@
 <p>In case, that Excalibur CPUI was not loaded properly from suspend, try suspend PC Client and resume it again. Excalibur CPUI should be loaded properly. If the problem with Excalibur CPUI still persists, contact the administrator please.</p>
 <h3 id="314-what-is-the-excalibur-pam">3.14. <a name='WhatistheExcaliburPAM'></a>What is the Excalibur PAM?<a class="headerlink" href="#314-what-is-the-excalibur-pam" title="Permanent link">&para;</a></h3>
 <p>Excalibur PAM (Privileged Access Management) provides <strong>web-based zero-trust</strong> access to Enterprise resources. Zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser or native client utilizing a well-known protocol such as RDP. The client machine doesn’t get access to the internal network.</p>
+<p>For further information read: <a href="../xclbr-pam-manual/">Excalibur PAM Manual</a></p>
 <h3 id="315-are-excalibur-pam-sessions-recorded">3.15. <a name='AreExcaliburPAMsessionsrecorded'></a>Are Excalibur PAM sessions recorded?<a class="headerlink" href="#315-are-excalibur-pam-sessions-recorded" title="Permanent link">&para;</a></h3>
 <p>Yes, Excalibur PAM considers all sessions “privileged” and by default recorded. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. <strong>With no way to delegate access or claim it was some other user</strong>.</p>
 <h3 id="316-can-i-transfer-files-via-pam">3.16. <a name='CanItransferfilesviaPAM'></a>Can I transfer files via PAM?<a class="headerlink" href="#316-can-i-transfer-files-via-pam" title="Permanent link">&para;</a></h3>
 <p>Excalibur PAM provides an option to upload files from client to target or download files from target. The files can be transferred via RDP or SSH session. For further information about files transfer, read the PAM manual please.</p>
+<p>For further information read: <a href="../xclbr-pam-manual/">Excalibur PAM Manual</a></p>
 <h3 id="317-facade-runs-but-doesnt-connect">3.17. <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect<a class="headerlink" href="#317-facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. <strong>To resolve this problem, reboot the facade</strong>.</p>
 <h3 id="318-how-to-check-client-port-listening">3.18. <a name='Howtocheckclientportlistening'></a>How to check client port listening<a class="headerlink" href="#318-how-to-check-client-port-listening" title="Permanent link">&para;</a></h3>
@@ -1019,7 +1031,7 @@
 <h3 id="319-which-locations-can-i-group-must-be-geofence-in-the-group">3.19. <a name='WhichlocationscanIgroupMustbegeofenceintheGroup'></a>Which locations can I group? Must be geofence in the Group?<a class="headerlink" href="#319-which-locations-can-i-group-must-be-geofence-in-the-group" title="Permanent link">&para;</a></h3>
 <p>Administrator may group only geofences which were created in the Geofences section. Home and Temporary locations is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better add geofence to group. </p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
-<h2 id="320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action">3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?<a class="headerlink" href="#320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action" title="Permanent link">&para;</a></h2>
+<h3 id="320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action">3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?<a class="headerlink" href="#320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action" title="Permanent link">&para;</a></h3>
 <p>If administrator sets multiple rules with OR operator, then rules that are met as first, are used. For example:</p>
 <p>If Authentication action has rules: </p>
 <ol>
@@ -1031,9 +1043,16 @@
 <h3 id="321-i-miss-session-on-token-when-i-am-logged-manually">3.21. <a name='ImisssessionontokenwhenIamloggedmanually'></a>I miss session on token when I am logged manually<a class="headerlink" href="#321-i-miss-session-on-token-when-i-am-logged-manually" title="Permanent link">&para;</a></h3>
 <p>Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees session on token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due this reason, User does not see session on token after manual login. After next succesfull online login, the session is displayed on token. If you wish to process manual session in another time, launch the Night mode. </p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
-<h2 id="322-i-see-the-same-sessions-on-token">3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token<a class="headerlink" href="#322-i-see-the-same-sessions-on-token" title="Permanent link">&para;</a></h2>
+<h3 id="322-i-see-the-same-sessions-on-token">3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token<a class="headerlink" href="#322-i-see-the-same-sessions-on-token" title="Permanent link">&para;</a></h3>
 <p>Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days or you can try launch the Night mode. If Night mode does not help, wait few days that Excalibur closes invalid sessions.</p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
+<h3 id="323-i-am-trying-to-set-location-but-excalibur-blocks-my-attempt">3.23. <a name='Iamtryingtosetlocation'></a>I am trying to set location but Excalibur blocks my attempt<a class="headerlink" href="#323-i-am-trying-to-set-location-but-excalibur-blocks-my-attempt" title="Permanent link">&para;</a></h3>
+<p>If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For Home location is possible to set 2 locations.</p>
+<p>For further information read: </p>
+<p><a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
+<p><a href="../xclbr-security-policy/">Excalibur Security Policies Management</a></p>
+<h3 id="324-unsuccessfull-tokenless-login-on-local-account">3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'>Unsuccessfull Tokenless login on local account<a class="headerlink" href="#324-unsuccessfull-tokenless-login-on-local-account" title="Permanent link">&para;</a></h3>
+<p>Excalibur works with unique AD atributes in user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur cant determine account, because miss the email attribute. </p>
 <h2 id="4-further-materials">4. <a name='Furthermaterials'></a>Further materials<a class="headerlink" href="#4-further-materials" title="Permanent link">&para;</a></h2>
 <p><a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <p><a href="../xclbr-user-dashboard-manual/">Excalibur User’s Dashboard Manual with PAM</a></p>
@@ -1087,8 +1106,8 @@
     </div>
     
     
-      <script src="../../../assets/javascripts/vendor.7e0ee788.min.js"></script>
-      <script src="../../../assets/javascripts/bundle.b3a72adc.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      <script src="../../../assets/javascripts/vendor.fd16492e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.7836ba4d.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
       
       <script>
         app = initialize({
