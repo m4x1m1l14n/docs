@@ -21,6 +21,8 @@
 
 [Excalibur Users’s Dashboard Manual with PAM](xclbr-user-dashboard-manual/README.md)
 
+[Excalibur Geofence setup](xclbr-geofence-setup/README.md)
+
 ## PAM
 [Excalibur PAM Manual](xclbr-pam-manual/README.md)
 

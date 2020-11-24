@@ -35,6 +35,8 @@
 	3.20. [Which rules of policy are used if I set multiple rules for action](#WhichrulesofpolicyareusedifIsetmultiplerulesforaction)
 	3.21. [I miss session on token when I am logged manually](#ImisssessionontokenwhenIamloggedmanually)
 	3.22. [I see the same sessions on token](#Iseethesamesessionsontoken)
+	3.23. [I am trying to set location but Excalibur blocks my attempt](#Iamtryingtosetlocation)
+	3.24. [Unsuccessfull Tokenless login on local account](#UnsuccessfullTokenlessloginonlocalaccount)
 4. [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -260,6 +262,8 @@ In case, that Excalibur CPUI was not loaded properly from suspend, try suspend P
 
 Excalibur PAM (Privileged Access Management) provides **web-based zero-trust** access to Enterprise resources. Zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser or native client utilizing a well-known protocol such as RDP. The client machine doesn’t get access to the internal network.
 
+For further information read: [Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+
 ###  3.15. <a name='AreExcaliburPAMsessionsrecorded'></a>Are Excalibur PAM sessions recorded?
 
 Yes, Excalibur PAM considers all sessions “privileged” and by default recorded. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. **With no way to delegate access or claim it was some other user**.
@@ -267,6 +271,8 @@ Yes, Excalibur PAM considers all sessions “privileged” and by default record
 ###  3.16. <a name='CanItransferfilesviaPAM'></a>Can I transfer files via PAM?
 
 Excalibur PAM provides an option to upload files from client to target or download files from target. The files can be transferred via RDP or SSH session. For further information about files transfer, read the PAM manual please.
+
+For further information read: [Excalibur PAM Manual](../xclbr-pam-manual/README.md)
 
 ###  3.17. <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect
 
@@ -302,7 +308,7 @@ Administrator may group only geofences which were created in the Geofences secti
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
-## 3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?
+### 3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?
 
 If administrator sets multiple rules with OR operator, then rules that are met as first, are used. For example:
 
@@ -321,11 +327,25 @@ Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless log
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
-## 3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token
+### 3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token
 
 Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days or you can try launch the Night mode. If Night mode does not help, wait few days that Excalibur closes invalid sessions.
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+
+### 3.23. <a name='Iamtryingtosetlocation'></a>I am trying to set location but Excalibur blocks my attempt
+
+If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For Home location is possible to set 2 locations.
+
+For further information read: 
+
+[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+
+[Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+
+### 3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'>Unsuccessfull Tokenless login on local account
+
+Excalibur works with unique AD atributes in user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur cant determine account, because miss the email attribute. 
 
 ##  4. <a name='Furthermaterials'></a>Further materials
 

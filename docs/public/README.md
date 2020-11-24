@@ -21,6 +21,8 @@ Ambition of this repository is to share public info.
 
 [Excalibur Users’s Dashboard Manual with PAM](v3/xclbr-user-dashboard-manual/README.md)
 
+[Excalibur Geofence setup](v3/xclbr-geofence-setup/README.md)
+
 ## PAM
 [Excalibur PAM Manual](v3/xclbr-pam-manual/README.md)
 

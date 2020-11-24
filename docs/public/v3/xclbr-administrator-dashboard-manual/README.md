@@ -1422,7 +1422,11 @@ Select the API access which you want to use and click on the Regenerate token bu
 
 Syslog is a tool which provides recording of logs which have occured. To add a new Logger type, click on the “+” button, and type the name of the Logger and save it. If it is necessary to delete or rename the Syslog, click on “x” or <img alt="!Description" src="images/image5.png" height="19px"/> button and make the changes or delete it. Syslog can be set up for all Levels of logs and Logs are filtered by Value. Change of log level is posssible without Server restart. Logs can be saved and exported in file to selected path.  
 
+## Further materials
+
 [Excalibur User’s Manual](../xclbr-user-manual/README.md)
+
+[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
 
 [Excalibur PAM Manual](../xclbr-pam-manual/README.md)
 
