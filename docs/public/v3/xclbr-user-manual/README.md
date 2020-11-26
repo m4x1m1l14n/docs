@@ -48,7 +48,11 @@ Registration is a process of creating a unique link between the phone (identity)
   </div>
 </p>
 
-Registration is done by self-registration from a computer with Excalibur login screen
+Registration is done by self-registration from a computer with Excalibur login screen. 
+
+**Multicompany**
+
+Excalibur allows to register more accounts in different companies /one account per company/ or company's environments /Test, production etc./. For each account the same PIN code is used. 
 
 ### Self-Registration from the PC Login screen
 
@@ -87,6 +91,7 @@ As a part of a registration, you are required to set your authentication factors
     </a>
   </div>
 </p>
+
 
 ## Login
 
@@ -306,7 +311,7 @@ When you want to change your PIN code simply:
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
 2.  Click on “Reset PIN”
-3.  Confirm by providing required authentication factors (PIN, fingerprint, Face ID)
+3.  Confirm by providing required authentication factors (allow Location, PIN, fingerprint, Face ID)
 4.  Enter your new PIN code
 
 <p>
@@ -326,7 +331,21 @@ When you want to change your PIN code simply:
   </div>
 </p>
 
-If it is necessary to reset PIN, then it is also necessary to provide all required verification’s factors /Fingerprint or FaceID/ and PIN. In some cases both factors can be required.
+In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image87.png">
+      <img alt="!Description" src="images/image87.png" width="30%" />
+    </a>
+      <a href="images/image88.png">
+      <img alt="!Description" src="images/image88.png" width="30%" />
+    </a>
+      <a href="images/image89.png">
+      <img alt="!Description" src="images/image89.png" width="30%" />
+    </a>
+  </div>
+</p>
 
 ### Show password
 
@@ -403,6 +422,22 @@ If company's policy limits the number of defined Home geofences and the user tri
     </a>
       <a href="images/image23.png">
       <img alt="!Description" src="images/image23.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+Providing of location /GPS/ have to be enabled to set Home location. If it is disabled then app asks you to enable it. If you deny permission, the alert dialogue shows up
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image82.png">
+      <img alt="!Description" src="images/image82.png" width="30%" />
+    </a>
+      <a href="images/image83.png">
+      <img alt="!Description" src="images/image83.png" width="30%" />
+    </a>
+      <a href="images/image84.png">
+      <img alt="!Description" src="images/image84.png" width="30%" />
     </a>
   </div>
 </p>
@@ -627,6 +662,140 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
 ### Peer verification
 
 Peer verification is special type of action when two peers confirm action of theirs colleague and can be used for each action of Excalibur.
+
+## Help
+
+### Tutorial
+
+After succesful first registration, the tutorial shows up. It provides quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If user closes the tutorial on any step, the tutorial shows up again after successful action.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image92.png">
+      <img alt="!Description" src="images/image92.png" width="30%" />
+    </a>
+      <a href="images/image93.png">
+      <img alt="!Description" src="images/image93.png" width="30%" />
+    </a>
+      <a href="images/image94.png">
+      <img alt="!Description" src="images/image94.png" width="30%" />
+    </a>
+      <a href="images/image95.png">
+      <img alt="!Description" src="images/image95.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+### Learn more button
+
+This button is shown on the scanner sreen or on the screen when action is timeouted or blocked. By clicking on **Learn more** button, you can find an explanation about Login or why the action has not been successful and how to resolve a problem. If the problem still persists, please contact your administrator.
+
+**Scanner**:
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image77.png">
+      <img alt="!Description" src="images/image77.png" width="30%" />
+    </a>
+      <a href="images/image78.png">
+      <img alt="!Description" src="images/image78.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+**Timeouted action**:
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image73.png">
+      <img alt="!Description" src="images/image73.png" width="30%" />
+    </a>
+      <a href="images/image74.png">
+      <img alt="!Description" src="images/image74.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+**Blocked action**:
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image75.png">
+      <img alt="!Description" src="images/image75.png" width="30%" />
+    </a>
+      <a href="images/image76.png">
+      <img alt="!Description" src="images/image76.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+### Unsuccessful offline login
+
+For OTP login to the computer is necessary to execute the first online login. During this procedure, the table with OTP codes is generated. If the first online login was successful and the problem still persists, it may indicate a problem with network connection. If not, please contact your administrator. **Offline login to the Excalibur Dashboard is impossible**. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image79.png">
+      <img alt="!Description" src="images/image79.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Token update 
+
+If a new version of Excalibur token is released, and you launch the token then you will be informed about a new update. To update an application, click on Update button, following you will be redirected to the store from where token can be updated.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image81.png">
+      <img alt="!Description" src="images/image81.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Problem detected
+
+This dialogue is shown while your attempts for action are unsuccessful. It may indicate a network connection problem. By clicking on the **Exit** button, the app will be killed. Then launch app and try your attempt again.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image80.png">
+      <img alt="!Description" src="images/image80.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Biometry has been changed
+
+When biometry on iOS device has been changed, Excalibur token detects it and asks a user to Reset PIN. Then biometry will be initialized. If initialization of biometry failed, it can indicate problem with security enclave on device.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image85.png">
+      <img alt="!Description" src="images/image85.png" width="30%" />
+    </a>
+      <a href="images/image86.png">
+      <img alt="!Description" src="images/image86.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Delete Account
+
+Excalibur allows to delete account from the user's token. User can delete acount on two places.
+
+1.  In Settings - Touch long with finger on account, dialogue to delete account shows up.
+2.  In User detail - Touch long with finger on account, dialogue to delete account shows up.
+
+In both cases confirm action, and account will be deleted.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image90.png">
+      <img alt="!Description" src="images/image90.png" width="30%" />
+    </a>
+      <a href="images/image91.png">
+      <img alt="!Description" src="images/image91.png" width="30%" />
+    </a>
+    </div>
+</p>
 
 ## Further documentation
 
