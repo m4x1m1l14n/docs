@@ -848,6 +848,8 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 <li>Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)</li>
 <li>SAML responses have limited time validity</li>
 <li>Self signed <em>signing</em> certificate should be enough for SAML</li>
+<li>If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. 
+Excalibur works with IE 8 and everything more modern.</li>
 </ul>
 <hr />
 <h3 id="alliance-web-platform-swift">Alliance Web Platform (SWIFT)<a class="headerlink" href="#alliance-web-platform-swift" title="Permanent link">&para;</a></h3>
@@ -891,14 +893,18 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 </li>
 <li>
 <h5 id="add-users-admin1">Add users (<code>admin1</code>)<a class="headerlink" href="#add-users-admin1" title="Permanent link">&para;</a></h5>
-<p>For each user you want to add:
-1. On the <strong>Users</strong> page, <code>admin1</code> clicks <code>Add</code> to create a new Alliance Web Platform Server-Embedded user.
-1. In the <strong>Name</strong> field, type the name of the user.
-1. In the <strong>Role</strong> field, select the role of the user from the drop-down menu.
-1. In the <strong>Authentication Type</strong> field, select <code>Identity Provider</code>.
-1. In the <strong>E-mail Address</strong> field, type the e-mail address associated with the user.
-1. In the <strong>External Identifier</strong> field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.
-1. Click <code>Save</code>.</p>
+<div class="codehilite"><pre><span></span><code>For each user you want to add:
+</code></pre></div>
+
+<ol>
+<li>On the <strong>Users</strong> page, <code>admin1</code> clicks <code>Add</code> to create a new Alliance Web Platform Server-Embedded user.</li>
+<li>In the <strong>Name</strong> field, type the name of the user.</li>
+<li>In the <strong>Role</strong> field, select the role of the user from the drop-down menu.</li>
+<li>In the <strong>Authentication Type</strong> field, select <code>Identity Provider</code>.</li>
+<li>In the <strong>E-mail Address</strong> field, type the e-mail address associated with the user.</li>
+<li>In the <strong>External Identifier</strong> field, type the e-mail address associated with the Excalibur user. Excalibur uses email addresses as identifiers.</li>
+<li>Click <code>Save</code>.</li>
+</ol>
 <p>The new user is created with a status of Disabled.</p>
 </li>
 <li>
@@ -918,8 +924,11 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 <h4 id="notes_1">Notes:<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h4>
 <ul>
 <li>SWIFT Online Help is quite useful.</li>
-<li>All users needs to be manually created. 
-If the user is not created in the Alliance Web Platform, authentication will fail, even if it will suceed on the Excalibur side.</li>
+<li>All users need to be manually created. 
+If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.</li>
+<li>SWIFT hostname in metadata is generated from current url. 
+Metadata are generated in <code>Identity Providers</code> page on demand 
+so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.</li>
 </ul>
 <hr />
 <h3 id="rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa-saml-test-service-provider-configuration" title="Permanent link">&para;</a></h3>
