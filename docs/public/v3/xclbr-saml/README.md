@@ -330,6 +330,7 @@ Steps:
     The **Identity Provider Server Details** window opens. Then click `Enable`.
 
 1. ##### Add users (`admin1`)
+
     For each user you want to add:
     
     1. On the **Users** page, `admin1` clicks `Add` to create a new Alliance Web Platform Server-Embedded user.
