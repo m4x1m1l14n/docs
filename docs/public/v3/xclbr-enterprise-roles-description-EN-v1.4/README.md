@@ -1,6 +1,6 @@
 # Excalibur Enterprise Roles Description
 
-Version 1.4
+Version 3.3.5
 
 ## Introduction
 
@@ -18,7 +18,7 @@ In Dashboard User Interface (UI) in the top left corner, there is a drop-down me
       </div>
 </p>
 
-Roles in Excalibur are created in two ways. The first is setting from Active Directory (AD) where the user is defined with his/her level on the company's hierarchy. By default, each account created in the Active Directory has a user role in the Excalibur. Manager role and relation between peers are defined too. Second way is to assign the roles for users in the Excalibur dashboard such as Administrator, Service desk and Auditor.
+Roles in Excalibur are created in two ways. The first is setting from Active Directory (AD) where the user is defined with his/her level on the company's hierarchy. By default, each account created in the Active Directory has a user role in the Excalibur. Manager role and relation between peers are defined too. Second way is to assign the roles for users in the Excalibur dashboard such as Administrator, Service desk and Auditor. In case that User, Manager, Auditor or Service role are combined with Administrator role, then they are able to edit fields in non-admin role page, or are redirected to Administrator role page.
 
 ## How to assign a Manager role in Active Directory
 
@@ -57,12 +57,11 @@ If users have the same manager, then users are peers.
 
 Only Excalibur Administrator can assign the role in Excalibur Dashboard. The procedure how to assign the role for user is following:
 
-1.  Firstly, User have to be assigned to the User group. Procedure how to assign a user to group is described in Administrator Dashboard Manual
+1.  Firstly, User have to be assigned to the User group. Procedure how to assign a user to group is described in [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 2.  Go to Security section and click on Roles
 3.  Select role which you want assign for User group
 4.  By clicking on + or - button on the right side you can add or remove user groups from / to list.
 5.  Select the group from the list and confirm by the Add or Remove button.
-6.  If you want to remove a group from the role, confirm this action.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -134,7 +133,7 @@ Administrator is a person in the company who has access to all settings at Excal
 * Sessions- List of all logged, active, and manual sessions, as well as their history.
 * Computers- List of all computers with their names, Excalibur version, OS and current status information.
 * Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM - List of PAM resources which are assigned to user
+* PAM - List of all PAM resources. Administrator can create PAM resources, sees File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
 
 **Groups**
 
@@ -150,6 +149,7 @@ Administrator is a person in the company who has access to all settings at Excal
 * Verifications- List of all verifications that happened or are currently happening in Excalibur.
 * Geofences- Page which serves to manage existing and create new geofences in Excalibur.
 * Audit - Page which provides information about changes in a list.
+* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.
 
 **Status**
 
@@ -158,20 +158,20 @@ Administrator is a person in the company who has access to all settings at Excal
 
 ### Auditor
 
-Some companies can require a role for a person who will control the settings of Excalibur. For this case is the Auditor role in Excalibur. This person has access to Excalibur Dashboard like as Administrator but the Auditor can't execute changes of settings.
+Some companies can require a role for a person who will control the settings of Excalibur. For this case is the Auditor role in Excalibur. This person has access to Excalibur Dashboard like as Administrator but the Auditor can't execute changes of settings. Auditor sees locatiom fromwhere the user executes action
 
 #### Auditor: Sections summary
 
 **Overview**
 
-* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information and Facade logs too.
+* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information.
 * Users- List of all Active Directory users with their registered Tokens. Auditor sees name of geofence fromwhere is user logged.
 * Timeline- Summary view of users activity during a given day.
 * Actions- List of all actions took by every user.
 * Sessions- List of all logged, active, and manual sessions, as well astheir history.
 * Computers- List of all computers with their names, Excalibur version, OS and current status information.
 * Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM- List of PAM resources which are assigned to user
+* PAM- List of all PAM resources. Auditor sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
 
 **Groups**
 
@@ -187,27 +187,27 @@ Some companies can require a role for a person who will control the settings of 
 * Verifications- List of all verifications that happened or are currently happening in Excalibur.
 * Geofences- Page which serves to manage existing and create new geofences in Excalibur.
 * Audit - Page which provides information about changes in a list.
+* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.
 
 **Status**
 
 * Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. 
-* Errors- Lists of all errors that happened in Excalibur under every component.
 
 ### Service desk
 
-Service desk has same access to Excalibur dashboard like Administrator, but Service desk has restricted access to edit data in account and fields such as Policies, Groups, Location etc. 
+Service desk is role for technical support of Users. Sevice desk has same access to Excalibur dashboard like Administrator, but It has restricted access to edit data in account and fields such as Policies, Groups, etc. 
 
 #### Service desk: Sections summary
 **Overview**
 
-* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information too. Server can be restarted from this place and show Logs from Active Directory Facade .
+* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions, Incidents and Report. They can be shown by date interval. Re
 * Users- List of all Active Directory users with Excalibur app installed and registered into Excalibur. Service desk sees that geofence fromwhere is user logged is checked.
 * Timeline- Summary view of users activity during a given day.
 * Actions- List of all actions took by every user.
 * Sessions- List of all logged, active, and manual sessions, as well as their history.
 * Computers- List of all computers with their names, Excalibur version, OS and current status information.
 * Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM- List of PAM resources which are assigned to user
+* PAM- List of all PAM resources. Service desk sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
 
 **Groups**
 
@@ -222,12 +222,12 @@ Service desk has same access to Excalibur dashboard like Administrator, but Serv
 * Incidents- Lists of all registered incidents in Excalibur.
 * Verifications- List of all verifications that happened or are currently happening in Excalibur.
 * Geofences- Page which serves to manage existing and create new geofences in Excalibur.
-* Audit - Page which provides information about changes in a list.
+* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining. 
 
 **Status**
 
 * Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. 
-* Errors- Lists of all errors that happened in Excalibur under everycomponent.
+
 
 ### Peer
 

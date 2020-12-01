@@ -1,6 +1,12 @@
 # Excalibur User’s Dashboard Manual with PAM
 
-Version 1.2.7
+Version 3.3.5
+
+## Introduction 
+
+User - is a person, an end-user who uses Excalibur to Authenticate and Authorize against Company’s Client(s) and integrations, utilizing personal Token, and if available on a given Client, manage own sessions. User might also Verify his/hers colleagues (if allowed and required), Reset own authentication factors, as well as expired password on a Client (if applicable). Every user can also log into the Dashboard, where a regular User only sees own Actions, Sessions, PAM resources, registered tokens and computers. Based on Security policy, User may create own Home and Temporary location. In case that User has assigned subordinates, then user has automatically assigned a Manager role. Manager has more functionalities in Dashboard than user and can control accounts and activiets of subordinates, as well as verify subordinates from Dashboard. For more information about roles read: [Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md) 
+
+This manual is focused on capabilities available to the User role only.
 
 ## Logging in 
 
@@ -8,19 +14,11 @@ Version 1.2.7
 
 To log into the Excalibur Dashboard, please use your initialized Excalibur mobile app. You will be logged in automatically after all authentication factors are successfully verified.
 
-## Introduction 
-
 <img align="center" src="images/image1.png" style="margin:0 auto; display: block;">
 
 In spite of the fact that User might have a multiple User roles, everyone who is logged into the Dashboard, is logged under the User role by default. Regular User only sees own Actions and Sessions.
 
 In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the user. Each Role implies its own range of capabilities available in the Dashboard.
-
-This manual is focused on capabilities available to the User role only.
-
-User - is a person, an end-user who uses Excalibur to Authenticate and Authorize against Company’s Client(s) and integrations, utilizing personal Token, and if available on a given Client, manage own sessions. User might also Verify his/hers colleagues (if allowed and required), Reset own authentication factors, as well as expired password on a Client (if applicable). Every user can also log into the Dashboard, where a regular User only sees own Actions and Sessions.
-
-As described above Regular User only sees own Actions and Sessions.
 
 <img align="center" src="images/image12.png" style="margin:0 auto; display: block;">
 
@@ -254,7 +252,7 @@ if User has some.
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day.*
+*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
 
 ![](images/image90.png) Edit location 
 
@@ -497,3 +495,15 @@ Excalibur PAM allows to find a full word which is inserted by the user during th
 
 Blue highlighted interval on the timeline is the place of the required keyword you search.
 
+
+## Further documentation
+
+[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+
+[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+
+[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+
+[EXC USER README EN](..xclbr-readme/README.md)
+
+[Excalibur FAQ](..xclbr-faq/README.md)

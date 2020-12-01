@@ -2,6 +2,64 @@
 
 Version 3.3.5
 
+## Introduction
+
+Excalibur Dashboard is part of Excalibur Enterprise system, which serves to manage activities in Excalibur enviromnent. Excalibur Dashboard contains a several objects which affect the Users's competences in Excalibur enviromnent or allow to User / User group execute a specific action.
+
+
+**Roles**:
+
+Superadministrator - First person registered in Excalibur Dashboard. 
+
+Administrator - Role who can manage all Excalibur system
+
+Auditor - Role to preview / controll of managing of Excalibur
+
+ServiceDesk - Role who has access to specific parts of Excalibur Dashboard for User support.
+
+Manager - Assigned role based on AD setup
+
+User - Every registered user has automatically User or Manager role. It is depend by AD setup. 
+
+For more information read: [Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+
+
+**Groups**:
+
+Excalibur works with UserGroups for which is possible to assign another groups, roles and policies.
+
+UserGroups - Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default UserGrupa contains all users registered in Excalibur. Default policy is applied on Default UserGroup.
+
+ComputersGroup - Section where is possible to create ComputersGroups and assign Computers and PAM resources. By default, Default ComputersGroup contains all Computers registered in Excalibur.
+
+GeofencesGroup - Section where is possible to create GeofenceGroup and assign a geofences created in Geofences part.
+
+**Security policies**:
+
+Every user is in Default UserGroup which has a Default policy presetted by Excalibur system. To assign a new policy is necessary:
+
+1.  Create UserGroup and assign a required users
+
+2.  Create a new policy with rules and assign it to required UserGrup (in case that rules contain restriction for location, then define geofences in Geofences section)
+
+For more information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+
+
+**Geofences**:
+
+Excalibur allows to define Location /Geofence/ from where can user execute a specific action. To set a reguired location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.
+
+For more information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+
+Type of geofence:
+
+Home - Every user can have 2 location. Home location is possible to set in the User's detail or via its token.
+
+Temporary - Temporary location can be used for bussiness meetengs etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.
+
+Geofence  - Global location setup in Geofence section
+
+
 ## Logging in
 
 To log into the Excalibur Dashboard, please use your initialized Excalibur mobile app. You will be logged in automatically after all authentication factors are successfully verified.
@@ -14,7 +72,6 @@ To log into the Excalibur Dashboard, please use your initialized Excalibur mobil
      </div>
 </p>
 
-## Introduction
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -29,7 +86,6 @@ In spite of the fact that User might have a multiple User roles, everyone who is
 In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the User. Each Role implies its own range of capabilities available in the Dashboard.
 
 This manual is focused on capabilities available to the Administrator role only.
-
 
 ## Sections
 
@@ -395,7 +451,7 @@ Subordinates tab contains all User’s subordinates in the company hierarchy. Cl
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logged into PC. User or Administrator may define different locations like Home or Temporary location. Locations may be used to create a Security policy for specific User to allow login only from Company’s Office premises, Home in case of a home office or Temporary location in case of a business trip. For Temporary location date until location will be valid might be specified. Locations can be added by clicking on the “+” button in the top right corner and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home location can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s / Administrator’s token by confirming push notification on token or by scanning the QR code.
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day.*
+*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
 
 ![](images/image90.png) Edit location 
 
@@ -1365,3 +1421,15 @@ Select the API access which you want to use and click on the Regenerate token bu
 </p>
 
 Syslog is a tool which provides recording of logs which have occured. To add a new Logger type, click on the “+” button, and type the name of the Logger and save it. If it is necessary to delete or rename the Syslog, click on “x” or <img alt="!Description" src="images/image5.png" height="19px"/> button and make the changes or delete it. Syslog can be set up for all Levels of logs and Logs are filtered by Value. Change of log level is posssible without Server restart. Logs can be saved and exported in file to selected path.  
+
+## Further materials
+
+[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+
+[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+
+[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+
+[EXC USER README EN](..xclbr-readme/README.md)
+
+[Excalibur FAQ](..xclbr-faq/README.md)

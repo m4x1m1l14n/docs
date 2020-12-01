@@ -25,8 +25,11 @@ Policies can contain any of the following rules and their combinations:
 By default, Excalibur has predefined a Default policy which is assigned to each registered user.
 
 Required steps to assign policy:
+
 1.  **Create policy** - Described in this document
+
 2.  **Greate a User group with users** - Desribed in [Excalibur Administrator’s Dashboard Manual with PAM](v3/xclbr-administrator-dashboard-manual/README.md)
+
 3.  **Assign policy to User group** - Described in this document
 
 ##  Security Policies Management
@@ -83,7 +86,7 @@ Firstly, there is a need to fill Policy name which will be distinguished from ot
      </div>
 </p>
 
-Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to **Excalibur Dashboard Administrator Manual.**
+Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ####  Authentication
 
@@ -101,10 +104,10 @@ When setting rules for new **Authentication** policy Administrator may set:
 - Factors
     - PIN code
     - Phone Biometry
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -146,10 +149,10 @@ When setting rules for new **Authorization** policy Administrator may set:
 - Factors
     - PIN code
     - Phone Biometry
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -183,10 +186,10 @@ When setting rules for new **Verification** policy Administrator may set:
 - Factors
     - PIN code
     - Phone Biometry
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -228,10 +231,10 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 Factors on **Registration** policy are predefined and is not possible to change them. When setting rules for new Registration policy Administrator may set:
 
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -265,10 +268,10 @@ When setting rules for new **Factor Reset policy** Administrator may set:
 - Factors
     - PIN code
     - Phone Biometry
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -347,10 +350,10 @@ When setting rules for new **Show Password** policy Administrator may set:
 - Factors
     - PIN code
     - Phone Biometry
-- Geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday
@@ -371,6 +374,8 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 ####  Set geofence
 
+Set geofence’s policy provides options to set rules to set new geofence or location. Each user who uses Excalibur has an option to set its own home or temporary location by token or dashboard. Administrator can create geofences and GeofencesGroup.
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image13.png">
@@ -381,22 +386,22 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 When setting rules for new **Set geofence** policy Administrator may set:
 
-- New geofence type
+- New geofence type - Type of geofence which user can create
     - Geofence
     - Office
     - Home
     - Temporary
-- New geofence scope
+- New geofence scope - Defines range of users for who can user create a geofence.  
     - All - User can set location for all users in their Location tabs in Dashboard.
     - Subordinates - User can set location only for subordinates in Dashboard. /If Manager want to set home location for subordinate, Manager will click on selected subordinate and set home location in subordinate's Location tab/
     - Self - User can set location only for own account in Dashboard. /If User want to set home location, User will set home location in Location tab/
 - Factors
     - PIN code
     - Phone Biometry
--   Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence
-    - or you may choose from list of geofences created by Administrator
-    - User location
+- Geofence - Location where user have to be located, when user wants to set new geofence
+    - Any Geofence - Select specific geofence created in Geofences section
+    - Geofence Group - Select a group of geofences
+    - User location - Home, Temporary
 - Day
     - Monday
     - Tuesday

@@ -16,8 +16,15 @@ Excalibur Dashboard SAML user interface:
 - Download metadata file:
     
     You can download Excalibur SAML IDP metadata by clicking on `SAML IDP Metadata`:
-    
-    ![Download IDP Metadata](images/get-saml-configuration.png)
+
+    <p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/get-saml-configuration.png">
+      <img alt="!Description" src="images/get-saml-configuration.png" />
+    </a>
+    </div>
+</p>
+
     
 - Show metadata in browser:
  
@@ -56,7 +63,13 @@ Excalibur Dashboard SAML user interface:
  - Download Signing Certificate:
     Used for signing SAML messages / assertions if Service Provider is configured that way.
     
-    ![Download Signing Certificate](images/get-saml-configuration.png)
+    <p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/get-saml-configuration.png">
+      <img alt="!Description" src="images/get-saml-configuration.png" />
+    </a>
+    </div>
+</p>
     
  - Download Encryption Certificate:
  If Excalibur IDP is configured to encrypt messages/assertion encryption certificate should be located in 
@@ -66,19 +79,38 @@ Excalibur Dashboard SAML user interface:
 #### Add Service provider (SP)
 Service providers are managed using SAML SP Metadata.
 
-![Add Service Provider](images/add-sp.png)
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/add-sp.png">
+      <img alt="!Description" src="images/add-sp.png" />
+    </a>
+    </div>
+</p>
+
 
 #### Edit Service provider (SP)
 Editing is done the same way as adding new Service provider but with edited metadata.
 When editing SP confirmation dialog will be displayed:
 
-![Edit Service Provider](images/edit-sp.png)
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/edit-sp.png">
+      <img alt="!Description" src="images/edit-sp.png" />
+    </a>
+    </div>
+</p>
 
 #### Remove Service Provider (SP)
 Just click the cross button next to SP you want to delete.
 You will be prompted to confirm your action:
 
-![Edit Service Provider](images/delete-sp.png)
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/delete-sp.png">
+      <img alt="!Description" src="images/delete-sp.png" />
+    </a>
+    </div>
+</p>
 
 
 ## Configurations
