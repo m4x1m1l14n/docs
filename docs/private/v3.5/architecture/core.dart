@@ -1,12 +1,98 @@
+import 'dart:math';
+
 enum QrType {registration, authentication, verification, reserved}
 enum ExcaliburAction {login}
 
-class Core
-{
+Map redis = {};
+
+class Core {
+  Random random = new Random();
+
   //can be only called by authenticated clients
-  List<int> generateQr(QrType type)
+  List<int> getQr(QrType type, int sessionID) {
+    // This is server code
+    /*
+    // FIXME: Why does the client generate sessionID, which is everytime some random number (or timestamp)???
+      const sessionID = data[ 'session-id' ];
+      if ( !sessionID )
+      {
+        return {
+          status: 'error',
+          error: 'unknown_session'
+        };
+      }
+
+
+      // FIXME: this.sessions is some kind of cache ....
+      if ( !this.sessions.has( sessionID ) )
+      {
+        this.sessions.set( sessionID, [] );
+      }
+
+      // FIXME: every session has list of loginTokens
+      const loginTokens = this.sessions.get( sessionID );
+
+      const loginToken = this._generateLoginToken();
+
+      loginTokens.push( loginToken );
+
+      // FIXME: remove first x tokens, so the length is max 6
+      if ( loginTokens.length > 6 )
+      {
+        loginTokens.splice( 0, loginTokens.length - 6 );
+      }
+
+      return {
+        status: 'ok',
+        qr: this._generateQR( loginToken )
+      };
+     */
+
+    var qr;
+    var now = DateTime.now();
+
+    var validUntil;
+    var qrToken = _qrToken;
+
+    if(type == QrType.authentication)
+    {
+      validUntil = now.add(Duration(seconds: 15));
+      qr = _generateLoginQR(qrToken);
+    }
+    else if(type == QrType.registration)
+    {
+      validUntil = now.add(Duration(seconds: 45)); // or I dont know how long
+      qr = _generateRegistrationQR(qrToken);
+    }
+      redis[qrToken] = {
+        'sessionID': sessionID,
+        'qr': qr,
+        'validity': validUntil
+      };
+
+    return qr;
+  }
+
+  List<int> _randomHex(int size)
   {
-    return [1,2,3,4,5];
+    return List<int>.generate(size, (int index) => random.nextInt(0xffffffff));
+  }
+
+  List<int> get _qrToken
+  {
+    return _randomHex(16);
+  }
+
+  List<int> _generateLoginQR(List<int> token)
+  {
+    // TODO: make actual QR, not just token
+    return token;
+  }
+
+  List<int> _generateRegistrationQR(List<int> token)
+  {
+    // TODO: make actual QR, not just token
+    return token;
   }
 
   void setFactors()
@@ -15,13 +101,13 @@ class Core
   }
 
   // encryptedCredentials - domain, username, password encrypted by facadePublicKey, sent from client
-  List<int> registerAccount({List<int> encryptedCredentials})
+  List<int> registerAccount({List<int> encryptedCredentials, int sessionID})
   {
     //var res = facade.register(encryptedCredentials);
     // verify Account DB entry and Registration DB entry signatures
     // save this entries to the DB?
 
-    return generateQr(QrType.registration);
+    return getQr(QrType.registration, sessionID);
   }
 
   Map registerToken(int registrationID)
@@ -33,7 +119,7 @@ class Core
     // get Registration DB entry using registrationID
     // verify signature
 
-    // create registrationToken = {userID: userID, timestamp: currentTimestamp, accountID: accountID})
+    // create registrationToken = {userID: userID, timestamp: currentTimestamp, accountID: accountID}
     var registrationToken = {};
 
     // sign registrationToken
@@ -123,6 +209,15 @@ class Core
     // get AES encrypted userCompanyPublicKey and userClientPublicKey
     // return this to the client
 
+    return {'ok': true};
+  }
+}
+
+
+class SSO
+{
+  Map renewTicket(List<int> ticket)
+  {
     return {'ok': true};
   }
 }
