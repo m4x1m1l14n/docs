@@ -255,6 +255,8 @@ Resources:
 - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
 - SAML responses have limited time validity
 - Self signed *signing* certificate should be enough for SAML
+- If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. 
+Excalibur works with IE 8 and everything more modern.
 
 --- 
 
@@ -296,8 +298,8 @@ Steps:
     The **Identity Provider Server Details** window opens. Then click `Enable`.
 
 1. ##### Add users (`admin1`)
-
     For each user you want to add:
+    
     1. On the **Users** page, `admin1` clicks `Add` to create a new Alliance Web Platform Server-Embedded user.
     1. In the **Name** field, type the name of the user.
     1. In the **Role** field, select the role of the user from the drop-down menu.
@@ -320,8 +322,12 @@ Steps:
 #### Notes:
 
 - SWIFT Online Help is quite useful.
-- All users needs to be manually created. 
-If the user is not created in the Alliance Web Platform, authentication will fail, even if it will suceed on the Excalibur side.
+- All users need to be manually created. 
+If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.
+- SWIFT hostname in metadata is generated from current url. 
+Metadata are generated in `Identity Providers` page on demand 
+so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.
+
 
 --- 
 
