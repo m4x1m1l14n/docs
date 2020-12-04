@@ -534,6 +534,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#325-unsuccessfull-login-to-dasboard" class="md-nav__link">
+    3.25. Unsuccessfull login to Dasboard
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -601,7 +608,8 @@
     3.21. <a href="#ImisssessionontokenwhenIamloggedmanually">I miss session on token when I am logged manually</a>
     3.22. <a href="#Iseethesamesessionsontoken">I see the same sessions on token</a>
     3.23. <a href="#Iamtryingtosetlocation">I am trying to set location but Excalibur blocks my attempt</a>
-    3.24. <a href="#UnsuccessfullTokenlessloginonlocalaccount">Unsuccessfull Tokenless login on local account</a></li>
+    3.24. <a href="#UnsuccessfullTokenlessloginonlocalaccount">Unsuccessfull Tokenless login on local account</a>
+    3.25. <a href="UnsuccessfulllogintoDasboard">Unsuccessfull login to Dasboard</a></li>
 <li><a href="#Furthermaterials">Further materials</a></li>
 </ol>
 <!-- vscode-markdown-toc-config
@@ -765,10 +773,10 @@
 </p>
 
 <h3 id="319-which-locations-can-i-group-must-be-geofence-in-the-group">3.19. <a name='WhichlocationscanIgroupMustbegeofenceintheGroup'></a>Which locations can I group? Must be geofence in the Group?<a class="headerlink" href="#319-which-locations-can-i-group-must-be-geofence-in-the-group" title="Permanent link">&para;</a></h3>
-<p>Administrator may group only geofences which were created in the Geofences section. Home and Temporary locations is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better add geofence to group. </p>
+<p>Administrator may group only geofences which were created in the Geofences section. Home and Temporary location is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better to add geofence to the group. </p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <h3 id="320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action">3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?<a class="headerlink" href="#320-which-rules-of-policy-are-used-if-i-set-multiple-rules-for-action" title="Permanent link">&para;</a></h3>
-<p>If administrator sets multiple rules with OR operator, then rules that are met as first, are used. For example:</p>
+<p>IIf the administrator sets multiple rules with the OR operator, then rules that are met as first, are used. For example:</p>
 <p>If Authentication action has rules: </p>
 <ol>
 <li>Factors: PIN/Biometry, Day: Monday, Verification: Peer</li>
@@ -777,18 +785,20 @@
 <p>Then second rules are used as first.</p>
 <p>For further information read: <a href="../xclbr-security-policy/">Excalibur Security Policies Management</a></p>
 <h3 id="321-i-miss-session-on-token-when-i-am-logged-manually">3.21. <a name='ImisssessionontokenwhenIamloggedmanually'></a>I miss session on token when I am logged manually<a class="headerlink" href="#321-i-miss-session-on-token-when-i-am-logged-manually" title="Permanent link">&para;</a></h3>
-<p>Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees session on token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due this reason, User does not see session on token after manual login. After next succesfull online login, the session is displayed on token. If you wish to process manual session in another time, launch the Night mode. </p>
+<p>Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees a session on the token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due to this reason, User does not see a session on token after manual login. After the next successful online login, the session is displayed on token. If you wish to process a manual session at another time, launch the Night mode.  </p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <h3 id="322-i-see-the-same-sessions-on-token">3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token<a class="headerlink" href="#322-i-see-the-same-sessions-on-token" title="Permanent link">&para;</a></h3>
-<p>Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days or you can try launch the Night mode. If Night mode does not help, wait few days that Excalibur closes invalid sessions.</p>
+<p>Sometime may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after seven days or you can try launch the Night mode. If Night mode does not help, wait a few days that Excalibur closes invalid sessions.</p>
 <p>For further information read: <a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <h3 id="323-i-am-trying-to-set-location-but-excalibur-blocks-my-attempt">3.23. <a name='Iamtryingtosetlocation'></a>I am trying to set location but Excalibur blocks my attempt<a class="headerlink" href="#323-i-am-trying-to-set-location-but-excalibur-blocks-my-attempt" title="Permanent link">&para;</a></h3>
-<p>If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For Home location is possible to set 2 locations.</p>
+<p>If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For the Home location it is possible to set 2 locations.</p>
 <p>For further information read: </p>
 <p><a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <p><a href="../xclbr-security-policy/">Excalibur Security Policies Management</a></p>
-<h3 id="324-unsuccessfull-tokenless-login-on-local-account">3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'>Unsuccessfull Tokenless login on local account<a class="headerlink" href="#324-unsuccessfull-tokenless-login-on-local-account" title="Permanent link">&para;</a></h3>
-<p>Excalibur works with unique AD atributes in user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur cant determine account, because miss the email attribute. </p>
+<h3 id="324-unsuccessfull-tokenless-login-on-local-account">3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'></a>Unsuccessfull Tokenless login on local account<a class="headerlink" href="#324-unsuccessfull-tokenless-login-on-local-account" title="Permanent link">&para;</a></h3>
+<p>Excalibur works with unique AD attributes in the user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur can't determine the account, because it misses the email attribute</p>
+<h3 id="325-unsuccessfull-login-to-dasboard">3.25. <a name='UnsuccessfulllogintoDasboard'></a>Unsuccessfull login to Dasboard<a class="headerlink" href="#325-unsuccessfull-login-to-dasboard" title="Permanent link">&para;</a></h3>
+<p>Login to the dashboard is allowed with online token only. After scanning the login QR, you are informed that login to the dashboard with OTP code is not supported. If you perform online login /Token shows successfully logged/ And you still are not logged into Dashboard, please refresh the webpage on your browser. </p>
 <h2 id="4-further-materials">4. <a name='Furthermaterials'></a>Further materials<a class="headerlink" href="#4-further-materials" title="Permanent link">&para;</a></h2>
 <p><a href="../xclbr-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
 <p><a href="../xclbr-user-dashboard-manual/">Excalibur User’s Dashboard Manual with PAM</a></p>
