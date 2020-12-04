@@ -37,6 +37,7 @@
 	3.22. [I see the same sessions on token](#Iseethesamesessionsontoken)
 	3.23. [I am trying to set location but Excalibur blocks my attempt](#Iamtryingtosetlocation)
 	3.24. [Unsuccessfull Tokenless login on local account](#UnsuccessfullTokenlessloginonlocalaccount)
+	3.25. [Unsuccessfull login to Dasboard](UnsuccessfulllogintoDasboard)
 4. [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -304,13 +305,13 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
 
 ### 3.19. <a name='WhichlocationscanIgroupMustbegeofenceintheGroup'></a>Which locations can I group? Must be geofence in the Group?
 
-Administrator may group only geofences which were created in the Geofences section. Home and Temporary locations is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better add geofence to group. 
+Administrator may group only geofences which were created in the Geofences section. Home and Temporary location is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better to add geofence to the group. 
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ### 3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?
 
-If administrator sets multiple rules with OR operator, then rules that are met as first, are used. For example:
+IIf the administrator sets multiple rules with the OR operator, then rules that are met as first, are used. For example:
 
 If Authentication action has rules: 
 
@@ -323,19 +324,19 @@ For further information read: [Excalibur Security Policies Management](../xclbr-
 
 ### 3.21. <a name='ImisssessionontokenwhenIamloggedmanually'></a>I miss session on token when I am logged manually
 
-Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees session on token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due this reason, User does not see session on token after manual login. After next succesfull online login, the session is displayed on token. If you wish to process manual session in another time, launch the Night mode. 
+Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees a session on the token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due to this reason, User does not see a session on token after manual login. After the next successful online login, the session is displayed on token. If you wish to process a manual session at another time, launch the Night mode.  
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ### 3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token
 
-Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days or you can try launch the Night mode. If Night mode does not help, wait few days that Excalibur closes invalid sessions.
+Sometime may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after seven days or you can try launch the Night mode. If Night mode does not help, wait a few days that Excalibur closes invalid sessions.
 
 For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
 
 ### 3.23. <a name='Iamtryingtosetlocation'></a>I am trying to set location but Excalibur blocks my attempt
 
-If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For Home location is possible to set 2 locations.
+If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For the Home location it is possible to set 2 locations.
 
 For further information read: 
 
@@ -343,9 +344,13 @@ For further information read:
 
 [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
 
-### 3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'>Unsuccessfull Tokenless login on local account
+### 3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'></a>Unsuccessfull Tokenless login on local account
 
-Excalibur works with unique AD atributes in user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur cant determine account, because miss the email attribute. 
+Excalibur works with unique AD attributes in the user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur can't determine the account, because it misses the email attribute
+
+### 3.25. <a name='UnsuccessfulllogintoDasboard'></a>Unsuccessfull login to Dasboard
+
+Login to the dashboard is allowed with online token only. After scanning the login QR, you are informed that login to the dashboard with OTP code is not supported. If you perform online login /Token shows successfully logged/ And you still are not logged into Dashboard, please refresh the webpage on your browser. 
 
 ##  4. <a name='Furthermaterials'></a>Further materials
 

@@ -4,7 +4,7 @@
 
 Excalibur acts as security token for passwordless authentication using your mobile phone to verify authentication factors such as Location, PIN, Fingerprint, Face ID, etc.
 
-To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with 2. Registration
+To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with **Registration**
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -16,7 +16,7 @@ To start using Excalibur you need to install Excalibur mobile phone application 
 
 ### Excalibur login screen
 
-Excalibur login screen is simple User Interface which core component is dynamically changing QR code.
+Excalibur login screen is simple User Interface whose core component is dynamically changing QR code.
 
 From login screen you may:
 
@@ -60,7 +60,7 @@ Excalibur allows to register more accounts in different companies /one account p
 2.  Fill in your username, password and click “Register”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
 4.  Confirm registration on your phone by clicking “Register”
-5.  Continue to 2.2 Setting factors
+5.  Continue to Setting factors
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -105,9 +105,9 @@ For logging in you just:
 
 Excalibur enables you to do multiple types of logins:
 
-    3.1. Online Login
-    3.2. OTP Login
-    3.3. Login without Phone
+    1. Online Login
+    2. OTP Login
+    3. Login without Phone
 
 If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen
 
@@ -127,9 +127,9 @@ When both your computer and your phone are online Excalibur executes Online Logi
 1. Scan the Login QR from the screen of your computer with Excalibur mobile phone application
 2. Confirm by providing required authentication factors (PIN, Fingerprint, Face ID)
 3. Computer should log you in automatically, if not:
-    1. Continue to 3.1.1 Static Password, if Excalibur asks for your current password
-    2. Continue to 3.1.2 Expired Password, if your password is expired and Excalibur asks for a new password
-    3. Continue to 3.2 OTP Login if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
+    1. Continue to Static Password, if Excalibur asks for your current password
+    2. Continue to Expired Password, if your password is expired and Excalibur asks for a new password
+    3. Continue to OTP Login if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -191,7 +191,7 @@ When your phone or your PC is offline, the Excalibur application might generate 
   </div>
 </p>
 
-Some time may happen that token displays the same sessions with online or lock indicator. It can indicate that sessions were not correctly pocessed. Excalibur automatically closes expired sessions after five days.
+Sometimes may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after five days.
 
 ### Login without Phone
 
@@ -201,7 +201,7 @@ When you forget your phone you might still log into the computer using Excalibur
 2.  Fill in your username, Excalibur PIN code and the reason why you can’t use Excalibur mobile phone application to log in
 3.  Confirm by clicking the “Login” button
 4.  Wait for the Administrator, Service Desk operator, peer or your superior to confirm the Login
-5.  Based on user’s policy, verifiers have the option to select period on theirs tokens  during which the user can logs without further verification. User just types username, PIN and the reason in this selected period.
+5.  Based on user’s policy, verifiers have the option to select period on theirs tokens  during which the user can log without further verification. User just types username, PIN and the reason in this selected period.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -246,11 +246,11 @@ When accessing services like VPN, SIP clients, or websites Excalibur might ask y
 
 Excalibur application lets you log into computers and confirm actions without password just by using authentication factors
 
-Application entry point is map screen with phone’s current location and list of active sessions. In case of no active sessions, QR scanner is started automatically.
+AApplication entry point is a map screen with the phone's current location and list of active sessions. In case of no active sessions, QR scanner is started automatically.
 
 ### Main Application Menu:
 
-![](images/image16.png)History - detailed list of all authenticated sessions (5.2)
+![](images/image16.png)History - detailed list of all authenticated sessions
 
 ![](images/image24.png)Scanner - scanner for all supported QRs (login, register, …)
 
@@ -331,7 +331,7 @@ When you want to change your PIN code simply:
   </div>
 </p>
 
-In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. 
+In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, the token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -380,7 +380,7 @@ Excalibur application provides to display your password on your registered phone
 
 ### Home locations
 
-To allow work from home scenarios it is possible to set home locations for login to PC Client. By default, Security policy doesnot allow Set location. 
+To allow work from home scenarios it is possible to set home locations for login to PC Client. By default, Security policy does not allow Set location. 
 
 Add Locations
 
@@ -404,13 +404,13 @@ Add Locations
   </div>
 </p>
 
- Remove Locations
+**Remove Locations**
 
 1.  Navigate to “Home geofences”.
-2.  Select location which you want to delete and click on it.
+2.  Select the location which you want to delete and click on it.
 3.  For confirm click on “Remove geofence”
 
-If company's policy limits the number of defined Home geofences and the user tries to define more than allowed a warning will be displayed.
+If a company's policy limits the number of defined Home geofences and the user tries to define more than allowed, a warning will be displayed.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -426,7 +426,7 @@ If company's policy limits the number of defined Home geofences and the user tri
   </div>
 </p>
 
-Providing of location /GPS/ have to be enabled to set Home location. If it is disabled then app asks you to enable it. If you deny permission, the alert dialogue shows up
+Providing of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -450,7 +450,7 @@ If you have any problem with Excalibur application, you have an option to send r
 2.  Scroll screen
 3.  Click on “Report a problem”
 4.  Type  your email if you want to be contacted by developer
-5.  Describe your problem and send report with “Send” button at right top.
+5.  Describe your problem and send a report with “Send” button at the right top.
 6.  To send a report, "Usage & Diagnostics" has to be enabled.  If not, application asks you to allow it. 
 
 <p>
@@ -469,7 +469,7 @@ If you have any problem with Excalibur application, you have an option to send r
 
 ### Usage & Diagnostics
 
-If some eroor occurred, applications allows to sent Token's logs to vedndor.
+If some error occurred, the application allows to send Token's logs to the vendor.
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> button
 2.  Click on "Usage & Diagnostics" and enable it
@@ -490,7 +490,7 @@ If some eroor occurred, applications allows to sent Token's logs to vedndor.
 
 ### Map Theme
 
-Since version 3.2.7, Excalibur application provides option to set the colour of Map theme on main screen of application and colour of Map on Home geofences.
+Since version 3.2.7, Excalibur application provides an option to set the colour of Map theme on main screen of application and colour of Map on Home geofences.
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
 2.  Click on Map Theme
@@ -521,7 +521,7 @@ Since version 3.2.7, Excalibur application provides option to set the colour of 
 
 Excalibur application provides option to disable / enable Run on background and Vibrations. By default, these settings are enabled.
 
-Run on background
+**Run on background**
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
 2.  Click on “Background running” button
@@ -542,7 +542,7 @@ Run on background
 </p>
 
 
-Vibrations
+**Vibrations**
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
 2.  Click on “Vibration” button
@@ -562,7 +562,7 @@ Note: Run on background improves better app speed when launches. App doesn’t c
 
 ### Termination of App
 
-To close application follow steps
+To close application follow steps:
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> and scroll down
 2.  Click on “Exit App” button
@@ -584,10 +584,10 @@ To close application follow steps
 
 ### Detection of mock location
 
-When Excalibur detects mock location the app shows an information dialogue on main screen as well as on each action screen when factors are checked. 
-Following funcionalities are limited:
+When Excalibur detects mock location the app shows an information dialogue on the main screen as well as on each action screen when factors are checked. 
+Following functionalities are limited:
 
-1.  User can not see own position on the map.
+1.  Users can not see their own position on the map.
 2.  Set Home location is blocked. 
 
 <p>
@@ -605,7 +605,7 @@ Following funcionalities are limited:
 
 Application contains detection of rooted devices
 
-When device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its  actual position on the map. Another functionalities are enabled.
+When the device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its actual position on the map. Other functionalities are enabled.
 
 While you see this information dialogue, check your device please. Your data may be corrupted!!
 
@@ -619,7 +619,7 @@ While you see this information dialogue, check your device please. Your data may
 
 ### About app
 
-Since version 3.4.2 the app shows information about app and of libraries of third parts whichare used.
+Since version 3.4.2 the app shows information about app and libraries of third parties which are used.
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> and scroll down
 2.  Click on “About App” button
@@ -661,13 +661,13 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
 
 ### Peer verification
 
-Peer verification is special type of action when two peers confirm action of theirs colleague and can be used for each action of Excalibur.
+Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.
 
 ## Help
 
 ### Tutorial
 
-After succesful first registration, the tutorial shows up. It provides quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If user closes the tutorial on any step, the tutorial shows up again after successful action.
+After successful first registration, the tutorial shows up. It provides a quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If the user closes the tutorial on any step, the tutorial shows up again after successful action.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -688,7 +688,7 @@ After succesful first registration, the tutorial shows up. It provides quick gui
 
 ### Learn more button
 
-This button is shown on the scanner sreen or on the screen when action is timeouted or blocked. By clicking on **Learn more** button, you can find an explanation about Login or why the action has not been successful and how to resolve a problem. If the problem still persists, please contact your administrator.
+This button is shown on the scanner screen or on the screen when action is timeouted or blocked. By clicking on **Learn more** button, you can find an explanation about Login or why the action has not been successful and how to resolve a problem. If the problem still persists, please contact your administrator.
 
 **Scanner**:
 <p>
@@ -740,7 +740,7 @@ For OTP login to the computer is necessary to execute the first online login. Du
 
 ### Token update 
 
-If a new version of Excalibur token is released, and you launch the token then you will be informed about a new update. To update an application, click on Update button, following you will be redirected to the store from where token can be updated.
+If a new version of Excalibur token is released, and you launch the token then you will be informed about a new update. To update an application, click on Update button, following you will be redirected to the store from where the token can be updated.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -752,7 +752,7 @@ If a new version of Excalibur token is released, and you launch the token then y
 
 ### Problem detected
 
-This dialogue is shown while your attempts for action are unsuccessful. It may indicate a network connection problem. By clicking on the **Exit** button, the app will be killed. Then launch app and try your attempt again.
+This dialogue is shown while your attempts for action are unsuccessful. It may indicate a network connection problem. By clicking on the **Exit** button, the app will be killed. Then launch the app and try your attempt again.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -764,7 +764,7 @@ This dialogue is shown while your attempts for action are unsuccessful. It may i
 
 ### Biometry has been changed
 
-When biometry on iOS device has been changed, Excalibur token detects it and asks a user to Reset PIN. Then biometry will be initialized. If initialization of biometry failed, it can indicate problem with security enclave on device.
+When biometry on iOS device has been changed, Excalibur token detects it and asks a user to Reset PIN. Then biometry will be initialized. If initialization of biometry failed, it can indicate problem with security enclave on the device.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -779,12 +779,12 @@ When biometry on iOS device has been changed, Excalibur token detects it and ask
 
 ### Delete Account
 
-Excalibur allows to delete account from the user's token. User can delete acount on two places.
+Excalibur allows to delete account from the user's token. User can delete account on two places.
 
 1.  In Settings - Touch long with finger on account, dialogue to delete account shows up.
 2.  In User detail - Touch long with finger on account, dialogue to delete account shows up.
 
-In both cases confirm action, and account will be deleted.
+In both cases confirm action, and the account will be deleted.
 
 <p>
   <div class="lightgallery" style="text-align:center;">

@@ -4,7 +4,7 @@ Version 3.3.5
 
 ## Introduction
 
-Excalibur Dashboard is part of Excalibur Enterprise system, which serves to manage activities in Excalibur enviromnent. Excalibur Dashboard contains a several objects which affect the Users's competences in Excalibur enviromnent or allow to User / User group execute a specific action.
+Excalibur Dashboard is part of the Excalibur Enterprise system, which serves to manage activities in the Excalibur environment. Excalibur Dashboard contains several objects which affect the User's competences in Excalibur environment or allow User / User group execute a specific action.
 
 
 **Roles**:
@@ -13,20 +13,20 @@ Superadministrator - First person registered in Excalibur Dashboard.
 
 Administrator - Role who can manage all Excalibur system
 
-Auditor - Role to preview / controll of managing of Excalibur
+Auditor - Role to preview / control of managing of Excalibur
 
 ServiceDesk - Role who has access to specific parts of Excalibur Dashboard for User support.
 
 Manager - Assigned role based on AD setup
 
-User - Every registered user has automatically User or Manager role. It is depend by AD setup. 
+User - Every registered user has an automatically User or Manager role. It is dependent on AD setup. 
 
 For more information read: [Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
 
 
 **Groups**:
 
-Excalibur works with UserGroups for which is possible to assign another groups, roles and policies.
+Excalibur works with UserGroups for which it is possible to assign other groups, roles and policies.
 
 UserGroups - Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default UserGrupa contains all users registered in Excalibur. Default policy is applied on Default UserGroup.
 
@@ -36,7 +36,7 @@ GeofencesGroup - Section where is possible to create GeofenceGroup and assign a 
 
 **Security policies**:
 
-Every user is in Default UserGroup which has a Default policy presetted by Excalibur system. To assign a new policy is necessary:
+Every user is in the Default UserGroup which has a Default policy presetted by the Excalibur system. To assign a new policy is necessary:
 
 1.  Create UserGroup and assign a required users
 
@@ -47,15 +47,15 @@ For more information read: [Excalibur Security Policies Management](../xclbr-sec
 
 **Geofences**:
 
-Excalibur allows to define Location /Geofence/ from where can user execute a specific action. To set a reguired location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.
+Excalibur allows you to define Location /Geofence/ from where a user can execute a specific action. To set a required location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.
 
 For more information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
 
 Type of geofence:
 
-Home - Every user can have 2 location. Home location is possible to set in the User's detail or via its token.
+Home - Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.
 
-Temporary - Temporary location can be used for bussiness meetengs etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.
+Temporary - Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.
 
 Geofence  - Global location setup in Geofence section
 

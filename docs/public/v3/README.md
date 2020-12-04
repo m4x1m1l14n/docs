@@ -3,8 +3,11 @@
 ## White Papers
 [Excalibur White Paper .pdf](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
 
+[Excalibur White Paper](xclbr-whitepaper/README.md)
+
 [Excalibur Tresk White Paper .pdf](https://drive.google.com/file/d/1UlQR_BPEFa5sRIDMDEppT4NuearRFXj3/view?usp=sharing)
 
+[Excalibur Tresk White Paper](xclbr-tresk-whitepaper/README.md)
 
 ## Manuals
 [Excalibur Client Installation Manual](xclbr-client-installation-manual-EN-v1.0/README.md)
@@ -39,9 +42,13 @@
 [Excalibur SAML Integration manual](xclbr-saml/README.md)
 
 ## Trouleshooting
-[Excalibur Errors Manual .pdf](https://drive.google.com/file/d/1WM3gCJK4WFm5PE1HqfvG8SB5pC4on81m/view?usp=sharing)
+[Excalibur Errors Manual](xclbr-user-manual/README.md)
 
 ## Users Readme
 [EXC USER README EN](xclbr-readme/README.md)
 
 [Excalibur FAQ](xclbr-faq/README.md)
+
+[Excalibur Scenarios Manual for Users](xclbr-how-to/README.md)
+
+[Excalibur Change Logs](xclbr-changelog/README.md)
