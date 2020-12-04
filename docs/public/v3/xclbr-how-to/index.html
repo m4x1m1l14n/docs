@@ -1,0 +1,2083 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/xclbr-how-to/">
+      
+      
+      <link rel="shortcut icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-6.1.6">
+    
+    
+      
+        <title>Excalibur Scenarios Manual for Users - Excalibur Private Docs</title>
+      
+    
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.6910b76c.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.196e0c26.min.css">
+        
+          
+          
+          <meta name="theme-color" content="#4051b5">
+        
+      
+    
+    <link rel="stylesheet" href="../../../css/lightgallery.min.css">
+
+    
+    
+    <script src="../../../js/lightgallery.min.js"></script>
+
+    
+      
+        
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
+        <style>body,input{font-family:"Roboto",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}code,kbd,pre{font-family:"Roboto Mono",SFMono-Regular,Consolas,Menlo,monospace}</style>
+      
+    
+    
+    
+    
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+      
+  
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#excalibur-scenarios-manual-for-users" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header-nav md-grid" aria-label="Header">
+    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Private Docs">
+      
+  <img src="../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header-nav__button md-icon" for="__drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
+    </label>
+    <div class="md-header-nav__title" data-md-component="header-title">
+      
+        <div class="md-header-nav__ellipsis">
+          <span class="md-header-nav__topic md-ellipsis">
+            Excalibur Private Docs
+          </span>
+          <span class="md-header-nav__topic md-ellipsis">
+            
+              Excalibur Scenarios Manual for Users
+            
+          </span>
+        </div>
+      
+    </div>
+    
+      <label class="md-header-nav__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      </label>
+      
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
+      <label class="md-search__icon md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </label>
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" data-md-component="search-reset" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header-nav__source">
+        
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs">
+      
+  <img src="../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    Excalibur Private Docs
+  </label>
+  
+    <div class="md-nav__source">
+      
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+
+  <li class="md-nav__item">
+    <a href="../../.." class="md-nav__link">
+      Home
+    </a>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2" >
+    <label class="md-nav__link" for="nav-2">
+      Version specific docs
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
+      <label class="md-nav__title" for="nav-2">
+        <span class="md-nav__icon md-icon"></span>
+        Version specific docs
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../" class="md-nav__link">
+      V3 (Public)
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3.5/" class="md-nav__link">
+      V3.5
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v4/" class="md-nav__link">
+      V4
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-3" type="checkbox" id="nav-3" >
+    <label class="md-nav__link" for="nav-3">
+      Schemes and diagrams
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Schemes and diagrams" data-md-level="1">
+      <label class="md-nav__title" for="nav-3">
+        <span class="md-nav__icon md-icon"></span>
+        Schemes and diagrams
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/diagrams/" class="md-nav__link">
+      Shemes and Diagrams
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-4" type="checkbox" id="nav-4" >
+    <label class="md-nav__link" for="nav-4">
+      Customers
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Customers" data-md-level="1">
+      <label class="md-nav__title" for="nav-4">
+        <span class="md-nav__icon md-icon"></span>
+        Customers
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/customers/" class="md-nav__link">
+      Customers
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-5" type="checkbox" id="nav-5" >
+    <label class="md-nav__link" for="nav-5">
+      Tools, tips, links
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Tools, tips, links" data-md-level="1">
+      <label class="md-nav__title" for="nav-5">
+        <span class="md-nav__icon md-icon"></span>
+        Tools, tips, links
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/tips/" class="md-nav__link">
+      Tools, tips, links
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-6" type="checkbox" id="nav-6" >
+    <label class="md-nav__link" for="nav-6">
+      Infrastructure
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Infrastructure" data-md-level="1">
+      <label class="md-nav__title" for="nav-6">
+        <span class="md-nav__icon md-icon"></span>
+        Infrastructure
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/infrastructure/" class="md-nav__link">
+      XCLBR infrastructure
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-7" type="checkbox" id="nav-7" >
+    <label class="md-nav__link" for="nav-7">
+      Public
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Public" data-md-level="1">
+      <label class="md-nav__title" for="nav-7">
+        <span class="md-nav__icon md-icon"></span>
+        Public
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/public/" class="md-nav__link">
+      Excalibur Public
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+    <input class="md-nav__toggle md-toggle" data-md-toggle="nav-8" type="checkbox" id="nav-8" >
+    <label class="md-nav__link" for="nav-8">
+      Playground
+      <span class="md-nav__icon md-icon"></span>
+    </label>
+    <nav class="md-nav" aria-label="Playground" data-md-level="1">
+      <label class="md-nav__title" for="nav-8">
+        <span class="md-nav__icon md-icon"></span>
+        Playground
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/playground/" class="md-nav__link">
+      Playground
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3/xclbr-client-installation-manual-EN-v1.0/" class="md-nav__link">
+      Excalibur Client Installation Manual Version 3.3.3
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../../private/v3/xclbr-enterprise-roles-description-EN-v1.4/" class="md-nav__link">
+      Excalibur Enterprise Roles Description Version 1.4
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    Introduction
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#excalibur-application" class="md-nav__link">
+    Excalibur Application
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installation-of-excalibur-application" class="md-nav__link">
+    Installation of Excalibur application
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation of Excalibur application">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-install-application-from-web-browser" class="md-nav__link">
+    How to install application from web browser
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-install-application-from-market" class="md-nav__link">
+    How to install application from market
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run-and-initialization-of-application" class="md-nav__link">
+    Run and initialization of application
+  </a>
+  
+    <nav class="md-nav" aria-label="Run and initialization of application">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#h.ljk99gxchs6v" class="md-nav__link">
+    How to run and initialize Excalibur application
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#main-icon-of-application" class="md-nav__link">
+    Main icon of application
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#application-settings" class="md-nav__link">
+    Application settings
+  </a>
+  
+    <nav class="md-nav" aria-label="Application settings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#run-on-background-android" class="md-nav__link">
+    Run on background - Android
+  </a>
+  
+    <nav class="md-nav" aria-label="Run on background - Android">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disableenable-run-on-background" class="md-nav__link">
+    How to disable/enable “Run on background”
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vibrations" class="md-nav__link">
+    Vibrations
+  </a>
+  
+    <nav class="md-nav" aria-label="Vibrations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disableenable-vibrations" class="md-nav__link">
+    How to disable/enable vibrations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#notifications-ios" class="md-nav__link">
+    Notifications - iOS}
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#usage-diagnostics" class="md-nav__link">
+    Usage &amp; Diagnostics
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#language" class="md-nav__link">
+    Language
+  </a>
+  
+    <nav class="md-nav" aria-label="Language">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-change-language" class="md-nav__link">
+    How to change language
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#map-theme" class="md-nav__link">
+    Map theme
+  </a>
+  
+    <nav class="md-nav" aria-label="Map theme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-change-map-theme" class="md-nav__link">
+    How to change map theme
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#report-a-problem" class="md-nav__link">
+    Report a problem
+  </a>
+  
+    <nav class="md-nav" aria-label="Report a problem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-report-a-problem" class="md-nav__link">
+    How to report a problem
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#home-geofences-settings" class="md-nav__link">
+    Home geofences settings
+  </a>
+  
+    <nav class="md-nav" aria-label="Home geofences settings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-create-location" class="md-nav__link">
+    How to create Location
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-remove-locations" class="md-nav__link">
+    How to remove Locations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#application-and-server-version-and-library-review" class="md-nav__link">
+    Application and server version and Library review
+  </a>
+  
+    <nav class="md-nav" aria-label="Application and server version and Library review">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-show-version-of-mobile-application-and-server-version" class="md-nav__link">
+    How to show version of mobile application and server version
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-show-version-of-mobile-application" class="md-nav__link">
+    How to show version of mobile application
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-show-third-party-libraries" class="md-nav__link">
+    How to show third party libraries
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#h.l9d8epg2zekh" class="md-nav__link">
+    User’s data review
+  </a>
+  
+    <nav class="md-nav" aria-label="User’s data review">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-show-account-details" class="md-nav__link">
+    How to show account details
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reset-pin" class="md-nav__link">
+    Reset PIN
+  </a>
+  
+    <nav class="md-nav" aria-label="Reset PIN">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-reset-pin" class="md-nav__link">
+    How to reset PIN
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#show-password" class="md-nav__link">
+    Show password
+  </a>
+  
+    <nav class="md-nav" aria-label="Show password">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-show-password" class="md-nav__link">
+    How to show password
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connection-to-server" class="md-nav__link">
+    Connection to server
+  </a>
+  
+    <nav class="md-nav" aria-label="Connection to server">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-connection" class="md-nav__link">
+    How to check connection
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#session-history" class="md-nav__link">
+    Session history
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-session-history" class="md-nav__link">
+    How to check session history
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#application-termination-android" class="md-nav__link">
+    Application termination - Android
+  </a>
+  
+    <nav class="md-nav" aria-label="Application termination - Android">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-close-application-1" class="md-nav__link">
+    How to close application 1}
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-close-application-2" class="md-nav__link">
+    How to close application 2
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loginunlock-and-logoutlock-pc" class="md-nav__link">
+    Login/unlock and logout/lock PC
+  </a>
+  
+    <nav class="md-nav" aria-label="Login/unlock and logout/lock PC">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#online-login" class="md-nav__link">
+    Online Login
+  </a>
+  
+    <nav class="md-nav" aria-label="Online Login">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#static-password" class="md-nav__link">
+    Static password
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#change-of-expired-password" class="md-nav__link">
+    Change of expired password
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#login-with-otp-password" class="md-nav__link">
+    Login with OTP password
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#login-without-phone" class="md-nav__link">
+    Login without Phone
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#session-termination-locklogout" class="md-nav__link">
+    Session termination (lock/logout)
+  </a>
+  
+    <nav class="md-nav" aria-label="Session termination (lock/logout)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-locklogout-session" class="md-nav__link">
+    How to lock/logout session
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-unlocklogout-session" class="md-nav__link">
+    How to unlock/logout session
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dashboard" class="md-nav__link">
+    Dashboard
+  </a>
+  
+    <nav class="md-nav" aria-label="Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#login-to-dashboard" class="md-nav__link">
+    Login to Dashboard
+  </a>
+  
+    <nav class="md-nav" aria-label="Login to Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-login-to-dashboard" class="md-nav__link">
+    How to login to dashboard
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-register-from-dashboard" class="md-nav__link">
+    How to register from dashboard
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#users" class="md-nav__link">
+    Users
+  </a>
+  
+    <nav class="md-nav" aria-label="Users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-sessions" class="md-nav__link">
+    How to check user’s sessions
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-actions" class="md-nav__link">
+    How to check user’s actions
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-incidents" class="md-nav__link">
+    How to check user’s incidents
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-account" class="md-nav__link">
+    How to check user’s account
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-tokens" class="md-nav__link">
+    How to check user’s tokens
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-computer" class="md-nav__link">
+    How to check user’s computer
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-pam-applications" class="md-nav__link">
+    How to check user’s PAM applications
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-run-pam-application-from-users-detail" class="md-nav__link">
+    How to run PAM application from user’s detail
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-groups" class="md-nav__link">
+    How to check user’s groups
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-roles" class="md-nav__link">
+    How to check user’s roles
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-users-subordinates" class="md-nav__link">
+    How to check user’s subordinates
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-set-location" class="md-nav__link">
+    How to set location
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-add-home-temporary-location" class="md-nav__link">
+    How to add Home / Temporary Location
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-edit-home-temporary-locations-1" class="md-nav__link">
+    How to edit Home / Temporary Locations 1
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-edit-home-temporary-locations-2" class="md-nav__link">
+    How to edit Home / Temporary Locations 2
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-change-temporary-validation-date-1" class="md-nav__link">
+    How to change temporary validation date 1
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-change-temporary-validation-date-2" class="md-nav__link">
+    How to change temporary validation date 2
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-remove-hometemporary-locations-1" class="md-nav__link">
+    How to remove Home/Temporary locations 1
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-remove-hometemporary-locations-2" class="md-nav__link">
+    How to remove Home/Temporary locations 2
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-change-map-layer" class="md-nav__link">
+    How to change map layer
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#actions" class="md-nav__link">
+    Actions
+  </a>
+  
+    <nav class="md-nav" aria-label="Actions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-actions" class="md-nav__link">
+    How to check Actions
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-filter-actions" class="md-nav__link">
+    How to filter Actions
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sessions" class="md-nav__link">
+    Sessions
+  </a>
+  
+    <nav class="md-nav" aria-label="Sessions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-sessions" class="md-nav__link">
+    How to check Sessions
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-locklogout-session-from-sessions-menu" class="md-nav__link">
+    How to lock/logout session from Sessions menu
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pam-optional" class="md-nav__link">
+    PAM - optional
+  </a>
+  
+    <nav class="md-nav" aria-label="PAM - optional">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-pam-application-1" class="md-nav__link">
+    How to check PAM application 1
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-pam-application-2" class="md-nav__link">
+    How to check PAM application 2
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-run-pam-application-from-pam-section-1" class="md-nav__link">
+    How to run PAM application from PAM section 1
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-terminate-pam-session" class="md-nav__link">
+    How to terminate PAM session
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#h.pzalr4xln3dz" class="md-nav__link">
+    How to run PAM application from PAM section 2
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-display-pam-details" class="md-nav__link">
+    How to display PAM details
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-view-pam-session" class="md-nav__link">
+    How to view PAM session
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-download-typescript-of-pam-session-ssh" class="md-nav__link">
+    How to download typescript of PAM session /SSH/
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-download-typescript-timing-of-pam-session-ssh" class="md-nav__link">
+    How to download typescript timing of PAM session /SSH/
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-display-users-who-use-specific-pam-application" class="md-nav__link">
+    How to display users who use specific PAM application
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-display-groups-where-specific-pam-application-is-assigned" class="md-nav__link">
+    How to display groups where specific PAM application is assigned
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-download-file-available-on-ssh" class="md-nav__link">
+    How to download file (available on SSH)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-upload-file-available-on-ssh" class="md-nav__link">
+    How to upload file (available on SSH)
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-check-transfered-files" class="md-nav__link">
+    How to check transfered files
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-download-transferred-files" class="md-nav__link">
+    How to download transferred files
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-search-word-in-pam-sessions" class="md-nav__link">
+    How to search word in PAM sessions
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                  <a href="https://github.com/excalibur-enterprise/docs/edit/master/docs/public/v3/xclbr-how-to/README.md" title="Edit this page" class="md-content__button md-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25z"/></svg>
+                  </a>
+                
+                
+                <h1 id="excalibur-scenarios-manual-for-users">Excalibur Scenarios Manual for Users<a class="headerlink" href="#excalibur-scenarios-manual-for-users" title="Permanent link">&para;</a></h1>
+<p>Version 1.5</p>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>This document describes step by step how to use Excalibur, how to register an account, login, logout, actions in Dashboard interface, and how to use Excalibur application on mobile phone. The PAM section is an optional item for customers.</p>
+<h2 id="excalibur-application">Excalibur Application<a class="headerlink" href="#excalibur-application" title="Permanent link">&para;</a></h2>
+<p>For full use of Excalibur, you need to have Excalibur Enterprise installed on your phone. The application is available for Android and iOS mobile platforms that can be downloaded from Google Play and Apple Store. Supported versions of mobile platform are Android 4.3 and up and iOS 9 and up. Recommended version of Android is Android 6.0 due to fingerprint support.</p>
+<p>Open your mobile browser / Chrome, Safari, Opera, etc. / and type <a href="https://www.google.com/url?q=http://www.xclbr.com/get/&amp;sa=D&amp;ust=1607089782858000&amp;usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM">www.xclbr.com/get/</a>, you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.</p>
+<h2 id="installation-of-excalibur-application">Installation of Excalibur application<a class="headerlink" href="#installation-of-excalibur-application" title="Permanent link">&para;</a></h2>
+<h4 id="how-to-install-application-from-web-browser">How to install application from web browser<a class="headerlink" href="#how-to-install-application-from-web-browser" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Type to browser     <a href="https://www.google.com/url?q=http://www.xclbr.com/get/&amp;sa=D&amp;ust=1607089782858000&amp;usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM">www.xclbr.com/get/</a> and     confirm the market</li>
+<li>Click on “Install” button and install application</li>
+<li>Click on “Open” button to run application</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image7.jpg">
+      <img alt="!Description" src="images/image7.jpg" width="30%" />
+    </a>
+      <a href="images/image15.jpg">
+      <img alt="!Description" src="images/image15.jpg" width="30%" />
+    </a>
+      <a href="images/image12.jpg">
+      <img alt="!Description" src="images/image12.jpg" width="30%" />
+    </a>
+  </div>
+</p>
+
+<h4 id="how-to-install-application-from-market">How to install application from market<a class="headerlink" href="#how-to-install-application-from-market" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Run market /Google Play, Apple store/ and find Excalibur 3.0 application</li>
+<li>Click on “Install” button and install application</li>
+<li>Click on “Open” button to run application</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image13.jpg">
+      <img alt="!Description" src="images/image13.jpg" width="30%" />
+    </a>
+      <a href="images/image21.jpg">
+      <img alt="!Description" src="images/image21.jpg" width="30%" />
+    </a>
+      <a href="images/image9.jpg">
+      <img alt="!Description" src="images/image9.jpg" width="30%" />
+    </a>
+  </div>
+</p>
+
+<h3 id="run-and-initialization-of-application">Run and initialization of application<a class="headerlink" href="#run-and-initialization-of-application" title="Permanent link">&para;</a></h3>
+<p>After installation is necessary to initialize mobile phone /token/ for
+Excalibur.</p>
+<h4 class="c5" id="h.ljk99gxchs6v">How to run and initialize Excalibur application<a class="headerlink" href="#h.ljk99gxchs6v" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click on Excalibur icon to run application on mobile phone.</li>
+<li>You will be asked to allow the camera usage to Excalibur application. Allow it</li>
+<li>Click on “Register” button on Excalibur CPUI /PC Client/.</li>
+<li>Click on “Next” button</li>
+<li>Type in username and password and confirm by “Register” button</li>
+<li>Scan registration QR code from PC client</li>
+<li>Confirm registration</li>
+<li>You will be asked to allow the position usage to Excalibur application. Allow it</li>
+<li>Provide required authentication factors: Fingerprint / Face ID and PIN</li>
+<li>You should be registered  </li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image24.png">
+      <img alt="!Description" src="images/image24.png" width="30%" />
+    </a>
+      <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" width="30%" />
+    </a>
+      <a href="images/image1.png">
+      <img alt="!Description" src="images/image1.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+<h3 id="main-icon-of-application">Main icon of application<a class="headerlink" href="#main-icon-of-application" title="Permanent link">&para;</a></h3>
+<p><img align="center" src="images/image17.png" width="24px"> History - detailed list of all authenticated sessions.</p>
+<p><img align="center" src="images/image2.png" width="24px"> Scanner - scanner for all supported QRs (login, register, …)</p>
+<p><img align="center" src="images/image4.png" width="24px"> Settings - list of all registered companies (identities) with appropriate actions</p>
+<h3 id="application-settings">Application settings<a class="headerlink" href="#application-settings" title="Permanent link">&para;</a></h3>
+<h4 id="run-on-background-android">Run on background - Android<a class="headerlink" href="#run-on-background-android" title="Permanent link">&para;</a></h4>
+<p>Android Excalibur application provides to disable/enable background running on mobile. Enabling improves application speed.</p>
+<h5 id="how-to-disableenable-run-on-background">How to disable/enable “Run on background”<a class="headerlink" href="#how-to-disableenable-run-on-background" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Disable or enable “Run on background”</li>
+</ol>
+<h4 id="vibrations">Vibrations<a class="headerlink" href="#vibrations" title="Permanent link">&para;</a></h4>
+<p>Excalibur provides to disable/enable vibrations of mobile. When you scan the QR code or provide factors, vibrations are used.</p>
+<h5 id="how-to-disableenable-vibrations">How to disable/enable vibrations<a class="headerlink" href="#how-to-disableenable-vibrations" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Disable or enable “Vibrations”</li>
+</ol>
+<h4 id="notifications-ios">Notifications - iOS}<a class="headerlink" href="#notifications-ios" title="Permanent link">&para;</a></h4>
+<p>iOS Excalibur application provides to disable/enable notifications on token. Notifications are required to work properly</p>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Disable or enable “Notifications”</li>
+</ol>
+<h4 id="usage-diagnostics">Usage &amp; Diagnostics<a class="headerlink" href="#usage-diagnostics" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides option to send data from User’s phone to the Vendor.</p>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Disable or enable “Usage &amp; Diagnostics”</li>
+</ol>
+<h4 id="language">Language<a class="headerlink" href="#language" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides a change of language in English or Slovak
+version.</p>
+<h5 id="how-to-change-language">How to change language<a class="headerlink" href="#how-to-change-language" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on “Language”</li>
+<li>Select language</li>
+</ol>
+<h4 id="map-theme">Map theme<a class="headerlink" href="#map-theme" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides an option to set the theme of Map on main screen of application and theme of Map on Home geofences. You can choose between dark and light theme</p>
+<h5 id="how-to-change-map-theme">How to change map theme<a class="headerlink" href="#how-to-change-map-theme" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on Map Theme</li>
+<li>Select required theme</li>
+</ol>
+<h4 id="report-a-problem">Report a problem<a class="headerlink" href="#report-a-problem" title="Permanent link">&para;</a></h4>
+<p>If you have a problem with the application, you have an option to report a problem.</p>
+<h5 id="how-to-report-a-problem">How to report a problem<a class="headerlink" href="#how-to-report-a-problem" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on “Report a problem”</li>
+<li>If you want to be contacted by developer, type email</li>
+<li>Describe your problem and send your message by clicking on the “Send” button at the top right</li>
+</ol>
+<h4 id="home-geofences-settings">Home geofences settings<a class="headerlink" href="#home-geofences-settings" title="Permanent link">&para;</a></h4>
+<p>If home office is allowed, then it is an option to set home location for logging to PC Client</p>
+<h5 id="how-to-create-location">How to create Location<a class="headerlink" href="#how-to-create-location" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px">   </li>
+<li>Select “Home geofences”</li>
+<li>Search your address using the “Search address” bar, the result will be displayed on the map.</li>
+<li>Tap on selected place and confirm by “Add geofence”</li>
+</ol>
+<h5 id="how-to-remove-locations">How to remove Locations<a class="headerlink" href="#how-to-remove-locations" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings</li>
+<li>Select “Home geofences”</li>
+<li>Select the location which you want to delete and click on it.</li>
+<li>Click on “Remove geofences” to delete location</li>
+</ol>
+<p>If a company's policy limits the number of defined Home Locations and the user tries to define more than allowed a warning will be displayed.</p>
+<h4 id="application-and-server-version-and-library-review">Application and server version and Library review<a class="headerlink" href="#application-and-server-version-and-library-review" title="Permanent link">&para;</a></h4>
+<p>In the token you can find information about Application and third party libraries.</p>
+<h5 id="how-to-show-version-of-mobile-application-and-server-version">How to show version of mobile application and server version<a class="headerlink" href="#how-to-show-version-of-mobile-application-and-server-version" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on selected company</li>
+<li>At bottom rows are shown information about last registration (date, time), version of Excalibur server and mobile application  </li>
+</ol>
+<h5 id="how-to-show-version-of-mobile-application">How to show version of mobile application<a class="headerlink" href="#how-to-show-version-of-mobile-application" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Scroll down and go to the About app.</li>
+</ol>
+<h5 id="how-to-show-third-party-libraries">How to show third party libraries<a class="headerlink" href="#how-to-show-third-party-libraries" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Scroll down and go to the About app.</li>
+</ol>
+<h4 class="c5" id="h.l9d8epg2zekh">User’s data review<a class="headerlink" href="#h.l9d8epg2zekh" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides details of your registered account on token.</p>
+<h5 id="how-to-show-account-details">How to show account details<a class="headerlink" href="#how-to-show-account-details" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on selected company</li>
+<li>Select user’s account</li>
+<li>
+<p>At bottom rows are shown information about user’s account such as:</p>
+</li>
+<li>
+<p>Login as - name which you use to login</p>
+</li>
+<li>Full name - Your name and surname</li>
+<li>E-Mail - mail address which is used</li>
+<li>Domain - domain where your account registered is</li>
+<li>Type - Type of your account (Local / Active Directory)</li>
+<li>Manager - In case that manager has been assigned to user</li>
+</ol>
+<h4 id="reset-pin">Reset PIN<a class="headerlink" href="#reset-pin" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides a reset PIN in your device. If you use multicompany, PIN code is same for booth company</p>
+<h5 id="how-to-reset-pin">How to reset PIN<a class="headerlink" href="#how-to-reset-pin" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings<img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on “Reset PIN”</li>
+<li>Confirm by providing required authentication factors (PIN, fingerprint, Face ID)</li>
+<li>Enter your new PIN code</li>
+</ol>
+<p>If it is necessary to reset PIN, then it is necessary to provide all required factors /Fingerprint or FaceID/ and PIN.</p>
+<h4 id="show-password">Show password<a class="headerlink" href="#show-password" title="Permanent link">&para;</a></h4>
+<p>Excalibur application provides to display your password on your registered phone. This option can be enabled or disabled by company's security policies.</p>
+<h5 id="how-to-show-password">How to show password<a class="headerlink" href="#how-to-show-password" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>Click on selected company</li>
+<li>Click on your account</li>
+<li>Click on “Show password”</li>
+<li>Provide required authentication factors</li>
+</ol>
+<h3 id="connection-to-server">Connection to server<a class="headerlink" href="#connection-to-server" title="Permanent link">&para;</a></h3>
+<p>User has an option to check connection of his/her token to Excalibur server</p>
+<h4 id="how-to-check-connection">How to check connection<a class="headerlink" href="#how-to-check-connection" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click on application settings <img align="center" src="images/image4.png" width="24px"></li>
+<li>If you see green dot next to your company, token is connected to server</li>
+<li>If you see red dot next to your company, token is not connected to server</li>
+</ol>
+<h4 id="session-history">Session history<a class="headerlink" href="#session-history" title="Permanent link">&para;</a></h4>
+<p>Excalibur lets you inspect your session history</p>
+<h4 id="how-to-check-session-history">How to check session history<a class="headerlink" href="#how-to-check-session-history" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click on <img align="center" src="images/image17.png" width="24px"> Session History button on the left side of bottom panel</li>
+<li>Scroll through your session history or change the month</li>
+<li>Select specific session to see it on the map and see session details</li>
+</ol>
+<h3 id="application-termination-android">Application termination - Android<a class="headerlink" href="#application-termination-android" title="Permanent link">&para;</a></h3>
+<p>You can close Excalibur application as follows</p>
+<h4 id="how-to-close-application-1">How to close application 1}<a class="headerlink" href="#how-to-close-application-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click on <img align="center" src="images/image4.png" width="24px"> application settings button and scroll down</li>
+<li>Click on the “Exit App” button</li>
+<li>Click on the Exit button to terminate application. Application doesn't run on background if “Run on background” is set up</li>
+</ol>
+<h4 id="how-to-close-application-2">How to close application 2<a class="headerlink" href="#how-to-close-application-2" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Click on the “Home”button on the phone. Application may run on background if “Run on background” is set up</li>
+</ol>
+<h2 id="loginunlock-and-logoutlock-pc">Login/unlock and logout/lock PC<a class="headerlink" href="#loginunlock-and-logoutlock-pc" title="Permanent link">&para;</a></h2>
+<h3 id="online-login">Online Login<a class="headerlink" href="#online-login" title="Permanent link">&para;</a></h3>
+<p>When both your computer and your phone are online Excalibur executes Online Login which after confirming authentication factors logs you in automatically</p>
+<ol>
+<li>Click on <img align="center" src="images/image2.png" width="24px"> scanner button and scan the Login QR from the screen of your computer with Excalibur mobile phone application</li>
+<li>Confirm by providing required authentication factors (PIN, fingerprint, Face ID)</li>
+<li>Computer should log you in automatically, if not: <ol>
+<li>Continue to Static Password if Excalibur asks for your current password</li>
+<li>Continue to Expired Password if your password is expired and Excalibur asks for a new password</li>
+<li>Continue to OTP Login if Excalibur generates OTP code</li>
+</ol>
+</li>
+</ol>
+<h4 id="static-password">Static password<a class="headerlink" href="#static-password" title="Permanent link">&para;</a></h4>
+<p>During login Excalibur might ask you for your current User password. In this case:</p>
+<ol>
+<li>Type in your current User password</li>
+<li>Click on the “Login” button</li>
+<li>Computer should log you in automatically</li>
+</ol>
+<h4 id="change-of-expired-password">Change of expired password<a class="headerlink" href="#change-of-expired-password" title="Permanent link">&para;</a></h4>
+<p>When your password expires due to your company’s password policy Excalibur might ask you for the new password. In this case:</p>
+<ol>
+<li>Type in your current User password</li>
+<li>Type in your new User password</li>
+<li>Confirm by clicking the “Change” button</li>
+<li>Computer should log you in automatically</li>
+</ol>
+<h4 id="login-with-otp-password">Login with OTP password<a class="headerlink" href="#login-with-otp-password" title="Permanent link">&para;</a></h4>
+<p>When your phone or your PC is offline, the Excalibur application might generate short OTP code with expiration instead of logging you in automatically. In that case:</p>
+<ol>
+<li>Retype the OTP code into OTP field of your computer’s screen</li>
+<li>Confirm by pressing “ENTER” key on your keyboard or click on confirmation button</li>
+</ol>
+<h3 id="login-without-phone">Login without Phone<a class="headerlink" href="#login-without-phone" title="Permanent link">&para;</a></h3>
+<p>When you forget your phone, you might still log into the computer using Excalibur</p>
+<ol>
+<li>Click on “Forgotten phone” button on your computer’s login screen</li>
+<li>Type in your username, Excalibur PIN code and the reason why you can’t use Excalibur mobile phone application to log in</li>
+<li>Confirm by clicking the “Login” button</li>
+<li>Wait for the Administrator, Service Desk operator or your superior to confirm the Login</li>
+</ol>
+<h3 id="session-termination-locklogout">Session termination (lock/logout)<a class="headerlink" href="#session-termination-locklogout" title="Permanent link">&para;</a></h3>
+<p>Excalibur always shows you all your active sessions and enables you to lock/logout them even if you are away from the computer</p>
+<h4 id="how-to-locklogout-session">How to lock/logout session<a class="headerlink" href="#how-to-locklogout-session" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Choose the online session from session list</li>
+<li>Click on <img align="center" src="images/image22.png" width="24px"> button</li>
+<li>Select “Lock” or “Logout”</li>
+</ol>
+<h4 id="how-to-unlocklogout-session">How to unlock/logout session<a class="headerlink" href="#how-to-unlocklogout-session" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Choose the locked session from session list</li>
+<li>Click on <img align="center" src="images/image22.png" width="24px"> button</li>
+<li>Select “Unlock” or “Logout”</li>
+</ol>
+<p>Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan QR code again to be able to log in.</p>
+<h2 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h2>
+<h3 id="login-to-dashboard">Login to Dashboard<a class="headerlink" href="#login-to-dashboard" title="Permanent link">&para;</a></h3>
+<p>Excalibur provides an option for login to the user's interface / Dashboard.</p>
+<h4 id="how-to-login-to-dashboard">How to login to dashboard<a class="headerlink" href="#how-to-login-to-dashboard" title="Permanent link">&para;</a></h4>
+<ol>
+<li>For login to dashboard type to web browser the address of your Dashboard</li>
+<li>After Dashboard login screen loading, scan QR code with initialized token and provide required factors</li>
+<li>After login you will be redirected to user account</li>
+</ol>
+<h4 id="how-to-register-from-dashboard">How to register from dashboard<a class="headerlink" href="#how-to-register-from-dashboard" title="Permanent link">&para;</a></h4>
+<ol>
+<li>For registration from dashboard type to web browser the address: “addressofyourdashboard/register”</li>
+<li>Type your credentials in format: Domain\username</li>
+<li>Scan registration QR code with initialized token and provide required factors</li>
+<li>After registration you will be redirected to user account</li>
+</ol>
+<p><img align="center" src="images/image20.png"></p>
+<h3 id="users">Users<a class="headerlink" href="#users" title="Permanent link">&para;</a></h3>
+<p>User sees only own data. If user has a Manager role, then sees subordinates data too.</p>
+<h4 id="how-to-check-users-sessions">How to check user’s sessions<a class="headerlink" href="#how-to-check-users-sessions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>User is landed to his/her personal page under user role</li>
+<li>Click on Sessions tab</li>
+<li>Sessions will be shown.</li>
+</ol>
+<p>In the session tab you can check the type of session, date, workstation and location. You can lock or log out last known session</p>
+<h4 id="how-to-check-users-actions">How to check user’s actions<a class="headerlink" href="#how-to-check-users-actions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Actions tab</li>
+<li>There is a list of all actions which user made</li>
+</ol>
+<p>In the Actions tab you can check the type of action, date, workstation. If you click on the selected row of action, detailed information about action will be shown.</p>
+<h4 id="how-to-check-users-incidents">How to check user’s incidents<a class="headerlink" href="#how-to-check-users-incidents" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Incidents tab</li>
+<li>There is a list of all incidents which user made</li>
+</ol>
+<p>In the Incident tab you can check the type of incident, date, workstation, Account. If you click on the selected row of incident, detailed information about the incident will be shown.</p>
+<h4 id="how-to-check-users-account">How to check user’s account<a class="headerlink" href="#how-to-check-users-account" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on the Accounts tab</li>
+<li>Accounts will be shown</li>
+</ol>
+<h4 id="how-to-check-users-tokens">How to check user’s tokens<a class="headerlink" href="#how-to-check-users-tokens" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Tokens tab</li>
+</ol>
+<h4 id="how-to-check-users-computer">How to check user’s computer<a class="headerlink" href="#how-to-check-users-computer" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Computers tab and there is a list of computers which have been used</li>
+</ol>
+<h4 id="how-to-check-users-pam-applications">How to check user’s PAM applications<a class="headerlink" href="#how-to-check-users-pam-applications" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM tab</li>
+</ol>
+<h4 id="how-to-run-pam-application-from-users-detail">How to run PAM application from user’s detail<a class="headerlink" href="#how-to-run-pam-application-from-users-detail" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Switch to PAM tab</li>
+<li>Click on <img align="center" src="images/image18.png" width="24px"> icon of desired application and session will start in a new browser tab</li>
+</ol>
+<h4 id="how-to-check-users-groups">How to check user’s groups<a class="headerlink" href="#how-to-check-users-groups" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on the Groups tab</li>
+<li>Information about user’s groups will be shown</li>
+<li>By clicking on specific group,further information will be shown</li>
+</ol>
+<h4 id="how-to-check-users-roles">How to check user’s roles<a class="headerlink" href="#how-to-check-users-roles" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Roles tab</li>
+<li>Information about user’s roles will be shown</li>
+</ol>
+<h4 id="how-to-check-users-subordinates">How to check user’s subordinates<a class="headerlink" href="#how-to-check-users-subordinates" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Users on left menu</li>
+<li>Click on selected user from list</li>
+<li>Click on Subordinates tab</li>
+<li>By clicking on subordinate, information about user will be shown</li>
+</ol>
+<h4 id="how-to-set-location">How to set location<a class="headerlink" href="#how-to-set-location" title="Permanent link">&para;</a></h4>
+<p>Users may have the option to set their own locations by default policy.</p>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find locality on map</li>
+<li>Click on “+” button at the top right on the map</li>
+<li>Click on selected locality</li>
+<li>Select Type of locality. Home/ Temporary</li>
+<li>For Temporary location set expiration date</li>
+<li>Confirm by clicking on “Create” button</li>
+<li>Scan QR code or confirm Push notification on mobile</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-add-home-temporary-location">How to add Home / Temporary Location<a class="headerlink" href="#how-to-add-home-temporary-location" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on the Locations tab</li>
+<li>Click on “+” button and click on selected place on the map</li>
+<li>Select type of location. If you select Temporary, you select validation date/</li>
+<li>Click on “Create” button</li>
+<li>Scan shown QR code or confirm push notification on mobile phone</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-edit-home-temporary-locations-1">How to edit Home / Temporary Locations 1<a class="headerlink" href="#how-to-edit-home-temporary-locations-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find location on map</li>
+<li>Right click on selected location</li>
+<li>Select “Edit locations”</li>
+<li>Change position by dragging circle or change radius for temporary location by dragging points on circuit</li>
+<li>Click on map</li>
+<li>Confirm changes</li>
+<li>Scan shown QR code or confirm push notification on mobile phone</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-edit-home-temporary-locations-2">How to edit Home / Temporary Locations 2<a class="headerlink" href="#how-to-edit-home-temporary-locations-2" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find location on list</li>
+<li>Click on selected location and click on <img align="center" src="images/image11.png" width="24px"> button</li>
+<li>Change position by dragging circle or change radius for temporary location by dragging points on circuit</li>
+<li>Click on map</li>
+<li>Confirm changes</li>
+<li>Scan shown QR code or confirm push notification on mobile phone</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-change-temporary-validation-date-1">How to change temporary validation date 1<a class="headerlink" href="#how-to-change-temporary-validation-date-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on the Locations tab</li>
+<li>Find locality on map</li>
+<li>Right click on selected temporary location</li>
+<li>Select “Change date”</li>
+<li>Change date by clicking on date and select new date</li>
+<li>Click on “Change” button</li>
+<li>Scan shown QR code or confirm push notification on mobile phone</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-change-temporary-validation-date-2">How to change temporary validation date 2<a class="headerlink" href="#how-to-change-temporary-validation-date-2" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find location on list</li>
+<li>Click on selected temporary location and click on <img align="center" src="images/image6.png" width="24px"> button</li>
+<li>Change date by clicking on date and select new date</li>
+<li>Click on “Change” button</li>
+<li>Scan shown QR code or confirm push notification on mobile phone</li>
+<li>Provide required factors</li>
+</ol>
+<h4 id="how-to-remove-hometemporary-locations-1">How to remove Home/Temporary locations 1<a class="headerlink" href="#how-to-remove-hometemporary-locations-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find location on map</li>
+<li>Right click on selected location</li>
+<li>Select “Remove locations”</li>
+<li>Confirm removing</li>
+</ol>
+<h4 id="how-to-remove-hometemporary-locations-2">How to remove Home/Temporary locations 2<a class="headerlink" href="#how-to-remove-hometemporary-locations-2" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Location tab</li>
+<li>Find location on list</li>
+<li>Click on selected location and click on “x” button</li>
+</ol>
+<h4 id="how-to-change-map-layer">How to change map layer<a class="headerlink" href="#how-to-change-map-layer" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on the Locations tab</li>
+<li>On the bottom left of the map you can switch between layers Map/Hybrid/Styled Map</li>
+<li>Click on selected layer, changes will be shown immediately</li>
+</ol>
+<h3 id="actions">Actions<a class="headerlink" href="#actions" title="Permanent link">&para;</a></h3>
+<h4 id="how-to-check-actions">How to check Actions<a class="headerlink" href="#how-to-check-actions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Actions on left menu</li>
+<li>There is a list of the latest actions which have occurred. Tabs are divided by action</li>
+<li>By clicking on specific row in tab of action, information about action on right side will be shown</li>
+</ol>
+<h4 id="how-to-filter-actions">How to filter Actions<a class="headerlink" href="#how-to-filter-actions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Actions on left menu</li>
+<li>Click on selected tab of action</li>
+<li>Click on <img align="center" src="images/image22.png" width="16px"> button and select criteria (status, users or time)</li>
+</ol>
+<h3 id="sessions">Sessions<a class="headerlink" href="#sessions" title="Permanent link">&para;</a></h3>
+<h4 id="how-to-check-sessions">How to check Sessions<a class="headerlink" href="#how-to-check-sessions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Sessions on left menu</li>
+<li>There is a list of Logged, Active, and Manual sessions, as well as their History divided to tabs</li>
+<li>By selecting of tab and clicking on specific row, you will be redirected to user account with session tab</li>
+</ol>
+<h4 id="how-to-locklogout-session-from-sessions-menu">How to lock/logout session from Sessions menu<a class="headerlink" href="#how-to-locklogout-session-from-sessions-menu" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on Sessions on left menu</li>
+<li>Cover with mouse cursor on selected session, lock and logout buttons will be shown</li>
+<li>Click on lock/logout button and confirm lock/logout</li>
+</ol>
+<h3 id="pam-optional">PAM - optional<a class="headerlink" href="#pam-optional" title="Permanent link">&para;</a></h3>
+<h4 id="how-to-check-pam-application-1">How to check PAM application 1<a class="headerlink" href="#how-to-check-pam-application-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+</ol>
+<h4 id="how-to-check-pam-application-2">How to check PAM application 2<a class="headerlink" href="#how-to-check-pam-application-2" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+</ol>
+<h4 id="how-to-run-pam-application-from-pam-section-1">How to run PAM application from PAM section 1<a class="headerlink" href="#how-to-run-pam-application-from-pam-section-1" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Click on icon of desired application and session will start in a new browser tab</li>
+</ol>
+<h4 id="how-to-terminate-pam-session">How to terminate PAM session<a class="headerlink" href="#how-to-terminate-pam-session" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Close PAM tab on web browser</li>
+</ol>
+<h4 class="c5" id="h.pzalr4xln3dz">How to run PAM application from PAM section 2<a class="headerlink" href="#h.pzalr4xln3dz" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on <img align="center" src="images/image18.png" width="24px"> icon of desired application and session will start in a new browser tab</li>
+</ol>
+<h4 id="how-to-display-pam-details">How to display PAM details<a class="headerlink" href="#how-to-display-pam-details" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the desired application and further details shows up /sessions, actions, incidents, users, groups, history/</li>
+</ol>
+<h4 id="how-to-view-pam-session">How to view PAM session<a class="headerlink" href="#how-to-view-pam-session" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the desired application and session tab shows up</li>
+<li>Go over desired session and click on <img align="center" src="images/image3.png" width="24px">button which shows up</li>
+<li>Click on the <img align="center" src="images/image5.png" width="24px">)button to play the recorded session on browser</li>
+</ol>
+<h4 id="how-to-download-typescript-of-pam-session-ssh">How to download typescript of PAM session /SSH/<a class="headerlink" href="#how-to-download-typescript-of-pam-session-ssh" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the SSH application and session tab shows up</li>
+<li>Go over desired session and click on <img align="center" src="images/image23.png" width="24px">button which shows up</li>
+<li>Typescript will be downloaded immediately</li>
+</ol>
+<h4 id="how-to-download-typescript-timing-of-pam-session-ssh">How to download typescript timing of PAM session /SSH/<a class="headerlink" href="#how-to-download-typescript-timing-of-pam-session-ssh" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the SSH application and session tab shows up</li>
+<li>Go over desired session and click on <img align="center" src="images/image19.png" width="24px">button which shows up</li>
+<li>Typescript timing will be downloaded immediately</li>
+</ol>
+<h4 id="how-to-display-users-who-use-specific-pam-application">How to display users who use specific PAM application<a class="headerlink" href="#how-to-display-users-who-use-specific-pam-application" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the desired application and session tab shows up</li>
+<li>Switch to Users tab to display all users who use this PAM application</li>
+</ol>
+<p>Note: by clicking on specific item further details shows up</p>
+<h4 id="how-to-display-groups-where-specific-pam-application-is-assigned">How to display groups where specific PAM application is assigned<a class="headerlink" href="#how-to-display-groups-where-specific-pam-application-is-assigned" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to List tab</li>
+<li>Click on the name of the desired application and session tab shows up</li>
+<li>Switch to Groups tab to display all groups where PAM application is assigned</li>
+</ol>
+<h4 id="how-to-download-file-available-on-ssh">How to download file (available on SSH)<a class="headerlink" href="#how-to-download-file-available-on-ssh" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Select desired SSH application and run it</li>
+<li>Click on <img align="center" src="images/image8.png" width="24px"> button at the top of the new PAM session tab, and panel shows up</li>
+<li>Click on device</li>
+<li>Select folder by double click</li>
+<li>Doubleclick on selected file. File is downloaded immediately</li>
+</ol>
+<h4 id="how-to-upload-file-available-on-ssh">How to upload file (available on SSH)<a class="headerlink" href="#how-to-upload-file-available-on-ssh" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Select desired SSH application and run it</li>
+<li>Click on <img align="center" src="images/image8.png" width="24px"> button at the top of the new PAM session tab, and panel shows up</li>
+<li>Click on device</li>
+<li>Select folder where file will be uploaded</li>
+<li>Click on the Upload file button and select file from computer. File is uploaded immediately</li>
+</ol>
+<h4 id="how-to-check-transfered-files">How to check transfered files<a class="headerlink" href="#how-to-check-transfered-files" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to File transfers tab and there is a list of User’s files which were transferred</li>
+</ol>
+<h4 id="how-to-download-transferred-files">How to download transferred files<a class="headerlink" href="#how-to-download-transferred-files" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to File transfers tab and there is a list of User’s files which were transferred</li>
+<li>Click on desired file and file is downloaded immediately</li>
+</ol>
+<h4 id="how-to-search-word-in-pam-sessions">How to search word in PAM sessions<a class="headerlink" href="#how-to-search-word-in-pam-sessions" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Login to dashboard under User account</li>
+<li>Click on PAM on left menu and Resource tab shows up</li>
+<li>Switch to Fulltext search tab</li>
+<li>Type desired keyword into Search bar. User’s sessions which include keywords are shown immediately.</li>
+<li>Hover by mouse cursor over required session and click on the <img align="center" src="images/image3.png" width="24px"> button, to play the required session. Blue highlighted interval on timeline is the place of required keyword you search</li>
+</ol>
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+      </main>
+      
+        
+<footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+          </div>
+        
+        Made with
+        <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+          Material for MkDocs
+        </a>
+      </div>
+      
+  <div class="md-footer-social">
+    
+      
+      
+        
+        
+      
+      <a href="https://github.com/excalibur-enterprise/docs" target="_blank" rel="noopener" title="github.com" class="md-footer-social__link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
+      </a>
+    
+  </div>
+
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    
+    
+      <script src="../../../assets/javascripts/vendor.fd16492e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.7836ba4d.min.js"></script><script id="__lang" type="application/json">{"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}</script>
+      
+      <script>
+        app = initialize({
+          base: "../../..",
+          features: ['tabs'],
+          search: Object.assign({
+            worker: "../../../assets/javascripts/worker/search.4ac00218.min.js"
+          }, typeof search !== "undefined" && search)
+        })
+      </script>
+      
+    
+    <script>
+    var elements = document.getElementsByClassName("lightgallery");
+    for(var i=0; i<elements.length; i++) {
+       lightGallery(elements[i]);
+    }
+    </script>
+
+  </body>
+</html>
