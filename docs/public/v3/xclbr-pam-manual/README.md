@@ -314,6 +314,26 @@ Enable file transfer: If you want to transfer file, check this option and fill t
      </div>
 </p>
 
+#### WEB type
+
+Web type uses a HTTP Proxy protocol and provides an accesss to resources with recording of user's activity.
+
+Name: Name of application
+
+Type: Web
+
+Hostname: IP or hostname
+
+Recording time limit: Time limit how long will be recorded session stored on the server
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image71.png">
+      <img alt="!Description" src="images/image71.png" />
+    </a>
+     </div>
+</p>
+
 #### Tresk 
 
 TRESK allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration. TRESK is responsible for establishing and managing connections between Target and TRESK-Server, either via TRESK-Client or TRESK-V3-VM. For more information about TRESK se [Tresk Manual](https://www.google.com/url?q=https://docs.google.com/document/d/1W93BMFVofrCdLBofPTwKCBeM9vY6_UE5-pS5ivuJPmY/edit?usp%3Dsharing&sa=D&ust=1598363730506000&usg=AOvVaw3J8iKdcjxENha5QE4amf8N)
@@ -567,8 +587,7 @@ Excalibur PAM is able to monitor the user input and terminate the session when t
      </div>
 </p>
 
-To add a rule for detection, click on the + button and define the
-fields:
+To add a rule for detection, click on the + button and define the fields:
 
 Name: Name of the rule
 

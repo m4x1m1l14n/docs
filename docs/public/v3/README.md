@@ -49,6 +49,8 @@
 
 [Excalibur FAQ](xclbr-faq/README.md)
 
-[Excalibur Scenarios Manual for Users](xclbr-how-to/README.md)
+[Excalibur Scenarios Manual for Users (How to)](xclbr-how-to/README.md)
+
+[Excalibur Scenarios Manual for Administrators (How to)](xclbr-how-to-administrator/README.md)
 
 [Excalibur Change Logs](xclbr-changelog/README.md)

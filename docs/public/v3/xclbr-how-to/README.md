@@ -1,6 +1,6 @@
 # Excalibur Scenarios Manual for Users
 
-Version 1.5
+Version 3.3.5
 
 ## Introduction
 
@@ -16,7 +16,7 @@ Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.xclbr.com
 
 #### How to install application from web browser
 
-1.  Type to browser     [www.xclbr.com/get/](https://www.google.com/url?q=http://www.xclbr.com/get/&sa=D&ust=1607089782858000&usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM) and     confirm the market
+1.  Type to browser [www.xclbr.com/get/](https://www.google.com/url?q=http://www.xclbr.com/get/&sa=D&ust=1607089782858000&usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM) and confirm the market
 2.  Click on “Install” button and install application
 3.  Click on “Open” button to run application
 
@@ -59,7 +59,7 @@ Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.xclbr.com
 After installation is necessary to initialize mobile phone /token/ for
 Excalibur.
 
-#### How to run and initialize Excalibur application {#h.ljk99gxchs6v .c5}
+#### How to run and initialize Excalibur application
 
 1.  Click on Excalibur icon to run application on mobile phone.
 2.  You will be asked to allow the camera usage to Excalibur application. Allow it
@@ -114,7 +114,7 @@ Excalibur provides to disable/enable vibrations of mobile. When you scan the QR 
 1.  Click on application settings <img align="center" src="images/image4.png" width="24px">
 2.  Disable or enable “Vibrations”
 
-#### Notifications - iOS}
+#### Notifications - iOS
 
 iOS Excalibur application provides to disable/enable notifications on token. Notifications are required to work properly
 
@@ -200,7 +200,7 @@ In the token you can find information about Application and third party librarie
 1.  Click on application settings <img align="center" src="images/image4.png" width="24px">
 2.  Scroll down and go to the About app.
 
-#### User’s data review {#h.l9d8epg2zekh .c5}
+#### User’s data review
 
 Excalibur application provides details of your registered account on token.
 
@@ -267,7 +267,7 @@ Excalibur lets you inspect your session history
 
 You can close Excalibur application as follows
 
-#### How to close application 1}
+#### How to close application 1
 
 1.  Click on <img align="center" src="images/image4.png" width="24px"> application settings button and scroll down
 2.  Click on the “Exit App” button
@@ -590,7 +590,7 @@ Users may have the option to set their own locations by default policy.
 
 1.  Close PAM tab on web browser
 
-#### How to run PAM application from PAM section 2 {#h.pzalr4xln3dz .c5}
+#### How to run PAM application from PAM section 2
 
 4.  Login to dashboard under User account
 5.  Click on PAM on left menu and Resource tab shows up
@@ -649,7 +649,7 @@ Note: by clicking on specific item further details shows up
 4.  Click on the name of the desired application and session tab shows up
 5.  Switch to Groups tab to display all groups where PAM application is assigned
 
-#### How to download file (available on SSH)
+#### How to download file (available on SSH and RDP)
 
 1.  Login to dashboard under User account
 2.  Click on PAM on left menu and Resource tab shows up
@@ -659,7 +659,7 @@ Note: by clicking on specific item further details shows up
 6.  Select folder by double click
 7.  Doubleclick on selected file. File is downloaded immediately
 
-#### How to upload file (available on SSH)
+#### How to upload file (available on SSH and RDP)
 
 1.  Login to dashboard under User account
 2.  Click on PAM on left menu and Resource tab shows up
