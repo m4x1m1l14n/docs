@@ -13,6 +13,13 @@ Confidential (not public) - Here comes internal documents (config files, setting
 ## Schemes and diagrams
 Confidential (not public) - [Here](diagrams/README.md) comes in progress diagrams, schemes, etc.
 
+## Whitepapers 
+Excalibur Whitepaper - [Editable version](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit?usp=sharing)
+
+Excalibur Tresk Whitepaper - [Editable version](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit?usp=sharing)
+
+Excalibur DB HA / BKP Whitepaper - [Editable version](https://docs.google.com/document/d/1W93BMFVofrCdLBofPTwKCBeM9vY6_UE5-pS5ivuJPmY/edit?usp=sharing)
+
 ## Customers
 Confidential (not public) - [Here](customers/README.md) comes customer related documents (internal documents, ).
 
