@@ -11,6 +11,8 @@ $ NODE_ENV=production node dist/service.js
 ### Reference
 - [https://flaviocopes.com/node-difference-dev-prod/](https://flaviocopes.com/node-difference-dev-prod/)
 
+## [Excalibur actions](actions/README.md)
+
 ## [Excalibur architecture](architecture/README.md)
 
 ## [Cache](cache/README.md)
