@@ -30,7 +30,7 @@
 1. User is registered and automatically logged in using login data.
 
 
-![Excalibur registration](./DP Diagrams-exc-reg.svg)
+![Excalibur registration](./exc-reg.svg)
 
 
 ***
@@ -57,4 +57,4 @@
 1. Encrypted random key with encrypted password is sent back to `client` through `server`.
 1. `Client` decrypts password with it's `private key` and uses it for login.
    
-![Excalibur registration](./DP Diagrams-exc-auth.svg)
+![Excalibur registration](./exc-auth.svg)
