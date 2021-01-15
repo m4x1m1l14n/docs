@@ -650,10 +650,12 @@
 <p>a. User provides biometrics or PIN [<a href="#notes">3</a>].
     <code>Token</code> validates biometrics locally.</p>
 <p>b. At the same time <code>token</code> send other factors to the <code>server</code>.</p>
-<p>c. <code>Server</code> validates all factors and policies and returns result.
-1. When all policies and factors are valid, <code>token</code> sends registration data together with login data to the <code>server</code>.
-1. User is registered and automatically logged in using login data.</p>
+<p>c. <code>Server</code> validates all factors and policies and returns result.</p>
 </li>
+<li>
+<p>When all policies and factors are valid, <code>token</code> sends registration data together with login data to the <code>server</code>.</p>
+</li>
+<li>User is registered and automatically logged in using login data.</li>
 </ol>
 <p><img alt="Excalibur registration" src="exc-reg.svg" /></p>
 <hr />
@@ -671,14 +673,18 @@
 <li>
 <p>a. Mobile application asks user for biometrics</p>
 <p>b. simultaneously sends factors (locations, biometrics, ...) to the <code>Excalibur server</code>.</p>
-<p>c. <code>Server</code> verifies factors and policies and return result.
-1. a. When factors and policies are valid, <code>token</code> sends its crypto part to the server. 
-        Crypto part is encrypted with <code>facade's public key</code>, so only the <code>facade</code> can reads it.</p>
-<p>b. This message is forwarded together with <code>server crypto parts</code> to the <code>facade</code>.
-1. <code>Facade</code> reconstructs the password and encrypts it with random key, which is then encrypted with <code>client's public key</code>. 
-1. Encrypted random key with encrypted password is sent back to <code>client</code> through <code>server</code>.
-1. <code>Client</code> decrypts password with it's <code>private key</code> and uses it for login.</p>
+<p>c. <code>Server</code> verifies factors and policies and return result.</p>
 </li>
+<li>
+<p>a. When factors and policies are valid, <code>token</code> sends its crypto part to the server. 
+            Crypto part is encrypted with <code>facade's public key</code>, so only the <code>facade</code> can reads it.</p>
+<p>b. This message is forwarded together with <code>server crypto parts</code> to the <code>facade</code>.</p>
+</li>
+<li>
+<p><code>Facade</code> reconstructs the password and encrypts it with random key, which is then encrypted with <code>client's public key</code>. </p>
+</li>
+<li>Encrypted random key with encrypted password is sent back to <code>client</code> through <code>server</code>.</li>
+<li><code>Client</code> decrypts password with it's <code>private key</code> and uses it for login.</li>
 </ol>
 <p><img alt="Excalibur authentication" src="exc-auth.svg" /></p>
                 
