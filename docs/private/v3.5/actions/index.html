@@ -575,6 +575,28 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#registration" class="md-nav__link">
+    Registration
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    Authentication
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -591,7 +613,7 @@
                 
                 
                 <h1 id="excalibur-actions">Excalibur Actions<a class="headerlink" href="#excalibur-actions" title="Permanent link">&para;</a></h1>
-<h1 id="registration">Registration<a class="headerlink" href="#registration" title="Permanent link">&para;</a></h1>
+<h2 id="registration">Registration<a class="headerlink" href="#registration" title="Permanent link">&para;</a></h2>
 <ol>
 <li>
 <p>User enters credentials (username, password) and email address.
@@ -628,6 +650,26 @@ c. <code>Server</code> validates all factors and policies and returns result.
 <li>[2]: When he opened email on another device where he is registering.</li>
 <li>[3]: PIN code is used, when biometrics are not available.</li>
 </ul>
+<hr />
+<h2 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h2>
+<ol>
+<li><code>Client</code> generates authorization QR code.</li>
+<li>
+<p>User scans QR code with Excalibur applications.
+1.
+    a. Mobile application asks user for biometrics</p>
+<p>b. simultaneously sends factors (locations, biometrics, \dots) to the <code>Excalibur server</code>.
+c. <code>Server</code> verifies factors and policies and return result &copy;.
+1.
+a. When factors and policies are valid, <code>token</code> sends its crypto part to the server. 
+        Crypto part is encrypted with <code>facade's public key</code>, so only the <code>facade</code> can reads it.</p>
+<p>b. This message is forwarded together with <code>server crypto parts</code> to the <code>facade</code>.
+1. <code>Facade</code> reconstructs the password and encrypts it with random key, which is then encrypted with <code>client's public key</code>. 
+1. Encrypted random key with encrypted password is sent back to <code>client</code> through <code>server</code>.
+1. <code>Client</code> decrypts password with it's <code>private key</code> and uses it for login.</p>
+</li>
+</ol>
+<p><img alt="Excalibur registration" src="./DP Diagrams-exc-auth.svg" /></p>
                 
               
               
