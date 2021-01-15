@@ -24,6 +24,7 @@
     b. At the same time `token` send other factors to the `server`.
    
     c. `Server` validates all factors and policies and returns result.
+   
 1. When all policies and factors are valid, `token` sends registration data together with login data to the `server`.
 1. User is registered and automatically logged in using login data.
 
@@ -47,10 +48,12 @@
 	b. simultaneously sends factors (locations, biometrics, ...) to the `Excalibur server`.
    
 	c. `Server` verifies factors and policies and return result.
+   
 1. a. When factors and policies are valid, `token` sends its crypto part to the server. 
 	        Crypto part is encrypted with `facade's public key`, so only the `facade` can reads it.
     
     b. This message is forwarded together with `server crypto parts` to the `facade`.
+   
 1. `Facade` reconstructs the password and encrypts it with random key, which is then encrypted with `client's public key`. 
 1. Encrypted random key with encrypted password is sent back to `client` through `server`.
 1. `Client` decrypts password with it's `private key` and uses it for login.
