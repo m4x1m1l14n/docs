@@ -586,6 +586,19 @@
     Registration
   </a>
   
+    <nav class="md-nav" aria-label="Registration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#notes" class="md-nav__link">
+    Notes:
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -615,36 +628,36 @@
                 <h1 id="excalibur-actions">Excalibur Actions<a class="headerlink" href="#excalibur-actions" title="Permanent link">&para;</a></h1>
 <h2 id="registration">Registration<a class="headerlink" href="#registration" title="Permanent link">&para;</a></h2>
 <ol>
+<li>User enters credentials (username, password) and email address.</li>
 <li>
-<p>User enters credentials (username, password) and email address.
-1.
-    a. User's credentials are send to the <code>server</code>, then forwarded to <code>Facade</code>,</p>
+<p>a. User's credentials are send to the <code>server</code>, then forwarded to <code>Facade</code>,</p>
 <p>b. where they are confirmed against identity store</p>
 <p>c. Result is returned to <code>server</code>.</p>
 </li>
 <li>
-<p>When entered credentials are valid, email with "magic" link (and fallback OTP -- One-Time-Password) is generated and send to entered email address [1].
-1.
-    a. User opens this email on any device,</p>
-<p>b. clicks on "magic" link (or rewrites OTP code[2]) proving he owns entered email address.</p>
+<p>When entered credentials are valid, email with "magic" link (and fallback OTP -- One-Time-Password) is generated and send to entered email address [<a href="#notes">1</a>].</p>
+</li>
+<li>
+<p>a. User opens this email on any device,</p>
+<p>b. clicks on "magic" link (or rewrites OTP code [<a href="#notes">2</a>]) proving he owns entered email address.</p>
 <p>c. OTP code is validated on the server and result is send back to client.</p>
 </li>
 <li>
 <p>When email address is validated QR code is generated and shown to the user.</p>
 </li>
+<li>User scans registration QR code with Excalibur mobile application.</li>
 <li>
-<p>User scans registration QR code with Excalibur mobile application.
-1.
-    a. User provides biometrics or PIN [3].
+<p>a. User provides biometrics or PIN [<a href="#notes">3</a>].
     <code>Token</code> validates biometrics locally.</p>
-<p>b. At the same time <code>token</code> send other factors to the <code>server</code>.
-c. <code>Server</code> validates all factors and policies and returns result.
+<p>b. At the same time <code>token</code> send other factors to the <code>server</code>.</p>
+<p>c. <code>Server</code> validates all factors and policies and returns result.
 1. When all policies and factors are valid, <code>token</code> sends registration data together with login data to the <code>server</code>.
 1. User is registered and automatically logged in using login data.</p>
 </li>
 </ol>
-<p><img alt="Excalibur registration" src="DP%20Diagrams-exc-reg.svg" /></p>
+<p><img alt="Excalibur registration" src="exc-reg.svg" /></p>
 <hr />
+<h4 id="notes">Notes:<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h4>
 <ul>
 <li>[1]: OTP is needed when users cannot access mail client on the same device he is registering, e.g. registration via Windows client -- cannot login to open email</li>
 <li>[2]: When he opened email on another device where he is registering.</li>
@@ -654,14 +667,12 @@ c. <code>Server</code> validates all factors and policies and returns result.
 <h2 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h2>
 <ol>
 <li><code>Client</code> generates authorization QR code.</li>
+<li>User scans QR code with Excalibur applications.</li>
 <li>
-<p>User scans QR code with Excalibur applications.
-1.
-    a. Mobile application asks user for biometrics</p>
-<p>b. simultaneously sends factors (locations, biometrics, \dots) to the <code>Excalibur server</code>.
-c. <code>Server</code> verifies factors and policies and return result &copy;.
-1.
-a. When factors and policies are valid, <code>token</code> sends its crypto part to the server. 
+<p>a. Mobile application asks user for biometrics</p>
+<p>b. simultaneously sends factors (locations, biometrics, ...) to the <code>Excalibur server</code>.</p>
+<p>c. <code>Server</code> verifies factors and policies and return result.
+1. a. When factors and policies are valid, <code>token</code> sends its crypto part to the server. 
         Crypto part is encrypted with <code>facade's public key</code>, so only the <code>facade</code> can reads it.</p>
 <p>b. This message is forwarded together with <code>server crypto parts</code> to the <code>facade</code>.
 1. <code>Facade</code> reconstructs the password and encrypts it with random key, which is then encrypted with <code>client's public key</code>. 
@@ -669,7 +680,7 @@ a. When factors and policies are valid, <code>token</code> sends its crypto part
 1. <code>Client</code> decrypts password with it's <code>private key</code> and uses it for login.</p>
 </li>
 </ol>
-<p><img alt="Excalibur registration" src="./DP Diagrams-exc-auth.svg" /></p>
+<p><img alt="Excalibur authentication" src="exc-auth.svg" /></p>
                 
               
               
