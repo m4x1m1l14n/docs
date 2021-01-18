@@ -738,6 +738,18 @@ For OTP login to the computer is necessary to execute the first online login. Du
     </div>
 </p>
 
+### Corrupted registration
+
+Company can have multiple Excalibur environments /DEVEL, INT, PRODUCTION etc./. For each environment is necessary to use a unique certificate. In case that company uses the same certificate for all environments, the Corrupted registration alert will shown on token after scanning of registration QR. If the token shows this alert, proceed with registration again. Data on your token were deleted. If a problem with registration persists, contact your administrator
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image96.png">
+      <img alt="!Description" src="images/image96.png" width="30%" />
+    </a>
+    </div>
+</p>
+
 ### Token update 
 
 If a new version of Excalibur token is released, and you launch the token then you will be informed about a new update. To update an application, click on Update button, following you will be redirected to the store from where the token can be updated.
