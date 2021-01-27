@@ -4,7 +4,7 @@
 
 ### 3.3.5 
 
-DAte of release: 29.10.2020
+DAte of release: 24.11.2020
 
 **Changes**
 
@@ -268,6 +268,19 @@ Date of release: 02.02.2017
 
 
 ## PC Service
+
+### 3.3.4
+
+Date of release: 3.11.2020
+
+**Fixes**
+-   Fixed first-run condition. Was evaluating as run for the first time false positively when registry key missing
+-   Ping task is started after successful WebSocket handshake
+
+**Improvements**
+-   IPC server bind to random free port if previous stored port is held by another application (#40)
+-   Improved logging in some flows
+-   Several minor bug/performance fixes
 
 ### 3.3.3
 
@@ -1021,6 +1034,24 @@ Date of release: 22.02.2017
 
 ## Android application
 
+### 3.4.7
+
+Date of release: 14.1.2021
+
+**Fixes**
+
+-   Hostname verifier
+
+### 3.4.3
+
+Date of release: 13.11.2020
+
+**Fixes**
+
+-   optimalize location factor
+-   better handling server error with deinit
+-   new fingerprint detection
+
 ### 3.4.2
 
 **Fixes**
@@ -1513,7 +1544,19 @@ Date of release: 22.11.2016
 
 ## iOS Application
 
+### 3.4.3
+
+Date of release: 13.11.2020
+
+**Fixes**
+
+-   optimalize location factor
+-   better handling server error with deinit
+-   new fingerprint detection
+
 ### 3.4.2
+
+Date of release:31.10.2020
 
 **Fixes**
 
