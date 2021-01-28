@@ -52,4 +52,8 @@ Ambition of this repository is to share public info.
 
 [Excalibur Scenarios Manual for Users](v3/xclbr-how-to/README.md)
 
+[Excalibur Scenarios Manual for Administrators (How to)](v3/xclbr-how-to-administrator/README.md)
+
 [Excalibur Change Logs](v3/xclbr-changelog/README.md)
+
+[Excalibur Video Manual](v3/xclbr-video-manual/README.md)
