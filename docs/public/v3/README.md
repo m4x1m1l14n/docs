@@ -36,7 +36,7 @@
 
 [Excalibur Citrix StoreFront Installation Manual .pdf](https://drive.google.com/file/d/1wvm0y1dY6AvqmNTXXGtoOM346Mi3Lnzq/view?usp=sharing)
 
-[Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual](xclbr-citrix-netscaller-integration)
+[Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual](xclbr-citrix-netscaller-integration/README.md)
 
 ## SAML Integration
 [Excalibur SAML Integration manual](xclbr-saml/README.md)
@@ -54,3 +54,5 @@
 [Excalibur Scenarios Manual for Administrators (How to)](xclbr-how-to-administrator/README.md)
 
 [Excalibur Change Logs](xclbr-changelog/README.md)
+
+[Excalibur Video Manual](xclbr-video-manual/README.md)
