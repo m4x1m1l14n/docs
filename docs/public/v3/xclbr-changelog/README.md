@@ -1034,6 +1034,24 @@ Date of release: 22.02.2017
 
 ## Android application
 
+### 3.4.11
+
+Date of release: 2.2.2021
+
+**Fixes**
+-   Missing translations added
+-   Background running default to off
+-   Root detection retries
+-   Handle invalid address in QR
+
+**Features**
+-   Android app size optimalization
+-   App theme support
+-   Large core refactor
+-   ASN1 support
+-   Multiple usage of CSR
+-   Performance logs for every action
+
 ### 3.4.7
 
 Date of release: 14.1.2021
@@ -1543,6 +1561,24 @@ Date of release: 22.11.2016
 -   Minor bugfixes.
 
 ## iOS Application
+
+### 3.4.11
+
+Date of release: 2.2.2021
+
+**Fixes**
+-   Missing translations added
+-   Background running default to off
+-   Root detection retries
+-   Handle invalid address in QR
+
+**Features**
+-   Android app size optimalization
+-   App theme support
+-   Large core refactor
+-   ASN1 support
+-   Multiple usage of CSR
+-   Performance logs for every action
 
 ### 3.4.3
 
