@@ -426,7 +426,7 @@ If a company's policy limits the number of defined Home geofences and the user t
   </div>
 </p>
 
-Providing of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
+Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -488,30 +488,24 @@ If some error occurred, the application allows to send Token's logs to the vendo
   </div>
 </p>
 
-### Map Theme
+### App Theme
 
-Since version 3.2.7, Excalibur application provides an option to set the colour of Map theme on main screen of application and colour of Map on Home geofences.
+Since version 3.4.8, Excalibur application provides an option to set the theme of the Token. By default, the token has preseted theme by device mode (Light/Dark). If you wish to set different theme, select Light/Dark theme.
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
-2.  Click on Map Theme
+2.  Click on App Theme
 3.  Select required theme
 
 <p>
   <div class="lightgallery" style="text-align:center;">
-      <a href="images/image42.png">
-      <img alt="!Description" src="images/image42.png" width="30%" />
+      <a href="images/image99.png">
+      <img alt="!Description" src="images/image99.png" width="30%" />
     </a>
-      <a href="images/image30.png">
-      <img alt="!Description" src="images/image30.png" width="30%" />
+      <a href="images/image97.png">
+      <img alt="!Description" src="images/image97.png" width="30%" />
     </a>
-      <a href="images/image66.png">
-      <img alt="!Description" src="images/image66.png" width="30%" />
-    </a>
-      <a href="images/image43.png">
-      <img alt="!Description" src="images/image43.png" width="30%" />
-    </a>
-      <a href="images/image61.png">
-      <img alt="!Description" src="images/image61.png" width="30%" />
+      <a href="images/image98.png">
+      <img alt="!Description" src="images/image98.png" width="30%" />
     </a>
   </div>
 </p>
@@ -519,7 +513,7 @@ Since version 3.2.7, Excalibur application provides an option to set the colour 
 
 ### Run on background & Vibration
 
-Excalibur application provides option to disable / enable Run on background and Vibrations. By default, these settings are enabled.
+Excalibur application provides option to disable / enable Run on background and Vibrations. **Since versions 3.4.8 these settings are disabled by default.**
 
 **Run on background**
 
@@ -682,6 +676,50 @@ After successful first registration, the tutorial shows up. It provides a quick 
     </a>
       <a href="images/image95.png">
       <img alt="!Description" src="images/image95.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+### How to enable camera
+
+App asks a permission to allow access to camera after first launch. Ii is necessary to allow it due ability to scan the registration or login QR. In case that you do not allow this permision, and you wish to enable camera, close application and launch it again. App will ask you to allow use the camera. Possibly you may allow camera in device settings.  
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image100.png">
+      <img alt="!Description" src="images/image100.png" width="30%" />
+    </a>
+      <a href="images/image101.png">
+      <img alt="!Description" src="images/image101.png" width="30%" />
+    </a>
+      <a href="images/image102.png">
+      <img alt="!Description" src="images/image102.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+### How to enable provisioning of location
+
+Provisioning of location serves to better experience with Excalibur /token shows your position on the map, policy may require specific location for action/. App asks you to enable provisioning of location during registration proccess /or another action/. If security policy requires to enable provisioning of location, allow it. While provisioning of location is denied and you to enable it, click on "Location services are required" button and allow permission. Possibly you may allow location in device settings.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image103.png">
+      <img alt="!Description" src="images/image103.png" width="30%" />
+    </a>
+      <a href="images/image104.png">
+      <img alt="!Description" src="images/image104.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image106.png">
+      <img alt="!Description" src="images/image106.png" width="30%" />
+    </a>
+      <a href="images/image105.png">
+      <img alt="!Description" src="images/image105.png" width="30%" />
     </a>
   </div>
 </p>
