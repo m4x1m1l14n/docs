@@ -39,8 +39,11 @@ Ambition of this repository is to share public info.
 
 [Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual](v3/xclbr-citrix-netscaller-integration)
 
-## SAML Integration
+## SAML integration
 [Excalibur SAML Integration manual](v3/xclbr-saml/README.md)
+
+## SWIFT integration
+[Excalibur - SWIFT web access](https://getexcalibur.com/docs/Excalibur_SWIFT_WEB_ACCESS.pdf)
 
 ## Trouleshooting
 [Excalibur Errors Manual](v3/xclbr-errors-manual/README.md)
