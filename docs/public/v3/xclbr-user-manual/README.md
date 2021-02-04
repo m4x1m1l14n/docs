@@ -847,6 +847,18 @@ In both cases confirm action, and the account will be deleted.
     </div>
 </p>
 
+### Password not shown
+
+When password has been reseted, the token is unable to show password, until the insertion of new the password into Excalibur client as is described in [Static password](../xclbr-user-manual/#static-password) chapter. If you do not to know a new password, ask your administrator to provide a new password. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image107.png">
+      <img alt="!Description" src="images/image107.png" width="30%" />
+    </a>
+    </div>
+</p>
+
 ## Further documentation
 
 [Excalibur Users’s Dashboard Manual with PAM](../xclbr-user-dashboard-manual/README.md)
