@@ -9,7 +9,7 @@ To start using Excalibur you need to install Excalibur mobile phone application 
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image001.png">
-      <img alt="!Description" src="images/image001.png" />
+      <img alt="!Description" src="images/image001.png" style="float:right;padding-top:40px" width="350px"/>
     </a>
   </div>
 </p>

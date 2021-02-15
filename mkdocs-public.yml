@@ -1,4 +1,4 @@
-site_name: Excalibur Public Docs
+site_name: Excalibur Docs
 site_description: Official Excalibur Documentation
 site_url: https://docs.xclbr.com/
 
@@ -12,13 +12,15 @@ google_analytics:
   - auto
 
 # Copyright
-copyright: Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+copyright: Copyright &copy; 2021 <a href="http://xclbr.com">Excalibur</a>
 
 docs_dir: 'docs/public'
 
 theme: 
   name: material
   language: 'en'
+  font:
+    text: Roboto
   shortcuts:
     help: 191    # ?
     next: 78     # n
@@ -26,11 +28,14 @@ theme:
     search: 83   # s
   logo: images/logo.svg
   features:
-    - tabs
+    #- navigation.tabs
+    #- navigation.sections
+    #- navigation.indexes
+    - toc.integrate
   palette:
-    scheme: slate
-    primary: indigo
-    accent: indigo
+    - scheme: default
+      primary: black
+      #accent: indigo
   custom_dir: 'theme'
 
 
@@ -86,7 +91,10 @@ plugins:
         - en
         
 nav:
-    - Home: 'README.md'
-
-    - Version specific docs:
-      - 'V3': 'v3/README.md'
+  - Home: 'README.md'
+  - Getting Started: 
+    - Overview: 'v3/README.md'
+    - User Manual: 'v3/xclbr-user-manual/README.md'
+  - SAML Integration: 'v3/xclbr-saml/README.md'
+  - Version specific docs:
+    - 'V3': 'v3/README.md'
