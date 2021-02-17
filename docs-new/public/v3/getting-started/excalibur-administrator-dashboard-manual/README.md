@@ -21,7 +21,7 @@ Manager - Assigned role based on AD setup
 
 User - Every registered user has an automatically User or Manager role. It is dependent on AD setup. 
 
-For more information read: [Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+For more information read: [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
 
 **Groups**:
@@ -42,14 +42,14 @@ Every user is in the Default UserGroup which has a Default policy presetted by t
 
 2.  Create a new policy with rules and assign it to required UserGrup (in case that rules contain restriction for location, then define geofences in Geofences section)
 
-For more information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 
 **Geofences**:
 
 Excalibur allows you to define Location /Geofence/ from where a user can execute a specific action. To set a required location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.
 
-For more information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 Type of geofence:
 
@@ -1088,7 +1088,7 @@ On the right side there’s also a list of all groups using a given policy, and 
       </div>
 </p>
 
-For detailed information about Security policies please see [Excalibur Security Policies Management](../xclbr-security-policy/README.md).
+For detailed information about Security policies please see [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md).
 
 ### Incidents 
 
@@ -1424,12 +1424,12 @@ Syslog is a tool which provides recording of logs which have occured. To add a n
 
 ## Further materials
 
-[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+[Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
-[EXC USER README EN](..xclbr-readme/README.md)
+[EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](..xclbr-faq/README.md)
+[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)

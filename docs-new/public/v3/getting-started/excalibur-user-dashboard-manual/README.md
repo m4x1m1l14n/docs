@@ -4,7 +4,7 @@ Version 3.3.5
 
 ## Introduction 
 
-User - is a person, an end-user who uses Excalibur to Authenticate and Authorize against Company’s Client(s) and integrations, utilizing personal Token, and if available on a given Client, manage own sessions. User might also Verify his/hers colleagues (if allowed and required), Reset own authentication factors, as well as expired password on a Client (if applicable). Every user can also log into the Dashboard, where a regular User only sees own Actions, Sessions, PAM resources, registered tokens and computers. Based on Security policy, User may create own Home and Temporary location. In case that User has assigned subordinates, then user has automatically assigned a Manager role. Manager has more functionalities in Dashboard than user and can control accounts and activiets of subordinates, as well as verify subordinates from Dashboard. For more information about roles read: [Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md) 
+User - is a person, an end-user who uses Excalibur to Authenticate and Authorize against Company’s Client(s) and integrations, utilizing personal Token, and if available on a given Client, manage own sessions. User might also Verify his/hers colleagues (if allowed and required), Reset own authentication factors, as well as expired password on a Client (if applicable). Every user can also log into the Dashboard, where a regular User only sees own Actions, Sessions, PAM resources, registered tokens and computers. Based on Security policy, User may create own Home and Temporary location. In case that User has assigned subordinates, then user has automatically assigned a Manager role. Manager has more functionalities in Dashboard than user and can control accounts and activiets of subordinates, as well as verify subordinates from Dashboard. For more information about roles read: [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md) 
 
 This manual is focused on capabilities available to the User role only.
 
@@ -498,12 +498,12 @@ Blue highlighted interval on the timeline is the place of the required keyword y
 
 ## Further documentation
 
-[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+[Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-[Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
-[EXC USER README EN](..xclbr-readme/README.md)
+[EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](..xclbr-faq/README.md)
+[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)

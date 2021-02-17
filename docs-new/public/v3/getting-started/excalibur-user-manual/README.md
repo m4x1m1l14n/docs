@@ -849,7 +849,7 @@ In both cases confirm action, and the account will be deleted.
 
 ### Password not shown
 
-When password has been reseted, the token is unable to show password, until the insertion of new the password into Excalibur client as is described in [Static password](../xclbr-user-manual/#static-password) chapter. If you do not to know a new password, ask your administrator to provide a new password. 
+When password has been reseted, the token is unable to show password, until the insertion of new the password into Excalibur client as is described in [Static password](../../getting-started/excalibur-user-manual/README.md#static-password) chapter. If you do not to know a new password, ask your administrator to provide a new password. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -861,8 +861,8 @@ When password has been reseted, the token is unable to show password, until the 
 
 ## Further documentation
 
-[Excalibur Users’s Dashboard Manual with PAM](../xclbr-user-dashboard-manual/README.md)
+[Excalibur Users’s Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
-[EXC USER README EN](..xclbr-readme/README.md)
+[EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](..xclbr-faq/README.md)
+[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)

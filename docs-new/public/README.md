@@ -13,22 +13,22 @@ Ambition of this repository is to share public info.
 ## Manuals
 [Excalibur Client Installation Manual](v3/xclbr-client-installation-manual-EN-v1.0/README.md)
 
-[Excalibur Enterprise Roles Description](v3/xclbr-enterprise-roles-description-EN-v1.4/README.md)
+[Excalibur Enterprise Roles Description](../setup/excalibur-enterprise-roles-description/README.md)
 
-[Excalibur Security Policies Management](v3/xclbr-security-policy/README.md)
+[Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-[Excalibur User’s Manual](v3/xclbr-user-manual/README.md)
+[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur AD Facade Manual](v3/xclbr-ad-facade-manual/README.md)
 
-[Excalibur Administrator’s Dashboard Manual with PAM](v3/xclbr-administrator-dashboard-manual/README.md)
+[Excalibur Administrator’s Dashboard Manual with PAM](../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur Users’s Dashboard Manual with PAM](v3/xclbr-user-dashboard-manual/README.md)
+[Excalibur Users’s Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [Excalibur Geofence setup](v3/xclbr-geofence-setup/README.md)
 
 ## PAM
-[Excalibur PAM Manual](v3/xclbr-pam-manual/README.md)
+[Excalibur PAM Manual](../getting-start../../getting-started/excalibur-pam-manual/README.md)
 
 [Excalibur PAM - RDP connection setup](v3/xclbr-pam-rdp-configuration)
 
@@ -49,9 +49,9 @@ Ambition of this repository is to share public info.
 [Excalibur Errors Manual](v3/xclbr-errors-manual/README.md)
 
 ## Users Readme
-[EXC USER README EN](v3/xclbr-readme/README.md)
+[EXC USER README EN](v../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](v3/xclbr-faq/README.md)
+[Excalibur FAQ](v../troubleshootin../../troubleshooting/excalibur-faq/README.md)
 
 [Excalibur Scenarios Manual for Users](v3/xclbr-how-to/README.md)
 

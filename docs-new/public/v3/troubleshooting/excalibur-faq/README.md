@@ -37,7 +37,7 @@
 	3.22. [I see the same sessions on token](#Iseethesamesessionsontoken)
 	3.23. [I am trying to set location but Excalibur blocks my attempt](#Iamtryingtosetlocation)
 	3.24. [Unsuccessfull Tokenless login on local account](#UnsuccessfullTokenlessloginonlocalaccount)
-	3.25. [Unsuccessfull login to Dasboard](UnsuccessfulllogintoDasboard)
+	3.25. [Unsuccessfull login to Dasboard](#UnsuccessfulllogintoDasboard)
 4. [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -129,7 +129,7 @@ If you have any doubts about the availability of the Excalibur in your company, 
 
 [How to install Excalibur to your computer?](#HowdoIinstallExcaliburtomycomputer)
 
-[How to register?](HowdoIregister)
+[How to register?](#HowdoIregister)
 
 ###  2.3. <a name='HowdoIknowifIhaveExcaliburinstalledonmycomputerphone'></a>How do I know if I have Excalibur installed on my computer / phone?
 
@@ -263,7 +263,7 @@ In case, that Excalibur CPUI was not loaded properly from suspend, try suspend P
 
 Excalibur PAM (Privileged Access Management) provides **web-based zero-trust** access to Enterprise resources. Zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser or native client utilizing a well-known protocol such as RDP. The client machine doesn’t get access to the internal network.
 
-For further information read: [Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+For further information read: [Excalibur PAM Manual](../../getting-start../../getting-started/excalibur-pam-manual/README.md)
 
 ###  3.15. <a name='AreExcaliburPAMsessionsrecorded'></a>Are Excalibur PAM sessions recorded?
 
@@ -273,7 +273,7 @@ Yes, Excalibur PAM considers all sessions “privileged” and by default record
 
 Excalibur PAM provides an option to upload files from client to target or download files from target. The files can be transferred via RDP or SSH session. For further information about files transfer, read the PAM manual please.
 
-For further information read: [Excalibur PAM Manual](../xclbr-pam-manual/README.md)
+For further information read: [Excalibur PAM Manual](../../getting-start../../getting-started/excalibur-pam-manual/README.md)
 
 ###  3.17. <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect
 
@@ -307,7 +307,7 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
 
 Administrator may group only geofences which were created in the Geofences section. Home and Temporary location is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better to add geofence to the group. 
 
-For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ### 3.20 <a name='WhichrulesofpolicyareusedifIsetmultiplerulesforaction'></a>Which rules of policy are used if I set multiple rules for action?
 
@@ -320,19 +320,19 @@ If Authentication action has rules:
 
 Then second rules are used as first.
 
-For further information read: [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+For further information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 ### 3.21. <a name='ImisssessionontokenwhenIamloggedmanually'></a>I miss session on token when I am logged manually
 
 Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees a session on the token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due to this reason, User does not see a session on token after manual login. After the next successful online login, the session is displayed on token. If you wish to process a manual session at another time, launch the Night mode.  
 
-For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ### 3.22. <a name='Iseethesamesessionsontoken'></a>I see the same sessions on token
 
 Sometime may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after seven days or you can try launch the Night mode. If Night mode does not help, wait a few days that Excalibur closes invalid sessions.
 
-For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+For further information read: [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ### 3.23. <a name='Iamtryingtosetlocation'></a>I am trying to set location but Excalibur blocks my attempt
 
@@ -340,9 +340,9 @@ If Excalibur blocks attempt to create location or geofence, please check your Se
 
 For further information read: 
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+[Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 ### 3.24. <a name='UnsuccessfullTokenlessloginonlocalaccount'></a>Unsuccessfull Tokenless login on local account
 
@@ -354,8 +354,8 @@ Login to the dashboard is allowed with online token only. After scanning the log
 
 ##  4. <a name='Furthermaterials'></a>Further materials
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur User’s Dashboard Manual with PAM](../xclbr-user-dashboard-manual/README.md)
+[Excalibur User’s Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
-[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)

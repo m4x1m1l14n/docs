@@ -28,7 +28,7 @@ Required steps to assign policy:
 
 1.  **Create policy** - Described in this document
 
-2.  **Greate a User group with users** - Desribed in [Excalibur Administrator’s Dashboard Manual with PAM](v3/xclbr-administrator-dashboard-manual/README.md)
+2.  **Greate a User group with users** - Desribed in [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 3.  **Assign policy to User group** - Described in this document
 
@@ -86,7 +86,7 @@ Firstly, there is a need to fill Policy name which will be distinguished from ot
      </div>
 </p>
 
-Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ####  Authentication
 

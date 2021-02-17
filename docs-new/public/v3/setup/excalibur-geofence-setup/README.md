@@ -4,7 +4,7 @@ Version 3.3.5
 
 Excalibur allows to set Location / Geofence from where user can execute actions. To set a required location/geofence is necessary to have a rules in Set Geofence policy. Default policy has disabled rules for Set Geofence. 
 
-Fore more information about Security policy please see : [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+Fore more information about Security policy please see : [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 List of geofences:
 
@@ -40,7 +40,7 @@ List of geofences:
 
 **Geofences** - *Geofence, Geofence group, User* - It defines geofence fromwhere the Set Geofence action can be executed.
 
-Fore more information about Security policy please see : [Excalibur Security Policies Management](../xclbr-security-policy/README.md)
+Fore more information about Security policy please see : [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 ## How to create Home / Temporary location
 
@@ -139,10 +139,10 @@ Click on specific group to show group's details.
 
 ## Further materials
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur User’s Manual](../xclbr-user-manual/README.md)
+[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Enterprise Roles Description](../xclbr-enterprise-roles-description-EN-v1.4/README.md)
+[Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-[Excalibur FAQ](..xclbr-faq/README.md)
+[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)

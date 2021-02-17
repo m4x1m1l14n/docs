@@ -16,8 +16,7 @@ Under the Component section click on the “+” button on the top right side an
 - **Platform**: WebSDK  
 - **Login type**: Credentials  
 - **Component type**: NetScaler  
-- **Service url**: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  
-[https://NETSCALER_SERVER_URL/vpn/index.html]
+- **Service url**: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  **https://NETSCALER_SERVER_URL/vpn/index.html**
 
 <p>
   <div class="lightgallery" style="text-align:center;">

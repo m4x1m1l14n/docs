@@ -32,21 +32,16 @@ theme:
     search: 83   # s
   logo: images/logo.svg
   features:
-    # - navigation.tabs
+    #- navigation.tabs
     #- navigation.sections
     #- navigation.indexes
     - toc.integrate
-####################################
-  # palette:
-  #   - scheme: default
-  #     primary: black
-  #     #accent: indigo
-####################################
+
   palette:
     - scheme: default
-      primary: green
+      primary: indigo
       accent: indigo
-####################################
+
   custom_dir: 'theme'
 
 extra:
@@ -114,14 +109,15 @@ nav:
     - 'Client Installation Manual':         'v3/setup/excalibur-client-installation-manual/README.md'
     - 'Enterprise Roles Description':       'v3/setup/excalibur-enterprise-roles-description/README.md'
     - 'Security Policies Management':       'v3/setup/excalibur-security-policies-management/README.md'
+    - 'Geofence Setup':                     'v3/setup/excalibur-geofence-setup/README.md'
     - 'PAM - RDP Connection Setup':         'v3/setup/excalibur-pam-rdp-connection-setup/README.md'
 
   - 'Integrations':
     - 'Citrix StoreFront (1912) - Installation Manual':                   'v3/integrations/excalibur-citrix-storefront-1912-installation-manual/README.md'
     - 'Citrix StoreFront Installation Manual (pdf)':                      'v3/integrations/excalibur-citrix-storefront-installation-manual-pdf/README.md'
     - 'Citrix NetScaler (12.1 - Unified Gateway) - Installation Manual':  'v3/integrations/excalibur-citrix-netscaler-12.1-unified-gateway-installation-manual/README.md'
-    - 'SAML Integration manual (TODO)':                                   'v3/integrations/excalibur-saml-integration-manual/README.md'
-    # - 'SWIFT Web Access (TODO)':                                          'v3/integrations/excalibur-swift-web-access/README.md'
+    - 'SAML Integration manual':                                          'v3/integrations/excalibur-saml-integration-manual/README.md'
+    # - 'SWIFT Web Access (TODO)':                                        'v3/integrations/excalibur-swift-web-access/README.md'
 
   - 'Whitepapers':
     - 'White Paper':        'v3/whitepapers/excalibur-whitepaper/README.md'
