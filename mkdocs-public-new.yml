@@ -1,0 +1,141 @@
+site_name: Excalibur Docs
+site_description: Official Excalibur Documentation
+site_url: https://docs.xclbr.com/
+
+repo_name: excalibur-enterprise/docs
+repo_url: https://github.com/excalibur-enterprise/docs
+edit_uri: https://github.com/excalibur-enterprise/docs/edit/master/docs/public
+
+# Google Analytics
+google_analytics:
+  - UA-174553902-1
+  - auto
+
+# Copyright
+copyright: Copyright &copy; 2021 <a href="http://xclbr.com">Excalibur</a>
+
+docs_dir: 'docs-new/public'
+
+# mkdocs read file which is located in: ${docs_dir}/stylesheets/extra.css
+# extra_css:
+#   - stylesheets/extra.css
+
+theme: 
+  name: material
+  language: 'en'
+  font:
+    text: Roboto
+  shortcuts:
+    help: 191    # ?
+    next: 78     # n
+    previous: 80 # p
+    search: 83   # s
+  logo: images/logo.svg
+  features:
+    # - navigation.tabs
+    #- navigation.sections
+    #- navigation.indexes
+    - toc.integrate
+####################################
+  # palette:
+  #   - scheme: default
+  #     primary: black
+  #     #accent: indigo
+####################################
+  palette:
+    - scheme: default
+      primary: green
+      accent: indigo
+####################################
+  custom_dir: 'theme'
+
+extra:
+  social:
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/excalibur-enterprise/docs
+
+markdown_extensions:
+  - lightgallery
+  - markdown.extensions.admonition
+  - markdown.extensions.attr_list
+  - markdown.extensions.codehilite:
+      guess_lang: false
+  - markdown.extensions.def_list
+  - markdown.extensions.footnotes
+  - markdown.extensions.meta
+  - markdown.extensions.toc:
+      permalink: true
+      separator: '-'
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+  # - pymdownx.highlight:
+  #     linenums_style: pymdownx-inline
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      repo_url_shorthand: true
+      user: squidfunk
+      repo: mkdocs-material
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+plugins:
+  - search:
+      separator: '[\s\-\.]+'
+      lang:
+        - en
+        
+nav:
+  - Home: 'README.md'
+
+  - 'Getting Started':
+    - 'User Manual':                      'v3/getting-started/excalibur-user-manual/README.md'
+    - 'User Dashboard Manual':            'v3/getting-started/excalibur-user-dashboard-manual/README.md'
+    - 'Administrator Dashboard Manual':   'v3/getting-started/excalibur-administrator-dashboard-manual/README.md'
+    - 'PAM Manual':                       'v3/getting-started/excalibur-pam-manual/README.md'
+
+  - 'Setup':
+    # - 'Server Installation manual (TODO)':  'v3/setup/excalibur-server-installation-manual/README.md'
+    - 'AD Facade Manual':                   'v3/setup/excalibur-ad-facade-manual/README.md'
+    - 'Client Installation Manual':         'v3/setup/excalibur-client-installation-manual/README.md'
+    - 'Enterprise Roles Description':       'v3/setup/excalibur-enterprise-roles-description/README.md'
+    - 'Security Policies Management':       'v3/setup/excalibur-security-policies-management/README.md'
+    - 'PAM - RDP Connection Setup':         'v3/setup/excalibur-pam-rdp-connection-setup/README.md'
+
+  - 'Integrations':
+    - 'Citrix StoreFront (1912) - Installation Manual':                   'v3/integrations/excalibur-citrix-storefront-1912-installation-manual/README.md'
+    - 'Citrix StoreFront Installation Manual (pdf)':                      'v3/integrations/excalibur-citrix-storefront-installation-manual-pdf/README.md'
+    - 'Citrix NetScaler (12.1 - Unified Gateway) - Installation Manual':  'v3/integrations/excalibur-citrix-netscaler-12.1-unified-gateway-installation-manual/README.md'
+    - 'SAML Integration manual (TODO)':                                   'v3/integrations/excalibur-saml-integration-manual/README.md'
+    # - 'SWIFT Web Access (TODO)':                                          'v3/integrations/excalibur-swift-web-access/README.md'
+
+  - 'Whitepapers':
+    - 'White Paper':        'v3/whitepapers/excalibur-whitepaper/README.md'
+    - 'TRESK White Paper':  'v3/whitepapers/excalibur-tresk-whitepaper/README.md'
+
+  - 'Troubleshooting':
+    - 'Excalibur Errors Manual':              'v3/troubleshooting/excalibur-errors-manual/README.md'
+    - 'FAQ':                                  'v3/troubleshooting/excalibur-faq/README.md'
+    - 'Scenarios Manual for Users':           'v3/troubleshooting/excalibur-scenarios-manual-for-users/README.md'
+    - 'Scenarios Manual for Administrators':  'v3/troubleshooting/excalibur-scenarios-manual-for-administrators/README.md'
+
+  - 'Additional documentation':
+    - 'User README':  'v3/additional-documentation/exc-user-readme-en/README.md'
+    - 'Change Logs':  'v3/additional-documentation/excalibur-change-log/README.md'
+    - 'Video Manual': 'v3/additional-documentation/excalibur-video-manual/README.md'
+
+
