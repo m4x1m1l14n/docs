@@ -1,7 +1,7 @@
 # Excalibur Public Documentation
 Ambition of this repository is to share public info.
 
-## White Papers
+<!-- ## White Papers
 [Excalibur White Paper .pdf](https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit)
 
 [Excalibur White Paper](v3/xclbr-whitepaper/README.md)
@@ -59,4 +59,4 @@ Ambition of this repository is to share public info.
 
 [Excalibur Change Logs](v3/xclbr-changelog/README.md)
 
-[Excalibur Video Manual](v3/xclbr-video-manual/README.md)
+[Excalibur Video Manual](v3/xclbr-video-manual/README.md) -->
