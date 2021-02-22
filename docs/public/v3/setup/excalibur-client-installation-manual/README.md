@@ -107,6 +107,6 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
 </p>
 
 ##  Further materials
-[Excalibur User Manual](../xclbr-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../xclbr-administrator-dashboard-manual/README.md)
+[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)

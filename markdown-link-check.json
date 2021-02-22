@@ -1,0 +1,30 @@
+{
+	"ignorePatterns": [
+		{
+			"pattern": "^https://NETSCALER_SERVER_URL/vpn/index.html"
+		},
+		{
+			"pattern": "^https://github.com/excalibur-enterprise/.*"
+		},
+		{
+			"pattern": ".*vitro.xclbr.com"
+		},
+		{
+			"pattern": ".*d1.xclbr.com"
+		},
+		{
+			"pattern": ".*staging.xclbr.com"
+		},
+		{
+			"pattern": "^192.168.*"
+		}
+	],
+	"timeout": "10s",
+	"retryOn429": true,
+	"retryCount": 5,
+	"fallbackRetryDelay": "30s",
+	"aliveStatusCodes": [
+		200,
+		206
+	]
+}
