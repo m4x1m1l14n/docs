@@ -1,15 +1,15 @@
-# Excalibur User manual
+# User manual
 
 ## Excalibur
 
 Excalibur acts as security token for passwordless authentication using your mobile phone to verify authentication factors such as Location, PIN, Fingerprint, Face ID, etc.
 
-To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with **Registration**
+To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with [Registration](./#registration)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image001.png">
-      <img alt="!Description" src="images/image001.png" style="float:right;padding-top:40px" width="350px"/>
+      <img alt="!Description" src="images/image001.png" />
     </a>
   </div>
 </p>
@@ -50,22 +50,47 @@ Registration is a process of creating a unique link between the phone (identity)
 
 Registration is done by self-registration from a computer with Excalibur login screen. 
 
-**Multicompany**
+!!! info
+    **Multicompany**
 
-Excalibur allows to register more accounts in different companies /one account per company/ or company's environments /Test, production etc./. For each account the same PIN code is used. 
+    Excalibur allows to register more accounts in different companies /one account per company/ or company's environments /Test, production etc./. For each account the same PIN code is used. 
 
 ### Self-Registration from the PC Login screen
+
+Prerequisities:
+1.  Local / Domain account
+2.  Password
 
 1.  Click “Register” on your computer’s Login screen (If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen)
 2.  Fill in your username, password and click “Register”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
-4.  Confirm registration on your phone by clicking “Register”
-5.  Continue to Setting factors
+4.  Confirm registration on your phone by clicking “Ok”
+5.  Continue to [Setting factors](./#setting-factors)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image003.png">
       <img alt="!Description" src="images/image003.png" />
+    </a>
+  </div>
+</p>
+
+### Self-Registration from the dashboard
+
+Prerequisities:
+1.  Domain account
+2.  Password
+
+1.  Type on browser https://yourdomain/register to visit registration page. 
+2.  Fill in your username in shape DOMAIN\username, password and click “Register”
+3.  Open Excalibur phone application and scan the QR code from computer’s screen
+4.  Confirm registration on your phone by clicking “OK”
+5.  Continue to [Setting factors](./#setting-factors)
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image06.png">
+      <img alt="!Description" src="images/image06.png" />
     </a>
   </div>
 </p>
@@ -105,9 +130,9 @@ For logging in you just:
 
 Excalibur enables you to do multiple types of logins:
 
-    1. Online Login
-    2. OTP Login
-    3. Login without Phone
+  1. Online Login
+  2. OTP Login
+  3. Login without Phone
 
 If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen
 
@@ -191,7 +216,8 @@ When your phone or your PC is offline, the Excalibur application might generate 
   </div>
 </p>
 
-Sometimes may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after five days.
+!!! info
+    Sometimes may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after five days.
 
 ### Login without Phone
 
@@ -286,8 +312,8 @@ For the unlock/logout just:
 5.  Click on <img align="center" src="images/image6.png" width="15px"> button
 6.  Select “Unlock” or “Logout”
 
-
-Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.
+!!! info
+    Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.
 
 ### Sessions history
 
@@ -331,7 +357,8 @@ When you want to change your PIN code simply:
   </div>
 </p>
 
-In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, the token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. 
+!!! warning
+    In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, the token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -426,7 +453,8 @@ If a company's policy limits the number of defined Home geofences and the user t
   </div>
 </p>
 
-Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
+!!! info
+    Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -513,7 +541,10 @@ Since version 3.4.8, Excalibur application provides an option to set the theme o
 
 ### Run on background & Vibration
 
-Excalibur application provides option to disable / enable Run on background and Vibrations. **Since versions 3.4.8 these settings are disabled by default.**
+Excalibur application provides option to disable / enable Run on background and Vibrations. 
+
+!!! info
+    Since versions 3.4.8 these settings are disabled by default.
 
 **Run on background**
 
@@ -535,13 +566,13 @@ Excalibur application provides option to disable / enable Run on background and 
   </div>
 </p>
 
-
 **Vibrations**
 
 1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
 2.  Click on “Vibration” button
 
-Note: Run on background improves better app speed when launches. App doesn’t collect any data on background.
+!!! info
+    Run on background improves better app speed when launches. App doesn’t collect any data on background.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -584,6 +615,9 @@ Following functionalities are limited:
 1.  Users can not see their own position on the map.
 2.  Set Home location is blocked. 
 
+!!! warning inline end
+    While you see this information dialogue, check your device please.
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image112.png">
@@ -597,11 +631,10 @@ Following functionalities are limited:
 
 ### Detection of rooted devices
 
-Application contains detection of rooted devices
-
 When the device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its actual position on the map. Other functionalities are enabled.
 
-While you see this information dialogue, check your device please. Your data may be corrupted!!
+!!! warning
+    While you see this information dialogue, check your device please. Your data may be corrupted!!
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -651,11 +684,10 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
   </div>
 </p>
 
+!!! info
+    ### Peer verification
 
-
-### Peer verification
-
-Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.
+    Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.
 
 ## Help
 
@@ -766,7 +798,10 @@ This button is shown on the scanner screen or on the screen when action is timeo
 
 ### Unsuccessful offline login
 
-For OTP login to the computer is necessary to execute the first online login. During this procedure, the table with OTP codes is generated. If the first online login was successful and the problem still persists, it may indicate a problem with network connection. If not, please contact your administrator. **Offline login to the Excalibur Dashboard is impossible**. 
+For OTP login to the computer is necessary to execute the first online login. During this procedure, the table with OTP codes is generated. If the first online login was successful and the problem still persists, it may indicate a problem with network connection. If not, please contact your administrator. 
+
+!!! attention
+    **Offline login to the Excalibur Dashboard is impossible**. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
