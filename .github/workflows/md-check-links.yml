@@ -12,5 +12,5 @@ jobs:
         use-quiet-mode: 'yes'
         use-verbose-mode: 'yes'
         config-file: 'markdown-link-check.json'
-        folder-path: 'docs-new'
+        folder-path: 'docs/public'
         max-depth: 2
