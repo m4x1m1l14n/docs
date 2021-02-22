@@ -1,6 +1,13 @@
-# Excalibur User’s Dashboard Manual with PAM
+# User Dashboard Manual
 
-Version 3.3.5
+<style>
+img {
+  border: 0.5px solid #4051b5;
+}
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
+</style>
 
 ## Introduction 
 
@@ -24,49 +31,12 @@ In Dashboard User Interface (UI) in the top left corner, there is a drop-down me
 
 There are 4 different pages User may choose:
 
-
-- Personal Overview                        
-    - Sessions        
-    - Actions
-    - Incidents
-    - Tokens
-    - Computers
-    - Accounts
-    - Policies
-    - Groups
-    - Roles
-    - Subordinates
-    - Locations
-- Actions
-    - All
-    - Authentication
-    - Authorization
-    - Verification
-    - Registration
-    - Factor reset
-    - Tokenless Authentication
-    - Show Password
-    - Set geofence
-- Sessions
-    - Logged
-    - Active
-    - History
-    - Manual
-- PAM
-    - Resources
-    - Lists
-    - File transfer
-    - Fulltext search
-
-## Sections Summary 
-
-Personal Overview - Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.
-
-Actions - List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.
-
-Sessions - List of all Logged, Active, and Manual sessions, as well as their History.
-
-PAM - List of all PAM resources, which are available for users
+|Section|Content|
+|-|-|
+|Personal Overview|Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.|
+|Actions|List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.|
+|Sessions|List of all Logged, Active, and Manual sessions, as well as their History.|
+|PAM|List of all PAM resources, which are available for users, transferred files and Fulltext search|
 
 ## Personal Overview 
 
@@ -114,7 +84,7 @@ Actions tab shows all actions the User took or is currently taking, such as: Aut
 
 Incidents tab provides a list of all User’s Security Incidents (like Invalid credentials) for a review. Clicking on an individual Incident detailed information with Incident data shows up. Factors that failed are shown red so User may find out what was the reason for his / hers failed action.   
 
-<<p>
+<p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image11.png">
       <img alt="!Description" src="images/image11.png" />
@@ -176,7 +146,7 @@ Computers tab contains all computers where the User was or is logged in. If the 
     </div>
 </p>
 
-PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on the icon or name of the PAM resource, PAM resource details show up. By clicking on ![](images/image32.png)button, PAM resource opens.
+PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on the icon or name of the PAM resource, PAM resource details show up. By clicking on :octicons-link-external-16: button, PAM resource opens.
 
 ### Accounts  
 
@@ -252,13 +222,14 @@ if User has some.
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
+!!! info
+    Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
-![](images/image90.png) Edit location 
+:octicons-location-16: Edit location 
 
-![](images/image5.png) Change date
+:octicons-pencil-16: Change date
 
-![](images/image301.png) Remove location
+:octicons-x-16: Remove location
 
 ## Actions 
 
@@ -312,11 +283,14 @@ In case of verification a User with appropriate privileges, e.g. Manager (Verifi
 
 ### Tokenless Authentication 
 
-If a User forgets his/hers Token, or there’s any other reason a User cannot use or doesn’t have his/hers Token at the moment, there’s a backup option to utilize a Tokenless Authentication. In this case, User begins the process on Client’s Excalibur Login screen, selects “Forgotten phone”, inserts his/hers name, PIN and a reason why his/hers Token isn’t available at the moment. If entered name and pin are verified successfully, this request triggers a usual Verification process in which any verifier designated to verify this User based on the security policy, verifies the action either in person or remotely. Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason\
-For instance:\
-Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.
+If a User forgets his/hers Token, or there’s any other reason a User cannot use or doesn’t have his/hers Token at the moment, there’s a backup option to utilize a Tokenless Authentication. In this case, User begins the process on Client’s Excalibur Login screen, selects “Forgotten phone”, inserts his/hers name, PIN and a reason why his/hers Token isn’t available at the moment. If entered name and pin are verified successfully, this request triggers a usual Verification process in which any verifier designated to verify this User based on the security policy, verifies the action either in person or remotely. Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason.
 
-In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.
+!!! info
+    For instance:
+    Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.
+
+!!! info
+    In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.
 
 ### Show Password 
 
@@ -378,7 +352,7 @@ Resources tab - shows all Applications which are assigned to the user's account.
     </div>
 </p>
 
-List tab - shows all assigned resources and their type. If user clicks on ![](images/image32.png) button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
+List tab - shows all assigned resources and their type. If user clicks on :octicons-link-external-16: button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
 
 ### List: Sessions 
 
@@ -393,7 +367,7 @@ List tab - shows all assigned resources and their type. If user clicks on ![](im
     </div>
 </p>
 
-Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <img width="22" src="images/image8.png" align="bottom">button shows up. Click on <img width="22" src="images/image8.png" align="bottom">to play the session.
+Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play} to play the session.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -471,7 +445,7 @@ Group tab lists groups where PAM resources are assigned. By clicking on the grou
     </div>
 </p>
 
-Excalibur PAM displays all transferred files by users in PAM sessions. Each role has presetted rules to show transferred files. Users have access to their own files only. By clicking on the specific file or ![](images/image38.png),![](images/image44.png)button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
+Excalibur PAM displays all transferred files by users in PAM sessions. Each role has presetted rules to show transferred files. Users have access to their own files only. By clicking on the specific file or :fontawesome-solid-download:{: .download },:fontawesome-solid-upload:{: .upload } button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
 
 ### Full Text search  
 
@@ -483,7 +457,7 @@ Excalibur PAM displays all transferred files by users in PAM sessions. Each role
     </div>
 </p>
 
-Excalibur PAM allows to find a full word which is inserted by the user during the PAM session. Each role has presetted rules of searching. Users can search in own sessions only. Type required word to search bar and  sessions with required word are shown immediately. Hover by mouse cursor over required session and click on the <img width="22" src="images/image8.png" align="bottom"> button, to run the required session.
+Excalibur PAM allows to find a full word which is inserted by the user during the PAM session. Each role has presetted rules of searching. Users can search in own sessions only. Type required word to search bar and  sessions with required word are shown immediately. Hover by mouse cursor over required session and click on the :material-play-box:{: .play } button, to run the required session.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -498,7 +472,7 @@ Blue highlighted interval on the timeline is the place of the required keyword y
 
 ## Further documentation
 
-[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
