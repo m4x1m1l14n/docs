@@ -16,7 +16,7 @@
     
     
       
-        <title>Excalibur User manual - Excalibur Private Docs</title>
+        <title>User manual - Excalibur Private Docs</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#excalibur-user-manual" class="md-skip">
+        <a href="#user-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -101,7 +101,7 @@
         <div class="md-header-nav__topic">
           <span class="md-ellipsis">
             
-              Excalibur User manual
+              User manual
             
           </span>
         </div>
@@ -622,6 +622,13 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#self-registration-from-the-dashboard" class="md-nav__link">
+    Self-Registration from the dashboard
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#setting-factors" class="md-nav__link">
     Setting factors
   </a>
@@ -939,14 +946,14 @@
                   </a>
                 
                 
-                <h1 id="excalibur-user-manual">Excalibur User manual<a class="headerlink" href="#excalibur-user-manual" title="Permanent link">&para;</a></h1>
+                <h1 id="user-manual">User manual<a class="headerlink" href="#user-manual" title="Permanent link">&para;</a></h1>
 <h2 id="excalibur">Excalibur<a class="headerlink" href="#excalibur" title="Permanent link">&para;</a></h2>
 <p>Excalibur acts as security token for passwordless authentication using your mobile phone to verify authentication factors such as Location, PIN, Fingerprint, Face ID, etc.</p>
-<p>To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from <a href="https://www.google.com/url?q=https://getexcalibur.com/get&amp;sa=D&amp;ust=1595850862589000&amp;usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_">https://getexcalibur.com/get</a> and proceed with <strong>Registration</strong></p>
+<p>To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from <a href="https://www.google.com/url?q=https://getexcalibur.com/get&amp;sa=D&amp;ust=1595850862589000&amp;usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_">https://getexcalibur.com/get</a> and proceed with <a href="./#registration">Registration</a></p>
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image001.png">
-      <img alt="!Description" src="images/image001.png" style="float:right;padding-top:40px" width="350px"/>
+      <img alt="!Description" src="images/image001.png" />
     </a>
   </div>
 </p>
@@ -982,20 +989,45 @@
 </p>
 
 <p>Registration is done by self-registration from a computer with Excalibur login screen. </p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <p><strong>Multicompany</strong></p>
 <p>Excalibur allows to register more accounts in different companies /one account per company/ or company's environments /Test, production etc./. For each account the same PIN code is used. </p>
+</div>
 <h3 id="self-registration-from-the-pc-login-screen">Self-Registration from the PC Login screen<a class="headerlink" href="#self-registration-from-the-pc-login-screen" title="Permanent link">&para;</a></h3>
+<p>Prerequisities:
+1.  Local / Domain account
+2.  Password</p>
 <ol>
 <li>Click “Register” on your computer’s Login screen (If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen)</li>
 <li>Fill in your username, password and click “Register”</li>
 <li>Open Excalibur phone application and scan the QR code from computer’s screen</li>
-<li>Confirm registration on your phone by clicking “Register”</li>
-<li>Continue to Setting factors</li>
+<li>Confirm registration on your phone by clicking “Ok”</li>
+<li>Continue to <a href="./#setting-factors">Setting factors</a></li>
 </ol>
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image003.png">
       <img alt="!Description" src="images/image003.png" />
+    </a>
+  </div>
+</p>
+
+<h3 id="self-registration-from-the-dashboard">Self-Registration from the dashboard<a class="headerlink" href="#self-registration-from-the-dashboard" title="Permanent link">&para;</a></h3>
+<p>Prerequisities:
+1.  Domain account
+2.  Password</p>
+<ol>
+<li>Type on browser <a href="https://yourdomain/register">https://yourdomain/register</a> to visit registration page. </li>
+<li>Fill in your username in shape DOMAIN\username, password and click “Register”</li>
+<li>Open Excalibur phone application and scan the QR code from computer’s screen</li>
+<li>Confirm registration on your phone by clicking “OK”</li>
+<li>Continue to <a href="./#setting-factors">Setting factors</a></li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image06.png">
+      <img alt="!Description" src="images/image06.png" />
     </a>
   </div>
 </p>
@@ -1030,11 +1062,11 @@
 <li>Computer should log you in automatically</li>
 </ol>
 <p>Excalibur enables you to do multiple types of logins:</p>
-<div class="codehilite"><pre><span></span><code>1. Online Login
-2. OTP Login
-3. Login without Phone
-</code></pre></div>
-
+<ol>
+<li>Online Login</li>
+<li>OTP Login</li>
+<li>Login without Phone</li>
+</ol>
 <p>If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1110,7 +1142,10 @@ that case:</p>
   </div>
 </p>
 
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <p>Sometimes may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after five days.</p>
+</div>
 <h3 id="login-without-phone">Login without Phone<a class="headerlink" href="#login-without-phone" title="Permanent link">&para;</a></h3>
 <p>When you forget your phone you might still log into the computer using Excalibur</p>
 <ol>
@@ -1192,7 +1227,10 @@ that case:</p>
 <li>Click on <img align="center" src="images/image6.png" width="15px"> button</li>
 <li>Select “Unlock” or “Logout”</li>
 </ol>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <p>Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.</p>
+</div>
 <h3 id="sessions-history">Sessions history<a class="headerlink" href="#sessions-history" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1233,7 +1271,10 @@ that case:</p>
   </div>
 </p>
 
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
 <p>In case of multiple accounts the Reset PIN for all accounts is needed. After first Reset PIN, the token asks you to Reset PIN for another account. Please provide the same PIN.  If another Reset PIN is cancelled, token informs you about unequal PIN code. </p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image87.png">
@@ -1322,7 +1363,10 @@ that case:</p>
   </div>
 </p>
 
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <p>Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up</p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image82.png">
@@ -1403,7 +1447,11 @@ that case:</p>
 </p>
 
 <h3 id="run-on-background-vibration">Run on background &amp; Vibration<a class="headerlink" href="#run-on-background-vibration" title="Permanent link">&para;</a></h3>
-<p>Excalibur application provides option to disable / enable Run on background and Vibrations. <strong>Since versions 3.4.8 these settings are disabled by default.</strong></p>
+<p>Excalibur application provides option to disable / enable Run on background and Vibrations. </p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Since versions 3.4.8 these settings are disabled by default.</p>
+</div>
 <p><strong>Run on background</strong></p>
 <ol>
 <li>Click on application settings <img align="center" src="images/image3.png" width="24px"></li>
@@ -1429,7 +1477,10 @@ that case:</p>
 <li>Click on application settings <img align="center" src="images/image3.png" width="24px"></li>
 <li>Click on “Vibration” button</li>
 </ol>
-<p>Note: Run on background improves better app speed when launches. App doesn’t collect any data on background.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Run on background improves better app speed when launches. App doesn’t collect any data on background.</p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image30.png">
@@ -1469,6 +1520,10 @@ Following functionalities are limited:</p>
 <li>Users can not see their own position on the map.</li>
 <li>Set Home location is blocked. </li>
 </ol>
+<div class="admonition warning inline end">
+<p class="admonition-title">Warning</p>
+<p>While you see this information dialogue, check your device please.</p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image112.png">
@@ -1481,9 +1536,11 @@ Following functionalities are limited:</p>
 </p>
 
 <h3 id="detection-of-rooted-devices">Detection of rooted devices<a class="headerlink" href="#detection-of-rooted-devices" title="Permanent link">&para;</a></h3>
-<p>Application contains detection of rooted devices</p>
 <p>When the device is rooted or its integrity is changed, the app shows an information dialogue. In this case the app restricts the map services such as set Home location from the Token, and user can not see its actual position on the map. Other functionalities are enabled.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
 <p>While you see this information dialogue, check your device please. Your data may be corrupted!!</p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image113.png">
@@ -1530,8 +1587,11 @@ Following functionalities are limited:</p>
   </div>
 </p>
 
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <h3 id="peer-verification">Peer verification<a class="headerlink" href="#peer-verification" title="Permanent link">&para;</a></h3>
 <p>Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.</p>
+</div>
 <h2 id="help">Help<a class="headerlink" href="#help" title="Permanent link">&para;</a></h2>
 <h3 id="tutorial">Tutorial<a class="headerlink" href="#tutorial" title="Permanent link">&para;</a></h3>
 <p>After successful first registration, the tutorial shows up. It provides a quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If the user closes the tutorial on any step, the tutorial shows up again after successful action.</p>
@@ -1631,7 +1691,11 @@ Following functionalities are limited:</p>
 </p>
 
 <h3 id="unsuccessful-offline-login">Unsuccessful offline login<a class="headerlink" href="#unsuccessful-offline-login" title="Permanent link">&para;</a></h3>
-<p>For OTP login to the computer is necessary to execute the first online login. During this procedure, the table with OTP codes is generated. If the first online login was successful and the problem still persists, it may indicate a problem with network connection. If not, please contact your administrator. <strong>Offline login to the Excalibur Dashboard is impossible</strong>. </p>
+<p>For OTP login to the computer is necessary to execute the first online login. During this procedure, the table with OTP codes is generated. If the first online login was successful and the problem still persists, it may indicate a problem with network connection. If not, please contact your administrator. </p>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p><strong>Offline login to the Excalibur Dashboard is impossible</strong>. </p>
+</div>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image79.png">

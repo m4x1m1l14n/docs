@@ -16,7 +16,7 @@
     
     
       
-        <title>Excalibur User’s Dashboard Manual with PAM - Excalibur Private Docs</title>
+        <title>User Dashboard Manual - Excalibur Private Docs</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#excalibur-users-dashboard-manual-with-pam" class="md-skip">
+        <a href="#user-dashboard-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -101,7 +101,7 @@
         <div class="md-header-nav__topic">
           <span class="md-ellipsis">
             
-              Excalibur User’s Dashboard Manual with PAM
+              User Dashboard Manual
             
           </span>
         </div>
@@ -601,13 +601,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sections-summary" class="md-nav__link">
-    Sections Summary
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#personal-overview" class="md-nav__link">
     Personal Overview
   </a>
@@ -866,8 +859,16 @@
                   </a>
                 
                 
-                <h1 id="excalibur-users-dashboard-manual-with-pam">Excalibur User’s Dashboard Manual with PAM<a class="headerlink" href="#excalibur-users-dashboard-manual-with-pam" title="Permanent link">&para;</a></h1>
-<p>Version 3.3.5</p>
+                <h1 id="user-dashboard-manual">User Dashboard Manual<a class="headerlink" href="#user-dashboard-manual" title="Permanent link">&para;</a></h1>
+<style>
+img {
+  border: 0.5px solid #4051b5;
+}
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
+</style>
+
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <p>User - is a person, an end-user who uses Excalibur to Authenticate and Authorize against Company’s Client(s) and integrations, utilizing personal Token, and if available on a given Client, manage own sessions. User might also Verify his/hers colleagues (if allowed and required), Reset own authentication factors, as well as expired password on a Client (if applicable). Every user can also log into the Dashboard, where a regular User only sees own Actions, Sessions, PAM resources, registered tokens and computers. Based on Security policy, User may create own Home and Temporary location. In case that User has assigned subordinates, then user has automatically assigned a Manager role. Manager has more functionalities in Dashboard than user and can control accounts and activiets of subordinates, as well as verify subordinates from Dashboard. For more information about roles read: <a href="../../setup/excalibur-enterprise-roles-description/">Excalibur Enterprise Roles Description</a> </p>
 <p>This manual is focused on capabilities available to the User role only.</p>
@@ -879,53 +880,32 @@
 <p>In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the user. Each Role implies its own range of capabilities available in the Dashboard.</p>
 <p><img align="center" src="images/image12.png" style="margin:0 auto; display: block;"></p>
 <p>There are 4 different pages User may choose:</p>
-<ul>
-<li>Personal Overview                        <ul>
-<li>Sessions        </li>
-<li>Actions</li>
-<li>Incidents</li>
-<li>Tokens</li>
-<li>Computers</li>
-<li>Accounts</li>
-<li>Policies</li>
-<li>Groups</li>
-<li>Roles</li>
-<li>Subordinates</li>
-<li>Locations</li>
-</ul>
-</li>
-<li>Actions<ul>
-<li>All</li>
-<li>Authentication</li>
-<li>Authorization</li>
-<li>Verification</li>
-<li>Registration</li>
-<li>Factor reset</li>
-<li>Tokenless Authentication</li>
-<li>Show Password</li>
-<li>Set geofence</li>
-</ul>
-</li>
-<li>Sessions<ul>
-<li>Logged</li>
-<li>Active</li>
-<li>History</li>
-<li>Manual</li>
-</ul>
-</li>
-<li>PAM<ul>
-<li>Resources</li>
-<li>Lists</li>
-<li>File transfer</li>
-<li>Fulltext search</li>
-</ul>
-</li>
-</ul>
-<h2 id="sections-summary">Sections Summary<a class="headerlink" href="#sections-summary" title="Permanent link">&para;</a></h2>
-<p>Personal Overview - Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</p>
-<p>Actions - List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.</p>
-<p>Sessions - List of all Logged, Active, and Manual sessions, as well as their History.</p>
-<p>PAM - List of all PAM resources, which are available for users</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal Overview</td>
+<td>Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td>
+</tr>
+<tr>
+<td>Actions</td>
+<td>List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.</td>
+</tr>
+<tr>
+<td>Sessions</td>
+<td>List of all Logged, Active, and Manual sessions, as well as their History.</td>
+</tr>
+<tr>
+<td>PAM</td>
+<td>List of all PAM resources, which are available for users, transferred files and Fulltext search</td>
+</tr>
+</tbody>
+</table>
 <h2 id="personal-overview">Personal Overview<a class="headerlink" href="#personal-overview" title="Permanent link">&para;</a></h2>
 <h3 id="sessions">Sessions<a class="headerlink" href="#sessions" title="Permanent link">&para;</a></h3>
 <p>
@@ -965,14 +945,14 @@
 </p>
 
 <p>Incidents tab provides a list of all User’s Security Incidents (like Invalid credentials) for a review. Clicking on an individual Incident detailed information with Incident data shows up. Factors that failed are shown red so User may find out what was the reason for his / hers failed action.   </p>
-<p>&lt;<p>
-<br />
-<div class="lightgallery" style="text-align:center;">
+<p>
+  <div class="lightgallery" style="text-align:center;">
       <a href="images/image11.png">
       <img alt="!Description" src="images/image11.png" />
     </a>
-    </div></p>
+    </div>
 </p>
+
 <h3 id="tokens">Tokens<a class="headerlink" href="#tokens" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1022,7 +1002,7 @@
     </div>
 </p>
 
-<p>PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on the icon or name of the PAM resource, PAM resource details show up. By clicking on <img alt="" src="images/image32.png" />button, PAM resource opens.</p>
+<p>PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on the icon or name of the PAM resource, PAM resource details show up. By clicking on <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M10.604 1h4.146a.25.25 0 01.25.25v4.146a.25.25 0 01-.427.177L13.03 4.03 9.28 7.78a.75.75 0 01-1.06-1.06l3.75-3.75-1.543-1.543A.25.25 0 0110.604 1zM3.75 2A1.75 1.75 0 002 3.75v8.5c0 .966.784 1.75 1.75 1.75h8.5A1.75 1.75 0 0014 12.25v-3.5a.75.75 0 00-1.5 0v3.5a.25.25 0 01-.25.25h-8.5a.25.25 0 01-.25-.25v-8.5a.25.25 0 01.25-.25h3.5a.75.75 0 000-1.5h-3.5z"/></svg></span> button, PAM resource opens.</p>
 <h3 id="accounts">Accounts<a class="headerlink" href="#accounts" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1086,10 +1066,13 @@ if User has some.</p>
 </p>
 
 <p>Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    </p>
-<p><em>Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.</em></p>
-<p><img alt="" src="images/image90.png" /> Edit location </p>
-<p><img alt="" src="images/image5.png" /> Change date</p>
-<p><img alt="" src="images/image301.png" /> Remove location</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.</p>
+</div>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M11.536 3.464a5 5 0 010 7.072L8 14.07l-3.536-3.535a5 5 0 117.072-7.072v.001zm1.06 8.132a6.5 6.5 0 10-9.192 0l3.535 3.536a1.5 1.5 0 002.122 0l3.535-3.536zM8 9a2 2 0 100-4 2 2 0 000 4z"/></svg></span> Edit location </p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M11.013 1.427a1.75 1.75 0 012.474 0l1.086 1.086a1.75 1.75 0 010 2.474l-8.61 8.61c-.21.21-.47.364-.756.445l-3.251.93a.75.75 0 01-.927-.928l.929-3.25a1.75 1.75 0 01.445-.758l8.61-8.61zm1.414 1.06a.25.25 0 00-.354 0L10.811 3.75l1.439 1.44 1.263-1.263a.25.25 0 000-.354l-1.086-1.086zM11.189 6.25L9.75 4.81l-6.286 6.287a.25.25 0 00-.064.108l-.558 1.953 1.953-.558a.249.249 0 00.108-.064l6.286-6.286z"/></svg></span> Change date</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M3.72 3.72a.75.75 0 011.06 0L8 6.94l3.22-3.22a.75.75 0 111.06 1.06L9.06 8l3.22 3.22a.75.75 0 11-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 01-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 010-1.06z"/></svg></span> Remove location</p>
 <h2 id="actions_1">Actions<a class="headerlink" href="#actions_1" title="Permanent link">&para;</a></h2>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1128,10 +1111,16 @@ if User has some.</p>
 <h3 id="verification">Verification<a class="headerlink" href="#verification" title="Permanent link">&para;</a></h3>
 <p>In case of verification a User with appropriate privileges, e.g. Manager (Verifier) using his/hers Token confirms another User's (Initiator) identity and action. Verification begins either directly by scanning a verification QR code from initiator’s Token, or by receiving a push notification, or via Dashboard. Verification can be configured in the security policy as a required action for any Basic Action or any policy violation. Basic Action’s flow is then modified to accommodate the Verification after the usual authentication factors verification succeeds on the Initiator’s side. If successful, the Verifier is prompted to confirm the action using his/hers authentication factors on his/hers Token. Also, every security policy change requires a verification of the change by the Administrator.</p>
 <h3 id="tokenless-authentication">Tokenless Authentication<a class="headerlink" href="#tokenless-authentication" title="Permanent link">&para;</a></h3>
-<p>If a User forgets his/hers Token, or there’s any other reason a User cannot use or doesn’t have his/hers Token at the moment, there’s a backup option to utilize a Tokenless Authentication. In this case, User begins the process on Client’s Excalibur Login screen, selects “Forgotten phone”, inserts his/hers name, PIN and a reason why his/hers Token isn’t available at the moment. If entered name and pin are verified successfully, this request triggers a usual Verification process in which any verifier designated to verify this User based on the security policy, verifies the action either in person or remotely. Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason\
-For instance:\
+<p>If a User forgets his/hers Token, or there’s any other reason a User cannot use or doesn’t have his/hers Token at the moment, there’s a backup option to utilize a Tokenless Authentication. In this case, User begins the process on Client’s Excalibur Login screen, selects “Forgotten phone”, inserts his/hers name, PIN and a reason why his/hers Token isn’t available at the moment. If entered name and pin are verified successfully, this request triggers a usual Verification process in which any verifier designated to verify this User based on the security policy, verifies the action either in person or remotely. Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason.</p>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
+<p>For instance:
 Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">Info</p>
 <p>In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.</p>
+</div>
 <h3 id="show-password">Show Password<a class="headerlink" href="#show-password" title="Permanent link">&para;</a></h3>
 <p>Registered Users have an option to display their password on their registered token. If Show Password is allowed by the company's security policy, then User can display own password. On the Show Password tab,  all Show password actions are recorded.</p>
 <h3 id="set-geofence">Set geofence<a class="headerlink" href="#set-geofence" title="Permanent link">&para;</a></h3>
@@ -1178,7 +1167,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
     </div>
 </p>
 
-<p>List tab - shows all assigned resources and their type. If user clicks on <img alt="" src="images/image32.png" /> button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).</p>
+<p>List tab - shows all assigned resources and their type. If user clicks on <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M10.604 1h4.146a.25.25 0 01.25.25v4.146a.25.25 0 01-.427.177L13.03 4.03 9.28 7.78a.75.75 0 01-1.06-1.06l3.75-3.75-1.543-1.543A.25.25 0 0110.604 1zM3.75 2A1.75 1.75 0 002 3.75v8.5c0 .966.784 1.75 1.75 1.75h8.5A1.75 1.75 0 0014 12.25v-3.5a.75.75 0 00-1.5 0v3.5a.25.25 0 01-.25.25h-8.5a.25.25 0 01-.25-.25v-8.5a.25.25 0 01.25-.25h3.5a.75.75 0 000-1.5h-3.5z"/></svg></span> button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).</p>
 <h3 id="list-sessions">List: Sessions<a class="headerlink" href="#list-sessions" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1191,7 +1180,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
     </div>
 </p>
 
-<p>Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <img width="22" src="images/image8.png" align="bottom">button shows up. Click on <img width="22" src="images/image8.png" align="bottom">to play the session.</p>
+<p>Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 00-2-2m-9 13V8l5 4"/></svg></span> button shows up. Click on <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 00-2-2m-9 13V8l5 4"/></svg></span> to play the session.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image26.png">
@@ -1258,7 +1247,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
     </div>
 </p>
 
-<p>Excalibur PAM displays all transferred files by users in PAM sessions. Each role has presetted rules to show transferred files. Users have access to their own files only. By clicking on the specific file or <img alt="" src="images/image38.png" />,<img alt="" src="images/image44.png" />button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.</p>
+<p>Excalibur PAM displays all transferred files by users in PAM sessions. Each role has presetted rules to show transferred files. Users have access to their own files only. By clicking on the specific file or <span class="twemoji download"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M216 0h80c13.3 0 24 10.7 24 24v168h87.7c17.8 0 26.7 21.5 14.1 34.1L269.7 378.3c-7.5 7.5-19.8 7.5-27.3 0L90.1 226.1c-12.6-12.6-3.7-34.1 14.1-34.1H192V24c0-13.3 10.7-24 24-24zm296 376v112c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V376c0-13.3 10.7-24 24-24h146.7l49 49c20.1 20.1 52.5 20.1 72.6 0l49-49H488c13.3 0 24 10.7 24 24zm-124 88c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20zm64 0c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20z"/></svg></span>,<span class="twemoji upload"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M296 384h-80c-13.3 0-24-10.7-24-24V192h-87.7c-17.8 0-26.7-21.5-14.1-34.1L242.3 5.7c7.5-7.5 19.8-7.5 27.3 0l152.2 152.2c12.6 12.6 3.7 34.1-14.1 34.1H320v168c0 13.3-10.7 24-24 24zm216-8v112c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V376c0-13.3 10.7-24 24-24h136v8c0 30.9 25.1 56 56 56h80c30.9 0 56-25.1 56-56v-8h136c13.3 0 24 10.7 24 24zm-124 88c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20zm64 0c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20z"/></svg></span> button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.</p>
 <h3 id="full-text-search">Full Text search<a class="headerlink" href="#full-text-search" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1268,7 +1257,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
     </div>
 </p>
 
-<p>Excalibur PAM allows to find a full word which is inserted by the user during the PAM session. Each role has presetted rules of searching. Users can search in own sessions only. Type required word to search bar and  sessions with required word are shown immediately. Hover by mouse cursor over required session and click on the <img width="22" src="images/image8.png" align="bottom"> button, to run the required session.</p>
+<p>Excalibur PAM allows to find a full word which is inserted by the user during the PAM session. Each role has presetted rules of searching. Users can search in own sessions only. Type required word to search bar and  sessions with required word are shown immediately. Hover by mouse cursor over required session and click on the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 00-2-2m-9 13V8l5 4"/></svg></span> button, to run the required session.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image27.png">
@@ -1279,7 +1268,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
 
 <p>Blue highlighted interval on the timeline is the place of the required keyword you search.</p>
 <h2 id="further-documentation">Further documentation<a class="headerlink" href="#further-documentation" title="Permanent link">&para;</a></h2>
-<p><a href="../excalibur-user-manual/">Excalibur User’s Manual</a></p>
+<p><a href="../excalibur-user-manual/">Excalibur User Manual</a></p>
 <p><a href="../../setup/excalibur-enterprise-roles-description/">Excalibur Enterprise Roles Description</a></p>
 <p><a href="../excalibur-pam-manual/">Excalibur PAM Manual</a></p>
 <p><a href="../../additional-documentation/exc-user-readme-en/">EXC USER README EN</a></p>
