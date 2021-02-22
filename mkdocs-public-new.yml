@@ -100,23 +100,26 @@ plugins:
         
 nav:
   - Home: README.md
+
   - Getting Started:
     - Overview:                         v3/getting-started/README.md
     - User Manual:                      v3/getting-started/excalibur-user-manual/README.md
     - User Dashboard Manual:            v3/getting-started/excalibur-user-dashboard-manual/README.md
     - Administrator Dashboard Manual:   v3/getting-started/excalibur-administrator-dashboard-manual/README.md
     - PAM Manual:                       v3/getting-started/excalibur-pam-manual/README.md
-  
+
   - Setup:
-    # - Server Installation manual (TODO):  v3/setup/excalibur-server-installation-manual/README.md
+    - Overview:                         v3/setup/README.md
     - AD Facade Manual:                 v3/setup/excalibur-ad-facade-manual/README.md
     - Client Installation Manual:       v3/setup/excalibur-client-installation-manual/README.md
     - Enterprise Roles Description:     v3/setup/excalibur-enterprise-roles-description/README.md
     - Security Policies Management:     v3/setup/excalibur-security-policies-management/README.md
     - Geofence Setup:                   v3/setup/excalibur-geofence-setup/README.md
     - PAM - RDP Connection Setup:       v3/setup/excalibur-pam-rdp-connection-setup/README.md
+    # - Server Installation manual (TODO):  v3/setup/excalibur-server-installation-manual/README.md
 
   - Integrations:
+    - Overview:                                                          v3/integrations/README.md
     - Citrix StoreFront (1912) - Installation Manual:                    v3/integrations/excalibur-citrix-storefront-1912-installation-manual/README.md 
     - Citrix StoreFront Installation Manual (pdf):                       v3/integrations/excalibur-citrix-storefront-installation-manual-pdf/README.md
     - Citrix NetScaler (12.1 - Unified Gateway) - Installation Manual:   v3/integrations/excalibur-citrix-netscaler-12.1-unified-gateway-installation-manual/README.md
@@ -124,16 +127,19 @@ nav:
     # - SWIFT Web Access (TODO):                                         v3/integrations/excalibur-swift-web-access/README.md
 
   - Whitepapers:
+    - Overview:                             v3/whitepapers/README.md
     - White Paper:                          v3/whitepapers/excalibur-whitepaper/README.md
     - TRESK White Paper:                    v3/whitepapers/excalibur-tresk-whitepaper/README.md
 
   - Troubleshooting:
+    - Overview:                             v3/troubleshooting/README.md
     - Excalibur Errors Manual:              v3/troubleshooting/excalibur-errors-manual/README.md
     - FAQ:                                  v3/troubleshooting/excalibur-faq/README.md
     - Scenarios Manual for Users:           v3/troubleshooting/excalibur-scenarios-manual-for-users/README.md
     - Scenarios Manual for Administrators:  v3/troubleshooting/excalibur-scenarios-manual-for-administrators/README.md
 
   - Additional documentation:
+    - Overview:                             v3/additional-documentation/README.md
     - User README:                          v3/additional-documentation/exc-user-readme-en/README.md
     - Change Logs:                          v3/additional-documentation/excalibur-change-log/README.md
     - Video Manual:                         v3/additional-documentation/excalibur-video-manual/README.md
