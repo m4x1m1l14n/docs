@@ -1,7 +1,27 @@
-# Excalibur PAM Manual
+# PAM Manual
+<style>
 
-Version 3.3.5
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
 
+#div1 {
+  display:  inline-block;
+  width:  20%;
+}
+
+#div2 {
+  display:  inline-block;
+  vertical-align: top;
+  width:  75%
+}
+
+.x {color: #d82e30 }
+.check{color: #68bb6b }
+.exclamation {color: #ffc68c}
+.timeout {color: #f57c00}
+.share {color: #3e4da9}
+</style>
 
 ## Introduction 
 
@@ -99,7 +119,7 @@ Sessions tab lists all the past and active user sessions as well as their start 
 
 It’s also possible to filter Sessions by Account, Computer, Status or Start time in the top right corner.
 
-All PAM sessions are by default recorded. By hovering over specified session, the <img alt="!Description" src="images/image46.png" width="22px"/> button shows up. Click on <img alt="!Description" src="images/image46.png" width="22px"/> to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the <img alt="!Description" src="images/image64.png" width="22px"/> or <img alt="!Description" src="images/image1.png" width="22px"/> button.
+All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or <img alt="!Description" src="images/image1.png" width="22px"/> button.
 
 
 <p>
@@ -113,7 +133,7 @@ All PAM sessions are by default recorded. By hovering over specified session, th
      </div>
 </p>
 
-Click on the <img alt="!Description" src="images/image17.png" width="22px"/> button to play the recorded session on browser.
+Click on the :octicons-play-16: button to play the recorded session on browser.
 
 
 ## RemoteApps 
@@ -201,29 +221,20 @@ Basic setting tab.
 
 #### SSH type 
 
-Name: Name of application
-
-Type: SSH/RDP/VNC
-
-Hostname: IP or hostname
-
-Port: Range 0 - 65535
-
-Recording time limit: Time limit how long will be recorded session stored on the server
-
-Use Tresk: If you wish to use a Tresk check this box
-
-Username: Fill username as Authentication factor
-
-Command: Type required command
-
-Password/Passphrase: Fill Password/Passphrase as Authentication factor
-
-Private key: Fill your private key.
-
-Use Excalibur managed credentials: If this option is checked, the access to the PAM resource is verified by the user.
-
-Enable File Transfer: If file transfer is needed, check Enable sftp and fill path
+|Field|Description|
+|-|-|
+|**Name**|Name of application|
+|**Type**|SSH/RDP/VNC|
+|**Hostname**|IP or hostname|
+|**Port**|Range 0 - 65535|
+|**Recording time limit**|Time limit how long will be recorded session stored on the server.|
+|**Use Tresk**|If you wish to use a Tresk check this box.|
+|**Username**|Fill username as Authentication factor.|
+|**Command**|Type required command.|
+|**Password/Passphrase**|Fill Password/Passphrase as Authentication factor.|
+|**Private key**|Fill your private key.|
+|**Use Excalibur managed credentials**|If this option is checked, the access to the PAM resource is verified by the user.|
+|**Enable File Transfer**|If file transfer is needed, check Enable sftp and fill path.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -235,38 +246,24 @@ Enable File Transfer: If file transfer is needed, check Enable sftp and fill pa
 
 #### RDP type
 
-Name: Name of application
-
-Type: RDP
-
-Hostname: IP or hostname
-
-Port: Range 0 - 65535
-
-Recording time limit: Time limit how long will be recorded session stored on the server
-
-Use Tresk: If you wish to use a Tresk check this box
-
-Security: Any, NLA, NLA-EXT, TLS, RDP
-
-Ignore certificate: - needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM  
-
-RemoteApp: Fill application which will be used (ex. paint.exe).
-
-RemoteApp dir: Fill destination where application is located
-
-RemoteApp args: Set arguments for application
-
-Domain: Fill domain.
-
-Username: Fill username as Authentication factor
-
-Password/Passphrase: Fill Password/Passphrase as Authentication factor
-
-Use Excalibur managed credentials: If this option is checked, the access
-to the PAM resource is verified by the user.
-
-Enable file transfer: If you want transfer file, check this option
+|Field|Description|
+|-|-|
+|**Name**|Name of application.|
+|**Type**|RDP|
+|**Hostname**|IP or hostname.|
+|**Port**|Range 0 - 65535|
+|**Recording time limit**|Time limit how long will be recorded session stored on the server.|
+|**Use Tresk**|If you wish to use a Tresk check this box.|
+|**Security**|Any, NLA, NLA-EXT, TLS, RDP|
+|**Ignore certificate**|needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM.|
+|**RemoteApp**|Fill application which will be used (ex. paint.exe).|
+|**RemoteApp dir**|Fill destination where application is located.|
+|**RemoteApp args**|Set arguments for application.|
+|**Domain**|Fill domain.|
+|**Username**|Fill username as Authentication factor.|
+|**Password/Passphrase**|Fill Password/Passphrase as Authentication factor.|
+|**Use Excalibur managed credentials**|If this option is checked, the access to the PAM resource is verified by the user.|
+|**Enable file transfer**|If you want transfer file, check this option.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -286,25 +283,18 @@ setup](https://www.google.com/url?q=https://docs.xclbr.com/v3/xclbr-pam-rdp-conf
 
 #### VNC type
 
-Name: Name of application
-
-Type: VNC
-
-Hostname: IP or hostname
-
-Port: Range 0 - 65535
-
-Recording time limit: Time limit how long will be recorded session stored on the server
-
-Use Tresk: If you wish to use a Tresk check this box
-
-Encodings: Format which will be used
-
-Password/Passphrase: Fill Password/Passphrase as Authentication factor
-
-Use Excalibur managed credentials: If this option is checked, the access to the PAM resource is verified by the user.
-
-Enable file transfer: If you want to transfer file, check this option and fill the fields below.
+|Field|Description|
+|-|-|
+|**Name**|Name of application.|
+|**Type**|VNC|
+|**Hostname**|IP or hostname.|
+|**Port**|Range 0 - 65535|
+|**Recording time limit**|Time limit how long will be recorded session stored on the server.|
+|**Use Tresk**|If you wish to use a Tresk check this box.|
+|**Encodings**|Format which will be used.|
+|**Password/Passphrase**|Fill Password/Passphrase as Authentication factor.|
+|**Use Excalibur managed credentials**|If this option is checked, the access to the PAM resource is verified by the user.|
+|**Enable file transfer**|If you want to transfer file, check this option and fill the fields below.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -318,13 +308,12 @@ Enable file transfer: If you want to transfer file, check this option and fill t
 
 Web type uses a HTTP Proxy protocol and provides an accesss to resources with recording of user's activity.
 
-Name: Name of application
-
-Type: Web
-
-Hostname: IP or hostname
-
-Recording time limit: Time limit how long will be recorded session stored on the server
+|Field|Description|
+|-|-|
+|**Name**|Name of application.|
+|**Type**|Web|
+|**Hostname**|IP or hostname. Type with protocol e.g. https://|
+|**Recording time limit**|Time limit how long will be recorded session stored on the server.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -336,7 +325,7 @@ Recording time limit: Time limit how long will be recorded session stored on the
 
 #### Tresk 
 
-TRESK allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration. TRESK is responsible for establishing and managing connections between Target and TRESK-Server, either via TRESK-Client or TRESK-V3-VM. For more information about TRESK se [Tresk Manual](https://www.google.com/url?q=https://docs.google.com/document/d/1W93BMFVofrCdLBofPTwKCBeM9vY6_UE5-pS5ivuJPmY/edit?usp%3Dsharing&sa=D&ust=1598363730506000&usg=AOvVaw3J8iKdcjxENha5QE4amf8N)
+TRESK allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration. TRESK is responsible for establishing and managing connections between Target and TRESK-Server, either via TRESK-Client or TRESK-V3-VM. For more information about TRESK see [Tresk Manual](../../whitepapers/excalibur-tresk-whitepaper/README.md)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -370,16 +359,14 @@ Excalibur allows you to set static credentials for access to the PAM resource or
 
 Excalibur PAM allows use an additional authentication such as SecurID. This solution is based on RADIUS protocol. To use the SecurID is necessary to create component for SecurID and following to set additional authentication.
 
-Click on the Components on the left menu and create a new Radius client
-component and define fields:
+Click on the Components on the left menu and create a new Radius client component and define fields:
 
-Component name: Name of component
-
-Platform: Select Radius client
-
-Secret: Type Secret
-
-IP: Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.
+|Field|Description|
+|-|-|
+|**Component name**|Name of component.|
+|**Platform**|Select Radius client.|
+|**Secret**|Type Secret.|
+|**IP**|Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -454,7 +441,7 @@ The next step is to assign the Computer group to the User Group. Click on Users 
 
 ### How to view shared session 
 
-Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on <img alt="!Description" src="images/image25.png" width="22px"/>button and shared connection is opened in a new tab.
+Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-share-alt-square:{: .share } button and shared connection is opened in a new tab.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -476,7 +463,7 @@ PAM resources provide an option to transfer files. If file transfer is needed, E
      </div>
 </p>
 
-Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the <img alt="!Description" src="images/image14.png" width="22px"/> button and panel on the left side shows up..
+Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the :octicons-gear-16: button and panel on the left side shows up..
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -536,7 +523,7 @@ In the PAM session it is not possible to use shortcuts for straight copying text
 
 Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only.
 
-Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or <img alt="!Description" src="images/image54.png" width="22px"/> <img alt="!Description" src="images/image65.png" width="22px"/> button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
+Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or :fontawesome-solid-download:{: .download } / :fontawesome-solid-upload:{: .upload } button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -565,7 +552,7 @@ All sessions are recorded in real time and Excalibur allows you to define specif
      </div>
 </p>
 
-Hover by mouse cursor over the required session and click on the <img alt="!Description" src="images/image46.png" width="22px"/> button, to play the required session. Blue highlighted interval on the timeline is the place of the required keyword you search.
+Hover by mouse cursor over the required session and click on the :material-play-box:{: .play } button, to play the required session. Blue highlighted interval on the timeline is the place of the required keyword you search.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -589,13 +576,12 @@ Excalibur PAM is able to monitor the user input and terminate the session when t
 
 To add a rule for detection, click on the + button and define the fields:
 
-Name: Name of the rule
-
-Action: Terminate, Incident, Notice
-
-Rule: Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm  
-
-PAM resource: Select PAM resources to apply rules for detection.
+|Field|Description|
+|-|-|
+|**Name**|Name of the rule.|
+|**Action**|Terminate, Incident, Notice|
+|**Rule**|Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm.|
+|**PAM resource**|Select PAM resources to apply rules for detection.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -694,8 +680,8 @@ Excalibur PAM allows use the keyboard shortcuts (CTRL+C, CTRL+X, CTRL+V) to tran
 
 [User manual](https://docs.xclbr.com/v3/xclbr-user-manual/)
 
-[Excalibur Users’s Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
+[Excalibur User Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+[Excalibur Administrator Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 [White paper](https://www.google.com/url?q=https://docs.google.com/document/d/1ED6J9_ZfHFogt0ROhAXssrbaUCoa-B5U5VjHCgnnCJM&sa=D&ust=1598363730545000&usg=AOvVaw3AoeTvHg0Dfz7CsF3teyxl)
