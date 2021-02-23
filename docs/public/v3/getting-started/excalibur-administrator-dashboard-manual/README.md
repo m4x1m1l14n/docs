@@ -1,38 +1,60 @@
-# Excalibur Administrator’s Dashboard Manual with PAM
+# Administrator Dashboard Manual
 
-Version 3.3.5
+<style>
+img {
+  border: 0.5px solid #4051b5;
+}
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
+
+#div1 {
+  display:  inline-block;
+  width:  20%;
+}
+
+#div2 {
+  display:  inline-block;
+  vertical-align: top;
+  width:  75%
+}
+
+.x {color: #d82e30 }
+.check{color: #68bb6b }
+.exclamation {color: #ffc68c}
+.timeout {color: #f57c00}
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
+.share {color: #3e4da9}
+</style>
 
 ## Introduction
 
 Excalibur Dashboard is part of the Excalibur Enterprise system, which serves to manage activities in the Excalibur environment. Excalibur Dashboard contains several objects which affect the User's competences in Excalibur environment or allow User / User group execute a specific action.
 
-
 **Roles**:
 
-Superadministrator - First person registered in Excalibur Dashboard. 
-
-Administrator - Role who can manage all Excalibur system
-
-Auditor - Role to preview / control of managing of Excalibur
-
-ServiceDesk - Role who has access to specific parts of Excalibur Dashboard for User support.
-
-Manager - Assigned role based on AD setup
-
-User - Every registered user has an automatically User or Manager role. It is dependent on AD setup. 
+|Role|Description|
+|-|-|
+|**Superadministrator**|First person registered in Excalibur Dashboard.|
+|**Administrator**|Role who can manage all Excalibur system.|
+|**Auditor**|Role to preview / control of managing of Excalibur.|
+|**ServiceDesk**|Role who has access to specific parts of Excalibur Dashboard for User support.|
+|**Manager**|Assigned role based on AD setup.|
+|**User**|Every registered user has an automatically User or Manager role. It is dependent on AD setup.|
 
 For more information read: [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-
 **Groups**:
 
-Excalibur works with UserGroups for which it is possible to assign other groups, roles and policies.
+Excalibur works with User Groups for which it is possible to assign other groups, roles and policies.
 
-UserGroups - Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default UserGrupa contains all users registered in Excalibur. Default policy is applied on Default UserGroup.
-
-ComputersGroup - Section where is possible to create ComputersGroups and assign Computers and PAM resources. By default, Default ComputersGroup contains all Computers registered in Excalibur.
-
-GeofencesGroup - Section where is possible to create GeofenceGroup and assign a geofences created in Geofences part.
+|Group|Description|
+|-|-|
+|**Users Group**|Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.|
+|**Computers** Group|Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.|
+|**Geofences Group**|Section where is possible to create Geofence Group and assign a geofences created in Geofences part.|
 
 **Security policies**:
 
@@ -44,21 +66,17 @@ Every user is in the Default UserGroup which has a Default policy presetted by t
 
 For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-
 **Geofences**:
 
 Excalibur allows you to define Location /Geofence/ from where a user can execute a specific action. To set a required location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.
 
 For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-Type of geofence:
-
-Home - Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.
-
-Temporary - Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.
-
-Geofence  - Global location setup in Geofence section
-
+|Type of geofence|Description|
+|-|-|
+|**Home**|Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.|
+|**Temporary**|Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.|
+|**Geofence**|Global location setup in Geofence section|
 
 ## Logging in
 
@@ -71,7 +89,6 @@ To log into the Excalibur Dashboard, please use your initialized Excalibur mobil
     </a>
      </div>
 </p>
-
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -89,118 +106,70 @@ This manual is focused on capabilities available to the Administrator role only.
 
 ## Sections
 
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image61.png">
-      <img alt="!Description" src="images/image61.png" />
-    </a>
-     </div>
-</p>
-
-Dashboard functionality is organized into logical sections to make navigation easier. General section includes the following pages:
-
-- Overview
-- Users
-    - Sessions
-    - Actions
-    - Incidents
-    - Tokens
-    - Computers
-    - Accounts
-    - Policies
-    - Groups
-    - Roles
-    - Subordinates
-    - Locations
-    - Timeline
-
-
-- Actions
-    - All
-    - Authentication
-    - Authorization
-    - Verification
-    - Registration
-    - Factor reset
-    - Tokenless authentication
-    - Show password
-    - Set geofence
-
-- Sessions
-    - Logged
-    - Active
-    - History
-    - Manual
-
-- Computers
-- Components
-- PAM
-- SAML Service Providers
-
-![](images/image55.png)![](images/image21.png)![](images/image118.png)
-
-| Groups section includes:|Security section includes:|Status section includes:|
-||||
-| **Users** | **Roles**| **Configurations**|
-| **Computers**| **Security policies**| **Versions**|
-| **Geofences**| **Incidents**|    - *Windows*|
-||    - *All*|    - *MacOS*|
-||    - *Critical*|    - *Android*|
-||    - *High*|    - *iOS*|
-||    - *Medium*| **API access tokens**|
-||    - *Low*| **Syslog**|
-||    - *Notifications*||
-|| **Verifications**||
-||    - *All*||
-||    - *Authentication*||
-||    - *Authorization*||
-||    - *Etc.. /other actions/*||
-|| **Geofences**||
-|| **Audit**||
-|| **Logger**||
-|| **Notifications**||
-
-At the bottom next to the Login button there is a countdown timer. User is logged out after 15 minutes of inactivity.
-
-## Sections Summary
+Dashboard functionality is organized into logical sections to make navigation easier. 
 
 ### Overview
 
-- **Users** - List of all Active Directory users with Excalibur app installed and registered into Excalibur.
-- **Timeline** - Summary view of users activity during a given day.
-- **Actions** - List of all actions took by every user.
-- **Sessions** - List of all logged, active, and manual sessions, as well as their history.
-- **Computers** - List of all computers with their names, Excalibur version, OS and current status information.
-- **Components** - List of all currently deployed Excalibur components and their versions.
-- **PAM** - List of all PAM resources, which are available for users
-- **SAML** - Service Providers - Page where SAML is uploaded
+<div>
+  <div id="div1"><img src="./images/image61.png"></div>
+  <div id="div2"><ul>
+  <li>Overview - Summary of all activities and their statistics, Devices as wel as Usage report and Server setup. </li>
+  <li>Users - List of all Active Directory users with Excalibur app installed and registered into Excalibur.</li>
+  <li>Timeline - Summary view of users activity during a given day.</li>
+  <li>Actions - List of all actions took by every user.</li>
+  <li>Sessions - List of all logged, active, and manual sessions, as well as their history.</li>
+  <li>Computers - List of all computers with their names, Excalibur version, OS and current status information.</li>
+  <li>Components - List of all currently deployed Excalibur components and their versions.</li>
+  <li>PAM - List of all PAM resources, which are available for users</li>
+  <li>SAML - Service Providers - Page where SAML is uploaded</li>
+  </ul></div>
+</div>
 
 ### Groups
 
-- **Users** - List of all groups of users created in Excalibur.
-- **Computers** -  List of all computers groups created in Excalibur.
-- **Geofences** - List of all groups of geofences created in Excalibur.
+<div>
+  <div id="div1"><img src="./images/image55.png"></div>
+  <div id="div2"><ul>
+  <li>Users - List of all groups of users created in Excalibur. </li>
+  <li>Computers - List of all computers groups created in Excalibur.</li>
+  <li>Geofences - List of all groups of geofences created in Excalibur.</li>
+  </ul></div>
+</div>
 
 ### Security
-- **Roles** - List of all roles from the company's Active Directory.
-- **Security policies** -  Page to view, edit, add or remove individual policies.
-- **Incidents** - Lists of all registered incidents in Excalibur.
-- **Verifications** - List of all verifications that happened or are currently happening in Excalibur.
-- **Geofences** - Page which serves to manage existing and create new geofences in Excalibur.
-- **Audit** - List of all changes in Excalibur dashboard divided into tabs
-- **Logger** - List of all actions provided by user's tokens
-- **Notifications** - Page to set email notification
+
+<div>
+  <div id="div1"><img src="./images/image21.png"></div>
+  <div id="div2"><ul>
+  <li>Roles - List of all roles from the company's Active Directory. </li>
+  <li>Security policies - Page to view, edit, add or remove individual policies.</li>
+  <li>Incidents - Lists of all registered incidents in Excalibur.</li>
+  <li>Verifications - List of all verifications that happened or are currently happening in Excalibur.</li>
+  <li>Geofences - Page which serves to manage existing and create new geofences in Excalibur.</li>
+  <li>Audit - List of all changes in Excalibur dashboard divided into tabs.</li>
+  <li>Logger - List of all actions provided by user's tokens.</li>
+  <li>Notifications - Page to set email notification.</li>
+  </ul></div>
+</div>
 
 ### Status
-- **Configurations**- Page to set email notification
-- **Versions** -  List of all Operating System (OS) versions, Statuses andExcalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.
-- **API access tokens** - Page from where the static tokens can be configured.
-- **Logger** - Lists of all errors that happened in Excalibur under every component.
+
+<div>
+  <div id="div1"><img src="./images/image118.png"></div>
+  <div id="div2"><ul>
+  <li>Configurations - Page to set email notification. </li>
+  <li>Versions - List of all Operating System (OS) versions, Statuses andExcalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.</li>
+  <li>API access tokens - Page from where the static tokens can be configured.</li>
+  <li>Syslog - Lists of all errors that happened in Excalibur under every component.</li>
+  </ul></div>
+</div>
+
+At the bottom next to the Login button there is a countdown timer. User is logged out after 15 minutes of inactivity.
 
 ## General
 ### Overview 
 
-After the successful login, an Administrator is redirected on the Overview page. Overview includes Users activity statistics (Statistics, Sessions, Incidents, Actions, Devices) and an overview of the Server and Active Directory Facade statuses - their connection state, version, as well as RAM and CPU usage, etc. Administrator may set desired timeinterval based on his / hers needs. To show charts click on the ![](images/image1010.png) button.
+After the successful login, an Administrator is redirected on the Overview page. Overview includes Users activity statistics (Statistics, Sessions, Incidents, Actions, Devices) and an overview of the Server and Active Directory Facade statuses - their connection state, version, as well as RAM and CPU usage, etc. Administrator may set desired timeinterval based on his / hers needs. To show charts click on the :fontawesome-regular-chart-bar: button.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -371,7 +340,7 @@ Computers tab contains all computers and PAM resources where the User was or is 
      </div>
 </p> 
 
-PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on an icon or name of a PAM resource, PAM resource details show up. By clicking on ![](images/image87.png)button, PAM resource opens.
+PAM tab contains all PAM resources which are assigned to the user and describes the type of PAM, group where is PAM resource assigned and user groups where is PAM resource assigned. By clicking on an icon or name of a PAM resource, PAM resource details show up. By clicking on :octicons-link-external-16: button, PAM resource opens.
 
 #### User: Accounts 
 
@@ -451,13 +420,14 @@ Subordinates tab contains all User’s subordinates in the company hierarchy. Cl
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logged into PC. User or Administrator may define different locations like Home or Temporary location. Locations may be used to create a Security policy for specific User to allow login only from Company’s Office premises, Home in case of a home office or Temporary location in case of a business trip. For Temporary location date until location will be valid might be specified. Locations can be added by clicking on the “+” button in the top right corner and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home location can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s / Administrator’s token by confirming push notification on token or by scanning the QR code.
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
+!!! note 
+    Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
-![](images/image90.png) Edit location 
+:octicons-location-16: Edit location 
 
-![](images/image5.png) Change date
+:octicons-pencil-16: Change date
 
-![](images/image30.png) Remove location
+:octicons-x-16: Remove location
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -479,7 +449,7 @@ Locations tab contains the list of all User’s locations from where the User mo
 
 Logger tab provides information about each action of the user's token. On the left side is a list of all actions with their description such as status of action, action, used token, duration of action and datetime of action. To load all actions from the user's token is necessary to enable Usage & Diagnostics in the user’s token. In case that this option is not enabled, only a few actions are shown /for instance: authentication, sync… /.  
 
-**Status**: ![](images/image1047.png) - successful operation, ![](images/image1025.png) - error, ![](images/image1038.png) - warning, ![](images/image1076.png) - timeouted
+**Status**: :octicons-check-16:{: .check } - successful operation, :octicons-x-16:{: .x } - error, :fontawesome-solid-exclamation-triangle:{: .exclamation } - warning, :material-timer-sand-full:{: .timeout } - timeouted
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -489,7 +459,7 @@ Logger tab provides information about each action of the user's token. On the le
      </div>
 </p>
 
-By clicking on the specific action, the detail of the action shows up. First part of detail contains information about User, user’s token as well as duration and status of action. The second part contains a diagram of flow with steps of action and  duration between steps. Action may have additional parallel steps or data. By clicking on the ![](images/image10101.png) button is possible to download the flow in the html format. 
+By clicking on the specific action, the detail of the action shows up. First part of detail contains information about User, user’s token as well as duration and status of action. The second part contains a diagram of flow with steps of action and  duration between steps. Action may have additional parallel steps or data. By clicking on the :fontawesome-solid-download: button is possible to download the flow in the html format. 
 
 ### Timeline 
 
@@ -553,10 +523,12 @@ In case of verification a User with appropriate privileges, e.g. Manager (Verifi
 
 If a User forgets his/hers Token, or there’s any other reason a User cannot use or doesn’t have his/hers Token at the moment, there’s a backup option to utilize a Tokenless Authentication. In this case, User begins the process on Client’s Excalibur Login screen, selects “Forgotten phone”, inserts his/hers name, PIN and a reason why his/hers Token isn’t available at the moment. If entered name and pin are verified successfully, this request triggers a usual Verification process in which any verifier designated to verify this User based on the security policy, verifies the action either in person or remotely. Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason
 
-*For instance*
-*Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.*
+!!! info
+    For instance
+    Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.
 
-*In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.*
+!!! info
+    In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.
 
 #### Show Password 
 
@@ -616,7 +588,8 @@ Incidents tab lists all Incidents associated with a chosen computer. By clicking
 
 Excalibur dashboard provides option for administrators to download logs from any connected computer remotely. If it is necessary to get logs from the computer, find the selected computer, click on computer and click on Get Logs button on the right side. Logs will be packaged and downloaded by clicking on the Download logs button to administrator’s computer.
 
-Note: Computer has to be connected /online/ and supported version of Excalibur client application has to be installed on selected computer to download logs 
+!!! attention
+    Computer has to be connected /online/ and supported version of Excalibur client application has to be installed on selected computer to download logs.
 
 ### Components
 
@@ -639,7 +612,6 @@ It’s possible to search for a component by its name in the top right corner.
     </a>
      </div>
 </p>
-
 
 To add a new component, click on the “+” button on the top of the Components list. New window with component settings will open. Creating a new component requires a new component name, platform (WebSDK or RADIUS), component type and service URL.
 
@@ -677,7 +649,7 @@ PAM - provides web-based access to Enterprise resources – either directly act
 
 Excalibur PAM considers all sessions “privileged” and by default recorded. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. With no way to delegate access or claim it was some other user.
 
-For detailed information about PAM please see Excalibur PAM Manual document.
+For detailed information about PAM please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md).
 
 #### Resources
 
@@ -701,17 +673,17 @@ By clicking on the + button on the top right corner, Administrator can create PA
      </div>
 </p>
 
-Name: Name of application
+|Field|Description|
+|-|-|
+|**Name**|Name of application|
+|**Type**|SSH/RDP/VNC|
+|**Hostname**|IP or hostname|
+|**Port**|Range 0 - 65535|
+|**Recording time limit**|Duration how long the session has to be stored|
+|**Tresk**|Select Tresk if you wish to create security tunel| 
 
-Type: SSH/RDP/VNC
-
-Hostname: IP or hostname
-
-Port: Range 0 - 65535
-
-Authentication: Type of authentication. Select Private key or Username and password. If Private key is selected, upload private key and fill Passphrase. If Username and password are selected, fill the username and password as Authentication factor.
-
-For detailed information about PAM resources please see Excalibur PAM Manual document.
+For detailed information about PAM resources please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md). 
+Learn more about [Tresk](../../whitepapers/excalibur-tresk-whitepaper/README.md)
 
 #### List
 
@@ -723,9 +695,9 @@ For detailed information about PAM resources please see Excalibur PAM Manual do
      </div>
 </p>
 
-List tab - shows all assigned resources and their type. If user clicks on ![](images/image87.png) button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
+List tab - shows all assigned resources and their type. If user clicks on :octicons-link-external-16: button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
 
-If is needed to edit resource, go with mouse cursor over the row and ![](images/image66.png) button shows up. Click on the ![](images/image66.png) button and create changes. If it is needed to delete a PAM resource, click on the x button. To create new PAM resource, click on the + button
+If is needed to edit resource, go with mouse cursor over the row and :octicons-pencil-16: button shows up. Click on the :octicons-pencil-16: button and create changes. If it is needed to delete a PAM resource, click on the x button. To create new PAM resource, click on the + button.
 
 ##### List: Sessions 
 
@@ -737,7 +709,7 @@ If is needed to edit resource, go with mouse cursor over the row and ![](images/
      </div>
 </p>
 
-Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the ![](images/image41.png) button shows up. Click on ![](images/image41.png) to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the ![](images/image12.png) or ![](images/image77.png) button. If another user has active PAM connection, administrator may see activity of this user by clicking on ![](images/image107.png) button.
+Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or ![](images/image77.png) button. If another user has active PAM connection, administrator may see activity of this user by clicking on :fontawesome-solid-share-alt-square:{: .share } button.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -827,7 +799,7 @@ History tab shows all changes of PAM application which were performed
      </div>
 </p>
 
-Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. Administrators, Service desks and Auditors see all files which were transferred, managers have access to their own and subordinate’s files. Users have access to their own files only. By clicking on the specific file or <img alt="!Description" src="images/image44.png" /> <img alt="!Description" src="images/image27.png" /> button, file is downloaded immediately. By clicking on the user name or client, further information are shown
+Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. Administrators, Service desks and Auditors see all files which were transferred, managers have access to their own and subordinate’s files. Users have access to their own files only. By clicking on the specific file or :fontawesome-solid-download:{: .download } / :fontawesome-solid-upload:{: .upload } button, file is downloaded immediately. By clicking on the user name or client, further information are shown.
 
 #### Fulltext search
 
@@ -854,7 +826,7 @@ Excalibur PAM allows you to find a full word which is inserted by the user durin
      </div>
 </p>
 
-SAML Service Provider page allows to upload and manage SAML certificates. Hovering over a specific row, the buttons show up. By clicking on the + button you can upload the SAML file. By clicking on the x button you can delete the SAML file. By clicking on the <img alt="!Description" src="images/image110.png" /> button the SAML file is downloaded immediately. On the right side is SAML Configuration. By clicking on the <img alt="!Description" src="images/image110.png" /> button the SAML configuration file is downloaded immediately
+SAML Service Provider page allows to upload and manage SAML certificates. Hovering over a specific row, the buttons show up. By clicking on the + button you can upload the SAML file. By clicking on the x button you can delete the SAML file. By clicking on the :fontawesome-solid-download: button the SAML file is downloaded immediately. On the right side is SAML Configuration. By clicking on the :fontawesome-solid-download: button the SAML configuration file is downloaded immediately.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1115,21 +1087,20 @@ Incidents page lists all registered Incidents in Excalibur. By clicking on an in
 
 Configuration for sending email consists of following steps:
 
-​1. Create SMTP configuration used for sending emails- Chapter **Configurations**
+​1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
-​2. Create notification definition, which includes recipients (group of users) - Chapter **Notification**
+​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 
-​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter **Incidents: Notifications**
+​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter [Incidents: Notifications](../../getting-started/excalibur-administrator-dashboard-manual/README.md#incidents-notifications-in-progress)
 
 To specify incidents for email notifications click on the + button and define required fields:
 
-Name: Name for Incident notification group
-
-Incidents: Select incidents which will trigger the configured notification
-
-Level: incident severity (Low, Medium, High, Critical)
-
-Notification: Select notification (defined in Notification part) used when incident(s) occurs
+|Field|Description|
+|-|-|
+|**Name**|Name for Incident notification group.|
+|**Incidents**|Select incidents which will trigger the configured notification|
+|**Level**|Incident severity (Low, Medium, High, Critical)|
+|**Notification**|Select notification (defined in Notification part) used when incident(s) occurs.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1167,7 +1138,8 @@ To show Incident notification’s detail, click on the specific row and detail s
 
 Verifications page lists all verifications that happened or are currently happening in Excalibur, as well as categorizes them into tabs based on a type of Action they are associated with.
 
-By clicking on an individual verification, detailed information with GPS location shows up.
+!!! info
+    By clicking on an individual verification, detailed information with GPS location shows up.
 
 ### Geofences 
 
@@ -1181,11 +1153,11 @@ Geofences page serves to manage existing and create new geofences in Excalibur. 
       </div>
 </p>
 
-![](images/image90.png) Edit geofence
+:octicons-location-16: Edit geofence
 
-![](images/image5.png)Rename geofence
+:octicons-pencil-16: Rename geofence
 
-![](images/image30.png) Remove geofence
+:octicons-x-16: Remove geofence
 
 It’s also possible to Edit, Rename and Remove existing geofences as needed. Editing means moving a selected geofence around the map by dragging it where it’s desired or scaling it by dragging the circle by its rim. Once done, click outside the geofence circle and confirm changes. All new settings of geofence may to be authorized by token /it depend by security policy/. Administrator authorizes this action by confirming push notification which is received on token or scans QR code with token.
 
@@ -1243,7 +1215,7 @@ Logger tab provides information about each action of the user's token. To load a
 
 Flow tab lists all operations of tokens with their status and duration which have been performed by tokens and user interaction. By clicking on a specific row, further information on the right side shows up. 
 
-**Status**: ![](images/image1047.png) - successful operation, ![](images/image1025.png) - error, ![](images/image1038.png) - warning, ![](images/image1076.png) - timeouted
+**Status**: :octicons-check-16:{: .check } - successful operation, :octicons-x-16:{: .x } - error, :fontawesome-solid-exclamation-triangle:{: .exclamation } - warning, :material-timer-sand-full:{: .timeout } - timeouted
 
 **Label**: Label of operation
 
@@ -1271,19 +1243,19 @@ Most common interactions with Logger are analyzing action flows. Those flows are
 
 Configuration for sending email consists of following steps:
 
-1. Create SMTP configuration used for sending emails- Chapter **Configurations**
+1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
-​2. Create notification definition, which includes recipients (group of users) - Chapter **Notification**
+​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 
-​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter **Incidents: Notifications**
+​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter [Incidents: Notifications](../../getting-started/excalibur-administrator-dashboard-manual/README.md#incidents-notifications-in-progress)
 
 Notifications allow you to create a connection for sending email notifications to the User group. To create a connection, click on the + button and define required fields:
 
-- Name: Name of the connection
-
-- Transfer agent: Select SMTP server created in Configuration part.
-
-- Groups of recipients: Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified
+|Field|Description|
+|-|-|
+|**Name**|Name of the connection.|
+|**Transfer agent**|Select SMTP server created in Configuration part.|
+|**Groups of recipients**|Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1314,25 +1286,22 @@ History tab shows a list of email notifications sent.
 
 Configuration for sending email consists of following steps:
 
-​1. Create SMTP configuration used for sending emails- Chapter **Configurations**
+​1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
-​2. Create notification definition, which includes recipients (group of users) - Chapter **Notification**
+​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 
-​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter **Incidents: Notifications**
+​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter [Incidents: Notifications](../../getting-started/excalibur-administrator-dashboard-manual/README.md#incidents-notifications-in-progress)
 
 To configure SMTP server click on the + button and fill the required fields:
 
-Name: Name of the SMTP server,
-
-Hostname: IP or hostname
-
-Port: Range 0-65535
-
-Username and Password: Credentials to authenticate SMTP client to the server
-
-Sender name: Name of sender who sent
-
-Sender mail: Email address from where the mail will sent
+|Field|Description|
+|-|-|
+|**Name**|Name of the SMTP server.|
+|**Hostname**|IP or hostname.|
+|**Port**|Range 0-65535|
+|**Username and Password**|Credentials to authenticate SMTP client to the server.|
+|**Sender name**|Name of sender who sent.|
+|**Sender mail**|Email address from where the mail will sent.|
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1420,11 +1389,11 @@ Select the API access which you want to use and click on the Regenerate token bu
       </div>
 </p>
 
-Syslog is a tool which provides recording of logs which have occured. To add a new Logger type, click on the “+” button, and type the name of the Logger and save it. If it is necessary to delete or rename the Syslog, click on “x” or <img alt="!Description" src="images/image5.png" height="19px"/> button and make the changes or delete it. Syslog can be set up for all Levels of logs and Logs are filtered by Value. Change of log level is posssible without Server restart. Logs can be saved and exported in file to selected path.  
+Syslog is a tool which provides recording of logs which have occured. To add a new Logger type, click on the “+” button, and type the name of the Logger and save it. If it is necessary to delete or rename the Syslog, click on “:octicons-x-16:” or :octicons-pencil-16: button and make the changes or delete it. Syslog can be set up for all Levels of logs and Logs are filtered by Value. Change of log level is posssible without Server restart. Logs can be saved and exported in file to selected path.  
 
 ## Further materials
 
-[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
@@ -1433,3 +1402,5 @@ Syslog is a tool which provides recording of logs which have occured. To add a n
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
 [Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+
+[Excalibur Tresk Whitepaper](../../whitepapers/excalibur-tresk-whitepaper/README.md)
