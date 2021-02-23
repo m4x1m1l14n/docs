@@ -12,19 +12,19 @@
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/getting-started/excalibur-pam-manual/">
       
       <link rel="shortcut icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.0b2">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.0">
     
     
       
-        <title>Excalibur PAM Manual - Excalibur Private Docs</title>
+        <title>PAM Manual - Excalibur Private Docs</title>
       
     
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.45122f27.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.a3f8f96a.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.e03a20ad.min.css">
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.7fa14f5b.min.css">
         
           
           
@@ -43,7 +43,7 @@
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
-        <style>:root{--md-text-font-family:"Roboto",;--md-code-font-family:"Roboto Mono",}</style>
+        <style>:root{--md-text-font-family:"Roboto";--md-code-font-family:"Roboto Mono"}</style>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#excalibur-pam-manual" class="md-skip">
+        <a href="#pam-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -82,34 +82,37 @@
       
 
 <header class="md-header" data-md-component="header">
-  <nav class="md-header-nav md-grid" aria-label="Header">
-    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header-nav__button md-logo" aria-label="Excalibur Private Docs">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://vitro.xclbr.com/docs/" title="Excalibur Private Docs" class="md-header__button md-logo" aria-label="Excalibur Private Docs">
       
   <img src="../../../../private/images/logo.svg" alt="logo">
 
     </a>
-    <label class="md-header-nav__button md-icon" for="__drawer">
+    <label class="md-header__button md-icon" for="__drawer">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
     </label>
-    <div class="md-header-nav__title" data-md-component="header-title">
-      <div class="md-header-nav__ellipsis">
-        <div class="md-header-nav__topic">
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
           <span class="md-ellipsis">
             Excalibur Private Docs
           </span>
         </div>
-        <div class="md-header-nav__topic">
+        <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Excalibur PAM Manual
+              PAM Manual
             
           </span>
         </div>
       </div>
     </div>
+    <div class="md-header__options">
+      
+    </div>
     
-      <label class="md-header-nav__button md-icon" for="__search">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      <label class="md-header__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
       </label>
       
 <div class="md-search" data-md-component="search" role="dialog">
@@ -118,7 +121,7 @@
     <form class="md-search__form" name="search">
       <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
       <label class="md-search__icon md-icon" for="__search">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0116 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 019.5 16 6.5 6.5 0 013 9.5 6.5 6.5 0 019.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
       </label>
       <button type="reset" class="md-search__icon md-icon" aria-label="Clear" tabindex="-1">
@@ -139,12 +142,12 @@
 </div>
     
     
-      <div class="md-header-nav__source">
+      <div class="md-header__source">
         
 <a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
   </div>
   <div class="md-source__repository">
     excalibur-enterprise/docs
@@ -188,7 +191,7 @@
 <a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
   <div class="md-source__icon md-icon">
     
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 00-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 01-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 000 40.81l195.61 195.6a28.86 28.86 0 0040.8 0l194.69-194.69a28.86 28.86 0 000-40.81z"/></svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05L244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
   </div>
   <div class="md-source__repository">
     excalibur-enterprise/docs
@@ -864,8 +867,31 @@
                   </a>
                 
                 
-                <h1 id="excalibur-pam-manual">Excalibur PAM Manual<a class="headerlink" href="#excalibur-pam-manual" title="Permanent link">&para;</a></h1>
-<p>Version 3.3.5</p>
+                <h1 id="pam-manual">PAM Manual<a class="headerlink" href="#pam-manual" title="Permanent link">&para;</a></h1>
+<style>
+
+.upload {color: #68bb6b}
+.download {color: #d82e30}
+.play {color: #4eb052}
+
+#div1 {
+  display:  inline-block;
+  width:  20%;
+}
+
+#div2 {
+  display:  inline-block;
+  vertical-align: top;
+  width:  75%
+}
+
+.x {color: #d82e30 }
+.check{color: #68bb6b }
+.exclamation {color: #ffc68c}
+.timeout {color: #f57c00}
+.share {color: #3e4da9}
+</style>
+
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <p>Excalibur utilizes the mobile phone to act as a secure hardware token for any and all authentication and authorization inside of the Enterprise. Excalibur PAM (Privileged Access Management) provides web-based zero-trust access to Enterprise resources. Zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser or native client utilizing a well-known protocol such as RDP. The client machine doesn’t get access to the internal network.</p>
 <p>This manual describes how to use Excalibur PAM as well as PAM Management for users with admin privileges.</p>
@@ -957,7 +983,7 @@
 </p>
 
 <p>It’s also possible to filter Sessions by Account, Computer, Status or Start time in the top right corner.</p>
-<p>All PAM sessions are by default recorded. By hovering over specified session, the <img alt="!Description" src="images/image46.png" width="22px"/> button shows up. Click on <img alt="!Description" src="images/image46.png" width="22px"/> to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the <img alt="!Description" src="images/image64.png" width="22px"/> or <img alt="!Description" src="images/image1.png" width="22px"/> button.</p>
+<p>All PAM sessions are by default recorded. By hovering over specified session, the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> button shows up. Click on <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the <span class="twemoji timeout"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2m3 14h8v-2H8v2m8-7h-2.5V7h-3v3H8l4 4 4-4z"/></svg></span> or <img alt="!Description" src="images/image1.png" width="22px"/> button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image51.png">
@@ -969,7 +995,7 @@
      </div>
 </p>
 
-<p>Click on the <img alt="!Description" src="images/image17.png" width="22px"/> button to play the recorded session on browser.</p>
+<p>Click on the <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1 1 13 0 6.5 6.5 0 0 1-13 0zM8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zM6.379 5.227A.25.25 0 0 0 6 5.442v5.117a.25.25 0 0 0 .379.214l4.264-2.559a.25.25 0 0 0 0-.428L6.379 5.227z"/></svg></span> button to play the recorded session on browser.</p>
 <h2 id="remoteapps">RemoteApps<a class="headerlink" href="#remoteapps" title="Permanent link">&para;</a></h2>
 <h3 id="rdp-example-notepad-remoteapp">RDP example - Notepad RemoteApp<a class="headerlink" href="#rdp-example-notepad-remoteapp" title="Permanent link">&para;</a></h3>
 <p>
@@ -1042,18 +1068,64 @@
 
 <p>Basic setting tab.</p>
 <h4 id="ssh-type">SSH type<a class="headerlink" href="#ssh-type" title="Permanent link">&para;</a></h4>
-<p>Name: Name of application</p>
-<p>Type: SSH/RDP/VNC</p>
-<p>Hostname: IP or hostname</p>
-<p>Port: Range 0 - 65535</p>
-<p>Recording time limit: Time limit how long will be recorded session stored on the server</p>
-<p>Use Tresk: If you wish to use a Tresk check this box</p>
-<p>Username: Fill username as Authentication factor</p>
-<p>Command: Type required command</p>
-<p>Password/Passphrase: Fill Password/Passphrase as Authentication factor</p>
-<p>Private key: Fill your private key.</p>
-<p>Use Excalibur managed credentials: If this option is checked, the access to the PAM resource is verified by the user.</p>
-<p>Enable File Transfer: If file transfer is needed, check Enable sftp and fill path</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>Name of application</td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td>SSH/RDP/VNC</td>
+</tr>
+<tr>
+<td><strong>Hostname</strong></td>
+<td>IP or hostname</td>
+</tr>
+<tr>
+<td><strong>Port</strong></td>
+<td>Range 0 - 65535</td>
+</tr>
+<tr>
+<td><strong>Recording time limit</strong></td>
+<td>Time limit how long will be recorded session stored on the server.</td>
+</tr>
+<tr>
+<td><strong>Use Tresk</strong></td>
+<td>If you wish to use a Tresk check this box.</td>
+</tr>
+<tr>
+<td><strong>Username</strong></td>
+<td>Fill username as Authentication factor.</td>
+</tr>
+<tr>
+<td><strong>Command</strong></td>
+<td>Type required command.</td>
+</tr>
+<tr>
+<td><strong>Password/Passphrase</strong></td>
+<td>Fill Password/Passphrase as Authentication factor.</td>
+</tr>
+<tr>
+<td><strong>Private key</strong></td>
+<td>Fill your private key.</td>
+</tr>
+<tr>
+<td><strong>Use Excalibur managed credentials</strong></td>
+<td>If this option is checked, the access to the PAM resource is verified by the user.</td>
+</tr>
+<tr>
+<td><strong>Enable File Transfer</strong></td>
+<td>If file transfer is needed, check Enable sftp and fill path.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image28.png">
@@ -1063,23 +1135,80 @@
 </p>
 
 <h4 id="rdp-type">RDP type<a class="headerlink" href="#rdp-type" title="Permanent link">&para;</a></h4>
-<p>Name: Name of application</p>
-<p>Type: RDP</p>
-<p>Hostname: IP or hostname</p>
-<p>Port: Range 0 - 65535</p>
-<p>Recording time limit: Time limit how long will be recorded session stored on the server</p>
-<p>Use Tresk: If you wish to use a Tresk check this box</p>
-<p>Security: Any, NLA, NLA-EXT, TLS, RDP</p>
-<p>Ignore certificate: - needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM  </p>
-<p>RemoteApp: Fill application which will be used (ex. paint.exe).</p>
-<p>RemoteApp dir: Fill destination where application is located</p>
-<p>RemoteApp args: Set arguments for application</p>
-<p>Domain: Fill domain.</p>
-<p>Username: Fill username as Authentication factor</p>
-<p>Password/Passphrase: Fill Password/Passphrase as Authentication factor</p>
-<p>Use Excalibur managed credentials: If this option is checked, the access
-to the PAM resource is verified by the user.</p>
-<p>Enable file transfer: If you want transfer file, check this option</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>Name of application.</td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td>RDP</td>
+</tr>
+<tr>
+<td><strong>Hostname</strong></td>
+<td>IP or hostname.</td>
+</tr>
+<tr>
+<td><strong>Port</strong></td>
+<td>Range 0 - 65535</td>
+</tr>
+<tr>
+<td><strong>Recording time limit</strong></td>
+<td>Time limit how long will be recorded session stored on the server.</td>
+</tr>
+<tr>
+<td><strong>Use Tresk</strong></td>
+<td>If you wish to use a Tresk check this box.</td>
+</tr>
+<tr>
+<td><strong>Security</strong></td>
+<td>Any, NLA, NLA-EXT, TLS, RDP</td>
+</tr>
+<tr>
+<td><strong>Ignore certificate</strong></td>
+<td>needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM.</td>
+</tr>
+<tr>
+<td><strong>RemoteApp</strong></td>
+<td>Fill application which will be used (ex. paint.exe).</td>
+</tr>
+<tr>
+<td><strong>RemoteApp dir</strong></td>
+<td>Fill destination where application is located.</td>
+</tr>
+<tr>
+<td><strong>RemoteApp args</strong></td>
+<td>Set arguments for application.</td>
+</tr>
+<tr>
+<td><strong>Domain</strong></td>
+<td>Fill domain.</td>
+</tr>
+<tr>
+<td><strong>Username</strong></td>
+<td>Fill username as Authentication factor.</td>
+</tr>
+<tr>
+<td><strong>Password/Passphrase</strong></td>
+<td>Fill Password/Passphrase as Authentication factor.</td>
+</tr>
+<tr>
+<td><strong>Use Excalibur managed credentials</strong></td>
+<td>If this option is checked, the access to the PAM resource is verified by the user.</td>
+</tr>
+<tr>
+<td><strong>Enable file transfer</strong></td>
+<td>If you want transfer file, check this option.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image60.png">
@@ -1095,16 +1224,56 @@ elements</p>
 connection
 setup</a> manual</p>
 <h4 id="vnc-type">VNC type<a class="headerlink" href="#vnc-type" title="Permanent link">&para;</a></h4>
-<p>Name: Name of application</p>
-<p>Type: VNC</p>
-<p>Hostname: IP or hostname</p>
-<p>Port: Range 0 - 65535</p>
-<p>Recording time limit: Time limit how long will be recorded session stored on the server</p>
-<p>Use Tresk: If you wish to use a Tresk check this box</p>
-<p>Encodings: Format which will be used</p>
-<p>Password/Passphrase: Fill Password/Passphrase as Authentication factor</p>
-<p>Use Excalibur managed credentials: If this option is checked, the access to the PAM resource is verified by the user.</p>
-<p>Enable file transfer: If you want to transfer file, check this option and fill the fields below.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>Name of application.</td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td>VNC</td>
+</tr>
+<tr>
+<td><strong>Hostname</strong></td>
+<td>IP or hostname.</td>
+</tr>
+<tr>
+<td><strong>Port</strong></td>
+<td>Range 0 - 65535</td>
+</tr>
+<tr>
+<td><strong>Recording time limit</strong></td>
+<td>Time limit how long will be recorded session stored on the server.</td>
+</tr>
+<tr>
+<td><strong>Use Tresk</strong></td>
+<td>If you wish to use a Tresk check this box.</td>
+</tr>
+<tr>
+<td><strong>Encodings</strong></td>
+<td>Format which will be used.</td>
+</tr>
+<tr>
+<td><strong>Password/Passphrase</strong></td>
+<td>Fill Password/Passphrase as Authentication factor.</td>
+</tr>
+<tr>
+<td><strong>Use Excalibur managed credentials</strong></td>
+<td>If this option is checked, the access to the PAM resource is verified by the user.</td>
+</tr>
+<tr>
+<td><strong>Enable file transfer</strong></td>
+<td>If you want to transfer file, check this option and fill the fields below.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image41.png">
@@ -1115,10 +1284,32 @@ setup</a> manual</p>
 
 <h4 id="web-type">WEB type<a class="headerlink" href="#web-type" title="Permanent link">&para;</a></h4>
 <p>Web type uses a HTTP Proxy protocol and provides an accesss to resources with recording of user's activity.</p>
-<p>Name: Name of application</p>
-<p>Type: Web</p>
-<p>Hostname: IP or hostname</p>
-<p>Recording time limit: Time limit how long will be recorded session stored on the server</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>Name of application.</td>
+</tr>
+<tr>
+<td><strong>Type</strong></td>
+<td>Web</td>
+</tr>
+<tr>
+<td><strong>Hostname</strong></td>
+<td>IP or hostname. Type with protocol e.g. https://</td>
+</tr>
+<tr>
+<td><strong>Recording time limit</strong></td>
+<td>Time limit how long will be recorded session stored on the server.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image71.png">
@@ -1128,7 +1319,7 @@ setup</a> manual</p>
 </p>
 
 <h4 id="tresk">Tresk<a class="headerlink" href="#tresk" title="Permanent link">&para;</a></h4>
-<p>TRESK allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration. TRESK is responsible for establishing and managing connections between Target and TRESK-Server, either via TRESK-Client or TRESK-V3-VM. For more information about TRESK se <a href="https://www.google.com/url?q=https://docs.google.com/document/d/1W93BMFVofrCdLBofPTwKCBeM9vY6_UE5-pS5ivuJPmY/edit?usp%3Dsharing&amp;sa=D&amp;ust=1598363730506000&amp;usg=AOvVaw3J8iKdcjxENha5QE4amf8N">Tresk Manual</a></p>
+<p>TRESK allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration. TRESK is responsible for establishing and managing connections between Target and TRESK-Server, either via TRESK-Client or TRESK-V3-VM. For more information about TRESK see <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk Manual</a></p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image63.png">
@@ -1156,12 +1347,33 @@ setup</a> manual</p>
 
 <h4 id="rsa-securid">RSA SecurID<a class="headerlink" href="#rsa-securid" title="Permanent link">&para;</a></h4>
 <p>Excalibur PAM allows use an additional authentication such as SecurID. This solution is based on RADIUS protocol. To use the SecurID is necessary to create component for SecurID and following to set additional authentication.</p>
-<p>Click on the Components on the left menu and create a new Radius client
-component and define fields:</p>
-<p>Component name: Name of component</p>
-<p>Platform: Select Radius client</p>
-<p>Secret: Type Secret</p>
-<p>IP: Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.</p>
+<p>Click on the Components on the left menu and create a new Radius client component and define fields:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Component name</strong></td>
+<td>Name of component.</td>
+</tr>
+<tr>
+<td><strong>Platform</strong></td>
+<td>Select Radius client.</td>
+</tr>
+<tr>
+<td><strong>Secret</strong></td>
+<td>Type Secret.</td>
+</tr>
+<tr>
+<td><strong>IP</strong></td>
+<td>Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image43.png">
@@ -1227,7 +1439,7 @@ component and define fields:</p>
 </p>
 
 <h3 id="how-to-view-shared-session">How to view shared session<a class="headerlink" href="#how-to-view-shared-session" title="Permanent link">&para;</a></h3>
-<p>Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on <img alt="!Description" src="images/image25.png" width="22px"/>button and shared connection is opened in a new tab.</p>
+<p>Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on <span class="twemoji share"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M448 80v352c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V80c0-26.51 21.49-48 48-48h352c26.51 0 48 21.49 48 48zM304 296c-14.562 0-27.823 5.561-37.783 14.671l-67.958-40.775a56.339 56.339 0 0 0 0-27.793l67.958-40.775C276.177 210.439 289.438 216 304 216c30.928 0 56-25.072 56-56s-25.072-56-56-56-56 25.072-56 56c0 4.797.605 9.453 1.74 13.897l-67.958 40.775C171.823 205.561 158.562 200 144 200c-30.928 0-56 25.072-56 56s25.072 56 56 56c14.562 0 27.823-5.561 37.783-14.671l67.958 40.775a56.088 56.088 0 0 0-1.74 13.897c0 30.928 25.072 56 56 56s56-25.072 56-56C360 321.072 334.928 296 304 296z"/></svg></span> button and shared connection is opened in a new tab.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image59.png">
@@ -1246,7 +1458,7 @@ component and define fields:</p>
      </div>
 </p>
 
-<p>Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the <img alt="!Description" src="images/image14.png" width="22px"/> button and panel on the left side shows up..</p>
+<p>Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M7.429 1.525a6.593 6.593 0 0 1 1.142 0c.036.003.108.036.137.146l.289 1.105c.147.56.55.967.997 1.189.174.086.341.183.501.29.417.278.97.423 1.53.27l1.102-.303c.11-.03.175.016.195.046.219.31.41.641.573.989.014.031.022.11-.059.19l-.815.806c-.411.406-.562.957-.53 1.456a4.588 4.588 0 0 1 0 .582c-.032.499.119 1.05.53 1.456l.815.806c.08.08.073.159.059.19a6.494 6.494 0 0 1-.573.99c-.02.029-.086.074-.195.045l-1.103-.303c-.559-.153-1.112-.008-1.529.27-.16.107-.327.204-.5.29-.449.222-.851.628-.998 1.189l-.289 1.105c-.029.11-.101.143-.137.146a6.613 6.613 0 0 1-1.142 0c-.036-.003-.108-.037-.137-.146l-.289-1.105c-.147-.56-.55-.967-.997-1.189a4.502 4.502 0 0 1-.501-.29c-.417-.278-.97-.423-1.53-.27l-1.102.303c-.11.03-.175-.016-.195-.046a6.492 6.492 0 0 1-.573-.989c-.014-.031-.022-.11.059-.19l.815-.806c.411-.406.562-.957.53-1.456a4.587 4.587 0 0 1 0-.582c.032-.499-.119-1.05-.53-1.456l-.815-.806c-.08-.08-.073-.159-.059-.19a6.44 6.44 0 0 1 .573-.99c.02-.029.086-.075.195-.045l1.103.303c.559.153 1.112.008 1.529-.27.16-.107.327-.204.5-.29.449-.222.851-.628.998-1.189l.289-1.105c.029-.11.101-.143.137-.146zM8 0c-.236 0-.47.01-.701.03-.743.065-1.29.615-1.458 1.261l-.29 1.106c-.017.066-.078.158-.211.224a5.994 5.994 0 0 0-.668.386c-.123.082-.233.09-.3.071L3.27 2.776c-.644-.177-1.392.02-1.82.63a7.977 7.977 0 0 0-.704 1.217c-.315.675-.111 1.422.363 1.891l.815.806c.05.048.098.147.088.294a6.084 6.084 0 0 0 0 .772c.01.147-.038.246-.088.294l-.815.806c-.474.469-.678 1.216-.363 1.891.2.428.436.835.704 1.218.428.609 1.176.806 1.82.63l1.103-.303c.066-.019.176-.011.299.071.213.143.436.272.668.386.133.066.194.158.212.224l.289 1.106c.169.646.715 1.196 1.458 1.26a8.094 8.094 0 0 0 1.402 0c.743-.064 1.29-.614 1.458-1.26l.29-1.106c.017-.066.078-.158.211-.224a5.98 5.98 0 0 0 .668-.386c.123-.082.233-.09.3-.071l1.102.302c.644.177 1.392-.02 1.82-.63.268-.382.505-.789.704-1.217.315-.675.111-1.422-.364-1.891l-.814-.806c-.05-.048-.098-.147-.088-.294a6.1 6.1 0 0 0 0-.772c-.01-.147.039-.246.088-.294l.814-.806c.475-.469.679-1.216.364-1.891a7.992 7.992 0 0 0-.704-1.218c-.428-.609-1.176-.806-1.82-.63l-1.103.303c-.066.019-.176.011-.299-.071a5.991 5.991 0 0 0-.668-.386c-.133-.066-.194-.158-.212-.224L10.16 1.29C9.99.645 9.444.095 8.701.031A8.094 8.094 0 0 0 8 0zm1.5 8a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0zM11 8a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg></span> button and panel on the left side shows up..</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image35.png">
@@ -1298,7 +1510,7 @@ component and define fields:</p>
 
 <h3 id="how-to-review-and-download-transferred-file">How to review and download transferred file<a class="headerlink" href="#how-to-review-and-download-transferred-file" title="Permanent link">&para;</a></h3>
 <p>Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only.</p>
-<p>Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or <img alt="!Description" src="images/image54.png" width="22px"/> <img alt="!Description" src="images/image65.png" width="22px"/> button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.</p>
+<p>Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or <span class="twemoji download"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M216 0h80c13.3 0 24 10.7 24 24v168h87.7c17.8 0 26.7 21.5 14.1 34.1L269.7 378.3c-7.5 7.5-19.8 7.5-27.3 0L90.1 226.1c-12.6-12.6-3.7-34.1 14.1-34.1H192V24c0-13.3 10.7-24 24-24zm296 376v112c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V376c0-13.3 10.7-24 24-24h146.7l49 49c20.1 20.1 52.5 20.1 72.6 0l49-49H488c13.3 0 24 10.7 24 24zm-124 88c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20zm64 0c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20z"/></svg></span> / <span class="twemoji upload"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M296 384h-80c-13.3 0-24-10.7-24-24V192h-87.7c-17.8 0-26.7-21.5-14.1-34.1L242.3 5.7c7.5-7.5 19.8-7.5 27.3 0l152.2 152.2c12.6 12.6 3.7 34.1-14.1 34.1H320v168c0 13.3-10.7 24-24 24zm216-8v112c0 13.3-10.7 24-24 24H24c-13.3 0-24-10.7-24-24V376c0-13.3 10.7-24 24-24h136v8c0 30.9 25.1 56 56 56h80c30.9 0 56-25.1 56-56v-8h136c13.3 0 24 10.7 24 24zm-124 88c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20zm64 0c0-11-9-20-20-20s-20 9-20 20 9 20 20 20 20-9 20-20z"/></svg></span> button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image2.png">
@@ -1322,7 +1534,7 @@ component and define fields:</p>
      </div>
 </p>
 
-<p>Hover by mouse cursor over the required session and click on the <img alt="!Description" src="images/image46.png" width="22px"/> button, to play the required session. Blue highlighted interval on the timeline is the place of the required keyword you search.</p>
+<p>Hover by mouse cursor over the required session and click on the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> button, to play the required session. Blue highlighted interval on the timeline is the place of the required keyword you search.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image3.png">
@@ -1342,10 +1554,32 @@ component and define fields:</p>
 </p>
 
 <p>To add a rule for detection, click on the + button and define the fields:</p>
-<p>Name: Name of the rule</p>
-<p>Action: Terminate, Incident, Notice</p>
-<p>Rule: Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm  </p>
-<p>PAM resource: Select PAM resources to apply rules for detection.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Name</strong></td>
+<td>Name of the rule.</td>
+</tr>
+<tr>
+<td><strong>Action</strong></td>
+<td>Terminate, Incident, Notice</td>
+</tr>
+<tr>
+<td><strong>Rule</strong></td>
+<td>Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm.</td>
+</tr>
+<tr>
+<td><strong>PAM resource</strong></td>
+<td>Select PAM resources to apply rules for detection.</td>
+</tr>
+</tbody>
+</table>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image39.png">
@@ -1429,8 +1663,8 @@ component and define fields:</p>
 <p>Excalibur PAM allows use the keyboard shortcuts (CTRL+C, CTRL+X, CTRL+V) to transfer text between RDP client and RDP target.</p>
 <h2 id="further-materials">Further materials<a class="headerlink" href="#further-materials" title="Permanent link">&para;</a></h2>
 <p><a href="https://docs.xclbr.com/v3/xclbr-user-manual/">User manual</a></p>
-<p><a href="../excalibur-user-dashboard-manual/">Excalibur Users’s Dashboard Manual with PAM</a></p>
-<p><a href="../excalibur-administrator-dashboard-manual/">Excalibur Administrator’s Dashboard Manual with PAM</a></p>
+<p><a href="../excalibur-user-dashboard-manual/">Excalibur User Dashboard Manual with PAM</a></p>
+<p><a href="../excalibur-administrator-dashboard-manual/">Excalibur Administrator Dashboard Manual with PAM</a></p>
 <p><a href="https://www.google.com/url?q=https://docs.google.com/document/d/1ED6J9_ZfHFogt0ROhAXssrbaUCoa-B5U5VjHCgnnCJM&amp;sa=D&amp;ust=1598363730545000&amp;usg=AOvVaw3AoeTvHg0Dfz7CsF3teyxl">White paper</a></p>
                 
               
@@ -1482,12 +1716,11 @@ component and define fields:</p>
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
-    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../../../../assets/javascripts/worker/search.3f4c5856.min.js"}</script>
+    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../../../../assets/javascripts/workers/search.217ffd95.min.js", "version": null}</script>
     
     
     
-      <script src="../../../../assets/javascripts/vendor.00ecb175.min.js"></script>
-      <script src="../../../../assets/javascripts/bundle.fbcb1fc3.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.926459b3.min.js"></script>
       
     
     <script>
