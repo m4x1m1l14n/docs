@@ -1,6 +1,32 @@
 # Excalibur Enterprise Roles Description
 
-Version 3.3.5
+<style>
+table {
+  border-color: #ddd;
+  width:  75%;
+  font-size:  .64rem;
+  margin-left: auto; 
+  margin-right: auto;
+  box-shadow: 0 0.2rem 0.5rem rgb(0 0 0 / 5%), 0 0 0.05rem rgb(0 0 0 / 10%);
+  }
+
+table.center {
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+th { 
+  background-color: #757575;
+  color: white;}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {background-color:#f5f5f5;}
+</style>
 
 ## Introduction
 
@@ -87,10 +113,13 @@ By default, each account which is created in Active Directory has a user role. U
 
 **Overview**
 
-* Own Overview- Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.
-* Actions- List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset and Tokenless Authentication.
-* Sessions- List of all Logged, Active, and Manual sessions, as well as their History.
-* PAM - List of PAM resources which are assigned to user
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Own Overview</td><td> Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
+  <tr><td>Actions</td><td> List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset and Tokenless Authentication.</td></tr>
+  <tr><td>Sessions</td><td>List of all Logged, Active, and Manual sessions, as well as their History.</td></tr>
+  <tr><td>PAM</td><td>List of PAM resources which are assigned to user</td></tr>
+</table>
 
 ### Manager
 
@@ -99,24 +128,30 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 #### Manager: Sections summary
 
 **Overview**
-
-* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval.
-* Users- List of all subordinates who are assigned to manager. Manager sees name of geofence fromwhere is user logged.
-* Timeline- Summary view of subordinates activity during a given day.
-* Actions- List of all actions took by subordinates.
-* Sessions- List of all managers and subordinates logged, active, and manual sessions, as well as their history.
-* Computers- List of all computers at manager group, with their names, Excalibur version, OS and current status information.
-* PAM- List of PAM resources which are assigned to user
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval.</td></tr>
+  <tr><td>Users</td><td> List of all subordinates who are assigned to manager. Manager sees name of geofence fromwhere is user logged.</td></tr>
+  <tr><td>Timeline</td><td> Summary view of subordinates activity during a given day.</td></tr>
+  <tr><td>Actions</td><td> List of all actions took by subordinates.</td></tr>
+  <tr><td>Sessions</td><td> List of all managers and subordinates logged, active, and manual sessions, as well as their history.</td></tr>
+  <tr><td>Computers</td><td> List of all computers at manager group, with their names, Excalibur version, OS and current status information.</td></tr>
+  <tr><td>PAM</td><td> List of PAM resources which are assigned to user</td></tr>
+</table>
 
 **Security**
-
-* Incidents- Lists of all registered incidents by manager group in Excalibur.
-* Verifications- List of all verifications that happened or are currently happening at manager group in Excalibur.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Incidents</td><td> Lists of all registered incidents by manager group in Excalibur.</td></tr>
+  <tr><td>Verifications</td><td> List of all verifications that happened or are currently happening at manager group in Excalibur.</td></tr>
+</table>
 
 **Status**
-
-* Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in manager group, as well as a summary of all versions currently used.
-* Errors- Lists of all errors that happened in the manager group under every component.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in manager group, as well as a summary of all versions currently used.</td></tr>
+  <tr><td>Errors</td><td> Lists of all errors that happened in the manager group under every component.</td></tr>
+</table>
 
 ### Administrator
 
@@ -125,36 +160,47 @@ Administrator is a person in the company who has access to all settings at Excal
 #### Administrator: Sections summary
 
 **Overview**
-
-* Overview - Page with statistics, which provides information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a tab with server information too. Server can be rebooted from this place and show Logs from Active Directory Facade .
-* Users- List of all Active Directory users with their registered Tokens. Administrator sees name of geofence fromwhere is user logged.
-* Timeline- Summary view of users activity during a given day.
-* Actions- List of all actions took by every user.
-* Sessions- List of all logged, active, and manual sessions, as well as their history.
-* Computers- List of all computers with their names, Excalibur version, OS and current status information.
-* Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM - List of all PAM resources. Administrator can create PAM resources, sees File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Overview </td><td> Page with statistics, which provides information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a tab with server information too. Server can be rebooted from this place and show Logs from Active Directory Facade.</td></tr>
+  <tr><td>Users</td><td> List of all Active Directory users with their registered Tokens. Administrator sees name of geofence fromwhere is user logged.</td></tr>
+  <tr><td>Timeline</td><td> Summary view of users activity during a given day.</td></tr>
+  <tr><td>Actions</td><td> List of all actions took by every user.</td></tr>
+  <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well as their history.</td></tr>
+  <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
+  <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
+  <tr><td>PAM </td><td> List of all PAM resources. Administrator can create PAM resources, sees File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions</td></tr>
+  <tr><td>SAML</td><td>Page for SAML setup</td></tr>
+</table>
 
 **Groups**
-
-* Users- List of all groups of users created in Excalibur.
-* Computers- List of all computers groups created in Excalibur.
-* Geofences- List of all groups of geofences created in Excalibur.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
+  <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> List of all groups of geofences created in Excalibur.</td></tr>
+</table>
 
 **Security**
-
-* Roles- List of all roles from the company's Active Directory.
-* Security policies- Page to view, edit, add or remove individual policies.
-* Incidents- Lists of all registered incidents in Excalibur.
-* Verifications- List of all verifications that happened or are currently happening in Excalibur.
-* Geofences- Page which serves to manage existing and create new geofences in Excalibur.
-* Audit - Page which provides information about changes in a list.
-* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
+  <tr><td>Security policies</td><td> Page to view, edit, add or remove individual policies.</td></tr>
+  <tr><td>Incidents</td><td> Lists of all registered incidents in Excalibur.</td></tr>
+  <tr><td>Verifications</td><td> List of all verifications that happened or are currently happening in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> Page which serves to manage existing and create new geofences in Excalibur.</td></tr>
+  <tr><td>Audit </td><td> Page which provides information about changes in a list.</td></tr>
+  <tr><td>Logger </td><td> Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.</td></tr>
+</table>
 
 **Status**
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.</td></tr>
+  <tr><td>API Access tokens</td><td>Setting page for API tokens</td></tr>
+  <tr><td>Syslog</td><td> Lists of all errors that happened in Excalibur under every component.</td></tr>
 
-* Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.
-* Errors- Lists of all errors that happened in Excalibur under every component.
+</table>
 
 ### Auditor
 
@@ -163,35 +209,43 @@ Some companies can require a role for a person who will control the settings of 
 #### Auditor: Sections summary
 
 **Overview**
-
-* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information.
-* Users- List of all Active Directory users with their registered Tokens. Auditor sees name of geofence fromwhere is user logged.
-* Timeline- Summary view of users activity during a given day.
-* Actions- List of all actions took by every user.
-* Sessions- List of all logged, active, and manual sessions, as well astheir history.
-* Computers- List of all computers with their names, Excalibur version, OS and current status information.
-* Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM- List of all PAM resources. Auditor sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information.</td></tr>
+  <tr><td>Users</td><td> List of all Active Directory users with their registered Tokens. Auditor sees name of geofence fromwhere is user logged.</td></tr>
+  <tr><td>Timeline</td><td> Summary view of users activity during a given day.</td></tr>
+  <tr><td>Actions</td><td> List of all actions took by every user.</td></tr>
+  <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well astheir history.</td></tr>
+  <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
+  <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
+  <tr><td>PAM</td><td> List of all PAM resources. Auditor sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions.</td></tr>
+</table>
 
 **Groups**
-
-* Users- List of all groups of users created in Excalibur.
-* Computers- List of all computers groups created in Excalibur.
-* Geofences- List of all groups of geofences created in Excalibur.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
+  <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> List of all groups of geofences created in Excalibur.</td></tr>
+</table>
 
 **Security**
-
-* Roles- List of all roles from the company's Active Directory.
-* Security policies- Page to view, edit, add or remove individual policies.
-* Incidents- Lists of all registered incidents in Excalibur.
-* Verifications- List of all verifications that happened or are currently happening in Excalibur.
-* Geofences- Page which serves to manage existing and create new geofences in Excalibur.
-* Audit - Page which provides information about changes in a list.
-* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
+  <tr><td>Security policies</td><td> Page to view, edit, add or remove individual policies.</td></tr>
+  <tr><td>Incidents</td><td> Lists of all registered incidents in Excalibur.</td></tr>
+  <tr><td>Verifications</td><td> List of all verifications that happened or are currently happening in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> Page which serves to manage existing and create new geofences in Excalibur.</td></tr>
+  <tr><td>Audit </td><td> Page which provides information about changes in a list.</td></tr>
+  <tr><td>Logger </td><td> Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.</td></tr>
+</table>
 
 **Status**
-
-* Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. 
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. </td></tr>
+</table>
 
 ### Service desk
 
@@ -199,35 +253,42 @@ Service desk is role for technical support of Users. Sevice desk has same access
 
 #### Service desk: Sections summary
 **Overview**
-
-* Overview - Page with statistics tabs which provide information about Actions, Devices, Sessions, Incidents and Report. They can be shown by date interval. Re
-* Users- List of all Active Directory users with Excalibur app installed and registered into Excalibur. Service desk sees that geofence fromwhere is user logged is checked.
-* Timeline- Summary view of users activity during a given day.
-* Actions- List of all actions took by every user.
-* Sessions- List of all logged, active, and manual sessions, as well as their history.
-* Computers- List of all computers with their names, Excalibur version, OS and current status information.
-* Components- Lists of all currently deployed Excalibur components and their versions.
-* PAM- List of all PAM resources. Service desk sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions, Incidents and Report. They can be shown by date interval.</td></tr>
+  <tr><td>Users</td><td> List of all Active Directory users with Excalibur app installed and registered into Excalibur. Service desk sees that geofence fromwhere is user logged is checked.</td></tr>
+  <tr><td>Timeline</td><td> Summary view of users activity during a given day.</td></tr>
+  <tr><td>Actions</td><td> List of all actions took by every user.</td></tr>
+  <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well as their history.</td></tr>
+  <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
+  <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
+  <tr><td>PAM</td><td> List of all PAM resources. Service desk sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions.</td></tr>
+</table>
 
 **Groups**
-
-* Users- List of all groups of users created in Excalibur.
-* Computers- List of all computers groups created in Excalibur.
-* Geofences- List of all groups of geofences created in Excalibur.
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
+  <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> List of all groups of geofences created in Excalibur.</td></tr>
+</table>
 
 **Security**
-
-* Roles- List of all roles from the company's Active Directory.
-* Security policies- Page to view, edit, add or remove individualpolicies.
-* Incidents- Lists of all registered incidents in Excalibur.
-* Verifications- List of all verifications that happened or are currently happening in Excalibur.
-* Geofences- Page which serves to manage existing and create new geofences in Excalibur.
-* Logger - Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining. 
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
+  <tr><td>Security policies</td><td> Page to view, edit, add or remove individualpolicies.</td></tr>
+  <tr><td>Incidents</td><td> Lists of all registered incidents in Excalibur.</td></tr>
+  <tr><td>Verifications</td><td> List of all verifications that happened or are currently happening in Excalibur.</td></tr>
+  <tr><td>Geofences</td><td> Page which serves to manage existing and create new geofences in Excalibur.</td></tr>
+  <tr><td>Logger </td><td> Logger tab provides information about each action of the user's token as well as statistic of login pervormance and logining.</td></tr>
+</table>
 
 **Status**
-
-* Versions- List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. 
-
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.</td></tr>
+</table>
 
 ### Peer
 
