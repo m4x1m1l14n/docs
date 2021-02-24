@@ -1,6 +1,32 @@
 # Excalibur AD Facade Manual
 
-Version 3.3.2
+<style>
+table {
+  border-color: #ddd;
+  width:  75%;
+  font-size:  .64rem;
+  margin-left: auto; 
+  margin-right: auto;
+  box-shadow: 0 0.2rem 0.5rem rgb(0 0 0 / 5%), 0 0 0.05rem rgb(0 0 0 / 10%);
+  }
+
+table.center {
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+th { 
+  background-color: #757575;
+  color: white;}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {background-color:#f5f5f5;}
+</style>
 
 ## Introduction 
 
@@ -8,31 +34,21 @@ Version 3.3.2
 
 This document uses the following terms:
 
-**Excalibur AD Facade**         Excalibur Active Directory Facade component (part of Excalibur product)
-
-**AD**         Active Directory
-
-**DC**         Domain Controller
-
-**LDAP**         Lightweight Directory Access Protocol
-
-**DRSR Microsoft’s**         Directory Replication Service Remote Protocol
-
-**Sid**         Security identifier
-
-**objectGUID**         Object’s globally unique identifier
-
-**DC**         Domain Controller
-
-**MSA**         Managed Service Account
-
-**gMSA**         Group Managed Service Account
-
-**SCM**         Service Control Manager
-
-**GUI**         Graphical User Interface
-
-**OU**         Organizational Unit
+<table class="center">
+  <tr><th>Term</th><th>Description</th></tr>
+  <tr><td><b>Excalibur AD Facade</b></td><td>Excalibur Active Directory Facade component (part of Excalibur product)</td></tr>
+  <tr><td><b>AD</b></td><td>Active Directory</td></tr>
+  <tr><td><b>DC</b></td><td>Domain Controller</td></tr>
+  <tr><td><b>LDAP</b></td><td>Lightweight Directory Access Protocol</td></tr>
+  <tr><td><b>DRSR Microsoft’s</b></td><td>Directory Replication Service Remote Protocol</td></tr>
+  <tr><td><b>Sid</b></td><td>Security identifier</td></tr>
+  <tr><td><b>objectGUID</b></td><td>Object’s globally unique identifier</td></tr>
+  <tr><td><b>MSA</b></td><td>Managed Service Account</td></tr>
+  <tr><td><b>gMSA</b></td><td>Group Managed Service Account</td></tr>
+  <tr><td><b>SCM</b></td><td>Service Control Manager</td></tr>
+  <tr><td><b>GUI</b></td><td>Graphical User Interface</td></tr>
+  <tr><td><b>OU</b></td><td>Organizational Unit</td></tr>
+</table>
 
 ### Overview 
 
@@ -50,13 +66,8 @@ Excalibur AD Facade is shipped as signed Windows installer package (\*.msi), whi
 
 Simplest solution is to install Excalibur AD Facade directly on the Active Directory server running Microsoft Windows Server 2008 R2 or newer. In that case Excalibur AD Facade service is running under Local System account with all required permissions, thus no additional configuration is necessary.
 
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image34.png">
-      <img alt="!Description" src="images/image34.png" />
-    </a>
-     </div>
-</p>
+!!! attention
+    Excalibur AD Facade can be installed with Local System account as its log on account only on AD DC. On any other computer that is not DC, Local System account does not have sufficient privileges within domain for Excalibur AD Facade to work properly. 
 
 After running Excalibur AD Facade installer package, familiar “Welcome” dialog will pop-up. Simply proceed to the next step by clicking on the “Next” button.
 
@@ -114,13 +125,8 @@ Key features of gMSA are:
 -   gMSA’s cannot be used for interactive logons.
 -   gMSA can be used only with the set of computers specified during its creation.
 
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image20.png">
-      <img alt="!Description" src="images/image20.png" />
-    </a>
-     </div>
-</p>
+!!! attention
+    Group Managed Service Accounts must be created on server which is Active Directory Domain Controller! 
 
 Installing Excalibur AD Facade on domain joined computer, which is not Active Directory Domain Controller (DC), under Managed Service Account requires few additional configuration steps. In this scenario the target computer must be running Microsoft Windows Server 2008 R2 or Microsoft Windows 7 SP1 Professional / Enterprise edition and newer.  
 
@@ -174,16 +180,26 @@ As mentioned earlier in this manual, gMSA’s can be created only by using Windo
 
 Before creating gMSA on AD DC, importing Active Directory module for Windows PowerShell is required with the following command.
 
-![](images/image13.png) 
+``` c++
+Import-Module ActiveDirectory 
+```
 
 After successful module import, gMSA can be added by running the following command in the PowerShell console.
 
-![](images/image28.png) 
-
--   **Name** parameter should be account name, that will be simple to identify within AD. After creation gMSA is automatically suffixed with \$ (dollar sign) and used as sAMAccountName for newly created gMSA.  
--   **DNSHostName** is required to create gMSA instead of simple MSA. This parameter should be FQDN of DC, where gMSA is created.
--   **PrincipalsAllowedToRetrieveManagedPassword** is a comma separated set of machine FQDN’s allowed to use this gMSA.
--   **Enabled** flag simply tells cmdlet to enable gMSA after creation
+``` c++
+New-ADServiceAccount
+  -Name "Excalibur"
+  -DNSHostName " STAGINGAD.XCLBR.STAGING"
+  -PrincipalsAllowedToRetrieveManagedPassword "CN=PAC,CN=Computers,DC=XCLBR,DC=STAGING"
+  -Enabled $true
+```
+<table class="center">
+  <tr><th>Parameter</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>parameter should be account name, that will be simple to identify within AD. After creation gMSA is automatically suffixed with \$ (dollar sign) and used as sAMAccountName for newly created gMSA.</td></tr> 
+  <tr><td><b>DNSHostName</b></td><td>is required to create gMSA instead of simple MSA. This parameter should be FQDN of DC, where gMSA is created.</td></tr>
+  <tr><td><b>PrincipalsAllowedToRetrieveManagedPassword</b></td><td>is a comma separated set of machine FQDN’s allowed to use this gMSA.</td></tr>
+  <tr><td><b>Enabled</b></td><td>flag simply tells cmdlet to enable gMSA after creation</td></tr>
+</table>
 
 Whole documentation to the New-ADServiceAccount cmdlet can be found [here](https://www.google.com/url?q=https://docs.microsoft.com/en-us/powershell/module/addsadministration/new-adserviceaccount&sa=D&ust=1596446730096000&usg=AOvVaw1rYJPmJ_I5YqrrModfbB35).
 
@@ -295,15 +311,20 @@ Before installing gMSA on the target computer, Active Directory module for Windo
 
 Before installing gMSA, importing Active Directory module for Windows PowerShell in PowerShell command prompt is required with the following command.
 
-![](images/image13.png) 
+``` c++
+Import-Module ActiveDirectory 
+```
 
 After successful import, run the following command to install gMSA on the target computer. Provide “Identity” parameter with the same name of gMSA, that were created on AD DC.
 
-![](images/image4.png) 
-
+``` c++
+Install-ADServiceAccount -Identity "Excalibur" 
+```
 Test gMSA by running the following command. Result should be \$True in case everything is configured properly.
 
-![](images/image14.png) 
+``` c++
+Test-ADServiceAccount -Identity "Excalibur" 
+```
 
 ###### Running Excalibur AD Facade installer package {#h.489dwmfo7imu .c22}
 
@@ -425,6 +446,8 @@ There is a list of security options. Find “Interactive logon: Do not require C
 
 By default, changes will be applied after reboot of server / pc client. If is necessary to apply changes without reboot, launch command prompt on server, and run the following command:
 
-*“gpupdate /force”*
+```
+  “gpupdate /force”
+```
 
 After successful loading of policies, run this command on the PC client too.
