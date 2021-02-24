@@ -1,4 +1,4 @@
-# Excalibur AD Facade Manual
+# Active Directory Facade Manual
 
 <style>
 table {
