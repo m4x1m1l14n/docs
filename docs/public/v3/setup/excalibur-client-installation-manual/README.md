@@ -1,4 +1,4 @@
-# Excalibur Client Installation Manual
+# Client Installation Manual
 Version 3.3.4
 
 ##  Introduction
@@ -86,7 +86,9 @@ To uninstall Excalibur client there is no special step. Go to Apps / Programs in
 
 Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
 
-*Test-NetConnection -Port 6000 -ComputerName 127.0.0.1*
+``` c++
+Test-NetConnection -Port 6000 -ComputerName 127.0.0.1
+```
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -96,7 +98,9 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
     </div>
 </p>
 
-*Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess*
+``` c++
+Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess
+```
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -109,4 +113,4 @@ Excalibur Client should be listening on port 6000. If you have problem with conn
 ##  Further materials
 [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+[Excalibur Administrator Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
