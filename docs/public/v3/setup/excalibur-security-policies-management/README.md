@@ -1,6 +1,32 @@
-# Excalibur Security Policies Management
+# Security Policies Management
 
-Version 3.3.5
+<style>
+table {
+  border-color: #ddd;
+  width:  75%;
+  font-size:  .64rem;
+  margin-left: auto; 
+  margin-right: auto;
+  box-shadow: 0 0.2rem 0.5rem rgb(0 0 0 / 5%), 0 0 0.05rem rgb(0 0 0 / 10%);
+  }
+
+table.center {
+  margin-left: auto; 
+  margin-right: auto;
+}
+
+th { 
+  background-color: #757575;
+  color: white;}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {background-color:#f5f5f5;}
+</style>
 
 ## Policies and Factors
 
@@ -28,7 +54,7 @@ Required steps to assign policy:
 
 1.  **Create policy** - Described in this document
 
-2.  **Greate a User group with users** - Desribed in [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+2.  **Greate a User group with users** - Desribed in [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 3.  **Assign policy to User group** - Described in this document
 
@@ -46,19 +72,20 @@ Administrator may view, add or edit existing Security policies from Excalibur Da
 
 Security policies section contains the list of all Excalibur Security policies in a company. Policies are listed by their names and by clicking on an individual policy detailed information shows up.
 
- 
-
-**!!! Please be aware of manipulating by Security policies in Excalibur Dashboard. Any issues with Security policies may cause harm or possible security threats in your company !!!**
+!!! warning
+    **!!! Please be aware of manipulating by Security policies in Excalibur Dashboard. Any issues with Security policies may cause harm or possible security threats in your company !!!**
 
 ##  Sections Summary
 
-- **Roles**         List of all roles from the company's Active Directory.
-- **Security policies**           Page to view, edit, add or remove individual policies.
-- **Incidents**         Lists of all registered incidents in Excalibur.
-- **Verifications**         List of all verifications that happened or are currently happening in Excalibur.
-- **Geofences**         Page which serves to manage existing and create new geofences in Excalibur.
-- **Audit**        Page with changes which have occured. Audit is divided to Roles, Policies, PAM, Group users, Group computers, Group geofences, Geofences, Locations and Components.
-
+<table class="center">
+<tr><th>Section</th><th>Description</th></tr>
+<tr><td>Roles</td><td>List of all roles from the company's Active Directory.</td></tr>
+<tr><td>Security policies</td><td>Page to view, edit, add or remove individual policies.</td></tr>
+<tr><td>Incidents</td><td>Lists of all registered incidents in Excalibur.</td></tr>
+<tr><td>Verifications</td><td>List of all verifications that happened or are currently happening in Excalibur.</td></tr>
+<tr><td>Geofences</td><td>Page which serves to manage existing and create new geofences in Excalibur.</td></tr>
+<tr><td>Audit</td><td>Page with changes which have occured. Audit is divided to Roles, Policies, PAM, Group users, Group computers, Group geofences, Geofences, Locations and Components.</td></tr>
+</table>
 
 ###  Removing existing Security policy
 
@@ -86,7 +113,7 @@ Firstly, there is a need to fill Policy name which will be distinguished from ot
      </div>
 </p>
 
-Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+Administrator can set different rules for Authentication, Authorization, Verification, Registration, Factor reset, Tokenless Authentication, Show Password or Set geofence. In case that any action doesn’t have a set of rules, then action is directed by default policy which is predefined by Excalibur. For more information about these Actions refer to [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ####  Authentication
 
@@ -101,36 +128,17 @@ Administrator can set different rules for Authentication, Authorization, Verifi
 
 When setting rules for new **Authentication** policy Administrator may set:
 
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Phone status
-    - Online
-    - Offline
-- Computer IP
-- Computer status
-    - Online
-    - Offline
-- Computer Group
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone connection</td><td><li>Phone IP - Set IP Range</li><li>Phone status - Online / Offline</td></tr>
+<tr><td>Computer connection</td><td><li>Computer IP - Set IP Range</li><li>Computer status - Online / Offline</li></td></tr>
+<tr><td>Computer Group</td><td>Select computer group where user can make action</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -146,28 +154,15 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 When setting rules for new **Authorization** policy Administrator may set:
 
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -183,39 +178,16 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 When setting rules for new **Verification** policy Administrator may set:
 
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- User Group
-- Action
-    - Factor Reset
-    - Verification
-    - Authentication
-    - Authorization
-    - Registration
-    - Tokenless Authentication
-    - Change policy
-    - Change geofence
-    - Manual login
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>User group</td><td>Select User group for wich verification will be applied</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -231,25 +203,15 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 Factors on **Registration** policy are predefined and is not possible to change them. When setting rules for new Registration policy Administrator may set:
 
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -265,34 +227,21 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 When setting rules for new **Factor Reset policy** Administrator may set:
 
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
 ####  Tokenless Authentication
 
-<<p>
+<p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image22.png">
       <img alt="!Description" src="images/image22.png" />
@@ -302,36 +251,26 @@ By clicking on the **OR** button below the set of rules and Administrator may ad
 
 When setting rules for new **Tokenless Authentication** policy Administrator may set:
 
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Duration
-    - Day
-    - 8 hours
-    - Hour
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
-- Computer Group
-- Computer IP
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Duration</td><td><li>Day<li>8 hours<li>Hour</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+<tr><td>Computer  group</td><td>Select Computer group for wich action will be applied</td></tr>
+<tr><td>Computer IP</td><td>Set IP Range</td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
-**Duration**
+!!! info
+    **Duration**
 
-Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason.
+    Based on the user's policy, verifiers have the option to select a time interval on theirs tokens during which the user can login without further verification on a particular computer. For further tokenless login on this computer, User must type username, PIN and give the reason.
 
-**For instance:**
+    **For instance:**
 
-Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.
+    Let’s say that User’s tokenless duration is set up to 8 hours. If user clicks on Tokenless button and types username, PIN and reason, verification QR code on CPUI screen will be shown. Verifier scans this QR and provides authentication factors and select duration to one hour on token. Now, User can make further Tokenless logins without verification on this computer. In this time interval, user will type username, PIN and the reason only.
 
 In case that login is verified by peers, the duration is set by peer who sets duration as the second in order.
 
@@ -347,28 +286,15 @@ In case that login is verified by peers, the duration is set by peer who sets du
 
 When setting rules for new **Show Password** policy Administrator may set:
 
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -386,37 +312,18 @@ Set geofence’s policy provides options to set rules to set new geofence or loc
 
 When setting rules for new **Set geofence** policy Administrator may set:
 
-- New geofence type - Type of geofence which user can create
-    - Geofence
-    - Office
-    - Home
-    - Temporary
-- New geofence scope - Defines range of users for who can user create a geofence.  
-    - All - User can set location for all users in their Location tabs in Dashboard.
-    - Subordinates - User can set location only for subordinates in Dashboard. /If Manager want to set home location for subordinate, Manager will click on selected subordinate and set home location in subordinate's Location tab/
-    - Self - User can set location only for own account in Dashboard. /If User want to set home location, User will set home location in Location tab/
-- Factors
-    - PIN code
-    - Phone Biometry
-- Geofence - Location where user have to be located, when user wants to set new geofence
-    - Any Geofence - Select specific geofence created in Geofences section
-    - Geofence Group - Select a group of geofences
-    - User location - Home, Temporary
-- Day
-    - Monday
-    - Tuesday
-    - Wednesday
-    - Thursday
-    - Friday
-    - Saturday
-    - Sunday
-- Time
-- Phone IP
-- Verification
-    - Service desk
-    - Administrator
-    - Manager /Person who manage subordinates/
-    - Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges /
+<table class="center">
+<tr><th>Factor</th><th>Option / Description</th></tr>
+<tr><td>New geofence type - Type of geofence which user can create</td><td><li>Geofence<li>Office<li>Home<li>Temporary</td></tr>
+<tr><td>New geofence scope - Defines range of users for who can user create a geofence.</td><td><li>All - User can set location for all users in their Location tabs in Dashboard.<li>Subordinates - User can set location only for subordinates in Dashboard. /If Manager want to set home location for subordinate, Manager will click on selected subordinate and set home location in subordinate's Location tab/<li>Self - User can set location only for own account in Dashboard. /If User want to set home location, User will set home location in Location tab/</td></tr>
+<tr><td>Factors</td><td><li>PIN code</li><li>Phone Biometry</li></td></tr>
+<tr><td>Geofence - Location where user have to be located.</td><td><li>Any Geofence - Select specific geofence created in Geofences section</li><li>Geofence Group - Select a group of geofences</li><li>User location - Home, Temporary</li></td></tr>
+<tr><td>Day</td><td>Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday</td></tr>
+<tr><td>Time</td><td>Select time interval </td></tr>
+<tr><td>Phone IP</td><td>Set IP Range</td></tr>
+<tr><td>Verification</td><td><li>Service desk</li><li>Administrator</li><li>Manager</li><li>Person who manage subordinates</li><li>Peer /If this option is set up, the verification must be done by two people who are on the same level of company privileges./</li></td></tr>
+</table>
+
 
 By clicking on the **OR** button below the set of rules and Administrator may add a new set of rules if needed. By clicking on the **x** button, administrator may delete the existing set of rules.
 
@@ -496,7 +403,7 @@ Excalibur has an option to disable any action when it is needed. For instance: W
 
 ###  Security policy history 
 
-Administrator may also review all changes of policy from the History tab. All administrators can see there a name of the Administrator who made a change, timestamp and changes of rules.
+Administrator may also review all changes of policy from the History tab. All administrators can see there a name of the person who made a change, timestamp and changes of rules.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -531,3 +438,9 @@ Administrator may also see a list of already assigned groups and if needed, admi
 Administrator may assign a group of users and also to select multiple groups at the same time. To confirm selection, click on the Add button.
 
 Groups are managed in the “Groups section” and for more information please read Excalibur Dashboard Administrator Manual.
+
+## Further materials
+
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
