@@ -12,7 +12,7 @@
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/">
       
       <link rel="shortcut icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.0">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.1">
     
     
       
@@ -20,7 +20,7 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.a3f8f96a.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.1655a90d.min.css">
       
         
         <link rel="stylesheet" href="../assets/stylesheets/palette.7fa14f5b.min.css">
@@ -164,30 +164,172 @@
     
     <div class="md-container" data-md-component="container">
       
-      
-  
+       
         
       
-  <style>.md-header{position:initial}.md-main__inner{margin:0}.md-content{display:none}@media screen and (min-width:60em){.md-sidebar--secondary{display:none}}@media screen and (min-width:76.25em){.md-sidebar--primary{display:none}}</style>
-  <section class="tx-container">
+<style>
+    .md-header {
+        position: initial
+    }
+    
+    .md-main__inner {
+        margin: 0
+    }
+    
+    .md-content {
+        display: none
+    }
+    
+    @media screen and (min-width:60em) {
+        .md-sidebar--secondary {
+            display: none
+        }
+    }
+    
+    @media screen and (min-width:76.25em) {
+        .md-sidebar--primary {
+            display: none
+        }
+    }
+    /* video boxes BEGIN */
+    
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+    
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .card {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        min-width: 0;
+        word-wrap: break-word;
+        background-color: #fff;
+        background-clip: border-box;
+        border: 1px solid rgba(0, 0, 0, .125);
+        border-radius: .25rem;
+    }
+    
+    .card-icon {
+        padding: 1rem;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        display: flex;
+    }
+    
+    .card-icon img {
+        height: 64px;
+        width: auto;
+    }
+    
+    .card-body {
+        flex: 1;
+        min-height: 1px;
+        padding: 1rem;
+    }
+    
+    .card-title {
+        margin-bottom: .75rem;
+        margin-top: 0;
+        font-weight: 500;
+        line-height: 0.5;
+        font-size: 1rem;
+    }
+    
+    .card-text {
+        margin-bottom: 1rem;
+        margin-top: 0;
+        font-weight: 500;
+        line-height: 1.2;
+        font-size: 1rem;
+    }
+    
+    .card-deck .card {
+        margin-bottom: 30px;
+    }
+    
+    @media (min-width:576px) {
+        .card-deck {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            margin: 0 256px;
+            /* tu si regulujes velikost medzier od kraja po kraj obrazovky */
+        }
+        .card-deck .card {
+            width: calc( ( 100% - 5%) / 3)/* tu si regulujes sirku bunky a medzeru medzi nimi( celkova dlzka minus sum dvoch medzier deleno pocet stlpcov )  */
+        }
+    }
+    
+    .stretched-link::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        pointer-events: auto;
+        content: "";
+        background-color: transparent;
+    }
+    /* video boxes END */
+</style>
+<section class="tx-container">
     <div class="md-grid md-typeset">
-      <div class="tx-hero">
-        <div class="tx-hero__image">
-          <img src="assets/images/illustration.png" alt="" width="1659" height="1200" draggable="false">
+        <div class="tx-hero">
+            <div class="tx-hero__image">
+                <img src="assets/images/illustration.png" alt="" width="1659" height="1200" draggable="false">
+            </div>
+            <div class="tx-hero__content">
+                <h1>Excalibur Documentation</h1>
+                <a href="../v3/getting-started/excalibur-user-manual" title="User Manual" class="md-button md-button--primary">User Manual</a>
+                <a href="https://drive.google.com/file/d/15VjCMZsf7X3JDFHD5VULC4WmjQ7hAPQL/preview" title="Intro" class="md-button">Intro</a>
+            </div>
         </div>
-        <div class="tx-hero__content">
-          <h1>Official Excalibur Documentation</h1>
-          <p>None</p>
-          <a href=".." title="" class="md-button md-button--primary">
-            Let's get started
-          </a>
-          <a href="../v3/setup/" title="Material for MkDocs Insiders" class="md-button">
-            Get Insiders
-          </a>
-        </div>
-      </div>
     </div>
-  </section>
+</section>
+
+<div class="card-deck">
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/registration.png" alt="registration">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>Self-Registration</b></h5>
+            <p class="card-text">Onboarding existing Active Directory users has never been easier</p>
+            <a href="https://drive.google.com/file/d/1fLwI6ZWfTe77dYa60WGSz5g1yx4cVzHz/view" class="stretched-link"></a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/lock.png" alt="lock">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>Session Management</b></h5>
+            <p class="card-text">Did you forget to lock your computer? No problem</p>
+            <a href="https://drive.google.com/file/d/1515DuOfAVb74LKceUkBaLnfj5_VdQwU9/view" class="stretched-link"></a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/pam.png" alt="PAM">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>PAM</b></h5>
+            <p class="card-text">Connect to your target and record session. No firewall will stop us</p>
+            <a href="https://drive.google.com/file/d/15GsR2dcpLFXy7P-qduYBzlyIlCpOU9yW/view" class="stretched-link"></a>
+        </div>
+    </div>
+</div>
+
 
       <main class="md-main" data-md-component="main">
         <div class="md-main__inner md-grid">
@@ -253,14 +395,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-2" type="checkbox" id="nav-2" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_2" type="checkbox" id="__nav_2" >
       
-      <label class="md-nav__link" for="nav-2">
+      <label class="md-nav__link" for="__nav_2">
         Version specific docs
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
-        <label class="md-nav__title" for="nav-2">
+        <label class="md-nav__title" for="__nav_2">
           <span class="md-nav__icon md-icon"></span>
           Version specific docs
         </label>
@@ -320,14 +462,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-3" type="checkbox" id="nav-3" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" type="checkbox" id="__nav_3" >
       
-      <label class="md-nav__link" for="nav-3">
+      <label class="md-nav__link" for="__nav_3">
         Schemes and diagrams
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Schemes and diagrams" data-md-level="1">
-        <label class="md-nav__title" for="nav-3">
+        <label class="md-nav__title" for="__nav_3">
           <span class="md-nav__icon md-icon"></span>
           Schemes and diagrams
         </label>
@@ -363,14 +505,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-4" type="checkbox" id="nav-4" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" type="checkbox" id="__nav_4" >
       
-      <label class="md-nav__link" for="nav-4">
+      <label class="md-nav__link" for="__nav_4">
         Customers
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Customers" data-md-level="1">
-        <label class="md-nav__title" for="nav-4">
+        <label class="md-nav__title" for="__nav_4">
           <span class="md-nav__icon md-icon"></span>
           Customers
         </label>
@@ -406,14 +548,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-5" type="checkbox" id="nav-5" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" type="checkbox" id="__nav_5" >
       
-      <label class="md-nav__link" for="nav-5">
+      <label class="md-nav__link" for="__nav_5">
         Tools, tips, links
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Tools, tips, links" data-md-level="1">
-        <label class="md-nav__title" for="nav-5">
+        <label class="md-nav__title" for="__nav_5">
           <span class="md-nav__icon md-icon"></span>
           Tools, tips, links
         </label>
@@ -449,14 +591,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-6" type="checkbox" id="nav-6" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_6" type="checkbox" id="__nav_6" >
       
-      <label class="md-nav__link" for="nav-6">
+      <label class="md-nav__link" for="__nav_6">
         Infrastructure
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Infrastructure" data-md-level="1">
-        <label class="md-nav__title" for="nav-6">
+        <label class="md-nav__title" for="__nav_6">
           <span class="md-nav__icon md-icon"></span>
           Infrastructure
         </label>
@@ -492,14 +634,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-7" type="checkbox" id="nav-7" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_7" type="checkbox" id="__nav_7" >
       
-      <label class="md-nav__link" for="nav-7">
+      <label class="md-nav__link" for="__nav_7">
         Public
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Public" data-md-level="1">
-        <label class="md-nav__title" for="nav-7">
+        <label class="md-nav__title" for="__nav_7">
           <span class="md-nav__icon md-icon"></span>
           Public
         </label>
@@ -535,14 +677,14 @@
     <li class="md-nav__item md-nav__item--nested">
       
       
-        <input class="md-nav__toggle md-toggle" data-md-toggle="nav-8" type="checkbox" id="nav-8" >
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_8" type="checkbox" id="__nav_8" >
       
-      <label class="md-nav__link" for="nav-8">
+      <label class="md-nav__link" for="__nav_8">
         Playground
         <span class="md-nav__icon md-icon"></span>
       </label>
       <nav class="md-nav" aria-label="Playground" data-md-level="1">
-        <label class="md-nav__title" for="nav-8">
+        <label class="md-nav__title" for="__nav_8">
           <span class="md-nav__icon md-icon"></span>
           Playground
         </label>
@@ -616,10 +758,10 @@
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
-    <script id="__config" type="application/json">{"base": "..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../assets/javascripts/workers/search.217ffd95.min.js", "version": null}</script>
+    <script id="__config" type="application/json">{"base": "..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../assets/javascripts/workers/search.f5903571.min.js", "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.926459b3.min.js"></script>
+      <script src="../assets/javascripts/bundle.4e3fea51.min.js"></script>
       
     
   </body>
