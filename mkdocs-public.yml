@@ -4,8 +4,8 @@ site_description: >-
   This is the right place where you can find all the answers to your questions. 
 
 repo_name: excalibur-enterprise/docs
-repo_url: https://github.com/excalibur-enterprise/docs
-edit_uri: https://github.com/excalibur-enterprise/docs/edit/master/docs/public
+# repo_url: https://github.com/excalibur-enterprise/docs
+# edit_uri: https://github.com/excalibur-enterprise/docs/edit/master/docs/public
 
 # Google Analytics
 google_analytics:
