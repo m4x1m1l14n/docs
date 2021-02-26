@@ -1,32 +1,6 @@
 # Active Directory Facade Manual
 
-<style>
-table {
-  border-color: #ddd;
-  width:  75%;
-  font-size:  .64rem;
-  margin-left: auto; 
-  margin-right: auto;
-  box-shadow: 0 0.2rem 0.5rem rgb(0 0 0 / 5%), 0 0 0.05rem rgb(0 0 0 / 10%);
-  }
-
-table.center {
-  margin-left: auto; 
-  margin-right: auto;
-}
-
-th { 
-  background-color: #757575;
-  color: white;}
-
-th, td {
-  padding: 8px;
-  text-align: left;
-  border-bottom: 1px solid #ddd;
-}
-
-tr:hover {background-color:#f5f5f5;}
-</style>
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Introduction 
 
