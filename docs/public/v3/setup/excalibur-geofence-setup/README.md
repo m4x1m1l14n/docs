@@ -142,10 +142,10 @@ Click on specific group to show group's details.
 
 ## Further materials
 
-[Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur User’s Manual](../../getting-started/excalibur-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
+[Excalibur Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
 [Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
