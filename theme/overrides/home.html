@@ -1,29 +1,165 @@
-{#-
-  This file was automatically generated - do not edit
--#}
-{% extends "overrides/main.html" %}
-{% block tabs %}
-  {{ super() }}
-  <style>.md-header{position:initial}.md-main__inner{margin:0}.md-content{display:none}@media screen and (min-width:60em){.md-sidebar--secondary{display:none}}@media screen and (min-width:76.25em){.md-sidebar--primary{display:none}}</style>
-  <section class="tx-container">
+{#- This file was automatically generated - do not edit -#} {% extends "overrides/main.html" %} {% block tabs %} {{ super() }}
+<style>
+    .md-header {
+        position: initial
+    }
+    
+    .md-main__inner {
+        margin: 0
+    }
+    
+    .md-content {
+        display: none
+    }
+    
+    @media screen and (min-width:60em) {
+        .md-sidebar--secondary {
+            display: none
+        }
+    }
+    
+    @media screen and (min-width:76.25em) {
+        .md-sidebar--primary {
+            display: none
+        }
+    }
+    /* video boxes BEGIN */
+    
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+    
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .card {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        min-width: 0;
+        word-wrap: break-word;
+        background-color: #fff;
+        background-clip: border-box;
+        border: 1px solid rgba(0, 0, 0, .125);
+        border-radius: .25rem;
+    }
+    
+    .card-icon {
+        padding: 1rem;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        display: flex;
+    }
+    
+    .card-icon img {
+        height: 64px;
+        width: auto;
+    }
+    
+    .card-body {
+        flex: 1;
+        min-height: 1px;
+        padding: 1rem;
+    }
+    
+    .card-title {
+        margin-bottom: .75rem;
+        margin-top: 0;
+        font-weight: 500;
+        line-height: 0.5;
+        font-size: 1rem;
+    }
+    
+    .card-text {
+        margin-bottom: 1rem;
+        margin-top: 0;
+        font-weight: 500;
+        line-height: 1.2;
+        font-size: 1rem;
+    }
+    
+    .card-deck .card {
+        margin-bottom: 30px;
+    }
+    
+    @media (min-width:576px) {
+        .card-deck {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-between;
+            margin: 0 256px;
+            /* tu si regulujes velikost medzier od kraja po kraj obrazovky */
+        }
+        .card-deck .card {
+            width: calc( ( 100% - 5%) / 3)/* tu si regulujes sirku bunky a medzeru medzi nimi( celkova dlzka minus sum dvoch medzier deleno pocet stlpcov )  */
+        }
+    }
+    
+    .stretched-link::after {
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        pointer-events: auto;
+        content: "";
+        background-color: transparent;
+    }
+    /* video boxes END */
+</style>
+<section class="tx-container">
     <div class="md-grid md-typeset">
-      <div class="tx-hero">
-        <div class="tx-hero__image">
-          <img src="assets/images/illustration.png" alt="" width="1659" height="1200" draggable="false">
+        <div class="tx-hero">
+            <div class="tx-hero__image">
+                <img src="assets/images/illustration.png" alt="" width="1659" height="1200" draggable="false">
+            </div>
+            <div class="tx-hero__content">
+                <h1>Excalibur Documentation</h1>
+                <a href="{{ 'v3/getting-started/excalibur-user-manual' | url }}" title="User Manual" class="md-button md-button--primary">User Manual</a>
+                <a href="{{ 'https://drive.google.com/file/d/15VjCMZsf7X3JDFHD5VULC4WmjQ7hAPQL/preview' | url }}" title="Intro" class="md-button">Intro</a>
+            </div>
         </div>
-        <div class="tx-hero__content">
-          <h1>Official Excalibur Documentation</h1>
-          <p>{{ config.site_description }}</p>
-          <a href="{{ page.next_page.url | url }}" title="{{ page.next_page.title | e }}" class="md-button md-button--primary">
-            Let's get started
-          </a>
-          <a href="{{ 'v3/setup/' | url }}" title="Material for MkDocs Insiders" class="md-button">
-            Get Insiders
-          </a>
-        </div>
-      </div>
     </div>
-  </section>
-{% endblock %}
-{% block content %}{% endblock %}
-{% block footer %}{% endblock %}
+</section>
+
+<div class="card-deck">
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/registration.png" alt="registration">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>Self-Registration</b></h5>
+            <p class="card-text">Onboarding existing Active Directory users has never been easier</p>
+            <a href="https://drive.google.com/file/d/1fLwI6ZWfTe77dYa60WGSz5g1yx4cVzHz/view" class="stretched-link"></a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/lock.png" alt="lock">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>Session Management</b></h5>
+            <p class="card-text">Did you forget to lock your computer? No problem</p>
+            <a href="https://drive.google.com/file/d/1515DuOfAVb74LKceUkBaLnfj5_VdQwU9/view" class="stretched-link"></a>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-icon">
+            <img src="assets/images/icons450/pam.png" alt="PAM">
+        </div>
+        <div class="card-body">
+            <h5 class="card-title"><b>PAM</b></h5>
+            <p class="card-text">Connect to your target and record session. No firewall will stop us</p>
+            <a href="https://drive.google.com/file/d/15GsR2dcpLFXy7P-qduYBzlyIlCpOU9yW/view" class="stretched-link"></a>
+        </div>
+    </div>
+</div>
+
+{% endblock %} {% block content %}{% endblock %} {% block footer %}{% endblock %}

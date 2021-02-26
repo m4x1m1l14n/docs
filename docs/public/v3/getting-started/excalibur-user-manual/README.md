@@ -896,7 +896,7 @@ When password has been reseted, the token is unable to show password, until the 
 
 ## Further documentation
 
-[Excalibur Users’s Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
+[Excalibur Users Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
