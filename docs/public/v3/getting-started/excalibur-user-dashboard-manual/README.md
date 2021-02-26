@@ -1,24 +1,6 @@
 # User Dashboard Manual
 
-<style>
-img {
-  border: 0.5px solid #4051b5;
-}
-.upload {color: #68bb6b}
-.download {color: #d82e30}
-.play {color: #4eb052}
-
-#div1 {
-  display:  inline-block;
-  width:  20%;
-}
-
-#div2 {
-  display:  inline-block;
-  vertical-align: top;
-  width:  75%
-}
-</style>
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Introduction 
 
@@ -36,18 +18,17 @@ To log into the Excalibur Dashboard, please use your initialized Excalibur mobil
 
 In spite of the fact that User might have a multiple User roles, everyone who is logged into the Dashboard, is logged under the User role by default. Regular User only sees own Actions and Sessions.
 
+<img align="center" src="images/image12.png" style="margin:0 auto; display: block;">
+
 In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the user. Each Role implies its own range of capabilities available in the Dashboard.There are 4 different pages User may choose:
 
-<div>
-  <div id="div1"><img src="images/image12.png" ></div>
-  <div id="div2"><ul>
-  <li>Personal Overview - Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</li>
-  <li>Actions - List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.</li>
-  <li>Sessions - List of all Logged, Active, and Manual sessions, as well as their History.</li>
-  <li>PAM - List of all PAM resources, which are available for users, transferred files and Fulltext search</li>
-  </ul>
-</div>
-</div>
+<table class="center">
+  <tr><th>Section</th><th>Description</th></tr>
+  <tr><td>Personal Overview</td><td>Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
+  <tr><td>Actions</td><td>List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.</td></tr>
+  <tr><td>Sessions</td><td>List of all Logged, Active, and Manual sessions, as well as their History.</td></tr>
+  <tr><td>PAM</td><td>List of all PAM resources, which are available for users, transferred files and Fulltext search.</td></tr>
+</table>
 
 ## Personal Overview 
 
@@ -483,12 +464,12 @@ Blue highlighted interval on the timeline is the place of the required keyword y
 
 ## Further documentation
 
-[User Manual](../../getting-started/excalibur-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
-[Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
+[Excalibur Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-[PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
-[USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
+[Excalibur USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
