@@ -1,6 +1,6 @@
 # Geofence setup
 
-Version 3.3.5
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 Excalibur allows to set Location / Geofence from where user can execute actions. To set a required location/geofence is necessary to have a rules in Set Geofence policy. Default policy has disabled rules for Set Geofence. 
 
@@ -8,23 +8,24 @@ Fore more information about Security policy please see : [Excalibur Security Pol
 
 List of geofences:
 
-**Home** - Every user may have 2 Home location which are setup in user's detail.
+<table class="center">
+<tr><th>Geofence</th><th>Description</th></tr>
+<tr><td><b>Home</b></td><td>Every user may have 2 Home location which are setup in user's detail.</td></tr>
+<tr><td><b>Temporary</b></td><td>Temporary location with date of expiration setup in user's detail.</td></tr> 
+<tr><td><b>Geofence</b></td><td>Geofences which are setup in Geofences section.</td></tr>
+<tr><td><b>Geofences group</b></td><td>Group of geofences created in Geofences section</td></tr>
+</table>
 
-**Temporary** - Temporary location with date of expiration setup in user's detail. 
+!!! note
+    Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
-**Geofence**  - Geofences which are setup in Geofences section.
-
-**Geofences group** - Group of geofences created in Geofences section
-
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
-
-**User** - can create an own Home and Temporary location
-
-**Manager** - can create an own Home and Temporary location, as well as his/her subordinates
-
-**Servicedesk, Auditor** - Based on Security policy, they can create Geofences, and Home / Temporary locations for all users. 
-
-**Administrator** - Based on Security policy, Administrator can create Geofences, Geofences group, and Home / Temporary locations for all users.   
+<table class="center">
+<tr><th>Role</th><th>Description</th></tr>
+<tr><td><b>User</b></td><td>can create an own Home and Temporary location</td></tr>
+<tr><td><b>Manager</b></td><td>can create an own Home and Temporary location, as well as his/her subordinates</td></tr>
+<tr><td><b>Servicedesk, Auditor</b></td><td>Based on Security policy, they can create Geofences, and Home / Temporary locations for all users. </td></tr>
+<tr><td><b>Administrator</b></td><td>Based on Security policy, Administrator can create Geofences, Geofences group, and Home / Temporary locations for all users.</td></tr>   
+</table>
 
 ## Steps required to create location/geofence 
 
@@ -34,11 +35,12 @@ List of geofences:
 
 ## Set geofence rules
 
-**New geofence type** - *Geofence, Home, Temporary, Office* - It defines which type of geofence user can create.
-
-**New Geofence scope** - *All, Subordinates, Self* - It defines for who can user create geofence
-
-**Geofences** - *Geofence, Geofence group, User* - It defines geofence fromwhere the Set Geofence action can be executed.
+<table class="center">
+<tr><th>Geofence</th><th>Description</th></tr>
+<tr><td><b>New geofence type</b></td><td>*Geofence, Home, Temporary, Office* - It defines which type of geofence user can create.
+<tr><td><b>New Geofence scope</b></td><td>*All, Subordinates, Self* - It defines for who can user create geofence
+<tr><td><b>Geofences</b></td><td>*Geofence, Geofence group, User* - It defines geofence fromwhere the Set Geofence action can be executed.
+</table>
 
 Fore more information about Security policy please see : [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
@@ -60,13 +62,14 @@ Fore more information about Security policy please see : [Excalibur Security Pol
 
 Locations tab contains the list of all User’s locations from where the User most probably will be logged into PC. User or Administrator may define different locations like Home or Temporary location. Locations may be used to create a Security policy for specific User to allow login only from Company’s Office premises, Home in case of a home office or Temporary location in case of a business trip. For Temporary location date until location will be valid might be specified. Locations can be added by clicking on the “+” button in the top right corner and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home location can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s / Administrator’s token by confirming push notification on token or by scanning the QR code.
 
-*Note: Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.*
+!!! note
+    Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
-![](images/image90.png) Edit location 
+:octicons-location-16: Edit location 
 
-![](images/image5.png) Change date
+:octicons-pencil-16: Change date
 
-![](images/image30.png) Remove location
+:octicons-x-16: Remove location
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -89,11 +92,11 @@ Geofences page serves to manage existing and create new geofences in Excalibur. 
       </div>
 </p>
 
-![](images/image90.png) Edit geofence
+:octicons-location-16: Edit location 
 
-![](images/image5.png)Rename geofence
+:octicons-pencil-16: Change date
 
-![](images/image30.png) Remove geofence
+:octicons-x-16: Remove location
 
 It’s also possible to Edit, Rename and Remove existing geofences as needed. Editing means moving a selected geofence around the map by dragging it where it’s desired or scaling it by dragging the circle by its rim. Once done, click outside the geofence circle and confirm changes. All new settings of geofence may to be authorized by token /it depend by security policy/. Administrator authorizes this action by confirming push notification which is received on token or scans QR code with token.
 
