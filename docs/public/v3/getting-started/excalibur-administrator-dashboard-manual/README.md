@@ -1,48 +1,21 @@
 # Administrator Dashboard Manual
 
-<style>
-img {
-  border: 0.5px solid #4051b5;
-}
-.upload {color: #68bb6b}
-.download {color: #d82e30}
-.play {color: #4eb052}
-
-#div1 {
-  display:  inline-block;
-  width:  20%;
-}
-
-#div2 {
-  display:  inline-block;
-  vertical-align: top;
-  width:  75%
-}
-
-.x {color: #d82e30 }
-.check{color: #68bb6b }
-.exclamation {color: #ffc68c}
-.timeout {color: #f57c00}
-.upload {color: #68bb6b}
-.download {color: #d82e30}
-.play {color: #4eb052}
-.share {color: #3e4da9}
-</style>
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Introduction
 
 Excalibur Dashboard is part of the Excalibur Enterprise system, which serves to manage activities in the Excalibur environment. Excalibur Dashboard contains several objects which affect the User's competences in Excalibur environment or allow User / User group execute a specific action.
 
 **Roles**:
-
-|Role|Description|
-|-|-|
-|**Superadministrator**|First person registered in Excalibur Dashboard.|
-|**Administrator**|Role who can manage all Excalibur system.|
-|**Auditor**|Role to preview / control of managing of Excalibur.|
-|**ServiceDesk**|Role who has access to specific parts of Excalibur Dashboard for User support.|
-|**Manager**|Assigned role based on AD setup.|
-|**User**|Every registered user has an automatically User or Manager role. It is dependent on AD setup.|
+<table class="center">
+<tr><th>Role</th><th>Description</th></tr>
+<tr><td>Superadministrator</td><td>First person registered in Excalibur Dashboard.</td></tr>
+<tr><td>Administrator</td><td>Role who can manage all Excalibur system.</td></tr>
+<tr><td>Auditor</td><td>Role to preview / control of managing of Excalibur.</td></tr>
+<tr><td>ServiceDesk</td><td>Role who has access to specific parts of Excalibur Dashboard for User support.</td></tr>
+<tr><td>Manager</td><td>Assigned role based on AD setup.</td></tr>
+<tr><td>User</td><td>Every registered user has an automatically User or Manager role. It is dependent on AD setup.</td></tr>
+</table>
 
 For more information read: [Excalibur Enterprise Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
@@ -50,11 +23,12 @@ For more information read: [Excalibur Enterprise Roles Description](../../setup/
 
 Excalibur works with User Groups for which it is possible to assign other groups, roles and policies.
 
-|Group|Description|
-|-|-|
-|**Users Group**|Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.|
-|**Computers** Group|Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.|
-|**Geofences Group**|Section where is possible to create Geofence Group and assign a geofences created in Geofences part.|
+<table class="center">
+<tr><th>Group</th><th>Description</th></tr>
+<tr><td>Users Group</td><td>Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.</td></tr>
+<tr><td>Computers Group</td><td>Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.</td></tr>
+<tr><td>Geofences Group</td><td>Section where is possible to create Geofence Group and assign a geofences created in Geofences part.</td></tr>
+</table>
 
 **Security policies**:
 
@@ -72,11 +46,12 @@ Excalibur allows you to define Location /Geofence/ from where a user can execute
 
 For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-|Type of geofence|Description|
-|-|-|
-|**Home**|Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.|
-|**Temporary**|Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.|
-|**Geofence**|Global location setup in Geofence section|
+<table class="center">
+<tr><th>Type of geofence</th><th>Description</th></tr>
+<tr><td>Home</td><td>Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.</td></tr>
+<tr><td>Temporary</td><td>Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.</td></tr>
+<tr><td>Geofence</td><td>Global location setup in Geofence section</td></tr>
+</table>
 
 ## Logging in
 
@@ -673,14 +648,15 @@ By clicking on the + button on the top right corner, Administrator can create PA
      </div>
 </p>
 
-|Field|Description|
-|-|-|
-|**Name**|Name of application|
-|**Type**|SSH/RDP/VNC|
-|**Hostname**|IP or hostname|
-|**Port**|Range 0 - 65535|
-|**Recording time limit**|Duration how long the session has to be stored|
-|**Tresk**|Select Tresk if you wish to create security tunel| 
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of application</td></tr>
+<tr><td>Type</td><td>SSH/RDP/VNC</td></tr>
+<tr><td>Hostname</td><td>IP or hostname</td></tr>
+<tr><td>Port</td><td>Range 0 - 65535</td></tr>
+<tr><td>Recording time limit</td><td>Duration how long the session has to be stored</td></tr>
+<tr><td>Tresk</td><td>Select Tresk if you wish to create security tunel</td></tr>
+</table> 
 
 For detailed information about PAM resources please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md). 
 Learn more about [Tresk](../../whitepapers/excalibur-tresk-whitepaper/README.md)
@@ -1095,12 +1071,13 @@ Configuration for sending email consists of following steps:
 
 To specify incidents for email notifications click on the + button and define required fields:
 
-|Field|Description|
-|-|-|
-|**Name**|Name for Incident notification group.|
-|**Incidents**|Select incidents which will trigger the configured notification|
-|**Level**|Incident severity (Low, Medium, High, Critical)|
-|**Notification**|Select notification (defined in Notification part) used when incident(s) occurs.|
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name for Incident notification group.</td></tr>
+<tr><td>Incidents</td><td>Select incidents which will trigger the configured notification</td></tr>
+<tr><td>Level</td><td>Incident severity (Low, Medium, High, Critical)</td></tr>
+<tr><td>Notification</td><td>Select notification (defined in Notification part) used when incident(s) occurs.</td></tr>
+</table>
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1228,7 +1205,9 @@ Flow tab lists all operations of tokens with their status and duration which hav
 **Start**: Date and time when operation started
 
 Most common interactions with Logger are analyzing action flows. Those flows are represented by flow graphs displayed in detail window after selecting specific flow in main window. Detail window for selected flow consists of areas listed below.
+
 * Flow Summarization - shows summarization for current action flow (duration, status, system information, …)
+
 * Flow Graph - graphical representation of current action flow (detailed in Flow Graph section).
 
 <p>
@@ -1251,11 +1230,12 @@ Configuration for sending email consists of following steps:
 
 Notifications allow you to create a connection for sending email notifications to the User group. To create a connection, click on the + button and define required fields:
 
-|Field|Description|
-|-|-|
-|**Name**|Name of the connection.|
-|**Transfer agent**|Select SMTP server created in Configuration part.|
-|**Groups of recipients**|Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified.|
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of the connection.</td></tr>
+<tr><td>Transfer agent</td><td>Select SMTP server created in Configuration part.</td></tr>
+<tr><td>Groups of recipients</td><td>Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified.</td></tr>
+</table>
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1294,14 +1274,15 @@ Configuration for sending email consists of following steps:
 
 To configure SMTP server click on the + button and fill the required fields:
 
-|Field|Description|
-|-|-|
-|**Name**|Name of the SMTP server.|
-|**Hostname**|IP or hostname.|
-|**Port**|Range 0-65535|
-|**Username and Password**|Credentials to authenticate SMTP client to the server.|
-|**Sender name**|Name of sender who sent.|
-|**Sender mail**|Email address from where the mail will sent.|
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of the SMTP server.</td></tr>
+<tr><td>Hostname</td><td>IP or hostname.</td></tr>
+<tr><td>Port</td><td>Range 0-65535</td></tr>
+<tr><td>Username and Password</td><td>Credentials to authenticate SMTP client to the server.</td></tr>
+<tr><td>Sender name</td><td>Name of sender who sent.</td></tr>
+<tr><td>Sender mail</td><td>Email address from where the mail will sent.</td></tr>
+</table>
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1399,7 +1380,7 @@ Syslog is a tool which provides recording of logs which have occured. To add a n
 
 [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
-[EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
+[Excalibur USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
 [Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
 
