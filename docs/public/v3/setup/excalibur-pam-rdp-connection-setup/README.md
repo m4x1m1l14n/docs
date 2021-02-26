@@ -1,6 +1,6 @@
-# Excalibur PAM - RDP connection setup
+# PAM - RDP connection setup
 
-Version 3.3.5
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Default Settings 
 
@@ -23,7 +23,8 @@ Ignore certificate - needs to be checked if the Terminal Server does not use a t
 
 Tresk - needs to be checked if target is in the network segment where tresk VM is located
 
-Notice the separated Domain and Username fields - do not enter the domain name in the username field - always use the separate input elements
+!!! note
+    Notice the separated Domain and Username fields - do not enter the domain name in the username field - always use the separate input elements
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -32,7 +33,6 @@ Notice the separated Domain and Username fields - do not enter the domain name i
     </a>
   </div>
 </p>
-
 
 ## RemoteApp
 
@@ -56,7 +56,6 @@ Notice the RemoteApp program name - this is the name that needs to be provided i
 
 Notice there is no extension like notepad.exe - just notepad - exactly as in the RemoteApp settings program name.
 
-
 ## Corner cases - NLA disabled / TLS security layer 
 
 If NLA is disabled but TLS security layer was not such as for example using this configuration:
@@ -78,7 +77,6 @@ PAM needs to be configured to Security: TLS
     </a>
   </div>
 </p>
-
 
 ## Corner cases - NLA disabled / RDP security layer 
 
@@ -103,7 +101,6 @@ PAM needs to be set to Security: RDP
 </p>
 
 Note that RemoteApp will not work on the RDP security layer! This is a limitation of Terminal Server not Excalibur.
-
 
 ## Troubleshooting
 
