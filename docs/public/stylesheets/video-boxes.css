@@ -1,6 +1,5 @@
-.tx-card
-{
-	margin: 0 .8rem;
+.tx-card {
+    margin: 0 .8rem;
 }
 
 .card {
@@ -13,6 +12,7 @@
     background-clip: border-box;
     border: 1px solid rgba(0, 0, 0, .125);
     border-radius: .25rem;
+    cursor: pointer;
 }
 
 .card-icon {
@@ -36,31 +36,47 @@
 }
 
 .card-title {
-	margin: 0 0 0.25rem 0 !important;
-	padding: 0;
-	color: var(--md-default-fg-color)!important;
+    margin: 0 0 0.25rem 0 !important;
+    padding: 0;
+    color: var(--md-default-fg-color)!important;
 }
 
 .card-text {
-	margin: 0;
-	padding: 0;
-	font-size: 0.75rem;
-	color: var(--md-default-fg-color--light);
+    margin: 0;
+    padding: 0;
+    font-size: 0.75rem;
+    color: var(--md-default-fg-color--light);
 }
 
 .card-deck .card {
     margin-bottom: 30px;
+    width: 100%;
 }
 
-@media (min-width:576px) {
-    .card-deck {
-        display: flex;
-        flex-flow: row wrap;
-        justify-content: space-between;
-        /* tu si regulujes velikost medzier od kraja po kraj obrazovky */
-    }
+.card-deck {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    /* tu si regulujes velikost medzier od kraja po kraj obrazovky */
+}
+
+@media screen and (max-width: 29.9375em) {
     .card-deck .card {
-        width: calc( ( 100% - 5%) / 3)/* tu si regulujes sirku bunky a medzeru medzi nimi( celkova dlzka minus sum dvoch medzier deleno pocet stlpcov )  */
+        width: calc( ( 100% - 5%) / 1);
+        background: red;
+        /* tu si regulujes sirku bunky a medzeru medzi nimi( celkova dlzka minus sum dvoch medzier deleno pocet stlpcov )  */
+    }
+}
+
+@media screen and (min-width: 60em) {
+    .card-deck .card {
+        width: calc( ( 100% - 5%) / 2);
+    }
+}
+
+@media screen and (min-width: 76.25em) {
+    .card-deck .card {
+        width: calc( ( 100% - 5%) / 3);
     }
 }
 
