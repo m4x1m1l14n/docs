@@ -151,7 +151,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 **AES** is utilized with 256 bits key size.
 
-### Token TLS certificate initialization {#h.wiitj5pdpeij
+### Token TLS certificate initialization
 
 1.  **Token** establishes a mutually authenticated TLS connection (verified by built-in CA chain) to the **Server** using a built-in certificate issued by **CA**.
 2.  **Server** verifies the **Token** based on defined policy (for example Token must be connecting to the Server from the Internal network).
