@@ -49,3 +49,13 @@ curl -X PUT -d '{"permission":"admin"}' -H "Authorization: token ${TOKEN}" https
 curl -X DELETE -H "Authorization: token ${TOKEN}" https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/collaborators/${COLLABORATOR}
 ```
 
+### Semantic versioning in npm
+![obrázok](https://user-images.githubusercontent.com/9090599/109687304-662ba280-7b83-11eb-9418-248d1a9f872a.png)
+
+**Note** that the rules apply to versions above 1.0.0 and not every project follows semantic versioning. For versions 0.x.x the caret allows only patch updates, i.e., it behaves the same as the tilde.
+
+![obrázok](https://user-images.githubusercontent.com/9090599/109686902-00d7b180-7b83-11eb-88da-da63c0a0e299.png)
+
+**Note** that caret(^) and tilde(~) updates are not working if the "latest" tag is not properly set. To fix "latest" tag in github npm repository you have to re-publish last version package using
+```npm publish --tag=latest```
+
