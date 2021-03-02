@@ -1,6 +1,6 @@
-# Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual
+# Citrix NetScaler (12.1 - unified gateway) - Installation Manual
 
-Version 1.3
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Excalibur Citrix NetScaler installation
 1. First create a NetScaler component in the Excalibur dashboard. Follow steps from chapter: **Add Citrix NetScaler component to Excalibur Dashboard**. 
@@ -12,11 +12,14 @@ Citrix NetScaler component needs to be registered on the Excalibur server. This 
 
 Under the Component section click on the “+” button on the top right side and create a new component with following parameters and save it.  
 
-- **Component name**: Name of component – such as the name of the NetScaler server  
-- **Platform**: WebSDK  
-- **Login type**: Credentials  
-- **Component type**: NetScaler  
-- **Service url**: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  **https://NETSCALER_SERVER_URL/vpn/index.html**
+<table class="center">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Component name</td><td> Name of component – such as the name of the NetScaler server.</td></tr>
+<tr><td>Platform</td><td> WebSDK</td></tr>
+<tr><td>Login type</td><td> Credentials</td></tr>
+<tr><td>Component type</td><td> NetScaler</td></tr>
+<tr><td>Service url</td><td> Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  **https://NETSCALER_SERVER_URL/vpn/index.html**</td></tr>
+</table>
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -68,13 +71,6 @@ websdk.setAttribute('src','https:/EXCALIBUR_SERVER_URL/websdk/netscaler.js');
 ```
 head.appendChild(websdk); 
 ```
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image5.png">
-      <img alt="!Description" src="images/image5.png" />
-    </a>
-     </div>
-</p>
 
 This will not persist after reboot! We have to store modifications and add copying of changes on reboot. Create a new directory */var/excalibur*   a copy modified file *login.js* into that directory: 
 
