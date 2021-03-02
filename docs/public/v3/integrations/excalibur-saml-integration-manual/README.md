@@ -1,4 +1,7 @@
-# Excalibur SAML Integration
+# SAML Integration
+
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
+
 Excalibur SAML Integration manual consists of 2 parts:
 
 - [Dashboard](#dashboard) - Manual for managing Service providers on Identity Provider (Excalibur) side
