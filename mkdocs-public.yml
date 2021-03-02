@@ -18,8 +18,8 @@ copyright: Copyright &copy; 2021 <a href="http://xclbr.com">Excalibur</a>
 docs_dir: 'docs/public'
 
 # mkdocs read file which is located in: ${docs_dir}/stylesheets/extra.css
-# extra_css:
-#   - stylesheets/extra.css
+extra_css:
+  - stylesheets/video-boxes.css
 
 theme: 
   name: material
