@@ -16,7 +16,7 @@
     
     
       
-        <title>Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual - Excalibur Private Docs</title>
+        <title>Citrix NetScaler (12.1 - unified gateway) - Installation Manual - Excalibur Private Docs</title>
       
     
     
@@ -70,7 +70,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#excalibur-citrix-netscaler-121-unified-gateway-installation-manual" class="md-skip">
+        <a href="#citrix-netscaler-121-unified-gateway-installation-manual" class="md-skip">
           Skip to content
         </a>
       
@@ -101,7 +101,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual
+              Citrix NetScaler (12.1 - unified gateway) - Installation Manual
             
           </span>
         </div>
@@ -620,8 +620,8 @@
                   </a>
                 
                 
-                <h1 id="excalibur-citrix-netscaler-121-unified-gateway-installation-manual">Excalibur Citrix NetScaler (12.1 - unified gateway) - Installation Manual<a class="headerlink" href="#excalibur-citrix-netscaler-121-unified-gateway-installation-manual" title="Permanent link">&para;</a></h1>
-<p>Version 1.3</p>
+                <h1 id="citrix-netscaler-121-unified-gateway-installation-manual">Citrix NetScaler (12.1 - unified gateway) - Installation Manual<a class="headerlink" href="#citrix-netscaler-121-unified-gateway-installation-manual" title="Permanent link">&para;</a></h1>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="excalibur-citrix-netscaler-installation">Excalibur Citrix NetScaler installation<a class="headerlink" href="#excalibur-citrix-netscaler-installation" title="Permanent link">&para;</a></h2>
 <ol>
 <li>First create a NetScaler component in the Excalibur dashboard. Follow steps from chapter: <strong>Add Citrix NetScaler component to Excalibur Dashboard</strong>. </li>
@@ -631,13 +631,15 @@
 <h2 id="add-citrix-netscaler-component-to-excalibur-dashboard">Add Citrix NetScaler component to Excalibur Dashboard<a class="headerlink" href="#add-citrix-netscaler-component-to-excalibur-dashboard" title="Permanent link">&para;</a></h2>
 <p>Citrix NetScaler component needs to be registered on the Excalibur server. This can be achieved from the Excalibur Dashboard by an Excalibur Administrator. Log into Excalibur Dashboard with an Excalibur Administrator account and select Components from the left menu.  </p>
 <p>Under the Component section click on the “+” button on the top right side and create a new component with following parameters and save it.  </p>
-<ul>
-<li><strong>Component name</strong>: Name of component – such as the name of the NetScaler server  </li>
-<li><strong>Platform</strong>: WebSDK  </li>
-<li><strong>Login type</strong>: Credentials  </li>
-<li><strong>Component type</strong>: NetScaler  </li>
-<li><strong>Service url</strong>: Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  <strong><a href="https://NETSCALER_SERVER_URL/vpn/index.html">https://NETSCALER_SERVER_URL/vpn/index.html</a></strong></li>
-</ul>
+<table class="center">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Component name</td><td> Name of component – such as the name of the NetScaler server.</td></tr>
+<tr><td>Platform</td><td> WebSDK</td></tr>
+<tr><td>Login type</td><td> Credentials</td></tr>
+<tr><td>Component type</td><td> NetScaler</td></tr>
+<tr><td>Service url</td><td> Address from where the JavaScript is allowed to be loaded, this must correspond to the URL where the login page is located for example:  **https://NETSCALER_SERVER_URL/vpn/index.html**</td></tr>
+</table>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image2.png">
@@ -668,14 +670,6 @@
 </code></pre></div>
 <div class="highlight"><pre><span></span><code>head.appendChild(websdk); 
 </code></pre></div>
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image5.png">
-      <img alt="!Description" src="images/image5.png" />
-    </a>
-     </div>
-</p>
-
 <p>This will not persist after reboot! We have to store modifications and add copying of changes on reboot. Create a new directory <em>/var/excalibur</em>   a copy modified file <em>login.js</em> into that directory: </p>
 <div class="highlight"><pre><span></span><code># mkdir /var/excalibur
 </code></pre></div>

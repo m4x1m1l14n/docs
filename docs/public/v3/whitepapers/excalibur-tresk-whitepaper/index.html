@@ -750,7 +750,7 @@
                 
                 
                 <h1 id="tresk-white-paper">TRESK White Paper<a class="headerlink" href="#tresk-white-paper" title="Permanent link">&para;</a></h1>
-<p>Version 1.0</p>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="glossary">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h2>
 <h3 id="intranet">Intranet<a class="headerlink" href="#intranet" title="Permanent link">&para;</a></h3>
 <p>Your company’s local area network which is not directly accessible from the Internet.</p>
@@ -790,11 +790,8 @@
       <a href="images/image5.png">
       <img alt="!Description" src="images/image5.png" />
     </a>
-     </div>
+  </div>
 </p>
-
-<div class="codehilite"><pre><span></span><code>
-</code></pre></div>
 
 <p><em>Fig. 1. TRESK-V3-VM - Example of established SSH tunnel</em></p>
 <p>Basic principle of TRESK-V3-VM as shown on Figure is following:</p>
@@ -829,71 +826,28 @@
       <a href="images/image6.png">
       <img alt="!Description" src="images/image6.png" />
     </a>
-     </div>
+  </div>
 </p>
-
-<div class="codehilite"><pre><span></span><code>
-</code></pre></div>
 
 <p><em>Fig. 2. SSH tunneling using TRESK-Client</em></p>
 <h3 id="ssh-tunnel-parameter-registration">SSH tunnel parameter registration<a class="headerlink" href="#ssh-tunnel-parameter-registration" title="Permanent link">&para;</a></h3>
 <p>This part is required because TRESK-Server needs to know details provided by TRESK-Client about SSH tunnels to be established, such as Organization ID, services which need to be routed inside SSH tunnels etc.</p>
 <p>TRESK-Server endpoint for SSH tunnel registration is reachable under /registration via HTTPS on port 443. Messages are exchanged as JSON format described in Fig.3, Tab.1, Fig.4, Tab.2.</p>
 <p>Tab.1 - TRESK-Client - SSH tunnel registration request message description</p>
-<table>
-<thead>
-<tr>
-<th>Message</th>
-<th>Value</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>hostname</strong></td>
-<td>string</td>
-<td><em>Hostname</em></td>
-</tr>
-<tr>
-<td><strong>platform</strong></td>
-<td>string</td>
-<td><em>Platform</em></td>
-</tr>
-<tr>
-<td><strong>system</strong></td>
-<td>string</td>
-<td><em>Operating system version</em></td>
-</tr>
-<tr>
-<td><strong>os</strong></td>
-<td>string</td>
-<td><em>Operating system</em></td>
-</tr>
-<tr>
-<td><strong>version</strong></td>
-<td>string</td>
-<td><em>Version of API</em></td>
-</tr>
-<tr>
-<td><strong>public_key</strong></td>
-<td>string</td>
-<td><em>Temporary SSH public key which will be used to establish SSH tunnel</em></td>
-</tr>
-<tr>
-<td><strong>services</strong></td>
-<td>array</td>
-<td><em>Target service(s) for which SSH tunnel will be established</em></td>
-</tr>
-<tr>
-<td><strong>orgId</strong></td>
-<td>string</td>
-<td><em>Organization ID</em></td>
-</tr>
-</tbody>
+<table class="center">
+<tr>th>Message</th><th>Value</th><th>Description</th></tr>
+<tr><td>hostname</td><td>string</td><td>Hostname</td></tr>
+<tr><td>platform</td><td>string</td><td>Platform</td></tr>
+<tr><td>system</td><td>string</td><td>Operating system version</td></tr>
+<tr><td>os</td><td>string</td><td>Operating system</td></tr>
+<tr><td>version</td><td>string</td><td>Version of API</td></tr>
+<tr><td>public_key</td><td>string</td><td>Temporary SSH public key which will be used to establish SSH tunnel</td></tr>
+<tr><td>services</td><td>array</td><td>Target service(s) for which SSH tunnel will be established</td></tr>
+<tr><td>orgId</td><td>string</td><td>Organization ID</td></tr>
 </table>
+
 <ul>
-<li>Allowed entries under services are following (ports might change
-depending on client registration):</li>
+<li>Allowed entries under services are following (ports might change depending on client registration):</li>
 </ul>
 <div class="highlight"><pre><span></span><code>&quot;ssh:22&quot;
 &quot;vnc:5901&quot;
@@ -903,98 +857,36 @@ depending on client registration):</li>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image2.png">
-      <img alt="!TRESK-Client - SSH tunnel registration request message example" src="images/image2.png" />
+      <img alt="!Description" src="images/image2.png" />
     </a>
-     </div>
+  </div>
 </p>
-
-<div class="codehilite"><pre><span></span><code>
-</code></pre></div>
 
 <p><em>Fig. 3. TRESK-Client - SSH tunnel registration request message example</em></p>
 <p>Tab.2 - TRESK-Server - SSH tunnel registration response message description</p>
-<table>
-<thead>
-<tr>
-<th>Message</th>
-<th>Value</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>ok</strong></td>
-<td>bool</td>
-<td><em>Status of registration</em></td>
-</tr>
-<tr>
-<td><strong>server</strong></td>
-<td>object</td>
-<td><em>Object representing Server parameters</em></td>
-</tr>
-<tr>
-<td><strong>server.ip</strong></td>
-<td>string</td>
-<td><em>IP address of Server</em></td>
-</tr>
-<tr>
-<td><strong>server.host</strong></td>
-<td>string</td>
-<td><em>Public key of Server appended to authorized_keys on Client</em></td>
-</tr>
-<tr>
-<td><strong>server.user</strong></td>
-<td>string</td>
-<td><em>Temporary user used to establish SSH tunnel</em></td>
-</tr>
-<tr>
-<td><strong>server.port</strong></td>
-<td>int</td>
-<td><em>Port used to establish SSH tunnel (SSHD port of Server)</em></td>
-</tr>
-<tr>
-<td><strong>tunnels</strong></td>
-<td>array</td>
-<td><em>Array of tunnelObj objects</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj</strong></td>
-<td>object</td>
-<td><em>Object representing SSH tunnel parameters</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj.index</strong></td>
-<td>int</td>
-<td><em>Index of tunnel in array</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj.remote_ip</strong></td>
-<td>string</td>
-<td><em>Tunnel remote IP address</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj.remote_port</strong></td>
-<td>int</td>
-<td><em>Tunnel remote port</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj.local_ip</strong></td>
-<td>string</td>
-<td><em>Tunnel local IP address</em></td>
-</tr>
-<tr>
-<td><strong>tunnelObj.local_port</strong></td>
-<td>int</td>
-<td><em>Tunnel local port</em></td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Message</th><th>Value</th><th>Description</th></tr>
+<tr><td>ok</td><td>bool</td><td>Status of registration</td></tr>
+<tr><td>server</td><td>object</td><td>Object representing Server parameters</td></tr>
+<tr><td>server.ip</td><td>string</td><td>IP address of Server</td></tr>
+<tr><td>server.host</td><td>string</td><td>Public key of Server appended to authorized_keys on Client</td></tr>
+<tr><td>server.user</td><td>string</td><td>Temporary user used to establish SSH tunnel</td></tr>
+<tr><td>server.port</td><td>int</td><td>Port used to establish SSH tunnel (SSHD port of Server)</td></tr>
+<tr><td>tunnels</td><td>array</td><td>Array of tunnelObj objects</td></tr>
+<tr><td>tunnelObj</td><td>object</td><td>Object representing SSH tunnel parameters</td></tr>
+<tr><td>tunnelObj.index</td><td>int</td><td>Index of tunnel in array</td></tr>
+<tr><td>tunnelObj.remote_ip</td><td>string</td><td>Tunnel remote IP address</td></tr>
+<tr><td>tunnelObj.remote_port</td><td>int</td><td>Tunnel remote port</td></tr>
+<tr><td>tunnelObj.local_ip</td><td>string</td><td>Tunnel local IP address</td></tr>
+<tr><td>tunnelObj.local_port</td><td>int</td><td>Tunnel local port</td></tr>
 </table>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image3.png">
-      <img alt="!TRESK-Server - SSH tunnel registration response message example" src="images/image3.png" />
+      <img alt="!Description" src="images/image3.png" />
     </a>
-     </div>
+  </div>
 </p>
 
 <p><em>Fig. 4. TRESK-Server - SSH tunnel registration response message example</em></p>
@@ -1011,7 +903,7 @@ shown on Fig.5.</p>
      </div>
 </p>
 
-<p><em>Fig.5 - Example of established SSH tunnel</em>                               |</p>
+<p><em>Fig.5 - Example of established SSH tunnel</em></p>
 <p>In general the ssh command which establishes tunnel is composed from TRESK-server reply as following:</p>
 <div class="highlight"><pre><span></span><code>ssh  server.user@server.ip:server.port -R \ tunnels[0].remote_ip:tunnels[0].remote_port:tunnels[0].local_ip:tunnels[0].local_port
 </code></pre></div>

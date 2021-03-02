@@ -1122,97 +1122,30 @@
                 
                 
                 <h1 id="administrator-dashboard-manual">Administrator Dashboard Manual<a class="headerlink" href="#administrator-dashboard-manual" title="Permanent link">&para;</a></h1>
-<style>
-img {
-  border: 0.5px solid #4051b5;
-}
-.upload {color: #68bb6b}
-.download {color: #d82e30}
-.play {color: #4eb052}
-
-#div1 {
-  display:  inline-block;
-  width:  20%;
-}
-
-#div2 {
-  display:  inline-block;
-  vertical-align: top;
-  width:  75%
-}
-
-.x {color: #d82e30 }
-.check{color: #68bb6b }
-.exclamation {color: #ffc68c}
-.timeout {color: #f57c00}
-.upload {color: #68bb6b}
-.download {color: #d82e30}
-.play {color: #4eb052}
-.share {color: #3e4da9}
-</style>
-
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <p>Excalibur Dashboard is part of the Excalibur Enterprise system, which serves to manage activities in the Excalibur environment. Excalibur Dashboard contains several objects which affect the User's competences in Excalibur environment or allow User / User group execute a specific action.</p>
 <p><strong>Roles</strong>:</p>
-<table>
-<thead>
-<tr>
-<th>Role</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Superadministrator</strong></td>
-<td>First person registered in Excalibur Dashboard.</td>
-</tr>
-<tr>
-<td><strong>Administrator</strong></td>
-<td>Role who can manage all Excalibur system.</td>
-</tr>
-<tr>
-<td><strong>Auditor</strong></td>
-<td>Role to preview / control of managing of Excalibur.</td>
-</tr>
-<tr>
-<td><strong>ServiceDesk</strong></td>
-<td>Role who has access to specific parts of Excalibur Dashboard for User support.</td>
-</tr>
-<tr>
-<td><strong>Manager</strong></td>
-<td>Assigned role based on AD setup.</td>
-</tr>
-<tr>
-<td><strong>User</strong></td>
-<td>Every registered user has an automatically User or Manager role. It is dependent on AD setup.</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Role</th><th>Description</th></tr>
+<tr><td>Superadministrator</td><td>First person registered in Excalibur Dashboard.</td></tr>
+<tr><td>Administrator</td><td>Role who can manage all Excalibur system.</td></tr>
+<tr><td>Auditor</td><td>Role to preview / control of managing of Excalibur.</td></tr>
+<tr><td>ServiceDesk</td><td>Role who has access to specific parts of Excalibur Dashboard for User support.</td></tr>
+<tr><td>Manager</td><td>Assigned role based on AD setup.</td></tr>
+<tr><td>User</td><td>Every registered user has an automatically User or Manager role. It is dependent on AD setup.</td></tr>
 </table>
+
 <p>For more information read: <a href="../../setup/excalibur-enterprise-roles-description/">Excalibur Enterprise Roles Description</a></p>
 <p><strong>Groups</strong>:</p>
 <p>Excalibur works with User Groups for which it is possible to assign other groups, roles and policies.</p>
-<table>
-<thead>
-<tr>
-<th>Group</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Users Group</strong></td>
-<td>Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.</td>
-</tr>
-<tr>
-<td><strong>Computers</strong> Group</td>
-<td>Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.</td>
-</tr>
-<tr>
-<td><strong>Geofences Group</strong></td>
-<td>Section where is possible to create Geofence Group and assign a geofences created in Geofences part.</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Group</th><th>Description</th></tr>
+<tr><td>Users Group</td><td>Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.</td></tr>
+<tr><td>Computers Group</td><td>Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.</td></tr>
+<tr><td>Geofences Group</td><td>Section where is possible to create Geofence Group and assign a geofences created in Geofences part.</td></tr>
 </table>
+
 <p><strong>Security policies</strong>:</p>
 <p>Every user is in the Default UserGroup which has a Default policy presetted by the Excalibur system. To assign a new policy is necessary:</p>
 <ol>
@@ -1227,28 +1160,13 @@ img {
 <p><strong>Geofences</strong>:</p>
 <p>Excalibur allows you to define Location /Geofence/ from where a user can execute a specific action. To set a required location/geofence is necessary to set rules for Set Geofence policy. Default policy has disabled rules to set location.</p>
 <p>For more information read: <a href="../../setup/excalibur-security-policies-management/">Excalibur Security Policies Management</a></p>
-<table>
-<thead>
-<tr>
-<th>Type of geofence</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Home</strong></td>
-<td>Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.</td>
-</tr>
-<tr>
-<td><strong>Temporary</strong></td>
-<td>Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.</td>
-</tr>
-<tr>
-<td><strong>Geofence</strong></td>
-<td>Global location setup in Geofence section</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Type of geofence</th><th>Description</th></tr>
+<tr><td>Home</td><td>Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.</td></tr>
+<tr><td>Temporary</td><td>Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.</td></tr>
+<tr><td>Geofence</td><td>Global location setup in Geofence section</td></tr>
 </table>
+
 <h2 id="logging-in">Logging in<a class="headerlink" href="#logging-in" title="Permanent link">&para;</a></h2>
 <p>To log into the Excalibur Dashboard, please use your initialized Excalibur mobile app. You will be logged in automatically after all authentication factors are successfully verified.</p>
 <p>
@@ -1751,40 +1669,16 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
      </div>
 </p>
 
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Name</strong></td>
-<td>Name of application</td>
-</tr>
-<tr>
-<td><strong>Type</strong></td>
-<td>SSH/RDP/VNC</td>
-</tr>
-<tr>
-<td><strong>Hostname</strong></td>
-<td>IP or hostname</td>
-</tr>
-<tr>
-<td><strong>Port</strong></td>
-<td>Range 0 - 65535</td>
-</tr>
-<tr>
-<td><strong>Recording time limit</strong></td>
-<td>Duration how long the session has to be stored</td>
-</tr>
-<tr>
-<td><strong>Tresk</strong></td>
-<td>Select Tresk if you wish to create security tunel</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of application</td></tr>
+<tr><td>Type</td><td>SSH/RDP/VNC</td></tr>
+<tr><td>Hostname</td><td>IP or hostname</td></tr>
+<tr><td>Port</td><td>Range 0 - 65535</td></tr>
+<tr><td>Recording time limit</td><td>Duration how long the session has to be stored</td></tr>
+<tr><td>Tresk</td><td>Select Tresk if you wish to create security tunel</td></tr>
 </table>
+
 <p>For detailed information about PAM resources please see <a href="../excalibur-pam-manual/">Excalibur PAM Manual</a>. 
 Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</a></p>
 <h4 id="list">List<a class="headerlink" href="#list" title="Permanent link">&para;</a></h4>
@@ -2142,32 +2036,14 @@ Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</
 <p>​2. Create notification definition, which includes recipients (group of users) - Chapter <a href="./#notifications-in-progress">Notification</a></p>
 <p>​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter <a href="./#incidents-notifications-in-progress">Incidents: Notifications</a></p>
 <p>To specify incidents for email notifications click on the + button and define required fields:</p>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Name</strong></td>
-<td>Name for Incident notification group.</td>
-</tr>
-<tr>
-<td><strong>Incidents</strong></td>
-<td>Select incidents which will trigger the configured notification</td>
-</tr>
-<tr>
-<td><strong>Level</strong></td>
-<td>Incident severity (Low, Medium, High, Critical)</td>
-</tr>
-<tr>
-<td><strong>Notification</strong></td>
-<td>Select notification (defined in Notification part) used when incident(s) occurs.</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name for Incident notification group.</td></tr>
+<tr><td>Incidents</td><td>Select incidents which will trigger the configured notification</td></tr>
+<tr><td>Level</td><td>Incident severity (Low, Medium, High, Critical)</td></tr>
+<tr><td>Notification</td><td>Select notification (defined in Notification part) used when incident(s) occurs.</td></tr>
 </table>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image25.png">
@@ -2271,9 +2147,15 @@ Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</
 <p><strong>Token</strong>: Name of token. </p>
 <p><strong>Duration</strong>: Duration of operation </p>
 <p><strong>Start</strong>: Date and time when operation started</p>
-<p>Most common interactions with Logger are analyzing action flows. Those flows are represented by flow graphs displayed in detail window after selecting specific flow in main window. Detail window for selected flow consists of areas listed below.
-* Flow Summarization - shows summarization for current action flow (duration, status, system information, …)
-* Flow Graph - graphical representation of current action flow (detailed in Flow Graph section).</p>
+<p>Most common interactions with Logger are analyzing action flows. Those flows are represented by flow graphs displayed in detail window after selecting specific flow in main window. Detail window for selected flow consists of areas listed below.</p>
+<ul>
+<li>
+<p>Flow Summarization - shows summarization for current action flow (duration, status, system information, …)</p>
+</li>
+<li>
+<p>Flow Graph - graphical representation of current action flow (detailed in Flow Graph section).</p>
+</li>
+</ul>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image1022.png">
@@ -2290,28 +2172,13 @@ Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</
 <p>​2. Create notification definition, which includes recipients (group of users) - Chapter <a href="./#notifications-in-progress">Notification</a></p>
 <p>​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter <a href="./#incidents-notifications-in-progress">Incidents: Notifications</a></p>
 <p>Notifications allow you to create a connection for sending email notifications to the User group. To create a connection, click on the + button and define required fields:</p>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Name</strong></td>
-<td>Name of the connection.</td>
-</tr>
-<tr>
-<td><strong>Transfer agent</strong></td>
-<td>Select SMTP server created in Configuration part.</td>
-</tr>
-<tr>
-<td><strong>Groups of recipients</strong></td>
-<td>Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified.</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of the connection.</td></tr>
+<tr><td>Transfer agent</td><td>Select SMTP server created in Configuration part.</td></tr>
+<tr><td>Groups of recipients</td><td>Select a User group for which the email notifications will sent - email is read from the AD account of the given user thus doesn’t need to be manually specified.</td></tr>
 </table>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image131.png">
@@ -2340,40 +2207,16 @@ Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</
 <p>​2. Create notification definition, which includes recipients (group of users) - Chapter <a href="./#notifications-in-progress">Notification</a></p>
 <p>​3. Create incident notification where you specify which incidents will trigger appropriate notification - Chapter <a href="./#incidents-notifications-in-progress">Incidents: Notifications</a></p>
 <p>To configure SMTP server click on the + button and fill the required fields:</p>
-<table>
-<thead>
-<tr>
-<th>Field</th>
-<th>Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Name</strong></td>
-<td>Name of the SMTP server.</td>
-</tr>
-<tr>
-<td><strong>Hostname</strong></td>
-<td>IP or hostname.</td>
-</tr>
-<tr>
-<td><strong>Port</strong></td>
-<td>Range 0-65535</td>
-</tr>
-<tr>
-<td><strong>Username and Password</strong></td>
-<td>Credentials to authenticate SMTP client to the server.</td>
-</tr>
-<tr>
-<td><strong>Sender name</strong></td>
-<td>Name of sender who sent.</td>
-</tr>
-<tr>
-<td><strong>Sender mail</strong></td>
-<td>Email address from where the mail will sent.</td>
-</tr>
-</tbody>
+<table class="center">
+<tr><th>Field</th><th>Description</th></tr>
+<tr><td>Name</td><td>Name of the SMTP server.</td></tr>
+<tr><td>Hostname</td><td>IP or hostname.</td></tr>
+<tr><td>Port</td><td>Range 0-65535</td></tr>
+<tr><td>Username and Password</td><td>Credentials to authenticate SMTP client to the server.</td></tr>
+<tr><td>Sender name</td><td>Name of sender who sent.</td></tr>
+<tr><td>Sender mail</td><td>Email address from where the mail will sent.</td></tr>
 </table>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image38.png">
@@ -2461,7 +2304,7 @@ Learn more about <a href="../../whitepapers/excalibur-tresk-whitepaper/">Tresk</
 <p><a href="../excalibur-user-manual/">Excalibur User Manual</a></p>
 <p><a href="../../setup/excalibur-enterprise-roles-description/">Excalibur Enterprise Roles Description</a></p>
 <p><a href="../excalibur-pam-manual/">Excalibur PAM Manual</a></p>
-<p><a href="../../additional-documentation/exc-user-readme-en/">EXC USER README EN</a></p>
+<p><a href="../../additional-documentation/exc-user-readme-en/">Excalibur USER README EN</a></p>
 <p><a href="../../troubleshooting/excalibur-faq/">Excalibur FAQ</a></p>
 <p><a href="../../whitepapers/excalibur-tresk-whitepaper/">Excalibur Tresk Whitepaper</a></p>
                 
