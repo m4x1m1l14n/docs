@@ -1,6 +1,6 @@
 # TRESK White Paper
 
-Version 1.0
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Glossary
 
@@ -65,8 +65,8 @@ This chapter describes the establishing secure connection between Target  and T
       <a href="images/image5.png">
       <img alt="!Description" src="images/image5.png" />
     </a>
-     </div>
-</p>                                                 
+  </div>
+</p>
 
 *Fig. 1. TRESK-V3-VM - Example of established SSH tunnel*
 
@@ -113,8 +113,8 @@ This chapter describes the establishing secure connection between Target  and T
       <a href="images/image6.png">
       <img alt="!Description" src="images/image6.png" />
     </a>
-     </div>
-</p>    
+  </div>
+</p>
 
 *Fig. 2. SSH tunneling using TRESK-Client*
 
@@ -126,19 +126,19 @@ TRESK-Server endpoint for SSH tunnel registration is reachable under /registrati
 
 Tab.1 - TRESK-Client - SSH tunnel registration request message description
 
-|Message|Value|Description|
-|-|-|-|
-|**hostname**|string|*Hostname*|
-|**platform**|string|*Platform*|
-|**system**|string|*Operating system version*|
-|**os**|string|*Operating system*|
-|**version**|string|*Version of API*|
-|**public_key**|string|*Temporary SSH public key which will be used to establish SSH tunnel*|
-|**services**|array|*Target service(s) for which SSH tunnel will be established*|
-|**orgId**|string|*Organization ID*|
+<table class="center">
+<tr>th>Message</th><th>Value</th><th>Description</th></tr>
+<tr><td>hostname</td><td>string</td><td>Hostname</td></tr>
+<tr><td>platform</td><td>string</td><td>Platform</td></tr>
+<tr><td>system</td><td>string</td><td>Operating system version</td></tr>
+<tr><td>os</td><td>string</td><td>Operating system</td></tr>
+<tr><td>version</td><td>string</td><td>Version of API</td></tr>
+<tr><td>public_key</td><td>string</td><td>Temporary SSH public key which will be used to establish SSH tunnel</td></tr>
+<tr><td>services</td><td>array</td><td>Target service(s) for which SSH tunnel will be established</td></tr>
+<tr><td>orgId</td><td>string</td><td>Organization ID</td></tr>
+</table>
 
-* Allowed entries under services are following (ports might change
-depending on client registration):
+* Allowed entries under services are following (ports might change depending on client registration):
 
 ```
 "ssh:22"
@@ -150,38 +150,39 @@ depending on client registration):
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image2.png">
-      <img alt="!TRESK-Client - SSH tunnel registration request message example" src="images/image2.png" />
+      <img alt="!Description" src="images/image2.png" />
     </a>
-     </div>
-</p>    
+  </div>
+</p>
 
 *Fig. 3. TRESK-Client - SSH tunnel registration request message example*
 
 Tab.2 - TRESK-Server - SSH tunnel registration response message description
 
-|Message|Value|Description|
-|-|-|-|
-|**ok**|bool|*Status of registration*|
-|**server**|object|*Object representing Server parameters*|
-|**server.ip**|string|*IP address of Server*|
-|**server.host**|string|*Public key of Server appended to authorized_keys on Client*|
-|**server.user**|string|*Temporary user used to establish SSH tunnel*|
-|**server.port**|int|*Port used to establish SSH tunnel (SSHD port of Server)*|
-|**tunnels**|array|*Array of tunnelObj objects*|
-|**tunnelObj**|object|*Object representing SSH tunnel parameters*|
-|**tunnelObj.index**|int|*Index of tunnel in array*|
-|**tunnelObj.remote_ip**|string|*Tunnel remote IP address*|
-|**tunnelObj.remote_port**|int|*Tunnel remote port*|
-|**tunnelObj.local_ip**|string|*Tunnel local IP address*|
-|**tunnelObj.local_port**|int|*Tunnel local port*|
+<table class="center">
+<tr><th>Message</th><th>Value</th><th>Description</th></tr>
+<tr><td>ok</td><td>bool</td><td>Status of registration</td></tr>
+<tr><td>server</td><td>object</td><td>Object representing Server parameters</td></tr>
+<tr><td>server.ip</td><td>string</td><td>IP address of Server</td></tr>
+<tr><td>server.host</td><td>string</td><td>Public key of Server appended to authorized_keys on Client</td></tr>
+<tr><td>server.user</td><td>string</td><td>Temporary user used to establish SSH tunnel</td></tr>
+<tr><td>server.port</td><td>int</td><td>Port used to establish SSH tunnel (SSHD port of Server)</td></tr>
+<tr><td>tunnels</td><td>array</td><td>Array of tunnelObj objects</td></tr>
+<tr><td>tunnelObj</td><td>object</td><td>Object representing SSH tunnel parameters</td></tr>
+<tr><td>tunnelObj.index</td><td>int</td><td>Index of tunnel in array</td></tr>
+<tr><td>tunnelObj.remote_ip</td><td>string</td><td>Tunnel remote IP address</td></tr>
+<tr><td>tunnelObj.remote_port</td><td>int</td><td>Tunnel remote port</td></tr>
+<tr><td>tunnelObj.local_ip</td><td>string</td><td>Tunnel local IP address</td></tr>
+<tr><td>tunnelObj.local_port</td><td>int</td><td>Tunnel local port</td></tr>
+</table>
 
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image3.png">
-      <img alt="!TRESK-Server - SSH tunnel registration response message example" src="images/image3.png" />
+      <img alt="!Description" src="images/image3.png" />
     </a>
-     </div>
-</p>  
+  </div>
+</p>
 
 *Fig. 4. TRESK-Server - SSH tunnel registration response message example*
 
@@ -201,7 +202,7 @@ shown on Fig.5.
      </div>
 </p> 
 
-*Fig.5 - Example of established SSH tunnel*                               |
+*Fig.5 - Example of established SSH tunnel*
 
 In general the ssh command which establishes tunnel is composed from TRESK-server reply as following:
 
