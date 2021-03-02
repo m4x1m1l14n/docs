@@ -1,6 +1,6 @@
-# Excalibur Citrix StoreFront (1912) -  Installation Manual
+# Citrix StoreFront (1912) -  Installation Manual
 
-Version 3.3.5
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Excalibur Storefront installation 
 
