@@ -124,7 +124,7 @@ nav:
     - Citrix StoreFront Installation Manual (pdf):                       v3/integrations/excalibur-citrix-storefront-installation-manual-pdf/README.md
     - Citrix NetScaler (12.1 - Unified Gateway) - Installation Manual:   v3/integrations/excalibur-citrix-netscaler-12.1-unified-gateway-installation-manual/README.md
     - SAML Integration manual:                                           v3/integrations/excalibur-saml-integration-manual/README.md
-    # - SWIFT Web Access (TODO):                                         v3/integrations/excalibur-swift-web-access/README.md
+    - SWIFT Web Access:                                                  v3/integrations/excalibur-swift-web-access/README.md
 
   - Whitepapers:
     - Overview:                             v3/whitepapers/README.md
