@@ -58,6 +58,7 @@ Registration is done by self-registration from a computer with Excalibur login s
 ### Self-Registration from the PC Login screen
 
 Prerequisities:
+
 1.  Local / Domain account
 2.  Password
 
@@ -78,11 +79,12 @@ Prerequisities:
 ### Self-Registration from the dashboard
 
 Prerequisities:
+
 1.  Domain account
 2.  Password
 
 1.  Type on browser https://yourdomain/register to visit registration page. 
-2.  Fill in your username in shape DOMAIN\username, password and click “Register”
+2.  Fill in your username in shape DOMAIN\username, password and click “Submit”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
 4.  Confirm registration on your phone by clicking “OK”
 5.  Continue to [Setting factors](./#setting-factors)
@@ -134,7 +136,7 @@ Excalibur enables you to do multiple types of logins:
   2. OTP Login
   3. Login without Phone
 
-If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen
+**If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen**
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -152,9 +154,9 @@ When both your computer and your phone are online Excalibur executes Online Logi
 1. Scan the Login QR from the screen of your computer with Excalibur mobile phone application
 2. Confirm by providing required authentication factors (PIN, Fingerprint, Face ID)
 3. Computer should log you in automatically, if not:
-    1. Continue to Static Password, if Excalibur asks for your current password
-    2. Continue to Expired Password, if your password is expired and Excalibur asks for a new password
-    3. Continue to OTP Login if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
+    1. Continue to [Static Password](./#static-password), if Excalibur asks for your current password
+    2. Continue to [Expired Password](./expired-password), if your password is expired and Excalibur asks for a new password
+    3. Continue to [OTP Login](./#otp-login) if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -280,7 +282,7 @@ AApplication entry point is a map screen with the phone's current location and l
 
 ![](images/image24.png)Scanner - scanner for all supported QRs (login, register, …)
 
-![](images/image3.png)Settings - list of all registered companies (identities) with appropriate actions (5.3)
+![](images/image3.png)Settings - list of all registered companies (identities) with appropriate actions.
 
 ### Session termination (lock/logout)
 
@@ -335,7 +337,7 @@ Excalibur lets you inspect your session history
 
 When you want to change your PIN code simply:
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
+1.  Click on application settings :octicons-gear-16:
 2.  Click on “Reset PIN”
 3.  Confirm by providing required authentication factors (allow Location, PIN, fingerprint, Face ID)
 4.  Enter your new PIN code
@@ -378,7 +380,7 @@ When you want to change your PIN code simply:
 
 Excalibur application provides to display your password on your registered phone. This option can be enabled or disabled by company's security policies.
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
+1.  Click on application settings :octicons-gear-16:
 2.  Click on your company
 3.  Click on your account
 4.  Select “Show password”
@@ -407,11 +409,13 @@ Excalibur application provides to display your password on your registered phone
 
 ### Home locations
 
-To allow work from home scenarios it is possible to set home locations for login to PC Client. By default, Security policy does not allow Set location. 
+To allow work from home scenarios it is possible to set home locations for login to PC Client or Dashboard. 
+!!! info
+    By default, Security policy does not allow Set location. 
 
 Add Locations
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">        
+1.  Click on application settings :octicons-gear-16:        
 2.  Select “Home geofences”.
 3.  Search your address using “Search address” bar, search result will be displayed on the map.
 4.  Tap on selected place and confirm by “Add geofence”.
@@ -437,7 +441,8 @@ Add Locations
 2.  Select the location which you want to delete and click on it.
 3.  For confirm click on “Remove geofence”
 
-If a company's policy limits the number of defined Home geofences and the user tries to define more than allowed, a warning will be displayed.
+!!! attention
+    If a company's policy limits the number of defined Home geofences and the user tries to define more than allowed, a warning will be displayed.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -454,7 +459,7 @@ If a company's policy limits the number of defined Home geofences and the user t
 </p>
 
 !!! info
-    Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up
+    Provisioning of location /GPS/ have to be enabled to set Home location. If it is disabled then the app asks you to enable it. If you deny permission, the alert dialogue shows up.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -474,7 +479,7 @@ If a company's policy limits the number of defined Home geofences and the user t
 
 If you have any problem with Excalibur application, you have an option to send report with problem
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> button
+1.  Click on application settings :octicons-gear-16: button
 2.  Scroll screen
 3.  Click on “Report a problem”
 4.  Type  your email if you want to be contacted by developer
@@ -499,7 +504,7 @@ If you have any problem with Excalibur application, you have an option to send r
 
 If some error occurred, the application allows to send Token's logs to the vendor.
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> button
+1.  Click on application settings :octicons-gear-16: button
 2.  Click on "Usage & Diagnostics" and enable it
 
 <p>
@@ -520,9 +525,9 @@ If some error occurred, the application allows to send Token's logs to the vendo
 
 Since version 3.4.8, Excalibur application provides an option to set the theme of the Token. By default, the token has preseted theme by device mode (Light/Dark). If you wish to set different theme, select Light/Dark theme.
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
-2.  Click on App Theme
-3.  Select required theme
+1.  Click on application settings :octicons-gear-16:
+2.  Click on "App Theme".
+3.  Select required theme.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -548,7 +553,7 @@ Excalibur application provides option to disable / enable Run on background and 
 
 **Run on background**
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
+1.  Click on application settings :octicons-gear-16:
 2.  Click on “Background running” button
 3.  Click on Disable
 
@@ -568,7 +573,7 @@ Excalibur application provides option to disable / enable Run on background and 
 
 **Vibrations**
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px">
+1.  Click on application settings :octicons-gear-16:
 2.  Click on “Vibration” button
 
 !!! info
@@ -589,9 +594,9 @@ Excalibur application provides option to disable / enable Run on background and 
 
 To close application follow steps:
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> and scroll down
-2.  Click on “Exit App” button
-3.  Confirm Exit
+1.  Click on application settings :octicons-gear-16: and scroll down.
+2.  Click on “Exit App” button.
+3.  Confirm Exit.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -648,7 +653,7 @@ When the device is rooted or its integrity is changed, the app shows an informat
 
 Since version 3.4.2 the app shows information about app and libraries of third parties which are used.
 
-1.  Click on application settings <img align="center" src="images/image3.png" width="24px"> and scroll down
+1.  Click on application settings :octicons-gear-16: and scroll down
 2.  Click on “About App” button
 
 <p>
@@ -714,7 +719,7 @@ After successful first registration, the tutorial shows up. It provides a quick 
 
 ### How to enable camera
 
-App asks a permission to allow access to camera after first launch. Ii is necessary to allow it due ability to scan the registration or login QR. In case that you do not allow this permision, and you wish to enable camera, close application and launch it again. App will ask you to allow use the camera. Possibly you may allow camera in device settings.  
+App asks a permission to allow access to camera after first launch. It is necessary to allow it due ability to scan the registration or login QR. In case that you tismiss this permision, and you wish to enable camera, close application and launch it again. App will ask you to allow use the camera. Possibly you may allow camera in device settings.  
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -732,7 +737,7 @@ App asks a permission to allow access to camera after first launch. Ii is necess
 
 ### How to enable provisioning of location
 
-Provisioning of location serves to better experience with Excalibur /token shows your position on the map, policy may require specific location for action/. App asks you to enable provisioning of location during registration proccess /or another action/. If security policy requires to enable provisioning of location, allow it. While provisioning of location is denied and you to enable it, click on "Location services are required" button and allow permission. Possibly you may allow location in device settings.
+Provisioning of location serves to better experience with Excalibur /token shows your position on the map, policy may require specific location for action/. App asks you to enable provisioning of location during registration proccess /or another action/. If security policy requires to enable provisioning of location, allow it. While provisioning of location is denied and you to enable it, click on **Location services are required** button and allow permission. Possibly you may allow location in device settings.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -884,7 +889,7 @@ In both cases confirm action, and the account will be deleted.
 
 ### Password not shown
 
-When password has been reseted, the token is unable to show password, until the insertion of new the password into Excalibur client as is described in [Static password](../../getting-started/excalibur-user-manual/README.md#static-password) chapter. If you do not to know a new password, ask your administrator to provide a new password. 
+When password has been reseted, the token is unable to show password, until the insertion of new the password into Excalibur client as is described in [Static password](./#static-password) chapter. If you do not to know a new password, ask your administrator to provide a new password. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -896,7 +901,7 @@ When password has been reseted, the token is unable to show password, until the 
 
 ## Further documentation
 
-[Excalibur Users Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
+[Excalibur User Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
