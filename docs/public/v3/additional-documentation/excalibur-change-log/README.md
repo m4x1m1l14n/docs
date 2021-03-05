@@ -269,15 +269,25 @@ Date of release: 02.02.2017
 
 ## PC Service
 
+### 3.3.5
+
+Date of release: 16.2.2021
+
+**Fixes**
+
+-   Removed logging of IPC payload while debug log level enabled to prevent logging of sensitive informations to output log stream
+
 ### 3.3.4
 
 Date of release: 3.11.2020
 
 **Fixes**
+
 -   Fixed first-run condition. Was evaluating as run for the first time false positively when registry key missing
 -   Ping task is started after successful WebSocket handshake
 
 **Improvements**
+
 -   IPC server bind to random free port if previous stored port is held by another application (#40)
 -   Improved logging in some flows
 -   Several minor bug/performance fixes
@@ -756,6 +766,15 @@ Date of release:29.11.2016
 
 ## Active Directory Facade 
 
+### 3.3.3
+
+***Improvements**
+
+Date of release: 16.2.2021
+
+-   Removed useless log on changed attributes in AD
+-   Added retry logic with backoff on unsuccessful registry write
+
 ### 3.3.2
 
 Date of release: 30.10.2020
@@ -1039,12 +1058,14 @@ Date of release: 22.02.2017
 Date of release: 2.2.2021
 
 **Fixes**
+
 -   Missing translations added
 -   Background running default to off
 -   Root detection retries
 -   Handle invalid address in QR
 
 **Features**
+
 -   Android app size optimalization
 -   App theme support
 -   Large core refactor
@@ -1567,12 +1588,14 @@ Date of release: 22.11.2016
 Date of release: 2.2.2021
 
 **Fixes**
+
 -   Missing translations added
 -   Background running default to off
 -   Root detection retries
 -   Handle invalid address in QR
 
 **Features**
+
 -   Android app size optimalization
 -   App theme support
 -   Large core refactor
