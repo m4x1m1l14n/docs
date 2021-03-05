@@ -24,7 +24,7 @@ In Dashboard User Interface (UI) in the top left corner, there is a drop-down me
 
 <table class="center">
   <tr><th>Section</th><th>Description</th></tr>
-  <tr><td>Personal Overview</td><td>Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
+  <tr><td>Personal Overview</td><td>Contains user’s Sessions, Actions, Incidents, Tokens, Computers, PAM, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
   <tr><td>Actions</td><td>List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset Tokenless Authentication, Show Password and Set geofence.</td></tr>
   <tr><td>Sessions</td><td>List of all Logged, Active, and Manual sessions, as well as their History.</td></tr>
   <tr><td>PAM</td><td>List of all PAM resources, which are available for users, transferred files and Fulltext search.</td></tr>
@@ -42,7 +42,7 @@ In Dashboard User Interface (UI) in the top left corner, there is a drop-down me
     </div>
 </p>
 
-Personal Overview contains User’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles, Subordinates and Locations organized in tabs. In the Sessions tab, all User’s sessions with start and end times are listed.
+Personal Overview contains User’s Sessions, Actions, Incidents, Tokens, Computers, PAM, Accounts, Policies, Groups, Roles, Subordinates and Locations organized in tabs. In the Sessions tab, all User’s sessions with start and end times are listed.
 
 ### Actions 
 
@@ -196,8 +196,7 @@ Roles lists all roles assigned to the User.
     </div>
 </p>
 
-Subordinates tab lists all User’s subordinates in the company hierarchy
-if User has some.
+Subordinates tab lists all User’s subordinates in the company hierarchy if User has some.
 
 ### Locations  
 
@@ -212,16 +211,14 @@ if User has some.
     </div>
 </p>
 
+:octicons-location-16: Edit location , :octicons-pencil-16: Change date , :octicons-x-16: Remove location
+
 Locations tab contains the list of all User’s locations from where the User most probably will be logging into PC. User may define different locations like Home or Temporary location as well as define home location from user’s token. For Temporary location date until location will be valid might be specified. Locations can be added by clicking the “+” button and dragging the circle around the map. If needed to edit or delete location, click on circle by right mouse button or click on selected location in list and select the desired action. For Home locality can be changed position only and for Temporary location can be changed expiration date, radius and position. All changes of location have to be authorized with User’s token. Changes may be confirmed via push notification which is received on token or by scanning the QR code    
 
 !!! info
-    Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
+    Remember, the temporary location expires at the time 23:59:59 set on the server. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
-:octicons-location-16: Edit location 
 
-:octicons-pencil-16: Change date
-
-:octicons-x-16: Remove location
 
 ## Actions 
 
@@ -320,7 +317,7 @@ PAM - provides web-based access to Enterprise resources – either directly act
 
 Excalibur PAM considers all sessions “privileged” and by default recorded. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. With no way to delegate access or claim it was some other user.
 
-For detailed information about PAM please see Excalibur PAM Manual document.
+For detailed information about PAM please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md).
 
 ### Resources  
 
@@ -346,7 +343,7 @@ Resources tab - shows all Applications which are assigned to the user's account.
 
 List tab - shows all assigned resources and their type. If user clicks on :octicons-link-external-16: button, the connection will be established. By clicking on a specific application, further details will be shown (see section Application Details).
 
-### List: Sessions 
+#### List: Sessions 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -381,7 +378,7 @@ On the right hand are informations about connection of PAM application
 
 It’s also possible to filter Sessions by Account, Computer, Status or Start time in the top right corner.
 
-### List: Actions & Incidents  
+#### List: Actions & Incidents  
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -403,7 +400,7 @@ Actions tab lists all actions if the PAM resource requires some actions. By clic
 
 Incidents tab lists all incidents which occurred during opening the PAM application. By clicking on the incident, the incident details show up.
 
-### List: Users  
+#### List: Users  
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -415,7 +412,7 @@ Incidents tab lists all incidents which occurred during opening the PAM applicat
 
 Users tab lists all users' details who use the PAM application. By clicking on the user, the user's details show up. By clicking on the token, the token's details show up. By clicking on account, the account's details show up. If the PAM session is active, then the sessions column shows the duration of session.
 
-### List: Groups 
+#### List: Groups 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
