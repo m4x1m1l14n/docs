@@ -900,7 +900,7 @@ Po resetovaní hesla token nie je schopný zobraziť heslo, kým nebude vložen�
 
 ## Ďalšia dokumentácia
 
-[Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
+[Excalibur User Dashboard Manual SK](../../getting-started/excalibur-user-dashboard-manual-sk/README.md)
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
