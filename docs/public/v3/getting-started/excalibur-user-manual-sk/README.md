@@ -48,7 +48,8 @@ Registrácia je proces, ktorým sa vytvára unikátne prepojenie medzi telefóno
   </div>
 </p>
 
-Registrácia je realizovaná ako samoregistrácia na počítači s nainštalovanou prihlasovacou obrazovkou Excalibur 
+!!! success "Vykonané"
+    Registrácia je realizovaná ako samoregistrácia na počítači s nainštalovanou prihlasovacou obrazovkou Excalibur alebo formulára z Excalibur dasboard.
 
 !!! info
     **Multicompany**
@@ -354,7 +355,7 @@ V prípade, že si chcete zmeniť PIN kód jednoducho:
   </div>
 </p>
 
-!!! warning
+!!! attention "Upozornenie"
     V prípade viacerých účtov je potrebný reset PIN pre všetky účty. Po prvom resetovaní PIN kódu vás token požiada o obnovenie PIN kódu pre ďalší účet. Zadajte rovnaký PIN. Ak je zrušený reset PIN pre ďalší účet, token vás informuje o nerovnakom PIN kóde. 
 
 <p>
@@ -437,7 +438,7 @@ Pridanie lokalít
 2.  Zvolte lokalitu ktorú chcete zmazať a kliknite na ňu.
 3.  Pre potvrdenie kliknite na “Remove geofence”
 
-!!! attention
+!!! attention "Upozornenie"
     Ak bezpečnostná politika spoločnosti obmedzuje počet definovaných domácich lokalít a používateľ sa pokúsi definovať viac, ako je povolené, zobrazí sa varovanie.
 
 <p>
@@ -616,7 +617,7 @@ Nasledujúce funkcie sú obmedzené:
 1.  Používatelia nevidia na mape svoju vlastnú polohu.
 2.  Nastavenie domácej polohy je blokované. 
 
-!!! warning
+!!! warning "Výstraha"
     Pokiaľ vidíte tento informačný dialóg, skontrolujte si zariadenie prosím.
 
 <p>
@@ -634,7 +635,7 @@ Nasledujúce funkcie sú obmedzené:
 
 Keď je zariadenie rootnuté alebo je jeho integrita zmenená, aplikácia zobrazí informačný dialóg. Aplikácia v tomto prípade obmedzí mapové služby, ako sú nastavenie domácej lokácie z telefónu, a používateľ taktiež nevidí svoju aktuálnu polohu na mape. Ostatné funkcie sú povolené.
 
-!!! warning
+!!! warning "Výstraha"
     Pokiaľ vidíte tento informačný dialóg, skontrolujte si zariadenie prosím. Vaše dáta môžu byť poškodené!!
 
 <p>
@@ -802,7 +803,7 @@ Toto tlačidlo sa zobrazuje na obrazovke skenera alebo na obrazovke, keď je akc
 
 Pre OTP prihlásenie do počítača je potrebné vykonať prvé online prihlásenie. Počas tohto postupu sa vygeneruje tabuľka s OTP kódmi. Ak bolo prvé online prihlásenie úspešné a problém stále pretrváva, môže to znamenať problém so sieťovým pripojením. Ak nie, kontaktujte svojho správcu.
 
-!!! attention
+!!! attention "Upozornenie"
     **Offline login do Excalibur Dashboard nie je možný**. 
 
 <p>
