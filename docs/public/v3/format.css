@@ -48,3 +48,9 @@ table {
   .exclamation {color: #ffc68c}
   .timeout {color: #f57c00}
   .share {color: #3e4da9}
+
+  p {text-align: justify}
+  li {text-align: justify}
+
+  .md-nav__item {text-align: left}
+  
