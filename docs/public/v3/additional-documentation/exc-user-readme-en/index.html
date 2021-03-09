@@ -12,7 +12,7 @@
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/additional-documentation/exc-user-readme-en/">
       
       <link rel="shortcut icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.3">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.5">
     
     
       
@@ -21,7 +21,7 @@
     
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.1655a90d.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.77f3fd56.min.css">
       
         
         <link rel="stylesheet" href="../../../../assets/stylesheets/palette.7fa14f5b.min.css">
@@ -592,6 +592,7 @@
                 
                 
                 <h1 id="exc-user-readme-en">EXC USER README EN<a class="headerlink" href="#exc-user-readme-en" title="Permanent link">&para;</a></h1>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <p><em>Multi-Factor Authentication (MFA) is a necessity from the point of security.</em></p>
 <p><em>Excalibur is just one Multi-Factor Authentication without password usage and it is more user friendly than other MFA solutions. For trouble free usage of Excalibur, is necessary to accomplish the following requirements.</em></p>
 <p><strong>Requirements for trouble free functioning of Excalibur application:</strong></p>
@@ -612,17 +613,31 @@
 <li>For correct functionality of Excalibur application, <strong>push notifications have to be allowed</strong> - on the server, firewall as well as on phone. Push notifications serve to synchronization of sessions; notification of unauthorized login; notifications of authorized requirement.</li>
 <li>If security policies allows PIN, <strong>the PIN can be used instead of fingerprint / face recognition</strong> ( in case that user has problem to scan finger / face. )</li>
 </ol>
-<p><strong>Attentions:</strong></p>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
 <ul>
-<li>In the case of Android Excalibur application, the <strong>permanent notification (Background running)</strong> serves to <strong>faster running of application</strong>. When this notification is disabled, then the operating system clears application from the memory and next launches of application have a long duration.</li>
-<li><strong>One Time Password (OTP) is not aimed for common login</strong>. It’s a concept, which is aimed for specific situations, which don’t allow the common login - Online login (such as on an airplane, places without the Internet connectivity). If OTP code is still shown on the token, it means there is a problem with network communication and it is necessary to solve it.</li>
-<li>Excalibur uses the phone’s GPS <strong>ONLY</strong> when Security policies are checked. <strong>Monitoring of position and data collecting are not executed in the background</strong>.</li>
-<li>In case that push notifications are not allowed, there may occur the following problems with Excalibur application usage:<ul>
-<li>After the launch of the application, the session’s status doesn’t have to correspond with real status to reach synchronization between server and token. This time interval relies on quality of connection.</li>
-<li>If an unauthorized person makes a login into a user's account, the notification describing this fact is sent to the user's token and user or company can proceed against this act immediately. When notifications are disabled, this function is not available</li>
+<li>
+<p>In the case of Android Excalibur application, the <strong>permanent notification (Background running)</strong> serves to <strong>faster running of application</strong>. When this notification is disabled, then the operating system clears application from the memory and next launches of application have a long duration.</p>
+</li>
+<li>
+<p><strong>One Time Password (OTP) is not aimed for common login</strong>. It’s a concept, which is aimed for specific situations, which don’t allow the common login - Online login (such as on an airplane, places without the Internet connectivity). If OTP code is still shown on the token, it means there is a problem with network communication and it is necessary to solve it.</p>
+</li>
+<li>
+<p>Excalibur uses the phone’s GPS <strong>ONLY</strong> when Security policies are checked. <strong>Monitoring of position and data collecting are not executed in the background</strong>.</p>
+</li>
+<li>
+<p>In case that push notifications are not allowed, there may occur the following problems with Excalibur application usage:</p>
+<ul>
+<li>
+<p>After the launch of the application, the session’s status doesn’t have to correspond with real status to reach synchronization between server and token. This time interval relies on quality of connection.</p>
+</li>
+<li>
+<p>If an unauthorized person makes a login into a user's account, the notification describing this fact is sent to the user's token and user or company can proceed against this act immediately. When notifications are disabled, this function is not available</p>
+</li>
 </ul>
 </li>
 </ul>
+</div>
                 
               
               
@@ -650,6 +665,7 @@
         <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
           Material for MkDocs
         </a>
+        
       </div>
       
   <div class="md-footer-social">
@@ -677,7 +693,7 @@
     
     
     
-      <script src="../../../../assets/javascripts/bundle.ca5457b8.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.5cf3e710.min.js"></script>
       
     
     <script>

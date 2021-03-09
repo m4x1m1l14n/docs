@@ -12,7 +12,7 @@
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/troubleshooting/excalibur-faq/">
       
       <link rel="shortcut icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.3">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.0.5">
     
     
       
@@ -21,7 +21,7 @@
     
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.1655a90d.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.77f3fd56.min.css">
       
         
         <link rel="stylesheet" href="../../../../assets/stylesheets/palette.7fa14f5b.min.css">
@@ -805,6 +805,26 @@
   
 </li>
         
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-to-disable-windows-hello-biometrics" class="md-nav__link">
+    How to disable Windows Hello Biometrics
+  </a>
+  
+    <nav class="md-nav" aria-label="How to disable Windows Hello Biometrics">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disable-windows-hello-biometrics-in-local-group-policy-editor" class="md-nav__link">
+    How to disable Windows Hello Biometrics in Local Group Policy Editor
+  </a>
+  
+</li>
+        
           <li class="md-nav__item">
   <a href="#which-locations-can-i-group-must-be-geofence-in-the-group" class="md-nav__link">
     Which locations can I group? Must be geofence in the Group?
@@ -884,6 +904,7 @@
                 
                 
                 <h1 id="excalibur-enterprise-faq">Excalibur Enterprise - FAQ<a class="headerlink" href="#excalibur-enterprise-faq" title="Permanent link">&para;</a></h1>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
 <h3 id="what-is-excalibur-and-what-is-it-for">What is Excalibur and what is it for?<a class="headerlink" href="#what-is-excalibur-and-what-is-it-for" title="Permanent link">&para;</a></h3>
 <p>Excalibur replaces passwords with your smartphone. Thus it becomes your universal digital key that allows a simple, but strong Multi-factor authentication and authorization of events in your company’s existing IT infrastructure.</p>
@@ -1040,6 +1061,39 @@
     </div>
 </p>
 
+<h2 id="how-to-disable-windows-hello-biometrics">How to disable Windows Hello Biometrics<a class="headerlink" href="#how-to-disable-windows-hello-biometrics" title="Permanent link">&para;</a></h2>
+<p>If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  on your computer/policy. Open the Settings menu (or simply type Windows key + I). Go to Accounts &gt; Sign-in options and disable Windows Hello.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/Hello_biometrics.png">
+      <img alt="!Description" src="images/Hello_biometrics.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-disable-windows-hello-biometrics-in-local-group-policy-editor">How to disable Windows Hello Biometrics in Local Group Policy Editor<a class="headerlink" href="#how-to-disable-windows-hello-biometrics-in-local-group-policy-editor" title="Permanent link">&para;</a></h3>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.</p>
+</div>
+<ol>
+<li>Open the Local Group Policy Editor.</li>
+<li>In the left panel of Local Group Policy Editor, navigate to the location below. </li>
+<li>In the right pane of Biometrics in Local Group Policy Editor, double click/tap on the Allow the use of biometrics policy to edit it. </li>
+<li>To Disable Use of Windows Hello Biometrics, select (dot) Disabled, click/tap on OK.</li>
+<li>When finished, you can close the Local Group Policy Editor.</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/Windows_Hello_Biometrics_gpedit-1.png">
+      <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-1.png" />
+    </a>
+      <a href="images/Windows_Hello_Biometrics_gpedit-21.png">
+      <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-21.png" />
+    </a>
+      </div>
+</p>
+
 <h3 id="which-locations-can-i-group-must-be-geofence-in-the-group">Which locations can I group? Must be geofence in the Group?<a class="headerlink" href="#which-locations-can-i-group-must-be-geofence-in-the-group" title="Permanent link">&para;</a></h3>
 <p>Administrator may group only geofences which were created in the Geofences section. Home and Temporary location is not possible to group. Geofence does not have to be in a group but if you want to define more geofences, is better to add geofence to the group. </p>
 <p>For further information read: <a href="../../getting-started/excalibur-administrator-dashboard-manual/">Excalibur Administrator Dashboard Manual</a></p>
@@ -1098,6 +1152,7 @@
         <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
           Material for MkDocs
         </a>
+        
       </div>
       
   <div class="md-footer-social">
@@ -1125,7 +1180,7 @@
     
     
     
-      <script src="../../../../assets/javascripts/bundle.ca5457b8.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.5cf3e710.min.js"></script>
       
     
     <script>
