@@ -10,7 +10,8 @@ One of the core innovations of Excalibur is its ability to defeat all attacks on
 
 Clearly for such a scheme to work - compatibility is the decisive factor. Excalibur supports all major platforms and authentication protocols – yet there always might be some legacy apps that require custom integration. To deal with such situations and allow for a gradual rollout - Excalibur supports on-demand displaying of a randomly generated password after successful authentication. This means even if there are systems not supported by Excalibur, the user will just need to retype a OTP password which will be changed after use.
 
-There are several ways how Excalibur is able to handle on-boarding, either via sending a registration QR via email or if password based authentication is still used self-registration can be performed.
+There are several ways how Excalibur is able to handle on-boarding, either via sending a registration QR via email or if password based authentication is still used self-registration can be performed.</p>
+
 
 During self-registration, the user is asked to provide the current password. This password is used for a purpose of authenticating the user – at the moment when initialization is performed – the user is still using password based authentication. Passwords are verified – and changed automatically.
 
@@ -20,7 +21,7 @@ Excalibur was designed to overcome limitations of existing authentication system
 
 -   **Straightforward user experience** with no room for error or the possibility for the user to delegate access – eliminating human element weaknesses and exploitation attacks such as social-engineering or phishing.
 
--   **Elimination of passwords** as means of User authentication – thus no more passwords to remember.
+-   **Elimination of passwords** as means of User authentication – thus no more passwords to remember.
 
 -   **Replacing static passwords with a distributed PKI scheme** – passwords are still utilized on background to provide legacy compatibility with all the password-based systems used today but can be dynamically changed on each use thus degrading their security value to one-time passwords, thus no more passwords to steal / reuse.
 
@@ -29,6 +30,7 @@ Excalibur was designed to overcome limitations of existing authentication system
 -   **Avoiding a single point of failure** – the system must be fail-safe from both reliability and security perspectives even in worst case situations.
     -   **Reliability perspective** – Users must always be able to login in any online or offline situation even if any / all Excalibur components fail.
     -   **Security perspective** – even if any single Excalibur component is fully compromised, the system function must not be affected, this is accomplished by distributed storage of credentials (an XOR random scheme, protecting data at rest) and a distributed PKI scheme providing means to verify authenticity of each action and event in a distributed manner, where every action has to be signed and verified by multiple separate components - meaning that even if Excalibur Server would be totally compromised attacker would not be able to gain access to any Client or impersonate any Token.
+    
 
 ## Excalibur Components
 
