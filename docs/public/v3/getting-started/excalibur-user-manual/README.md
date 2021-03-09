@@ -48,7 +48,8 @@ Registration is a process of creating a unique link between the phone (identity)
   </div>
 </p>
 
-Registration is done by self-registration from a computer with Excalibur login screen. 
+!!! success
+    Registration is done by self-registration from a computer with Excalibur login screen or Dashboard registration form. 
 
 !!! info
     **Multicompany**
