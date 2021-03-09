@@ -127,7 +127,7 @@ TRESK-Server endpoint for SSH tunnel registration is reachable under /registrati
 Tab.1 - TRESK-Client - SSH tunnel registration request message description
 
 <table class="center">
-<tr>th>Message</th><th>Value</th><th>Description</th></tr>
+<tr><th>Message</th><th>Value</th><th>Description</th></tr>
 <tr><td>hostname</td><td>string</td><td>Hostname</td></tr>
 <tr><td>platform</td><td>string</td><td>Platform</td></tr>
 <tr><td>system</td><td>string</td><td>Operating system version</td></tr>
