@@ -83,6 +83,40 @@ To uninstall Excalibur client there is no special step. Go to Apps / Programs in
     </div>
 </p>
 
+## How to disable Windows Hello Biometrics 
+
+If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  on your computer/policy. Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-in options and disable Windows Hello.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/Hello_biometrics.png">
+      <img alt="!Description" src="images/Hello_biometrics.png" />
+    </a>
+      </div>
+</p>
+
+### How to disable Windows Hello Biometrics in Local Group Policy Editor
+
+!!! attention
+    The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
+    
+1.  Open the Local Group Policy Editor.
+2.  In the left panel of Local Group Policy Editor, navigate to the location below. 
+3.  In the right pane of Biometrics in Local Group Policy Editor, double click/tap on the Allow the use of biometrics policy to edit it. 
+4.  To Disable Use of Windows Hello Biometrics, select (dot) Disabled, click/tap on OK.
+5.  When finished, you can close the Local Group Policy Editor.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/Windows_Hello_Biometrics_gpedit-1.png">
+      <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-1.png" />
+    </a>
+      <a href="images/Windows_Hello_Biometrics_gpedit-21.png">
+      <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-21.png" />
+    </a>
+      </div>
+</p>
+
 ## How to check port listening
 
 Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
