@@ -1,5 +1,7 @@
 # EXC USER README EN
 
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
+
 *Multi-Factor Authentication (MFA) is a necessity from the point of security.*
 
 *Excalibur is just one Multi-Factor Authentication without password usage and it is more user friendly than other MFA solutions. For trouble free usage of Excalibur, is necessary to accomplish the following requirements.*
@@ -18,11 +20,15 @@
 4. For correct functionality of Excalibur application, **push notifications have to be allowed** - on the server, firewall as well as on phone. Push notifications serve to synchronization of sessions; notification of unauthorized login; notifications of authorized requirement.
 5. If security policies allows PIN, **the PIN can be used instead of fingerprint / face recognition** ( in case that user has problem to scan finger / face. )
 
-**Attentions:**
-
-- In the case of Android Excalibur application, the **permanent notification (Background running)** serves to **faster running of application**. When this notification is disabled, then the operating system clears application from the memory and next launches of application have a long duration.
-- **One Time Password (OTP) is not aimed for common login**. It’s a concept, which is aimed for specific situations, which don’t allow the common login - Online login (such as on an airplane, places without the Internet connectivity). If OTP code is still shown on the token, it means there is a problem with network communication and it is necessary to solve it.
-- Excalibur uses the phone’s GPS **ONLY** when Security policies are checked. **Monitoring of position and data collecting are not executed in the background**.
-- In case that push notifications are not allowed, there may occur the following problems with Excalibur application usage:
-    - After the launch of the application, the session’s status doesn’t have to correspond with real status to reach synchronization between server and token. This time interval relies on quality of connection.
-    - If an unauthorized person makes a login into a user's account, the notification describing this fact is sent to the user's token and user or company can proceed against this act immediately. When notifications are disabled, this function is not available
+!!! attention 
+    - In the case of Android Excalibur application, the **permanent notification (Background running)** serves to **faster running of application**. When this notification is disabled, then the operating system clears application from the memory and next launches of application have a long duration.
+    
+    - **One Time Password (OTP) is not aimed for common login**. It’s a concept, which is aimed for specific situations, which don’t allow the common login - Online login (such as on an airplane, places without the Internet connectivity). If OTP code is still shown on the token, it means there is a problem with network communication and it is necessary to solve it.
+    
+    - Excalibur uses the phone’s GPS **ONLY** when Security policies are checked. **Monitoring of position and data collecting are not executed in the background**.
+    
+    - In case that push notifications are not allowed, there may occur the following problems with Excalibur application usage:
+        
+        - After the launch of the application, the session’s status doesn’t have to correspond with real status to reach synchronization between server and token. This time interval relies on quality of connection.
+        
+        - If an unauthorized person makes a login into a user's account, the notification describing this fact is sent to the user's token and user or company can proceed against this act immediately. When notifications are disabled, this function is not available
