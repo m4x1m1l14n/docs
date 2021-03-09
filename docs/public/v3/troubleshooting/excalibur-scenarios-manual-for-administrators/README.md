@@ -1,10 +1,10 @@
 # Excalibur Scenarios Manual for Administrators
 
-Version 3.3.5
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Introduction
 
-This document describes step by step how to use Excalibur, how to register an account, login, logout, actions in Dashboard interface, and how to use Excalibur application on mobile phone. The PAM section is an optional item for customers.
+This document is like a pilot manual. It describes step by step how to use Excalibur, how to register an account, login, logout, actions in Dashboard interface, and how to use Excalibur application on mobile phone. The PAM section is an optional item for customers.
 
 ## Excalibur Application
 
@@ -1641,3 +1641,11 @@ Note: If you’ve lost or forgotten this token, you can regenerate it, but be aw
 3. Find the selected Syslog and move with the mouse over it. Buttons will be shown.
 4. Click on ”x” button, and delete Syslog
 5. Confirm delete.
+
+## Related documentation
+
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+[Excalibur Dashboard Administrator Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)

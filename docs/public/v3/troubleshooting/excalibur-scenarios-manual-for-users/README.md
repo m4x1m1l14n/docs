@@ -1,10 +1,10 @@
 # Excalibur Scenarios Manual for Users
 
-Version 3.3.5
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
 ## Introduction
 
-This document describes step by step how to use Excalibur, how to register an account, login, logout, actions in Dashboard interface, and how to use Excalibur application on mobile phone. The PAM section is an optional item for customers.
+This document is like a pilot manual. It describes step by step how to use Excalibur, how to register an account, login, logout, actions in Dashboard interface, and how to use Excalibur application on mobile phone. The PAM section is an optional item for customers.
 
 ## Excalibur Application
 
@@ -690,3 +690,8 @@ Note: by clicking on specific item further details shows up
 4.  Type desired keyword into Search bar. User’s sessions which include keywords are shown immediately.
 5.  Hover by mouse cursor over required session and click on the <img align="center" src="images/image3.png" width="24px"> button, to play the required session. Blue highlighted interval on timeline is the place of required keyword you search
 
+## Related documentation
+
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+[Excalibur  User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
