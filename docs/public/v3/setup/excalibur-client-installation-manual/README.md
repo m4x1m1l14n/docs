@@ -83,9 +83,13 @@ To uninstall Excalibur client there is no special step. Go to Apps / Programs in
     </div>
 </p>
 
-## How to disable Windows Hello Biometrics 
+## Windows Hello Biometrics and Autologon after update or restart
 
-If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  on your computer/policy. Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-in options and disable Windows Hello.
+If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello and Autologon after update or restart on your computer/policy. 
+
+### How to disable Windows Hello Biometrics in Settings
+
+Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-in options and disable Windows Hello.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -101,8 +105,8 @@ If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  
     The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
     
 1.  Open the Local Group Policy Editor.
-2.  In the left panel of Local Group Policy Editor, navigate to the location below. 
-3.  In the right pane of Biometrics in Local Group Policy Editor, double click/tap on the Allow the use of biometrics policy to edit it. 
+2.  In the left panel of Local Group Policy Editor, navigate to the location: **Computer Configuraion** > **Windows Components** > **Biometrics**. 
+3.  In the right panel of Biometrics in Local Group Policy Editor, double click/tap on the **Allow the use of biometrics** policy to edit it. 
 4.  To Disable Use of Windows Hello Biometrics, select (dot) Disabled, click/tap on OK.
 5.  When finished, you can close the Local Group Policy Editor.
 
@@ -113,6 +117,66 @@ If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  
     </a>
       <a href="images/Windows_Hello_Biometrics_gpedit-21.png">
       <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-21.png" />
+    </a>
+      </div>
+</p>
+
+### How to disable Autologon after update or restart in Settings
+
+Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-in options and disable it as is shown on image.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/sign_on_reboot.png">
+      <img alt="!Description" src="images/sign_on_reboot.png" />
+    </a>
+      </div>
+</p>
+
+### How to disable Autologon after update and reboot in Local Group Policy Editor
+
+If You do not see option in Settings, use the Local Group Policy Editor.
+
+!!! attention
+    The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
+    
+1.  Open the Local Group Policy Editor.
+2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuraion** > **Windows Components** > **Windows Logon Options**. 
+3.  In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the **Sign-in and lock last interactive user automatically after a system-initiated restart** policy to edit it. 
+4.  To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.
+5.  When finished, you can close the Local Group Policy Editor.
+6.  Restart computer to apply settings.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sign_on1.png">
+      <img alt="!Description" src="images/gdpe_sign_on1.png" />
+    </a>
+      <a href="images/gdpe_sign_on2.png">
+      <img alt="!Description" src="images/gdpe_sign_on2.png" />
+    </a>
+      </div>
+</p>
+
+### How to disable Automatically signing in and locking last interactive user after a restart or cold boot
+
+!!! attention
+    The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
+    
+1.  Open the Local Group Policy Editor.
+2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuraion** > **Windows Components** > **Windows Logon Options**. 
+3.  In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the **Configure the mode of automatically signing in and locking last interactive user after a restart or cold boot** policy to edit it. 
+4.  To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.
+5.  When finished, you can close the Local Group Policy Editor.
+6.  Restart computer to apply settings.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sign_on3.png">
+      <img alt="!Description" src="images/gdpe_sign_on3.png" />
+    </a>
+      <a href="images/gdpe_sign_on4.png">
+      <img alt="!Description" src="images/gdpe_sign_on4.png" />
     </a>
       </div>
 </p>
