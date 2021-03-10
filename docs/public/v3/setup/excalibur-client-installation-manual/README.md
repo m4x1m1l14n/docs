@@ -181,6 +181,42 @@ If You do not see option in Settings, use the Local Group Policy Editor.
       </div>
 </p>
 
+### How to enable required password after sleep
+
+Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-in options and set : **When PC wakes up from sleep**.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/sleep.png">
+      <img alt="!Description" src="images/sleep.png" />
+    </a>
+      </div>
+</p>
+
+### How to enable required password after sleep in Local Group Policy Editor
+
+!!! attention
+    The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
+
+1.  Open the Local Group Policy Editor.
+2.  In the left panel, navigate to **Computer Configuration** > **Administrative Templates** > **System** > ** Power Management** > **Sleep Setting**s.
+3.  in the right panel, you’ll see two policies labeled **Require a Password when the computer wakes (plugged in)** and **Require a Password when the computer wakes (on battery)**. Double-click on them to modify and set the policies to Enabled.
+4. Restart your Computer
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sleep1.png">
+      <img alt="!Description" src="images/gdpe_sleep1.png" />
+    </a>
+      <a href="images/ggdpe_sleep2.png">
+      <img alt="!Description" src="images/gdpe_sleep2.png" />
+    </a>
+      <a href="images/gdpe_sleep3.png">
+      <img alt="!Description" src="images/gdpe_sleep3.png" />
+    </a>
+      </div>
+</p>
+
 ## How to check port listening
 
 Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  
