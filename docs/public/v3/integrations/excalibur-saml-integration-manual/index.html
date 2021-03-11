@@ -755,13 +755,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#notes" class="md-nav__link">
-    Notes:
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -824,13 +817,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#notes_1" class="md-nav__link">
-    Notes:
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -862,6 +848,13 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#further-materials" class="md-nav__link">
+    Further Materials
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -890,22 +883,29 @@ List of supported services can be found <a href="#supported-services">here</a>.<
 <h2 id="dashboard">Dashboard<a class="headerlink" href="#dashboard" title="Permanent link">&para;</a></h2>
 <p>To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:</p>
-<p><div class="lightgallery"><a href="images/saml.png"><img alt="!SAML GUI" src="images/saml.png" /></a></div></p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/saml.png">
+      <img alt="!Description" src="images/saml.png" />
+    </a>
+    </div>
+</p>
+
 <h3 id="get-excalibur-idp-metadata">Get Excalibur IDP Metadata<a class="headerlink" href="#get-excalibur-idp-metadata" title="Permanent link">&para;</a></h3>
 <ul>
 <li>
 <p>Download metadata file:</p>
 <p>You can download Excalibur SAML IDP metadata by clicking on <code>SAML IDP Metadata</code>:</p>
-<p><p>
-<br />
-<div class="lightgallery" style="text-align:center;">
+</li>
+</ul>
+<p>
+  <div class="lightgallery" style="text-align:center;">
       <a href="images/get-saml-configuration.png">
       <img alt="!Description" src="images/get-saml-configuration.png" />
     </a>
-    </div></p>
-</li>
-</ul>
+    </div>
 </p>
+
 <ul>
 <li>
 <p>Show metadata in browser:</p>
@@ -1060,7 +1060,6 @@ Just for Admin login:
     set server-address &quot;10.140.140.76&quot;
 end
 </code></pre></div></p>
-<hr />
 <h3 id="pulse-configuration">Pulse configuration<a class="headerlink" href="#pulse-configuration" title="Permanent link">&para;</a></h3>
 <h4 id="configuring-saml">Configuring SAML<a class="headerlink" href="#configuring-saml" title="Permanent link">&para;</a></h4>
 <ul>
@@ -1070,7 +1069,6 @@ end
 </ul>
 <h4 id="metadata">Metadata<a class="headerlink" href="#metadata" title="Permanent link">&para;</a></h4>
 <p>Service Provider Metadata can be downloaded from Auth Servers -&gt; SAML Server -&gt; Settings -&gt; Download Metadata </p>
-<hr />
 <h3 id="cisco-asa-configuration">Cisco ASA Configuration<a class="headerlink" href="#cisco-asa-configuration" title="Permanent link">&para;</a></h3>
 <p>Resources:  </p>
 <ul>
@@ -1155,17 +1153,18 @@ ciscoasa(config-tunnel-webvpn)# saml identity-provider xclbr.com
 </ol>
 </li>
 </ol>
-<h4 id="notes">Notes:<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h4>
+<div class="admonition note">
+<p class="admonition-title">Notes:</p>
 <ul>
 <li>Certificate CN does <strong>not</strong> have to be the same as <code>entityID</code> of IDP</li>
 <li>SAML idp name needs to be same as <code>entityID</code> of IDP</li>
 <li>Running Cisco ASA in esx could lead to incorrect system time, check with <code>show clock</code>, restart should resolve this issue (don`t forget to write configuration)</li>
 <li>SAML responses have limited time validity</li>
 <li>Self signed <em>signing</em> certificate should be enough for SAML</li>
-<li>If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. 
-Excalibur works with IE 8 and everything more modern.</li>
+<li>If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. </li>
+<li>Excalibur works with IE 8 and everything more modern.</li>
 </ul>
-<hr />
+</div>
 <h3 id="alliance-web-platform-swift">Alliance Web Platform (SWIFT)<a class="headerlink" href="#alliance-web-platform-swift" title="Permanent link">&para;</a></h3>
 <p>For configuring SAML in Alliance Web Platform you will need 2 admin accounts. 
 This guide will use keywords <code>admin1</code> and <code>admin2</code> as placeholders.</p>
@@ -1233,16 +1232,16 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 </ul>
 </li>
 </ol>
-<h4 id="notes_1">Notes:<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h4>
+<div class="admonition note">
+<p class="admonition-title">Notes:</p>
 <ul>
 <li>SWIFT Online Help is quite useful.</li>
-<li>All users need to be manually created. 
-If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.</li>
-<li>SWIFT hostname in metadata is generated from current url. 
-Metadata are generated in <code>Identity Providers</code> page on demand 
-so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.</li>
+<li>All users need to be manually created. </li>
+<li>If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.</li>
+<li>SWIFT hostname in metadata is generated from current url. </li>
+<li>Metadata are generated in <code>Identity Providers</code> page on demand so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.</li>
 </ul>
-<hr />
+</div>
 <h3 id="rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration<a class="headerlink" href="#rsa-saml-test-service-provider-configuration" title="Permanent link">&para;</a></h3>
 <p><a href="https://sptest.iamshowcase.com/">https://sptest.iamshowcase.com/</a>  </p>
 <ol>
@@ -1255,11 +1254,11 @@ so unless someone generates metadata manually, metadata should not change, not e
 <h3 id="office-365">Office 365<a class="headerlink" href="#office-365" title="Permanent link">&para;</a></h3>
 <p>TODO:
 To be added.</p>
-<hr />
 <h3 id="google">Google<a class="headerlink" href="#google" title="Permanent link">&para;</a></h3>
 <p>TODO:
 To be added.</p>
-<hr />
+<h2 id="further-materials">Further Materials<a class="headerlink" href="#further-materials" title="Permanent link">&para;</a></h2>
+<p><a href="../../getting-started/excalibur-administrator-dashboard-manual/">Excalibur Administrator Dashboard Manual</a></p>
                 
               
               
