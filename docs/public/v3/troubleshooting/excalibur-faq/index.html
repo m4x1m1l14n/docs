@@ -805,22 +805,51 @@
   
 </li>
         
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#how-to-disable-windows-hello-biometrics" class="md-nav__link">
-    How to disable Windows Hello Biometrics
+          <li class="md-nav__item">
+  <a href="#how-to-disable-windows-hello-biometrics-in-settings" class="md-nav__link">
+    How to disable Windows Hello Biometrics in Settings
   </a>
   
-    <nav class="md-nav" aria-label="How to disable Windows Hello Biometrics">
-      <ul class="md-nav__list">
+</li>
         
           <li class="md-nav__item">
   <a href="#how-to-disable-windows-hello-biometrics-in-local-group-policy-editor" class="md-nav__link">
     How to disable Windows Hello Biometrics in Local Group Policy Editor
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disable-autologon-after-update-or-restart-in-settings" class="md-nav__link">
+    How to disable Autologon after update or restart in Settings
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disable-autologon-after-update-and-reboot-in-local-group-policy-editor" class="md-nav__link">
+    How to disable Autologon after update and reboot in Local Group Policy Editor
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-disable-automatically-signing-in-and-locking-last-interactive-user-after-a-restart-or-cold-boot" class="md-nav__link">
+    How to disable Automatically signing in and locking last interactive user after a restart or cold boot
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-enable-required-password-after-sleep" class="md-nav__link">
+    How to enable required password after sleep
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-to-enable-required-password-after-sleep-in-local-group-policy-editor" class="md-nav__link">
+    How to enable required password after sleep in Local Group Policy Editor
   </a>
   
 </li>
@@ -1061,8 +1090,8 @@
     </div>
 </p>
 
-<h2 id="how-to-disable-windows-hello-biometrics">How to disable Windows Hello Biometrics<a class="headerlink" href="#how-to-disable-windows-hello-biometrics" title="Permanent link">&para;</a></h2>
-<p>If you wish to use Excalibur as main MFA tool, please disable MS Windows Hello  on your computer/policy. Open the Settings menu (or simply type Windows key + I). Go to Accounts &gt; Sign-in options and disable Windows Hello.</p>
+<h3 id="how-to-disable-windows-hello-biometrics-in-settings">How to disable Windows Hello Biometrics in Settings<a class="headerlink" href="#how-to-disable-windows-hello-biometrics-in-settings" title="Permanent link">&para;</a></h3>
+<p>Open the Settings menu (or simply type Windows key + I). Go to Accounts &gt; Sign-in options and disable Windows Hello.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/Hello_biometrics.png">
@@ -1078,8 +1107,8 @@
 </div>
 <ol>
 <li>Open the Local Group Policy Editor.</li>
-<li>In the left panel of Local Group Policy Editor, navigate to the location below. </li>
-<li>In the right pane of Biometrics in Local Group Policy Editor, double click/tap on the Allow the use of biometrics policy to edit it. </li>
+<li>In the left panel of Local Group Policy Editor, navigate to the location: <strong>Computer Configuraion</strong> &gt; <strong>Windows Components</strong> &gt; <strong>Biometrics</strong>. </li>
+<li>In the right panel of Biometrics in Local Group Policy Editor, double click/tap on the <strong>Allow the use of biometrics</strong> policy to edit it. </li>
 <li>To Disable Use of Windows Hello Biometrics, select (dot) Disabled, click/tap on OK.</li>
 <li>When finished, you can close the Local Group Policy Editor.</li>
 </ol>
@@ -1090,6 +1119,100 @@
     </a>
       <a href="images/Windows_Hello_Biometrics_gpedit-21.png">
       <img alt="!Description" src="images/Windows_Hello_Biometrics_gpedit-21.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-disable-autologon-after-update-or-restart-in-settings">How to disable Autologon after update or restart in Settings<a class="headerlink" href="#how-to-disable-autologon-after-update-or-restart-in-settings" title="Permanent link">&para;</a></h3>
+<p>Open the Settings menu (or simply type Windows key + I). Go to Accounts &gt; Sign-in options and disable it as is shown on image.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/sign_on_reboot.png">
+      <img alt="!Description" src="images/sign_on_reboot.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-disable-autologon-after-update-and-reboot-in-local-group-policy-editor">How to disable Autologon after update and reboot in Local Group Policy Editor<a class="headerlink" href="#how-to-disable-autologon-after-update-and-reboot-in-local-group-policy-editor" title="Permanent link">&para;</a></h3>
+<p>If You do not see option in Settings, use the Local Group Policy Editor.</p>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.</p>
+</div>
+<ol>
+<li>Open the Local Group Policy Editor.</li>
+<li>In the left panel of Local Group Policy Editor, navigate to the location : <strong>Computer Configuraion</strong> &gt; <strong>Windows Components</strong> &gt; <strong>Windows Logon Options</strong>. </li>
+<li>In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the <strong>Sign-in and lock last interactive user automatically after a system-initiated restart</strong> policy to edit it. </li>
+<li>To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.</li>
+<li>When finished, you can close the Local Group Policy Editor.</li>
+<li>Restart computer to apply settings.</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sign_on1.png">
+      <img alt="!Description" src="images/gdpe_sign_on1.png" />
+    </a>
+      <a href="images/gdpe_sign_on2.png">
+      <img alt="!Description" src="images/gdpe_sign_on2.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-disable-automatically-signing-in-and-locking-last-interactive-user-after-a-restart-or-cold-boot">How to disable Automatically signing in and locking last interactive user after a restart or cold boot<a class="headerlink" href="#how-to-disable-automatically-signing-in-and-locking-last-interactive-user-after-a-restart-or-cold-boot" title="Permanent link">&para;</a></h3>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.</p>
+</div>
+<ol>
+<li>Open the Local Group Policy Editor.</li>
+<li>In the left panel of Local Group Policy Editor, navigate to the location : <strong>Computer Configuraion</strong> &gt; <strong>Windows Components</strong> &gt; <strong>Windows Logon Options</strong>. </li>
+<li>In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the <strong>Configure the mode of automatically signing in and locking last interactive user after a restart or cold boot</strong> policy to edit it. </li>
+<li>To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.</li>
+<li>When finished, you can close the Local Group Policy Editor.</li>
+<li>Restart computer to apply settings.</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sign_on3.png">
+      <img alt="!Description" src="images/gdpe_sign_on3.png" />
+    </a>
+      <a href="images/gdpe_sign_on4.png">
+      <img alt="!Description" src="images/gdpe_sign_on4.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-enable-required-password-after-sleep">How to enable required password after sleep<a class="headerlink" href="#how-to-enable-required-password-after-sleep" title="Permanent link">&para;</a></h3>
+<p>Open the Settings menu (or simply type Windows key + I). Go to Accounts &gt; Sign-in options and set : <strong>When PC wakes up from sleep</strong>.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/sleep.png">
+      <img alt="!Description" src="images/sleep.png" />
+    </a>
+      </div>
+</p>
+
+<h3 id="how-to-enable-required-password-after-sleep-in-local-group-policy-editor">How to enable required password after sleep in Local Group Policy Editor<a class="headerlink" href="#how-to-enable-required-password-after-sleep-in-local-group-policy-editor" title="Permanent link">&para;</a></h3>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.</p>
+</div>
+<ol>
+<li>Open the Local Group Policy Editor.</li>
+<li>In the left panel, navigate to <strong>Computer Configuration</strong> &gt; <strong>Administrative Templates</strong> &gt; <strong>System</strong> &gt; ** Power Management** &gt; **Sleep Setting**s.</li>
+<li>in the right panel, you’ll see two policies labeled <strong>Require a Password when the computer wakes (plugged in)</strong> and <strong>Require a Password when the computer wakes (on battery)</strong>. Double-click on them to modify and set the policies to Enabled.</li>
+<li>Restart your Computer</li>
+</ol>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/gdpe_sleep1.png">
+      <img alt="!Description" src="images/gdpe_sleep1.png" />
+    </a>
+      <a href="images/ggdpe_sleep2.png">
+      <img alt="!Description" src="images/gdpe_sleep2.png" />
+    </a>
+      <a href="images/gdpe_sleep3.png">
+      <img alt="!Description" src="images/gdpe_sleep3.png" />
     </a>
       </div>
 </p>
