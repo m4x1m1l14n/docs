@@ -13,14 +13,20 @@ List of supported services can be found [here](#supported-services).
 To manage SAML you need to be logged into Excalibur Dashboard as Administrator.
 Excalibur Dashboard SAML user interface:
 
-![!SAML GUI](images/saml.png)
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/saml.png">
+      <img alt="!Description" src="images/saml.png" />
+    </a>
+    </div>
+</p>
 
 ### Get Excalibur IDP Metadata
 - Download metadata file:
     
     You can download Excalibur SAML IDP metadata by clicking on `SAML IDP Metadata`:
 
-    <p>
+<p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/get-saml-configuration.png">
       <img alt="!Description" src="images/get-saml-configuration.png" />
@@ -189,8 +195,6 @@ config system saml
 end
 ```
 
----
-
 ### Pulse configuration
 #### Configuring SAML
 - create new Metadata Provider in System -> Configuration -> SAML -> New Metadata Provider
@@ -199,8 +203,6 @@ end
  
 #### Metadata
 Service Provider Metadata can be downloaded from Auth Servers -> SAML Server -> Settings -> Download Metadata 
-
----
 
 ### Cisco ASA Configuration
 Resources:  
@@ -283,17 +285,15 @@ Resources:
     1. [Adding SP metadata to Excalibur IDP](#add-service-provider-sp)
 
 
-#### Notes:
+!!! note "Notes:"
+    - Certificate CN does **not** have to be the same as `entityID` of IDP
+    - SAML idp name needs to be same as `entityID` of IDP
+    - Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
+    - SAML responses have limited time validity
+    - Self signed *signing* certificate should be enough for SAML
+    - If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. 
+    - Excalibur works with IE 8 and everything more modern.
 
-- Certificate CN does **not** have to be the same as `entityID` of IDP
-- SAML idp name needs to be same as `entityID` of IDP
-- Running Cisco ASA in esx could lead to incorrect system time, check with `show clock`, restart should resolve this issue (don`t forget to write configuration)
-- SAML responses have limited time validity
-- Self signed *signing* certificate should be enough for SAML
-- If you see just blank page instead of Excalibur SAML Login page (with QR Code), check browser compatibility mode. 
-Excalibur works with IE 8 and everything more modern.
-
---- 
 
 ### Alliance Web Platform (SWIFT)
 For configuring SAML in Alliance Web Platform you will need 2 admin accounts. 
@@ -355,17 +355,14 @@ Steps:
     - [Add Service Provider to Excalibur](#add-service-provider-sp)
     - Use metadata generated in [step 2](#generate-metadata-for-identity-providers-admin1)
 
-#### Notes:
+!!! note "Notes:"
 
-- SWIFT Online Help is quite useful.
-- All users need to be manually created. 
-If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.
-- SWIFT hostname in metadata is generated from current url. 
-Metadata are generated in `Identity Providers` page on demand 
-so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.
+    - SWIFT Online Help is quite useful.
+    - All users need to be manually created. 
+    - If the user is not created in the Alliance Web Platform, authentication will fail, even if it will succeed on the Excalibur side.
+    - SWIFT hostname in metadata is generated from current url. 
+    - Metadata are generated in `Identity Providers` page on demand so unless someone generates metadata manually, metadata should not change, not even when another hostname is used.
 
-
---- 
 
 ### RSA SAML Test Service Provider configuration
 https://sptest.iamshowcase.com/  
@@ -380,11 +377,10 @@ https://sptest.iamshowcase.com/
 TODO:
 To be added.
 
---- 
-
 ### Google
 TODO:
 To be added.
 
---- 
+## Further Materials
 
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
