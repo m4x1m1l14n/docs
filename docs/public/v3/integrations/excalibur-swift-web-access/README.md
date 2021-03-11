@@ -94,22 +94,21 @@ Virtual Browser and HTTP-Proxy are both capable of authenticating user via th
 
 ## Additional Excalibur Materials
 
--   [What is Excalibur?](https://www.google.com/url?q=https://getexcalibur.com/docs/what%2520is%2520excalibur.pdf&sa=D&source=editors&ust=1614352572510000&usg=AOvVaw38CZB0Ygz2SMQwSh-9a8yx)
+-   [What is Excalibur?](https://getexcalibur.com/docs/what%2520is%2520excalibur.pdf&sa=D&source=editors&ust=1614352572510000&usg=AOvVaw38CZB0Ygz2SMQwSh-9a8yx)
 
--   [Excalibur Whitepaper](https://www.google.com/url?q=https://docs.google.com/document/d/1BFMoiEhGkLQJGljzP-fQ1pEmLhjt4-YeYlyXpdiByeQ/edit&sa=D&source=editors&ust=1614352572511000&usg=AOvVaw08n4br9m1PteEo93JRExGO)
+-   [Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
 
--   [Excalibur PAM Manual](https://www.google.com/url?q=https://docs.google.com/document/d/1xQomt15mbcu1lnchK1QJTl0KW2m9eRoKSIiDG8YpWl8&sa=D&source=editors&ust=1614352572512000&usg=AOvVaw0uMvYbIJlzMiu39CCEEbdX)
+-   [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
--   [Excalibur Public Wiki](https://www.google.com/url?q=https://docs.xclbr.com/&sa=D&source=editors&ust=1614352572512000&usg=AOvVaw1-QsAUtBH3mD7Oi2k61gve)
 
 * * * * *
 ### Note 1
 
-[[1]](#ftnt1) Exclusive: SWIFT confirms new cyber thefts, hacking tactics -
-[https://www.reuters.com/article/us-usa-cyber-swift-exclusive/exclusive-swift-confirms-new-cyber-thefts-hacking-tactics-idINKBN1412NT](https://www.google.com/url?q=https://www.reuters.com/article/us-usa-cyber-swift-exclusive/exclusive-swift-confirms-new-cyber-thefts-hacking-tactics-idINKBN1412NT&sa=D&source=editors&ust=1614352572515000&usg=AOvVaw3_w75NriIHLFQ_3DlCiHOy)
+[[1]](#ftnt1)
 
-Banks Under Attack: Tactics and Techniques Used to Target Financial Organization -
-[https://www.trendmicro.com/vinfo/fr/security/news/cybercrime-and-digital-threats/banks-under-attack-tactics-and-techniques-used-to-target-financial-organizations](https://www.google.com/url?q=https://www.trendmicro.com/vinfo/fr/security/news/cybercrime-and-digital-threats/banks-under-attack-tactics-and-techniques-used-to-target-financial-organizations&sa=D&source=editors&ust=1614352572516000&usg=AOvVaw3MbcK6TPoY4EUxdvC0JCo9)
+* [Exclusive: SWIFT confirms new cyber thefts, hacking tactics](https://www.reuters.com/article/us-usa-cyber-swift-exclusive/exclusive-swift-confirms-new-cyber-thefts-hacking-tactics-idINKBN1412NT)
+
+* [Banks Under Attack: Tactics and Techniques Used to Target Financial Organization](https://www.trendmicro.com/vinfo/fr/security/news/cybercrime-and-digital-threats/banks-under-attack-tactics-and-techniques-used-to-target-financial-organizations)
 
 ### Note 2
 
