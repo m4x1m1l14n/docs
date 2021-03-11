@@ -55,3 +55,5 @@ Under Component section click on “+” button on the top right side and create
 </p>
 
 If it is necessary to edit this component, hover over component or click on component in the components list. Click on the edit ![](images/image2.png)button, and edit desired fields. Confirm changes by pressing the Save button. If it is necessary to delete this component, click on “x” button and confirm it.
+
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
