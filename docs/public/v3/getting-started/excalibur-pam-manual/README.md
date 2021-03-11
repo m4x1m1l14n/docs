@@ -147,7 +147,8 @@ Click on the :octicons-play-16: button to play the recorded session on browser.
      </div>
 </p>
 
-NOTE: to conserve server resources, all RDP sessions have a one minute idle timeout
+!!! note
+    To conserve server resources, all RDP sessions have a one minute idle timeout
 
 <p>
   <div class="lightgallery" style="text-align:center;">
