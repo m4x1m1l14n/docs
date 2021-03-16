@@ -1709,6 +1709,16 @@ Logger allows to display all actions by users' tokens. Administrator can see per
 4. Click on ”x” button, and delete Syslog
 5. Confirm delete.
 
+## Excalibur AD Facade
+
+### How to install AD Facade
+
+Installation package is delivered as .msi file for 64bit version of Windows. To install Excalibur AD facade follow steps described in [Excalibur AD Facade Manual](../../setup/excalibur-ad-facade-manual)
+
+### How to get logs
+
+Facade's logs are available from Excalibur Dashboard. To get logs from AD Facade follow steps described in chapter [How to get logs from Facade](#how-to-get-logs-from-facade)
+
 ## Related documentation
 
 [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
