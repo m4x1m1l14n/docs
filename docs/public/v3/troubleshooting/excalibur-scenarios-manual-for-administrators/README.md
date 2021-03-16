@@ -8,7 +8,7 @@ This document is like a pilot manual. It describes step by step how to use Excal
 
 ## Excalibur Application
 
-For full use of Excalibur, you need to have Excalibur Enterprise installed on your phone. The application is available for Android and iOS mobile platforms that can be downloaded from Google Play and Apple Store. Supported versions of mobile platform are Android 4.3 and up and iOS 9 and up. Recommended version of Android is Android 6.0 due to fingerprint support.
+For full use of Excalibur, you need to have Excalibur Enterprise installed on your phone. The application is available for Android and iOS mobile platforms that can be downloaded from Google Play and Apple Store. Supported versions of mobile platform are Android 5.0 and up and iOS 9 and up. Recommended version of Android is Android 6.0 due to fingerprint support.
 
 Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.xclbr.com/get/](https://www.google.com/url?q=http://www.xclbr.com/get/&sa=D&ust=1607089782858000&usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM), you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.
 
@@ -56,8 +56,8 @@ Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.xclbr.com
 
 ### Run and initialization of application
 
-After installation is necessary to initialize mobile phone /token/ for
-Excalibur.
+!!! attention
+    **After installation is necessary to initialize mobile phone /token/ for Excalibur.**
 
 #### How to run and initialize Excalibur application
 
@@ -139,14 +139,14 @@ version.
 2.  Click on “Language”
 3.  Select language
 
-#### Map theme
+#### App theme
 
-Excalibur application provides an option to set the theme of Map on main screen of application and theme of Map on Home geofences. You can choose between dark and light theme
+Excalibur application provides an option to set the theme of Application. By default, theme is preset by device's mode. You can choose between device or dark and light theme
 
-##### How to change map theme
+##### How to change app theme
 
 1.  Click on application settings <img align="center" src="images/image4.png" width="24px">
-2.  Click on Map Theme
+2.  Click on App Theme
 3.  Select required theme
 
 #### Report a problem
@@ -178,7 +178,8 @@ If home office is allowed, then it is an option to set home location for logging
 3.  Select the location which you want to delete and click on it.
 4.  Click on “Remove geofences” to delete location
 
-If a company's policy limits the number of defined Home Locations and the user tries to define more than allowed a warning will be displayed.
+!!! info
+    If a company's policy limits the number of defined Home Locations and the user tries to define more than allowed a warning will be displayed.
 
 #### Application and server version and Library review 
 
@@ -229,7 +230,8 @@ Excalibur application provides a reset PIN in your device. If you use multicompa
 3.  Confirm by providing required authentication factors (PIN, fingerprint, Face ID)
 4.  Enter your new PIN code
 
-If it is necessary to reset PIN, then it is necessary to provide all required factors /Fingerprint or FaceID/ and PIN.
+!!! info
+    If it is necessary to reset PIN, then it is necessary to provide all required factors /Fingerprint or FaceID/ and PIN. **For multicompany** is necessary to provide **the same PIN**.
 
 #### Show password 
 
@@ -340,6 +342,65 @@ Excalibur always shows you all your active sessions and enables you to lock/logo
 3.  Select “Unlock” or “Logout”
 
 Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan QR code again to be able to log in.
+
+
+## Client application
+
+### How to install Excalibur client
+
+Installation packages are delivered as .msi files for 32 and 64 bit version of Windows.To install Excalibur client on computer, follow steps in [Excalibur Client Installation Manual](../../setup/excalibur-client-installation-manual/README.md)  
+
+### How to minimize/maximize client
+
+To mininimize Excalibur client, click on x button located in the right top corner. To maximize Excalibur client, click on QR code
+
+### How to check internet connectivity
+
+On the bottom bar on the right side, the Excalibur logo is located. It represents connection to the server. If logo has green dot, then client has connection to server. Red dot means that client has no connection to server. Client shows message to use OTP code to login.
+
+### How to select connection
+
+Next the connectivity icon is connection selector. 
+
+1.  Hoover with mouse over selector
+2.  Select preferred connection
+  1.  LAN - If you have connected fibre cable, then this connection is preferred.
+  2.  Wifi - If you wish to use Wifi, unplug cable and select wifi connection. Please chceck that your computer has internet coonection via wifi
+  3.  VPN - If Cisco Anyconnect is installed on your computer, then you have option to select this connection. If you selecct it, the Cisco Anyconnect window shows up.
+3.  Client should be connected via selected connection.
+
+### How to select language
+
+Excalibur client allows switch between Slovak and English language. To switch between languages, follow steps:
+
+1.  Hover with mouse over EN/SK icon.
+2.  Select required language.
+
+### How to select keyboard language input
+
+Excalibur client allows switch between Slovak and English keyboard language input. To switch between languages, follow steps:
+
+1.  Hover with mouse over ENG/SLK icon in rectangle.
+2.  Select required language input.
+
+### How to use Help in Excalibur Client.
+
+In the right bottom corner, the question mark in circle is located. To display Help, follow steps:
+
+1.  Hover with mouse over Help icon.
+2.  Select required help.
+3.  Help should be shown.
+
+### How to check version of Excalibur Client
+
+The version of Excalibur Client is displayed in the center bottom of Excalibur Client screen. Grey text.
+
+### How to get logs from Excalibur Client
+
+Logs are stored in log folder. To get logs, follow steps:
+
+1.  Navigate to folder: C:\Program Files\Excalibur Enterprise\logs
+2.  There are logs stored in txt files.
 
 ## Dashboard 
 
@@ -469,7 +530,8 @@ In the session tab you can check the type of session, date, workstation and loca
 4. Click on Actions tab
 5. There is a list of all actions which user made
 
-In the Actions tab you can check the type of action, date, workstation. If you click on the selected row of action, detailed information about action will be shown.
+!!! info
+    In the Actions tab you can check the type of action, date, workstation. If you click on the selected row of action, detailed information about action will be shown.
 
 #### How to check user’s incidents
 
@@ -479,7 +541,8 @@ In the Actions tab you can check the type of action, date, workstation. If you c
 4. Click on Incidents tab
 5. There is a list of all incidents which user made
 
-In the Incident tab you can check the type of incident, date, workstation, Account. If you click on the selected row of incident, detailed information about the incident will be shown.
+!!! info  
+    In the Incident tab you can check the type of incident, date, workstation, Account. If you click on the selected row of incident, detailed information about the incident will be shown.
 
 #### How to check user’s account
 
@@ -710,7 +773,8 @@ Timeline provide preview of all sessions (Locked, Online, Manual, OTP and Tokenl
 4. By clicking on left/right arrow, you can check timelines which has been occurred
 5. By clicking on <img align="center" src="images/image16.png" width="24px"> button on right top, you can select timeline by day
 
-If user has any subordinates, then subordinates are sorted under this user 
+!!! info 
+    If user has any subordinates, then subordinates are sorted under this user 
 
 ### Actions
 
@@ -1056,7 +1120,8 @@ If user has any subordinates, then subordinates are sorted under this user
 4. Click on the name of the desired application and session tab shows up
 5. Switch to Users tab to display all users who use this PAM application
 
-Note: by clicking on specific item further details shows up
+!!! note
+    By clicking on specific item further details shows up
 
 #### How to display groups where specific PAM application is assigned
 
@@ -1337,7 +1402,8 @@ Excalibur Dashboard has an option to assign role to user. If it is necessary, fo
 6. Select options for each action of policy
 7. Save the policy
 
-If any action has not settings, then actions are directed by default policy
+!!! info 
+    If any action has not settings, then actions are directed by default policy
 
 ##### How to rename policy
 
@@ -1588,7 +1654,8 @@ Logger allows to display all actions by users' tokens. Administrator can see per
 6. Click on Regenerate token to show API hash string. Please remember it.
 7. Save it
 
-Note: If you’ve lost or forgotten this token, you can regenerate it, but be aware that any scripts or applications using this token will need to be updated.
+!!! note 
+    If you’ve lost or forgotten this token, you can regenerate it, but be aware that any scripts or applications using this token will need to be updated.
 
 ##### How to rename API Access tokens
 
