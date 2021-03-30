@@ -28,12 +28,14 @@
 <tr><td><a href="https://drive.google.com/file/d/1DXh2nfZAGDfiw4nvxEmwrtWiXbi6UBS6/preview" target="_blank">UAC</a></td><td>User access control to system/ application</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/14ye7JAmBx_fp4LFS6plF89jtTUBmxPE3/preview" target="_blank">EXC Cloud Launch PAM</a></td><td>Logging to the dashboard and PAM launching</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/1T8nPWHlaJ2rul9PXB6hlpCROxb9osMI0/preview" target="_blank">EXC Cloud Selfregistration dashboard</a></td><td>Self registration from the dashboard</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/19kD99GbEouPdZ7KXh_YmvpUxsH1C3Pf_/preview" target="_blank">Login without scanning QR code</a></td><td>Login without scanning QR code</td></tr>
 </table>
 
 ## PAM section
 
 <table class="center">
 <tr><th>Video</th><th>Description</th></tr>
+<tr><td><a href="https://drive.google.com/file/d/1-VsHDBU6fNnLnMEdmsPtLdsjJU6kJMAJ/preview" target="_blank">PAM: Launch application </a></td><td>How to launch preview PAM resource, find text in session</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/1BbZMkGNC7Ovppw0zSTZDGG9UD0iA1aIR/preview" target="_blank">PAM application edit delete</a></td><td>How to edit/delete PAM resource</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/11Ae-r4uY6isqMgmFrrCCTRxBasO9LxCG/preview" target="_blank">PAM assign computer and user group</a></td><td>How to assigng PAM resource to user</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/15GsR2dcpLFXy7P-qduYBzlyIlCpOU9yW/preview" target="_blank">PAM create connection</a></td><td>How to create PAM connection/resource</td></tr>
@@ -41,6 +43,20 @@
 <tr><td><a href="https://drive.google.com/file/d/1Tbbsz9fBOawZAego5nfseGqEYLsISF5l/preview" target="_blank">PAM keyword search</a></td><td>How to search keyword in PAM session</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/1YIgdctR_YDLOoeGbucq9isMBG_okfzyO/preview" target="_blank">PAM session recording & review</a></td><td>How to record & review executed PAM session</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/1wCMVSiO7ct-ecTGOFJD40RDY_6kO_2_t/preview" target="_blank">PAM upload download</a></td><td>How to upload / download file via RDP PAM session</td></tr>
-<tr><td><a href="https://drive.google.com/file/d/19kD99GbEouPdZ7KXh_YmvpUxsH1C3Pf_/preview" target="_blank">Login without scanning QR code</a></td><td>Login without scanning QR code</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1bf-9iF6SdDfQcWVe0pEHOMFltVWubP4j/preview" target="_blank">HTTP Proxy Slovensko SK (ToDo)</a></td><td>HTTP proxy target Slovensko.sk, used smartcard for login to private zone</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/11tEG4Ry3Cw-RLdopkFPwxf-X19yxpe8g/preview" target="_blank">HTTP Proxy SWIFT full version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1J5f2UpgHt0zW6Jfxb-mo6mAMA_bacxC7/preview" target="_blank">HTTP Proxy SWIFT short version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
 <tr><td><a href="https://drive.google.com/file/d/1w4-9F_5JDfWxcturLarPBGTZ6wmujQIA/preview" target="_blank">NLA RDPSSMS</a></td><td>Login to target via trusted AD /NLA/</td></tr>
+</table>
+
+## Application
+
+<table class="center">
+<tr><th>Video</th><th>Description</th></tr>
+<tr><td><a href="https://drive.google.com/file/d/1ESY8qB7dhPzEh8bIWJhxz38TLA9_7Iah/preview" target="_blank">App Description</a></td><td>Description of App functionality</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1KHQu2su_Skh6VlM7_OVBK3VhypAPUOKS/preview" target="_blank">App theme</a></td><td>How to change theme</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1YzuE9SzJAny-RbVVHc_Q5l2re-1Tg5RW/preview" target="_blank">Session history</a></td><td>How to check old session in token</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1BeR4-Q0uJCELg8A3_cpMl3HwMh2O6BLR/preview" target="_blank">Reset PIN</a></td><td>How to reset PIN</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1AUIfY76wqlnQXusGAb86ehBtl9A1BjDw/preview" target="_blank">Show Password</a></td><td>How to show password on token</td></tr>
+<tr><td><a href="https://drive.google.com/file/d/1QEmtlLsWOPKvl6DUpWuKArTPRSPrvu-j/preview" target="_blank">Home geofences</a></td><td>How to set Home geofence</td></tr>
 </table>
