@@ -930,6 +930,23 @@ Date of release: 22.02.2017
 
 ## Android application
 
+### 3.4.13
+
+Date of release: 31.3.2021
+
+!!! info "Improvements"
+    -   Improved logger
+    -   Better crash logs
+    -   face icon for face id devices
+    -   Native maps
+
+!!! done "Fixes"
+    -   Double tap disabled
+    -   Automatic pin code send
+    -   Company screen ui fixes
+    -   Same company id problem with registration
+    -   Bug fixes with logger
+
 ### 3.4.11
 
 Date of release: 2.2.2021
@@ -1394,6 +1411,23 @@ Date of release: 22.11.2016
     -   Minor bugfixes.
 
 ## iOS Application
+
+### 3.4.131
+
+Date of release: 31.3.2021
+
+!!! info "Improvements"
+    -   Improved logger
+    -   Better crash logs
+    -   Face icon for face id devices
+    -   Native maps
+
+!!! done "Fixes"
+    -   Double tap disabled
+    -   Automatic pin code send
+    -   Company screen ui fixes
+    -   Same company id problem with registration
+    -   Bug fixes with logger
 
 ### 3.4.11
 
