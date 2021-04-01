@@ -51,19 +51,19 @@ jobs:
   build-and-deploy-using-docker:
     runs-on: ubuntu-latest
     container:
-      image: squidfunk/mkdocs-material
+      image: squidfunk/mkdocs-material:7.1.0
     steps:
       - uses: actions/checkout@v2
       - name: Build Public Docs
         run: |
           cd "${GITHUB_WORKSPACE}"
-          cp "${GITHUB_WORKSPACE}"/lightgallery-markdown/lightgallery.py /usr/local/lib/python3.8/lightgallery.py
+          cp "${GITHUB_WORKSPACE}"/lightgallery-markdown/lightgallery.py /usr/local/lib/python3.9/lightgallery.py
           mkdocs build --config-file ./mkdocs-public.yml
       
       - name: Build Private Docs
         run: |
           # cd "${GITHUB_WORKSPACE}"
-          # cp "${GITHUB_WORKSPACE}"/lightgallery-markdown/lightgallery.py /usr/local/lib/python3.8/lightgallery.py
+          # cp "${GITHUB_WORKSPACE}"/lightgallery-markdown/lightgallery.py /usr/local/lib/python3.9/lightgallery.py
           mkdocs build --config-file ./mkdocs-private.yml -d build/private/docs
 
       - name: Deploy to GitHub Pages
