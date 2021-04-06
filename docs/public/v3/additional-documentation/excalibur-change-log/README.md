@@ -937,7 +937,7 @@ Date of release: 31.3.2021
 !!! info "Improvements"
     -   Improved logger
     -   Better crash logs
-    -   face icon for face id devices
+    -   Face icon for face id devices
     -   Native maps
 
 !!! done "Fixes"
