@@ -14,4 +14,4 @@ Before the start, make sure that you have installed Excalibur on your phone and 
 
 **PAM Manual** provides detailed information to set PAM resources as well as PAM functionality.  
 
-We also recommend to read [Excalibur Readme](../../additional-documentation/exc-user-readme-en).
+We also recommend to read [Excalibur Readme](../../v3/additional-documentation/exc-user-readme-en/README.md).
