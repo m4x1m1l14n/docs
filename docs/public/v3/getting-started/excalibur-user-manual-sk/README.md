@@ -689,8 +689,18 @@ V prípade, že je potrebné overiť vášho kolegu aplikáciou Excalibur, aby s
 </p>
 
 !!! info
-    ### Peer verification
+    ### Peer verifikácia
     Overenie kolegom je špeciálny typ akcie kedy dvaja kolegovia potvrdia akciu ich kolegu a može byť použitá pre každý Typ Excalibur akcie.
+
+Pre viac informácii o Peer verifikácii si pozrite nasledujúcu dokumentáciu:
+
+[Používateľská príručka pre Dashboard](../../v3/getting-started/excalibur-user-dashboard-manual-sk/#prihlasenie-bez-tokenu)
+
+[Manažment bezpečnostných politík EN](../../v3/setup/excalibur-security-policies-management/#tokenless-authentication)
+
+[Popis rolí EN](../../v3/setup/excalibur-enterprise-roles-description/#peer)
+
+[Peer verifikácia v prípade prihlásenia bez telefónu EN](https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview)
 
 ## Pomoc
 
