@@ -412,7 +412,10 @@ Excalibur application provides to display your password on your registered phone
 
 To allow work from home scenarios it is possible to set home locations for login to PC Client or Dashboard. 
 !!! info
-    By default, Security policy does not allow Set location. 
+    By default, Security policy does not allow Set location.
+
+!!! info
+    Since version 3.4.13, the token uses native maps from device.
 
 Add Locations
 
@@ -694,6 +697,16 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
     ### Peer verification
 
     Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.
+
+For more information about Peer verification, please see following documentation:
+
+[User Dashboard Manual](../../v3/getting-started/excalibur-user-dashboard-manual/#tokenless-authentication)
+
+[Security Policy Management](../../v3/setup/excalibur-security-policies-management/#tokenless-authentication)
+
+[Roles Description](../../v3/setup/excalibur-enterprise-roles-description/#peer)
+
+[Peer verification in Tokenless case](https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview)
 
 ## Help
 
