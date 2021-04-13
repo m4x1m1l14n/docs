@@ -26,7 +26,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/VA4tJu3T5EY" >Policies</a></td><td>Create Security policy</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/sbVWod3kSjs" >Self registration</a></td><td>Self registration of the user</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ZD5TvGnai5s" >Tokenless login</a></td><td>Login when user forgot token</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/doM7aksIhwI" >UAC</a></td><td>User access control to system/ application</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Blkd0d_FJWM" >UAC</a></td><td>User access control to system/ application</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/anXcKLLz-kk" >Login without scanning QR code</a></td><td>Login without scanning QR code</td></tr>
 </table>
 
