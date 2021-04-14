@@ -289,9 +289,7 @@ Notice the separated Domain and Username fields - do not enter the
 domain name in the username field - always use the separate input
 elements
 
-Description how to configure the RDP PAM is in [Excalibur PAM - RDP
-connection
-setup](https://www.google.com/url?q=https://docs.xclbr.com/v3/xclbr-pam-rdp-configuration/&sa=D&ust=1598363730501000&usg=AOvVaw26PY58Zkoq3DgQ3By29Zv2) manual
+Description how to configure the RDP PAM is in [Excalibur PAM - RDP connection setup](../../setup/excalibur-pam-rdp-connection-setup/) manual
 
 #### VNC type
 
@@ -740,10 +738,10 @@ Excalibur PAM allows use the keyboard shortcuts (CTRL+C, CTRL+X, CTRL+V) to tran
 
 ## Further materials
 
-[User manual](https://docs.xclbr.com/v3/xclbr-user-manual/)
+[User manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[White paper](https://www.google.com/url?q=https://docs.google.com/document/d/1ED6J9_ZfHFogt0ROhAXssrbaUCoa-B5U5VjHCgnnCJM&sa=D&ust=1598363730545000&usg=AOvVaw3AoeTvHg0Dfz7CsF3teyxl)
+[White paper](../../whitepapers/excalibur-whitepaper/README.md)
