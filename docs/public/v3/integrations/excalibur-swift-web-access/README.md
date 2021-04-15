@@ -94,7 +94,7 @@ Virtual Browser and HTTP-Proxy are both capable of authenticating user via th
 
 ## Additional Excalibur Materials
 
--   [What is Excalibur?](https://getexcalibur.com/docs/what%2520is%2520excalibur.pdf&sa=D&source=editors&ust=1614352572510000&usg=AOvVaw38CZB0Ygz2SMQwSh-9a8yx)
+-   [What is Excalibur?](https://getexcalibur.com/assets/doc/Excalibur_Infographics.pdf)
 
 -   [Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
 
@@ -112,4 +112,4 @@ Virtual Browser and HTTP-Proxy are both capable of authenticating user via th
 
 ### Note 2
 
-[[2]](#ftnt2) [https://guacamole.apache.org/](https://www.google.com/url?q=https://guacamole.apache.org/&sa=D&source=editors&ust=1614352572514000&usg=AOvVaw3Wbv54wuP7ASRc-Ub7Zpz5)
+[[2]](#ftnt2) [https://guacamole.apache.org/](https://guacamole.apache.org/)
