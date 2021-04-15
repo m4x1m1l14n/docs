@@ -4,7 +4,7 @@
 
 Excalibur slúži ako bezpečnostný token pre autentifikáciu bez hesiel. Používa váš mobilný telefón na overenie autentifikačných faktorov ako je poloha, PIN kód, odtlačok prsta, Face ID, atď.
 
-Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) a pokračujte na krok 2. [Registrácia](./#registracia)
+Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese [https://getexcalibur.com/get](https://getexcalibur.com) (v päte stránky) a pokračujte na krok 2. [Registrácia](./#registracia)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -84,7 +84,7 @@ Predpoklady:
 1.  Doménový účet
 2.  Heslo
 
-1.  Napíšte do prehliadača https://vasadomena/register pre prístup k registrácii.
+1.  Napíšte do prehliadača <b>https://<span></span>vasadomena/register</b> pre prístup k registrácii.
 2.  Vyplňte používateľské meno v tvare DOMÉNA\používateľské meno, heslo a kliknite “Submit".
 3.  Otvorte mobilnú aplikáciu Excalibur a naskenujte QR kód z obrazovky počítača
 4.  Potvrďte registráciu na telefóne kliknutím na “Ok”
@@ -694,13 +694,13 @@ V prípade, že je potrebné overiť vášho kolegu aplikáciou Excalibur, aby s
 
 Pre viac informácii o Peer verifikácii si pozrite nasledujúcu dokumentáciu:
 
-[Používateľská príručka pre Dashboard](../../v3/getting-started/excalibur-user-dashboard-manual-sk/#prihlasenie-bez-tokenu)
+[Používateľská príručka pre Dashboard](../../getting-started/excalibur-user-dashboard-manual-sk/#prihlasenie-bez-tokenu)
 
-[Manažment bezpečnostných politík EN](../../v3/setup/excalibur-security-policies-management/#tokenless-authentication)
+[Manažment bezpečnostných politík EN](../../setup/excalibur-security-policies-management/#tokenless-authentication)
 
-[Popis rolí EN](../../v3/setup/excalibur-enterprise-roles-description/#peer)
+[Popis rolí EN](../../setup/excalibur-enterprise-roles-description/#peer)
 
-[Peer verifikácia v prípade prihlásenia bez telefónu EN](https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview)
+<a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ZD5TvGnai5s" >Peer verifikácia v prípade prihlásenia bez telefónu EN</a>
 
 ## Pomoc
 
@@ -916,3 +916,18 @@ Po resetovaní hesla token nie je schopný zobraziť heslo, kým nebude vložen�
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
 [Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+
+<script>
+    function readyPage() {
+        document.addEventListener('DOMContentLoaded', function() {
+            var elements = document.querySelectorAll(".lightGallery");
+            for (var i = 0; i < elements.length; i++) {
+                lightGallery(elements[i], {
+                    selector: 'this',
+                    iframeMaxWidth: '1280px'
+                });
+            }
+        }, false);
+    }
+    readyPage();
+</script>
