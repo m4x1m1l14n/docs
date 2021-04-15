@@ -57,7 +57,7 @@ If users have the same manager, then users are peers.
 
 Only Excalibur Administrator can assign the role in Excalibur Dashboard. The procedure how to assign the role for user is following:
 
-1.  Firstly, User have to be assigned to the User group. Procedure how to assign a user to group is described in [Excalibur Administrator’s Dashboard Manual with PAM](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+1.  Firstly, User have to be assigned to the User group. Procedure how to assign a user to group is described in [Excalibur Administrators Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 2.  Go to Security section and click on Roles
 3.  Select role which you want assign for User group
 4.  By clicking on + or - button on the right side you can add or remove user groups from / to list.
