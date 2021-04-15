@@ -146,7 +146,7 @@ Check the installation result for success.
 
 To install this feature on Windows Server which is not Windows Server 2016, follow instructions on Microsoft support page:
 
-[https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems](https://www.google.com/url?q=https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems&sa=D&ust=1596446730092000&usg=AOvVaw3BzcMkNGVxQFJ3zlFIcZPs) 
+[https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems](https://support.microsoft.com/en-us/help/2693643/remote-server-administration-tools-rsat-for-windows-operating-systems) 
 
 ###### Creating Group Managed Service Account in Active Directory
 
