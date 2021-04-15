@@ -44,7 +44,7 @@ Under Component section click on “+” button on the top right side and create
 -   Platform: WebSDK
 -   Login type: Credentials  
 -   Component type: Storefront
--   Service url: Address from where the JavaScript is allowed to be loaded, must be exact [https://](https://www.google.com/url?q=https://server_url/Citrix/StoreWeb/&sa=D&ust=1596537828073000&usg=AOvVaw2La2xoOdJ6X0adpgd-UgmZ)[STOREFRONT\_SERVER\_URL](https://www.google.com/url?q=https://server_url/Citrix/StoreWeb/&sa=D&ust=1596537828073000&usg=AOvVaw2La2xoOdJ6X0adpgd-UgmZ)[/Citrix/StoreWeb/](https://www.google.com/url?q=https://server_url/Citrix/StoreWeb/&sa=D&ust=1596537828073000&usg=AOvVaw2La2xoOdJ6X0adpgd-UgmZ) - where StoreWeb is the StoreFront store name
+-   Service url: Address from where the JavaScript is allowed to be loaded, must be exact <b>https://<span></span>STOREFRONT\_SERVER\_URL/Citrix/StoreWeb/</b> - where StoreWeb is the StoreFront store name
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -55,5 +55,7 @@ Under Component section click on “+” button on the top right side and create
 </p>
 
 If it is necessary to edit this component, hover over component or click on component in the components list. Click on the edit ![](images/image2.png)button, and edit desired fields. Confirm changes by pressing the Save button. If it is necessary to delete this component, click on “x” button and confirm it.
+
+## Further documentation
 
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
