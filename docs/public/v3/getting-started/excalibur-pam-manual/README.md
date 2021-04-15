@@ -14,7 +14,7 @@ To be able to use Excalibur PAM it is necessary to have:
 
 1.  Registered account in Excalibur
 2.  Modern web browser (Chrome is strongly preferred).
-3.  Excalibur application on your smartphone, download from: [https://getexcalibur.com/get](https://getexcalibur.com/)
+3.  Excalibur application on your smartphone, download from: [https://getexcalibur.com](https://getexcalibur.com/) (in the footer)
 4.  Internet connectivity (page where runs excalibur server needs to be reachable).
 
 ## Excalibur Dashboard - PAM 
