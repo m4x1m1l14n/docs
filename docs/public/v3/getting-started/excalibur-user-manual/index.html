@@ -941,7 +941,7 @@
                 <h1 id="user-manual">User manual<a class="headerlink" href="#user-manual" title="Permanent link">&para;</a></h1>
 <h2 id="excalibur">Excalibur<a class="headerlink" href="#excalibur" title="Permanent link">&para;</a></h2>
 <p>Excalibur acts as security token for passwordless authentication using your mobile phone to verify authentication factors such as Location, PIN, Fingerprint, Face ID, etc.</p>
-<p>To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from <a href="https://www.google.com/url?q=https://getexcalibur.com/get&amp;sa=D&amp;ust=1595850862589000&amp;usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_">https://getexcalibur.com/get</a> and proceed with <a href="./#registration">Registration</a></p>
+<p>To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from <a href="https://getexcalibur.com">https://getexcalibur.com</a> (in the footer) and proceed with <a href="./#registration">Registration</a></p>
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image001.png">
@@ -1020,7 +1020,7 @@
 <p>Password</p>
 </li>
 <li>
-<p>Type on browser <a href="https://yourdomain/register">https://yourdomain/register</a> to visit registration page. </p>
+<p>Type on browser <b>https://<span></span>yourdomain/register</b> to visit registration page. </p>
 </li>
 <li>Fill in your username in shape DOMAIN\username, password and click “Submit”</li>
 <li>Open Excalibur phone application and scan the QR code from computer’s screen</li>
@@ -1086,7 +1086,7 @@
 <li>Confirm by providing required authentication factors (PIN, Fingerprint, Face ID)</li>
 <li>Computer should log you in automatically, if not:<ol>
 <li>Continue to <a href="./#static-password">Static Password</a>, if Excalibur asks for your current password</li>
-<li>Continue to <a href="./expired-password">Expired Password</a>, if your password is expired and Excalibur asks for a new password</li>
+<li>Continue to <a href="./#expired-password">Expired Password</a>, if your password is expired and Excalibur asks for a new password</li>
 <li>Continue to <a href="./#otp-login">OTP Login</a> if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol</li>
 </ol>
 </li>
@@ -1607,10 +1607,10 @@ Following functionalities are limited:</p>
 <p>Peer verification is a special type of action when two peers confirm the action of their colleague and can be used for each action of Excalibur.</p>
 </div>
 <p>For more information about Peer verification, please see following documentation:</p>
-<p><a href="../../v3/getting-started/excalibur-user-dashboard-manual/#tokenless-authentication">User Dashboard Manual</a></p>
-<p><a href="../../v3/setup/excalibur-security-policies-management/#tokenless-authentication">Security Policy Management</a></p>
-<p><a href="../../v3/setup/excalibur-enterprise-roles-description/#peer">Roles Description</a></p>
-<p><a href="https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview">Peer verification in Tokenless case</a></p>
+<p><a href="../../getting-started/excalibur-user-dashboard-manual/#tokenless-authentication">User Dashboard Manual</a></p>
+<p><a href="../../setup/excalibur-security-policies-management/#tokenless-authentication">Security Policy Management</a></p>
+<p><a href="../../setup/excalibur-enterprise-roles-description/#peer">Roles Description</a></p>
+<p><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ZD5TvGnai5s" >Peer verification in Tokenless case</a></p>
 <h2 id="help">Help<a class="headerlink" href="#help" title="Permanent link">&para;</a></h2>
 <h3 id="tutorial">Tutorial<a class="headerlink" href="#tutorial" title="Permanent link">&para;</a></h3>
 <p>After successful first registration, the tutorial shows up. It provides a quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If the user closes the tutorial on any step, the tutorial shows up again after successful action.</p>
@@ -1795,9 +1795,23 @@ Following functionalities are limited:</p>
 </p>
 
 <h2 id="further-documentation">Further documentation<a class="headerlink" href="#further-documentation" title="Permanent link">&para;</a></h2>
-<p><a href="../excalibur-user-dashboard-manual/">Excalibur User Dashboard Manual with PAM</a></p>
+<p><a href="../excalibur-user-dashboard-manual/">Excalibur User Dashboard Manual</a></p>
 <p><a href="../../additional-documentation/exc-user-readme-en/">EXC USER README EN</a></p>
 <p><a href="../../troubleshooting/excalibur-faq/">Excalibur FAQ</a></p>
+<script>
+    function readyPage() {
+        document.addEventListener('DOMContentLoaded', function() {
+            var elements = document.querySelectorAll(".lightGallery");
+            for (var i = 0; i < elements.length; i++) {
+                lightGallery(elements[i], {
+                    selector: 'this',
+                    iframeMaxWidth: '1280px'
+                });
+            }
+        }, false);
+    }
+    readyPage();
+</script>
                 
               
               

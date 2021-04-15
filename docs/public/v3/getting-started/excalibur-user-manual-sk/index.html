@@ -941,7 +941,7 @@
                 <h1 id="pouzivatelska-prirucka">Používateľská príručka<a class="headerlink" href="#pouzivatelska-prirucka" title="Permanent link">&para;</a></h1>
 <h2 id="excalibur">Excalibur<a class="headerlink" href="#excalibur" title="Permanent link">&para;</a></h2>
 <p>Excalibur slúži ako bezpečnostný token pre autentifikáciu bez hesiel. Používa váš mobilný telefón na overenie autentifikačných faktorov ako je poloha, PIN kód, odtlačok prsta, Face ID, atď.</p>
-<p>Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese <a href="https://www.google.com/url?q=https://getexcalibur.com/get&amp;sa=D&amp;ust=1595850862589000&amp;usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_">https://getexcalibur.com/get</a> a pokračujte na krok 2. <a href="./#registracia">Registrácia</a></p>
+<p>Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese <a href="https://getexcalibur.com">https://getexcalibur.com/get</a> (v päte stránky) a pokračujte na krok 2. <a href="./#registracia">Registrácia</a></p>
 <p>
   <div class="lightgallery" style="text-align:center;">
     <a href="images/image001.png">
@@ -1020,7 +1020,7 @@
 <p>Heslo</p>
 </li>
 <li>
-<p>Napíšte do prehliadača <a href="https://vasadomena/register">https://vasadomena/register</a> pre prístup k registrácii.</p>
+<p>Napíšte do prehliadača <b>https://<span></span>vasadomena/register</b> pre prístup k registrácii.</p>
 </li>
 <li>Vyplňte používateľské meno v tvare DOMÉNA\používateľské meno, heslo a kliknite “Submit".</li>
 <li>Otvorte mobilnú aplikáciu Excalibur a naskenujte QR kód z obrazovky počítača</li>
@@ -1604,10 +1604,10 @@ Nasledujúce funkcie sú obmedzené:</p>
 <p>Overenie kolegom je špeciálny typ akcie kedy dvaja kolegovia potvrdia akciu ich kolegu a može byť použitá pre každý Typ Excalibur akcie.</p>
 </div>
 <p>Pre viac informácii o Peer verifikácii si pozrite nasledujúcu dokumentáciu:</p>
-<p><a href="../../v3/getting-started/excalibur-user-dashboard-manual-sk/#prihlasenie-bez-tokenu">Používateľská príručka pre Dashboard</a></p>
-<p><a href="../../v3/setup/excalibur-security-policies-management/#tokenless-authentication">Manažment bezpečnostných politík EN</a></p>
-<p><a href="../../v3/setup/excalibur-enterprise-roles-description/#peer">Popis rolí EN</a></p>
-<p><a href="https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview">Peer verifikácia v prípade prihlásenia bez telefónu EN</a></p>
+<p><a href="../../getting-started/excalibur-user-dashboard-manual-sk/#prihlasenie-bez-tokenu">Používateľská príručka pre Dashboard</a></p>
+<p><a href="../../setup/excalibur-security-policies-management/#tokenless-authentication">Manažment bezpečnostných politík EN</a></p>
+<p><a href="../../setup/excalibur-enterprise-roles-description/#peer">Popis rolí EN</a></p>
+<p><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ZD5TvGnai5s" >Peer verifikácia v prípade prihlásenia bez telefónu EN</a></p>
 <h2 id="pomoc">Pomoc<a class="headerlink" href="#pomoc" title="Permanent link">&para;</a></h2>
 <h3 id="tutorial">Tutoriál<a class="headerlink" href="#tutorial" title="Permanent link">&para;</a></h3>
 <p>Po úspešnej prvej registrácii sa zobrazí tutoriál. Poskytuje rýchlu príručku, kde nájdete skener, reláciu uzamknutia / odomknutia, históriu relácii a nastavenia. Tutoriál je ukončený po vykonaní všetkých krokov alebo ak kliknutím na tlačidlo X. Ak používateľ v ktoromkoľvek kroku tutoriál zavrie, po úspešnej akcii sa tento tutoriál znova zobrazí.</p>
@@ -1796,6 +1796,20 @@ Nasledujúce funkcie sú obmedzené:</p>
 <p><a href="../excalibur-user-dashboard-manual-sk/">Excalibur User Dashboard Manual SK</a></p>
 <p><a href="../../additional-documentation/exc-user-readme-en/">EXC USER README EN</a></p>
 <p><a href="../../troubleshooting/excalibur-faq/">Excalibur FAQ</a></p>
+<script>
+    function readyPage() {
+        document.addEventListener('DOMContentLoaded', function() {
+            var elements = document.querySelectorAll(".lightGallery");
+            for (var i = 0; i < elements.length; i++) {
+                lightGallery(elements[i], {
+                    selector: 'this',
+                    iframeMaxWidth: '1280px'
+                });
+            }
+        }, false);
+    }
+    readyPage();
+</script>
                 
               
               
