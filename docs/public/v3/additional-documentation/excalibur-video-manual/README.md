@@ -21,7 +21,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Y7pF0Ssfufk" >Locking</a></td><td>Lock / Unlock to PC</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/7yswEus1Ndk" >Login</a></td><td>Login to the PC. FaceID/Fingerprint PIN</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Z8jM00E5Wg0" >OTP Login</a></td><td>Offline login with OTP code</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/dRu4EXujqjYw" >Peer verification</a></td><td>Verification with another person</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/dRu4EXujqjY" >Peer verification</a></td><td>Verification with another person</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/-crIrgRKDDs" >Ping Integration</a></td><td>Ping Federate integration</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/VA4tJu3T5EY" >Policies</a></td><td>Create Security policy</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/sbVWod3kSjs" >Self registration</a></td><td>Self registration of the user</td></tr>
@@ -36,7 +36,7 @@
 <tr><th>Video</th><th>Description</th></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Z6FvjQmFA20" >PAM: Launch application </a></td><td>How to launch preview PAM resource, find text in session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/elibSmca52s" >PAM application edit delete</a></td><td>How to edit/delete PAM resource</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jxFEmorTLg" >PAM assign computer and user group</a></td><td>How to assigng PAM resource to user</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jxFEmorTLg0" >PAM assign computer and user group</a></td><td>How to assigng PAM resource to user</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/1IQiNQA_pLk" >PAM create connection</a></td><td>How to create PAM connection/resource</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Ze3D0nAmQi4" >PAM details</a></td><td>How to check detail of the PAM resource</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/55GiJztBujs" >PAM keyword search</a></td><td>How to search keyword in PAM session</td></tr>
@@ -45,7 +45,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ne5aBwD8vb8" >HTTP Proxy Slovensko SK (ToDo)</a></td><td>HTTP proxy target Slovensko.sk, used smartcard for login to private zone</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jTkSZjY7DCk" >HTTP Proxy SWIFT full version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/GTMqGW5sNKo" >HTTP Proxy SWIFT short version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/E2ASrD2rPS8" >NLA RDPSSMS</a></td><td>Login to target via trusted AD /NLA/</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/E2ASrD2rPS8" >NLA RDP SSMS</a></td><td>Login to target via trusted AD /NLA/</td></tr>
 </table>
 
 ## Application
@@ -58,6 +58,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/COn1VctxZr4" >Reset PIN</a></td><td>How to reset PIN</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/2q1-orXWLv4" >Show Password</a></td><td>How to show password on token</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/vm1M-aMi1z8" >Home geofences</a></td><td>How to set Home geofence</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/i2rGlg-f21I" >Mock location</a></td><td>Demonstration if device has mock location</td></tr>
 </table>
 
 <script>
