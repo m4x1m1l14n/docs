@@ -10,15 +10,16 @@ This document is like a pilot manual. It describes step by step how to use Excal
 
 For full use of Excalibur, you need to have Excalibur Enterprise installed on your phone. The application is available for Android and iOS mobile platforms that can be downloaded from Google Play and Apple Store. Supported versions of mobile platform are Android 5.0 and up and iOS 9 and up. Recommended version of Android is Android 6.0 due to fingerprint support.
 
-Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.xclbr.com/get/](https://www.google.com/url?q=http://www.xclbr.com/get/&sa=D&ust=1607089782858000&usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM), you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.
+Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.getexcalibur.com](https://getexcalibur.com/), scroll down and click on required platform you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.
 
 ## Installation of Excalibur application
 
 #### How to install application from web browser
 
-1.  Type to browser [www.xclbr.com/get/](https://www.google.com/url?q=http://www.xclbr.com/get/&sa=D&ust=1607089782858000&usg=AOvVaw0RHRAeqWsACEtHqJxRkmkM) and confirm the market
-2.  Click on “Install” button and install application
-3.  Click on “Open” button to run application
+1.  Type to browser [www.getexcalibur.com](https://getexcalibur.com/) 
+2.  Select required platform 
+3.  Click on “Install” button and install application
+4.  Click on “Open” button to run application
 
 <p>
   <div class="lightgallery" style="text-align:center;">
