@@ -4,7 +4,7 @@
 
 Excalibur acts as security token for passwordless authentication using your mobile phone to verify authentication factors such as Location, PIN, Fingerprint, Face ID, etc.
 
-To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com/get](https://www.google.com/url?q=https://getexcalibur.com/get&sa=D&ust=1595850862589000&usg=AOvVaw2tsX8XCv5LVkj8ObnMW-V_) and proceed with [Registration](./#registration)
+To start using Excalibur you need to install Excalibur mobile phone application first. Please download it from [https://getexcalibur.com](https://getexcalibur.com) (in the footer) and proceed with [Registration](./#registration)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -84,7 +84,7 @@ Prerequisities:
 1.  Domain account
 2.  Password
 
-1.  Type on browser https://yourdomain/register to visit registration page. 
+1.  Type on browser <b>https://<span></span>yourdomain/register</b> to visit registration page. 
 2.  Fill in your username in shape DOMAIN\username, password and click “Submit”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
 4.  Confirm registration on your phone by clicking “OK”
@@ -156,7 +156,7 @@ When both your computer and your phone are online Excalibur executes Online Logi
 2. Confirm by providing required authentication factors (PIN, Fingerprint, Face ID)
 3. Computer should log you in automatically, if not:
     1. Continue to [Static Password](./#static-password), if Excalibur asks for your current password
-    2. Continue to [Expired Password](./expired-password), if your password is expired and Excalibur asks for a new password
+    2. Continue to [Expired Password](./#expired-password), if your password is expired and Excalibur asks for a new password
     3. Continue to [OTP Login](./#otp-login) if Excalibur generates OTP code. When PC and Token are in the same network, the token tries to send data via SSDP protocol
 
 <p>
@@ -700,13 +700,13 @@ When you need to verify your co-worker e.g. in case of PIN reset or login:
 
 For more information about Peer verification, please see following documentation:
 
-[User Dashboard Manual](../../v3/getting-started/excalibur-user-dashboard-manual/#tokenless-authentication)
+[User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/#tokenless-authentication)
 
-[Security Policy Management](../../v3/setup/excalibur-security-policies-management/#tokenless-authentication)
+[Security Policy Management](../../setup/excalibur-security-policies-management/#tokenless-authentication)
 
-[Roles Description](../../v3/setup/excalibur-enterprise-roles-description/#peer)
+[Roles Description](../../setup/excalibur-enterprise-roles-description/#peer)
 
-[Peer verification in Tokenless case](https://drive.google.com/file/d/1zboLJn5nuja-0CWmhpwkl-HQAQSIDcIM/preview)
+<a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ZD5TvGnai5s" >Peer verification in Tokenless case</a>
 
 ## Help
 
@@ -915,8 +915,23 @@ When password has been reseted, the token is unable to show password, until the 
 
 ## Further documentation
 
-[Excalibur User Dashboard Manual with PAM](../../getting-started/excalibur-user-dashboard-manual/README.md)
+[Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
 [Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+
+<script>
+    function readyPage() {
+        document.addEventListener('DOMContentLoaded', function() {
+            var elements = document.querySelectorAll(".lightGallery");
+            for (var i = 0; i < elements.length; i++) {
+                lightGallery(elements[i], {
+                    selector: 'this',
+                    iframeMaxWidth: '1280px'
+                });
+            }
+        }, false);
+    }
+    readyPage();
+</script>
