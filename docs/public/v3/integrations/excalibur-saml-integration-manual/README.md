@@ -390,14 +390,14 @@ Office configuration needs to be done in Windows Powershell
 1. `$cred=get-credential`
 
    !!! note "Note:"
-
-   - User credentials usually ends with `.onmicrosoft.com`
+   
+        - User credentials usually ends with `.onmicrosoft.com`
    
 1. `Connect-MSOLService –Credential $cred`
 
    !!! note "Note:"
-
-   - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+   
+        - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
    
 1. (Optional) Add users: 
    ```
@@ -414,12 +414,11 @@ Office configuration needs to be done in Windows Powershell
     $Protocol = "SAMLP"
     $cert="<MII..>"
     ```
-
-   !!! note "Notes:"
-
-    - [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines).
-    
-    - Replace <Excalibur url> with excalibur domain name.
+   
+    !!! note "Notes:"
+   
+        - [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines).
+        - Replace <Excalibur url> with excalibur domain name.
    
 1. Set Domain Authentication:
    ```
