@@ -376,26 +376,28 @@ https://sptest.iamshowcase.com/
 
 ### Office 365
 Office configuration needs to be done in Windows Powershell
-1. ##### [Add Office Metadata to the Excalibur](#add-service-provider-sp). 
+
+1. [Add Office Metadata to the Excalibur](#add-service-provider-sp). 
+   
     [Link to the Office metadata](https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml) found in [Azure AD docs](https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml)
 
 1. `Import-Module AzureAD`
 
     !!! note "Note:"
    
-    If a module is not installed: `Install-Module -Name "AzureAD"`
+     - If a module is not installed, install it with: `Install-Module -Name "AzureAD"`
    
 1. `$cred=get-credential`
 
    !!! note "Note:"
 
-   User credentials usually ends with `@.onmicrosoft.com`
+   - User credentials usually ends with `.onmicrosoft.com`
    
 1. `Connect-MSOLService –Credential $cred`
 
    !!! note "Note:"
 
-   This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+   - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
    
 1. (Optional) Add users: 
    ```
