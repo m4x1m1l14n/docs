@@ -389,12 +389,12 @@ Office configuration needs to be done in Windows Powershell
 1. `$cred=get-credential`
 
    !!! note "Note:"
-    User credentials usually ends with `.onmicrosoft.com`
+        User credentials usually ends with `.onmicrosoft.com`
    
 1. `Connect-MSOLService –Credential $cred`
 
    !!! note "Note:"
-    - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+        This command is part of another module, which needs to be installed: `Install-Module MSOnline`
    
 1. (Optional) Add users: 
    ```
