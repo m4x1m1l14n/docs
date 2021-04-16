@@ -1281,19 +1281,17 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 </li>
 </ol>
 <p>!!! note "Note:"</p>
-<ul>
-<li>
-<p>User credentials usually ends with <code>.onmicrosoft.com</code></p>
-</li>
-<li>
-<p><code>Connect-MSOLService –Credential $cred</code></p>
-</li>
-</ul>
+<div class="codehilite"><pre><span></span><code>    - User credentials usually ends with `.onmicrosoft.com`
+</code></pre></div>
+
+<ol>
+<li><code>Connect-MSOLService –Credential $cred</code></li>
+</ol>
 <p>!!! note "Note:"</p>
-<ul>
-<li>
-<p>This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
-</li>
+<div class="codehilite"><pre><span></span><code>    - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+</code></pre></div>
+
+<ol>
 <li>
 <p>(Optional) Add users: 
    <div class="highlight"><pre><span></span><code>New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName &quot;John Doe&quot; -FirstName John -LastName Doe
@@ -1309,18 +1307,19 @@ $MetadataUrl = &quot;&lt;Excalibur url&gt;/saml/metadata&quot;
 $Protocol = &quot;SAMLP&quot;
 $cert=&quot;&lt;MII..&gt;&quot;
 </code></pre></div></p>
-</li>
+<div class="admonition note">
+<p class="admonition-title">Notes:</p>
+<ul>
+<li><a href="#get-excalibur-idp-certificates">Certificate can be downloaded from Excalibur Dashboard</a>. Use only parts without first and last line (remove <code>-----BEGIN CERTIFICATE-----</code> and <code>-----END CERTIFICATE-----</code> lines).</li>
+<li>Replace <Excalibur url> with excalibur domain name.</li>
 </ul>
-<p>!!! note "Notes:"</p>
-<div class="codehilite"><pre><span></span><code>- [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines).
-
-- Replace &lt;Excalibur url&gt; with excalibur domain name.
-</code></pre></div>
-
-<ol>
-<li>Set Domain Authentication:
+</div>
+</li>
+<li>
+<p>Set Domain Authentication:
    <div class="highlight"><pre><span></span><code>Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Federated -PassiveLogOnUri $LogOnUrl -SigningCertificate $cert -IssuerUri $uri -LogOffUri $LogOffUrl -MetadataExchangeUri $MetadataUrl -PreferredAuthenticationProtocol $Protocol
-</code></pre></div></li>
+</code></pre></div></p>
+</li>
 </ol>
 <h5 id="other-helpful-commands">Other helpful commands:<a class="headerlink" href="#other-helpful-commands" title="Permanent link">&para;</a></h5>
 <div class="codehilite"><pre><span></span><code>- Reset Domain Authentication setting: `Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed`
