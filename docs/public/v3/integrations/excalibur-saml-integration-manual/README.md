@@ -384,20 +384,17 @@ Office configuration needs to be done in Windows Powershell
 1. `Import-Module AzureAD`
 
     !!! note "Note:"
-   
-     - If a module is not installed, install it with: `Install-Module -Name "AzureAD"`
+        If a module is not installed, install it with: `Install-Module -Name "AzureAD"`
    
 1. `$cred=get-credential`
 
    !!! note "Note:"
-   
-        - User credentials usually ends with `.onmicrosoft.com`
+    User credentials usually ends with `.onmicrosoft.com`
    
 1. `Connect-MSOLService –Credential $cred`
 
    !!! note "Note:"
-   
-        - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+    - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
    
 1. (Optional) Add users: 
    ```
@@ -426,11 +423,10 @@ Office configuration needs to be done in Windows Powershell
    ```
 
 ##### Other helpful commands:
-
-    - Reset Domain Authentication setting: `Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed`
-    - Get all domains managed by given user: `Get-MsolDomain`
-    - Get federation settings: `Get-MsolDomainFederationSettings -DomainName $dom | Format-List *`
-    - Documentation: https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline
+- Reset Domain Authentication setting: `Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed`
+- Get all domains managed by given user: `Get-MsolDomain`
+- Get federation settings: `Get-MsolDomainFederationSettings -DomainName $dom | Format-List *`
+- Documentation: https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline
 
 !!! note "Notes:"
 
