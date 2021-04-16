@@ -830,6 +830,33 @@
     Office 365
   </a>
   
+    <nav class="md-nav" aria-label="Office 365">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#add-office-metadata-to-the-excalibur-link-is-httpsnexusmicrosoftonline-pcomfederationmetadatasaml20federationmetadataxml" class="md-nav__link">
+    Add Office Metadata to the Excalibur. Link is: https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#office-configuration-needs-to-be-done-in-windows-powershell" class="md-nav__link">
+    Office configuration needs to be done in Windows Powershell
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-helpful-commands" class="md-nav__link">
+    Other helpful commands:
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
@@ -1248,8 +1275,60 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 <li>Try login using Excalibur from generated url</li>
 </ol>
 <h3 id="office-365">Office 365<a class="headerlink" href="#office-365" title="Permanent link">&para;</a></h3>
-<p>TODO:
-To be added.</p>
+<ol>
+<li>
+<h5 id="add-office-metadata-to-the-excalibur-link-is-httpsnexusmicrosoftonline-pcomfederationmetadatasaml20federationmetadataxml"><a href="#add-service-provider-sp">Add Office Metadata to the Excalibur</a>. Link is: <a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml</a><a class="headerlink" href="#add-office-metadata-to-the-excalibur-link-is-httpsnexusmicrosoftonline-pcomfederationmetadatasaml20federationmetadataxml" title="Permanent link">&para;</a></h5>
+<p>Link was found in <a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">Azure AD docs</a></p>
+</li>
+<li>
+<h5 id="office-configuration-needs-to-be-done-in-windows-powershell">Office configuration needs to be done in Windows Powershell<a class="headerlink" href="#office-configuration-needs-to-be-done-in-windows-powershell" title="Permanent link">&para;</a></h5>
+</li>
+<li>
+<p><code>Import-Module AzureAD</code></p>
+<p>If a module is not installed: <code>Install-Module -Name "AzureAD"</code></p>
+</li>
+<li>
+<p><code>$cred=get-credential</code></p>
+<p>Used credentials usually ends with <code>@.onmicrosoft.com</code></p>
+</li>
+<li>
+<p><code>Connect-MSOLService –Credential $cred</code></p>
+<p>This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
+</li>
+<li>
+<p>(Optional) Add users: <code>New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName "John Doe" -FirstName John -LastName Doe</code></p>
+</li>
+<li>
+<p>Excalibur attributes:
+    <div class="highlight"><pre><span></span><code>$dom = &quot;xclbr.com&quot;
+$uri = &quot;&lt;Excalibur url&gt;&quot;
+$LogOnUrl = &quot;&lt;Excalibur url&gt;/saml/login-post&quot;
+$LogOffUrl =&quot;&lt;Excalibur url&gt;/saml/logout&quot;
+$MetadataUrl = &quot;&lt;Excalibur url&gt;/saml/metadata&quot;
+$Protocol = &quot;SAMLP&quot;
+$cert=&quot;&lt;MII..&gt;&quot;
+</code></pre></div></p>
+<p><a href="#get-excalibur-idp-certificates">Certificate can be downloaded from Excalibur Dashboard</a>. Use only parts without first and last line (remove <code>-----BEGIN CERTIFICATE-----</code> and <code>-----END CERTIFICATE-----</code> lines). 
+Replace <Excalibur url> with excalibur domain name.</p>
+</li>
+<li>
+<p>Set Domain Authentication:
+   <div class="highlight"><pre><span></span><code>Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Federated -PassiveLogOnUri $LogOnUrl -SigningCertificate $cert -IssuerUri $uri -LogOffUri $LogOffUrl -MetadataExchangeUri $MetadataUrl -PreferredAuthenticationProtocol $Protocol
+</code></pre></div></p>
+</li>
+</ol>
+<h5 id="other-helpful-commands">Other helpful commands:<a class="headerlink" href="#other-helpful-commands" title="Permanent link">&para;</a></h5>
+<div class="codehilite"><pre><span></span><code>- Reset Domain Authentication setting: `Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed`
+- Get all domains managed by given user: `Get-MsolDomain`
+- Get federation settings: `Get-MsolDomainFederationSettings -DomainName $dom | Format-List *`
+- Documentation: https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline
+</code></pre></div>
+
+<p>!!! note "Notes":</p>
+<div class="codehilite"><pre><span></span><code>- Office is sending username, which user entered, in initial request (SAMLRequest), but Excalibur is not responding with actual user that logged in.
+- Once Domain Authentication is set it needs to be changed to `Managed` prior to any changes.
+</code></pre></div>
+
 <h3 id="google">Google<a class="headerlink" href="#google" title="Permanent link">&para;</a></h3>
 <p>TODO:
 To be added.</p>
