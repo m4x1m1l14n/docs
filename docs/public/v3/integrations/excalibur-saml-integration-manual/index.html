@@ -1261,29 +1261,39 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 <li>Try login using Excalibur from generated url</li>
 </ol>
 <h3 id="office-365">Office 365<a class="headerlink" href="#office-365" title="Permanent link">&para;</a></h3>
-<p>Office configuration needs to be done in Windows Powershell
-1. ##### <a href="#add-service-provider-sp">Add Office Metadata to the Excalibur</a>. 
-    <a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">Link to the Office metadata</a> found in <a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">Azure AD docs</a></p>
+<p>Office configuration needs to be done in Windows Powershell</p>
 <ol>
+<li>
+<p><a href="#add-service-provider-sp">Add Office Metadata to the Excalibur</a>. </p>
+<p><a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">Link to the Office metadata</a> found in <a href="https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml">Azure AD docs</a></p>
+</li>
 <li>
 <p><code>Import-Module AzureAD</code></p>
 <div class="admonition note">
 <p class="admonition-title">Note:</p>
 </div>
-<p>If a module is not installed: <code>Install-Module -Name "AzureAD"</code></p>
+<ul>
+<li>If a module is not installed, install it with: <code>Install-Module -Name "AzureAD"</code></li>
+</ul>
 </li>
 <li>
 <p><code>$cred=get-credential</code></p>
 </li>
 </ol>
 <p>!!! note "Note:"</p>
-<p>User credentials usually ends with <code>@.onmicrosoft.com</code></p>
-<ol>
-<li><code>Connect-MSOLService –Credential $cred</code></li>
-</ol>
+<ul>
+<li>
+<p>User credentials usually ends with <code>.onmicrosoft.com</code></p>
+</li>
+<li>
+<p><code>Connect-MSOLService –Credential $cred</code></p>
+</li>
+</ul>
 <p>!!! note "Note:"</p>
+<ul>
+<li>
 <p>This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
-<ol>
+</li>
 <li>
 <p>(Optional) Add users: 
    <div class="highlight"><pre><span></span><code>New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName &quot;John Doe&quot; -FirstName John -LastName Doe
@@ -1300,7 +1310,7 @@ $Protocol = &quot;SAMLP&quot;
 $cert=&quot;&lt;MII..&gt;&quot;
 </code></pre></div></p>
 </li>
-</ol>
+</ul>
 <p>!!! note "Notes:"</p>
 <div class="codehilite"><pre><span></span><code>- [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines).
 
