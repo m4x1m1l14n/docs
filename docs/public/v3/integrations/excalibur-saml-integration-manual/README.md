@@ -375,24 +375,32 @@ https://sptest.iamshowcase.com/
 1. Try login using Excalibur from generated url
 
 ### Office 365
-1. ##### [Add Office Metadata to the Excalibur](#add-service-provider-sp). Link is: https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml
-    Link was found in [Azure AD docs](https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml)
+Office configuration needs to be done in Windows Powershell
+1. ##### [Add Office Metadata to the Excalibur](#add-service-provider-sp). 
+    [Link to the Office metadata](https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml) found in [Azure AD docs](https://nexus.microsoftonline-p.com/federationmetadata/saml20/federationmetadata.xml)
 
-1. ##### Office configuration needs to be done in Windows Powershell
-   
 1. `Import-Module AzureAD`
+
+    !!! note "Note:"
    
     If a module is not installed: `Install-Module -Name "AzureAD"`
    
 1. `$cred=get-credential`
 
-    Used credentials usually ends with `@.onmicrosoft.com`
+   !!! note "Note:"
+
+   User credentials usually ends with `@.onmicrosoft.com`
    
 1. `Connect-MSOLService –Credential $cred`
 
-    This command is part of another module, which needs to be installed: `Install-Module MSOnline`
+   !!! note "Note:"
+
+   This command is part of another module, which needs to be installed: `Install-Module MSOnline`
    
-1. (Optional) Add users: `New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName "John Doe" -FirstName John -LastName Doe`
+1. (Optional) Add users: 
+   ```
+   New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName "John Doe" -FirstName John -LastName Doe
+   ```
    
 1. Excalibur attributes:
     ```
@@ -404,9 +412,12 @@ https://sptest.iamshowcase.com/
     $Protocol = "SAMLP"
     $cert="<MII..>"
     ```
+
+   !!! note "Notes:"
+
+    - [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines).
     
-    [Certificate can be downloaded from Excalibur Dashboard](#get-excalibur-idp-certificates). Use only parts without first and last line (remove `-----BEGIN CERTIFICATE-----` and `-----END CERTIFICATE-----` lines). 
-    Replace <Excalibur url> with excalibur domain name.
+    - Replace <Excalibur url> with excalibur domain name.
    
 1. Set Domain Authentication:
    ```
@@ -420,7 +431,7 @@ https://sptest.iamshowcase.com/
     - Get federation settings: `Get-MsolDomainFederationSettings -DomainName $dom | Format-List *`
     - Documentation: https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline
 
-!!! note "Notes":
+!!! note "Notes:"
 
     - Office is sending username, which user entered, in initial request (SAMLRequest), but Excalibur is not responding with actual user that logged in.
     - Once Domain Authentication is set it needs to be changed to `Managed` prior to any changes.
