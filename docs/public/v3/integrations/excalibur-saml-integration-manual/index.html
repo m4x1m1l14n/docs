@@ -1271,26 +1271,20 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 <p><code>Import-Module AzureAD</code></p>
 <div class="admonition note">
 <p class="admonition-title">Note:</p>
+<p>If a module is not installed, install it with: <code>Install-Module -Name "AzureAD"</code></p>
 </div>
-<ul>
-<li>If a module is not installed, install it with: <code>Install-Module -Name "AzureAD"</code></li>
-</ul>
 </li>
 <li>
 <p><code>$cred=get-credential</code></p>
 </li>
 </ol>
-<p>!!! note "Note:"</p>
-<div class="codehilite"><pre><span></span><code>    - User credentials usually ends with `.onmicrosoft.com`
-</code></pre></div>
-
+<p>!!! note "Note:"
+    User credentials usually ends with <code>.onmicrosoft.com</code></p>
 <ol>
 <li><code>Connect-MSOLService –Credential $cred</code></li>
 </ol>
-<p>!!! note "Note:"</p>
-<div class="codehilite"><pre><span></span><code>    - This command is part of another module, which needs to be installed: `Install-Module MSOnline`
-</code></pre></div>
-
+<p>!!! note "Note:"
+    - This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
 <ol>
 <li>
 <p>(Optional) Add users: 
@@ -1322,12 +1316,12 @@ $cert=&quot;&lt;MII..&gt;&quot;
 </li>
 </ol>
 <h5 id="other-helpful-commands">Other helpful commands:<a class="headerlink" href="#other-helpful-commands" title="Permanent link">&para;</a></h5>
-<div class="codehilite"><pre><span></span><code>- Reset Domain Authentication setting: `Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed`
-- Get all domains managed by given user: `Get-MsolDomain`
-- Get federation settings: `Get-MsolDomainFederationSettings -DomainName $dom | Format-List *`
-- Documentation: https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline
-</code></pre></div>
-
+<ul>
+<li>Reset Domain Authentication setting: <code>Set-MsolDomainAuthentication -DomainName $dom -FederationBrandName Excalibur -Authentication Managed</code></li>
+<li>Get all domains managed by given user: <code>Get-MsolDomain</code></li>
+<li>Get federation settings: <code>Get-MsolDomainFederationSettings -DomainName $dom | Format-List *</code></li>
+<li>Documentation: <a href="https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline">https://docs.microsoft.com/en-us/powershell/module/msonline/?view=azureadps-1.0#msonline</a></li>
+</ul>
 <div class="admonition note">
 <p class="admonition-title">Notes:</p>
 <ul>
