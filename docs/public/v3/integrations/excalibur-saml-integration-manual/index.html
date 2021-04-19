@@ -1276,16 +1276,18 @@ The <strong>Identity Provider Server Details</strong> window opens. Then click <
 </li>
 <li>
 <p><code>$cred=get-credential</code></p>
+<div class="admonition note">
+<p class="admonition-title">Note:</p>
+<p>User credentials usually ends with <code>.onmicrosoft.com</code></p>
+</div>
 </li>
-</ol>
-<p>!!! note "Note:"
-        User credentials usually ends with <code>.onmicrosoft.com</code></p>
-<ol>
-<li><code>Connect-MSOLService –Credential $cred</code></li>
-</ol>
-<p>!!! note "Note:"
-        This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
-<ol>
+<li>
+<p><code>Connect-MSOLService –Credential $cred</code></p>
+<div class="admonition note">
+<p class="admonition-title">Note:</p>
+<p>This command is part of another module, which needs to be installed: <code>Install-Module MSOnline</code></p>
+</div>
+</li>
 <li>
 <p>(Optional) Add users: 
    <div class="highlight"><pre><span></span><code>New-MsolUser -UserPrincipalName john@domain.com -ImmutableId john -DisplayName &quot;John Doe&quot; -FirstName John -LastName Doe
