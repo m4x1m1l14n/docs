@@ -712,7 +712,7 @@ For more information about Peer verification, please see following documentation
 
 ### Tutorial
 
-After successful first registration, the tutorial shows up. It provides a quick guide where to find  Scanner, Lock/Unlock session, Sesion history and Settings. Tutorial is closed when all steps are done or by clicking on the X button. If the user closes the tutorial on any step, the tutorial shows up again after successful action.
+After successful first registration, the tutorial shows up. Tutorial provides a quick guide where to find Scanner to scan QR; how Lock/Unlock session; How to check Session history; Settings. Tutorial ends when all steps are done or by clicking on the X button. If the user closes the tutorial sooner then it ends, the tutorial shows up again after successful action and continues on.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
