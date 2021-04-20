@@ -706,7 +706,7 @@ Pre viac informácii o Peer verifikácii si pozrite nasledujúcu dokumentáciu:
 
 ### Tutoriál
 
-Po úspešnej prvej registrácii sa zobrazí tutoriál. Poskytuje rýchlu príručku, kde nájdete skener, reláciu uzamknutia / odomknutia, históriu relácii a nastavenia. Tutoriál je ukončený po vykonaní všetkých krokov alebo ak kliknutím na tlačidlo X. Ak používateľ v ktoromkoľvek kroku tutoriál zavrie, po úspešnej akcii sa tento tutoriál znova zobrazí.
+Po úspešnej prvej registrácii sa zobrazí tutoriál. Tutoriál poskytuje rýchlu príručku, kde nájdete skener; ako uzamknúť / odomknúť reláciu; ako skontrolovať históriu relácii; nastavenia. Tutoriál je ukončený po vykonaní všetkých krokov alebo ak kliknutím na tlačidlo X. Ak používateľ zavrie tutoriál skôr ako skončí, po úspešnej akcii sa tento tutoriál znova zobrazí a pokračuje ďalej.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
