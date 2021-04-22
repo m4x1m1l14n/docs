@@ -48,7 +48,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/E2ASrD2rPS8" >NLA RDP SSMS</a></td><td>Login to target via trusted AD /NLA/</td></tr>
 </table>
 
-## Application
+## Token
 
 <table class="center">
 <tr><th>Video</th><th>Description</th></tr>
@@ -58,7 +58,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/COn1VctxZr4" >Reset PIN</a></td><td>How to reset PIN</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/2q1-orXWLv4" >Show Password</a></td><td>How to show password on token</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/vm1M-aMi1z8" >Home geofences</a></td><td>How to set Home geofence</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jWtbI39Q0vA" >Mock location</a></td><td>How Excalibur Token prevents user from mocking (fake) it's location to manipulate sessions.</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jWtbI39Q0vA" >Disabling sessions manipulation when a location mock is detected</a></td><td>How Excalibur Token turns off sessions manipulation when a location mock is detected.</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jv_LWK-8mjg" >Rooted device detection</a></td><td>Video shows how Excalibur Token detects rooted device</td></tr>
 </table>
 
