@@ -41,14 +41,14 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Ze3D0nAmQi4" >PAM details</a></td><td>How to check detail of the PAM resource</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/55GiJztBujs" >PAM keyword search</a></td><td>How to search keyword in PAM session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/YUZr310D1q0" >PAM session recording & review</a></td><td>How to record & review executed PAM session</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/qs-1IaQ0xKw" >PAM upload download</a></td><td>How to upload / download file via RDP PAM session</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/qs-1IaQ0xKw" >PAM filetransfer</a></td><td>How to upload / download file via RDP PAM session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/ne5aBwD8vb8" >HTTP Proxy Slovensko SK (ToDo)</a></td><td>HTTP proxy target Slovensko.sk, used smartcard for login to private zone</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jTkSZjY7DCk" >HTTP Proxy SWIFT full version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/GTMqGW5sNKo" >HTTP Proxy SWIFT short version</a></td><td>HTTP proxy target SWIFT, Login, recorded session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/E2ASrD2rPS8" >NLA RDP SSMS</a></td><td>Login to target via trusted AD /NLA/</td></tr>
 </table>
 
-## Application
+## Token
 
 <table class="center">
 <tr><th>Video</th><th>Description</th></tr>
@@ -58,7 +58,8 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/COn1VctxZr4" >Reset PIN</a></td><td>How to reset PIN</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/2q1-orXWLv4" >Show Password</a></td><td>How to show password on token</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/vm1M-aMi1z8" >Home geofences</a></td><td>How to set Home geofence</td></tr>
-<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/i2rGlg-f21I" >Mock location</a></td><td>Demonstration if device has mock location</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jWtbI39Q0vA" >Disabling sessions manipulation when a location mock is detected</a></td><td>How Excalibur Token turns off sessions manipulation when a location mock is detected.</td></tr>
+<tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/jv_LWK-8mjg" >Rooted device detection</a></td><td>Video shows how Excalibur Token detects rooted device</td></tr>
 </table>
 
 <script>
