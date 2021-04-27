@@ -2,7 +2,7 @@
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
-## MFA Section
+## Multi Factor Authentication (MFA)
 
 
 <table class="center">
@@ -30,7 +30,7 @@
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/anXcKLLz-kk" >Login without scanning QR code</a></td><td>Login without scanning QR code</td></tr>
 </table>
 
-## PAM section
+## Privileged Access Management (PAM)
 
 <table class="center">
 <tr><th>Video</th><th>Description</th></tr>

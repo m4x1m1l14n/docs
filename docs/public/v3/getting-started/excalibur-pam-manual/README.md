@@ -1,4 +1,4 @@
-# PAM Manual
+# PAM manual
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
@@ -112,7 +112,7 @@ All PAM sessions are by default recorded. By hovering over specified session, th
      </div>
 </p>
 
-Click on the :octicons-play-16: button to play the recorded session on browser.
+Click on the :octicons-play-16: button to play the recorded session using web browser.
 
 
 ## RemoteApps 
@@ -289,7 +289,7 @@ Notice the separated Domain and Username fields - do not enter the
 domain name in the username field - always use the separate input
 elements
 
-Description how to configure the RDP PAM is in [Excalibur PAM - RDP connection setup](../../setup/excalibur-pam-rdp-connection-setup/) manual
+RDP PAM configuration description can be found in [Excalibur PAM - RDP connection setup](../../setup/excalibur-pam-rdp-connection-setup/) manual
 
 #### VNC type
 
@@ -502,7 +502,7 @@ Excalibur PAM provides an option to see activity of another user during the user
 
 ### How to transfer file (SSH example) 
 
-PAM resources provide an option to transfer files. If file transfer is needed, Enable sftp has to be ticked and File browser root directory has to be setup
+PAM resources provide an option to transfer files. If file transfer is needed, <b>Enable sftp</b> has to be ticked and <b>File browser root directory</b> has to be setup.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -512,7 +512,7 @@ PAM resources provide an option to transfer files. If file transfer is needed, E
      </div>
 </p>
 
-Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the :octicons-gear-16: button and panel on the left side shows up..
+Launch the desired SSH application, and the connection is opened in a new tab. At the top of the application session’s tab is the setting bar. Click on the :octicons-gear-16: button and panel on the left side shows up.
 
 <p>
   <div class="lightgallery" style="text-align:center;">

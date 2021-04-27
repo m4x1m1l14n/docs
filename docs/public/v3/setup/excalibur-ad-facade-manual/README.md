@@ -1,10 +1,10 @@
-# Active Directory Facade Manual
+# Active Directory Facade manual
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
-## Introduction 
+## Introduction
 
-### Glossary 
+### Glossary
 
 This document uses the following terms:
 
@@ -24,7 +24,7 @@ This document uses the following terms:
   <tr><td><b>OU</b></td><td>Organizational Unit</td></tr>
 </table>
 
-### Overview 
+### Overview
 
 Excalibur Active Directory Facade (Excalibur AD Facade) is one of Excalibur product components, which is deeply integrated into Active Directory (AD), through LDAP v3 protocol and Microsoft Directory Replication Service (DRS) Remote Protocol.
 

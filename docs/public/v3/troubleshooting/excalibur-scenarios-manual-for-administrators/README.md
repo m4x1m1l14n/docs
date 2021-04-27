@@ -58,7 +58,7 @@ Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.getexcali
 ### Run and initialization of application
 
 !!! attention
-    **After installation is necessary to initialize mobile phone /token/ for Excalibur.**
+    **After installation, it is necessary to initialize mobile phone /token/ for Excalibur.**
 
 #### How to run and initialize Excalibur application
 
@@ -349,7 +349,7 @@ Unlock option is only available at the location of last performed login. In case
 
 ### How to install Excalibur client
 
-Installation packages are delivered as .msi files for 32 and 64 bit version of Windows.To install Excalibur client on computer, follow steps in [Excalibur Client Installation Manual](../../setup/excalibur-client-installation-manual/README.md)  
+Installation packages are delivered as .msi files for 32 and 64 bit version of Windows. To install Excalibur client on computer, follow steps in [Excalibur Client Installation Manual](../../setup/excalibur-client-installation-manual/README.md)  
 
 ### How to minimize/maximize client
 
@@ -361,30 +361,30 @@ On the bottom bar on the right side, the Excalibur logo is located. It represent
 
 ### How to select connection
 
-Next the connectivity icon is connection selector. 
+Next to the connectivity icon, there is selector.
 
-1.  Hoover with mouse over selector
+1.  Hoover with mouse over connection selector
 2.  Select preferred connection
-  1.  LAN - If you have connected fibre cable, then this connection is preferred.
-  2.  Wifi - If you wish to use Wifi, unplug cable and select wifi connection. Please chceck that your computer has internet coonection via wifi
-  3.  VPN - If Cisco Anyconnect is installed on your computer, then you have option to select this connection. If you selecct it, the Cisco Anyconnect window shows up.
+  1.  LAN - more preferred option over WiFi, due to stability and speed.
+  2.  WiFi - less preferred option over LAN, due to stability and speed.
+  3.  VPN - If Cisco AnyConnect is installed on your computer, then you have option to select this connection. If you select it, the Cisco AnyConnect window shows up.
 3.  Client should be connected via selected connection.
 
 ### How to select language
 
-Excalibur client allows switch between Slovak and English language. To switch between languages, follow steps:
+Excalibur client allows switching between Slovak and English language. To switch between languages, follow steps:
 
 1.  Hover with mouse over EN/SK icon.
 2.  Select required language.
 
 ### How to select keyboard language input
 
-Excalibur client allows switch between Slovak and English keyboard language input. To switch between languages, follow steps:
+Excalibur client allows switching between Slovak and English keyboard language input. To switch between languages, follow steps:
 
 1.  Hover with mouse over ENG/SLK icon in rectangle.
 2.  Select required language input.
 
-### How to use Help in Excalibur Client.
+### How to use Help in Excalibur Client
 
 In the right bottom corner, the question mark in circle is located. To display Help, follow steps:
 
@@ -400,10 +400,10 @@ The version of Excalibur Client is displayed in the center bottom of Excalibur C
 
 Logs are stored in log folder. To get logs, follow steps:
 
-1.  Navigate to folder: C:\Program Files\Excalibur Enterprise\logs
+1.  Navigate to folder: `C:\Program Files\Excalibur Enterprise\logs`
 2.  There are logs stored in txt files.
 
-## Dashboard 
+## Dashboard
 
 ### Login to Dashboard
 
@@ -415,7 +415,7 @@ Excalibur provides an option for login to the user's interface / Dashboard.
 2.  After Dashboard login screen loading, scan QR code with initialized token and provide required factors
 3.  After login you will be redirected to user account
 
-#### How to register from dashboard 
+#### How to register from dashboard
 
 1.  For registration from dashboard type to web browser the address: “addressofyourdashboard/register”
 2.  Type your credentials in format: Domain\\username

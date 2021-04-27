@@ -4,7 +4,7 @@
 
 Excalibur slúži ako bezpečnostný token pre autentifikáciu bez hesiel. Používa váš mobilný telefón na overenie autentifikačných faktorov ako je poloha, PIN kód, odtlačok prsta, Face ID, atď.
 
-Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese [https://getexcalibur.com/get](https://getexcalibur.com) (v päte stránky) a pokračujte na krok 2. [Registrácia](./#registracia)
+Aby ste mohli používať Excalibur musíte si najprv nainštalovať mobilnú aplikáciu Excalibur. Aplikáciu nájdete na adrese [https://getexcalibur.com/get](https://getexcalibur.com) (v päte stránky). Po úspešnej inštalácií pokračujte na krok 2. [Registrácia](./#registracia)
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -618,7 +618,7 @@ Nasledujúce funkcie sú obmedzené:
 2.  Nastavenie domácej polohy je blokované. 
 
 !!! warning "Výstraha"
-    Pokiaľ vidíte tento informačný dialóg, skontrolujte si zariadenie prosím.
+    Pokiaľ vidíte tento informačný dialóg, skontrolujte si prosím zariadenie.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -636,7 +636,7 @@ Nasledujúce funkcie sú obmedzené:
 Keď je zariadenie rootnuté alebo je jeho integrita zmenená, aplikácia zobrazí informačný dialóg. Aplikácia v tomto prípade obmedzí mapové služby, ako sú nastavenie domácej lokácie z telefónu, a používateľ taktiež nevidí svoju aktuálnu polohu na mape. Ostatné funkcie sú povolené.
 
 !!! warning "Výstraha"
-    Pokiaľ vidíte tento informačný dialóg, skontrolujte si zariadenie prosím. Vaše dáta môžu byť poškodené!!
+    Pokiaľ vidíte tento informačný dialóg, skontrolujte si prosím zariadenie. Vaše dáta môžu byť poškodené!!
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -690,7 +690,7 @@ V prípade, že je potrebné overiť vášho kolegu aplikáciou Excalibur, aby s
 
 !!! info
     ### Peer verifikácia
-    Overenie kolegom je špeciálny typ akcie kedy dvaja kolegovia potvrdia akciu ich kolegu a može byť použitá pre každý Typ Excalibur akcie.
+    Peer verifikácia je overenie kolegom. Jedná sa o špeciálny typ akcie, kedy dvaja kolegovia potvrdia akciu iného kolegu. Peer verifikácia može byť použitá pre každý typ Excalibur akcie.
 
 Pre viac informácii o Peer verifikácii si pozrite nasledujúcu dokumentáciu:
 

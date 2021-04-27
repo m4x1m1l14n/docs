@@ -1,4 +1,4 @@
-# EXC USER README EN
+# User README
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 

@@ -84,7 +84,7 @@ Prerequisities:
 1.  Domain account
 2.  Password
 
-1.  Type on browser <b>https://<span></span>yourdomain/register</b> to visit registration page. 
+1.  Type on browser <b>https://<span></span>yourdomain/register</b> to visit registration page
 2.  Fill in your username in shape DOMAIN\username, password and click “Submit”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
 4.  Confirm registration on your phone by clicking “OK”

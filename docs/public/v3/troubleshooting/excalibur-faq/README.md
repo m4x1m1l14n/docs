@@ -4,11 +4,11 @@
 
 ## Introduction
 
-### What is Excalibur and what is it for? 
+### What is Excalibur and what is it for?
 
 Excalibur replaces passwords with your smartphone. Thus it becomes your universal digital key that allows a simple, but strong Multi-factor authentication and authorization of events in your company’s existing IT infrastructure.
 
-### What is an authentication factor? 
+### What is an authentication factor?
 
 The aim of Multi-factor authentication is to clearly verify an identity of a user by means of various mutually independent information (factors) that identifies a user. These information are called authentication factors and their best-known examples are e.g. password or PIN. There are several **types of authentication** factors, usually divided by means and form of user identification, and these are:
 
@@ -39,7 +39,7 @@ In addition to the above, Excalibur integrates McAfee Drive Encryption, **where 
 
 ## Installation
 
-### What do I need to start using Excalibur? 
+### What do I need to start using Excalibur?
 
 **If you are an end-user**, to start using Excalibur you need Excalibur mobile application that you need to initialize (register) for use with Excalibur in your company. After successful initialization (registration), you can sign with Excalibur to all systems your company supports.
 
@@ -51,7 +51,7 @@ If you are unsure or you don’t have Excalibur mobile application installed, p
 
 Also, all Excalibur components must be installed and configured for you by your system administrator in all environments and applications (Windows, VPN, web applications, etc.) where you want to log in with Excalibur.
 
-**See also**:         
+**See also**:
 
 [How do I know if my company supports registration through Excalibur?](#how-do-i-know-whether-my-company-supports-excalibur-login)
 
@@ -77,11 +77,11 @@ To start using Excalibur you need the Excalibur mobile application, which you'll
 
 If you have any doubts about the availability of the Excalibur in your company, please contact your system administrator, who can install all necessary components either locally or remotely.
 
-**See also**:         
+**See also**:
 
 [How do I know if I have Excalibur installed on your devices?](#how-do-i-know-if-i-have-excalibur-installed-on-my-devices)
 
-[How to install Excalibur on a smartphone?](#how-do-i-install-excalibur-on-my-smartphone) 
+[How to install Excalibur on a smartphone?](#how-do-i-install-excalibur-on-my-smartphone)
 
 [How to install Excalibur to your computer?](#how-do-i-install-excalibur-to-my-computer)
 
@@ -95,7 +95,7 @@ On your Windows computer, you can check installed programs, among which you shou
 
 **On a smartphone**, you can find Excalibur among installed applications either in Settings under Apps or Applications or under Installed Apps in a respective official app store according to your platform.
 
-**See also**:         
+**See also**:
 
 [How do I know if my company supports registration through Excalibur?](#how-do-i-know-whether-my-company-supports-excalibur-login)
 
@@ -111,17 +111,17 @@ The mobile application can ask for runtime permissions necessary for its proper
 
 In addition to runtime permissions, you may be entitled to invite applications to enable some services on your phone, such as obtaining a position with high accuracy or asked to update some components such as the OS PlayServices in the case of Android OS.
 
-**See also**:        
+**See also**:
 
 [How do I know if I have Excalibur installed on your devices?](#how-do-i-know-if-i-have-excalibur-installed-on-my-devices)
 
 [How to register?](#how-do-i-register)
 
-### How do I install Excalibur to my computer? 
+### How do I install Excalibur to my computer?
 
 Client interface (Excalibur Client) user does not install itself. If you can not see Excalibur full-screen login screen or registration QR code in the corner of the standard login screen, contact your system administrator, who can install Excalibur remotely or locally from the installation package.
 
-**See also**:         
+**See also**:
 
 [How do I know if I have Excalibur installed on your devices?](#how-do-i-know-if-i-have-excalibur-installed-on-my-devices)
 
@@ -141,13 +141,13 @@ If you are not sure / do not have the Excalibur mobile application installed, pl
 
 In the mobile application you will be asked to provide all authentication factors according to your company's security policy required for registration. After successful registration in your Excalibur mobile application, your company name will be added to the "Settings". If the connection on your phone is working and Excalibur server is available, then the connection indicator (right of the company name) should be green.
 
-### How do I log into a computer, web, or RDP? 
+### How do I log into a computer, web, or RDP?
 
 **For logging in a registered user, simply scan the QR code by your phone with initialized Excalibur mobile application and then provide all authentication factors** that the application will require based on company security policies for login. Verification of factors may require enabling verification related services such as permission to turn on location or position acquisition.
 
 Your mobile application informs you about successful login. If an error occurs, click on "More info" for more information. This will open a help with a description of the error.
 
-### How do I log in without an internet connection? 
+### How do I log in without an internet connection?
 
 The administrator has the option to enable offline Excalibur login security policy. If you have enabled offline login and your computer or phone is having issues with an Internet connection or Internet connection is currently not available, Excalibur will allow you to **log in using offline One-Time Password (OTP)**.
 
@@ -155,7 +155,7 @@ Authentication begins with a standard QR code scan using Excalibur mobile applic
 
 Offline login has several limitations. The main limitation is that the **first offline login is possible to realize only after the first successful online login**. Therefore, please try online login immediately after successful registration with a stable Internet connection of phone and computer. OTP has a limited validity and is valid only for one offline login to your account. OTP validity timer is shown in the Excalibur mobile application. In the mobile application, you will not see your current online session (connection) immediately after logging in, as is the case with online login, but only after the computer and the phone connect to the Internet and synchronize their status with company Excalibur server.
 
-### How do I log out / lock a computer? 
+### How do I log out / lock a computer?
 
 Active session (login) can be locked or terminated remotely from a mobile application. **The session is created by logging in to your computer and expires by signing out or by computer shutdown**. For online login, the session on your phone appears immediately after a successful login. For offline login, session appears after your computer and phone connect and synchronize with your company Excalibur server. For a quick overview and access, your active sessions appear in the notification.
 
@@ -197,7 +197,7 @@ As soon as you re-register (on another phone), the original registration will au
 
 Excalibur Dashboard is a User management console where every User registered to Excalibur may see **his / hers own Actions and Sessions**. On the top of that Excalibur **Administrator** may use Dashboard for monitoring purposes, to view User's activity, set rules and security policies for Users, set geofences and many more.
 
-For detailed information about Dashboard please see **Excalibur Administrator Dashboard Manual** or **Excalibur User Dashboard Manual** documents.
+For detailed information about Dashboard please see [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md) or [Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md) documents.
 
 ### How to change language in application?
 
@@ -215,7 +215,7 @@ Application has an option: Running on the background. If this option is enabled,
 
 In case, that Excalibur CPUI was not loaded properly from suspend, try suspend PC Client and resume it again. Excalibur CPUI should be loaded properly. If the problem with Excalibur CPUI still persists, contact the administrator please.
 
-### What is the Excalibur PAM? 
+### What is the Excalibur PAM?
 
 Excalibur PAM (Privileged Access Management) provides **web-based zero-trust** access to Enterprise resources. Zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser or native client utilizing a well-known protocol such as RDP. The client machine doesn’t get access to the internal network.
 
@@ -282,7 +282,7 @@ Open the Settings menu (or simply type Windows key + I). Go to Accounts > Sign-i
     The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
     
 1.  Open the Local Group Policy Editor.
-2.  In the left panel of Local Group Policy Editor, navigate to the location: **Computer Configuraion** > **Windows Components** > **Biometrics**. 
+2.  In the left panel of Local Group Policy Editor, navigate to the location: **Computer Configuration** > **Windows Components** > **Biometrics**. 
 3.  In the right panel of Biometrics in Local Group Policy Editor, double click/tap on the **Allow the use of biometrics** policy to edit it. 
 4.  To Disable Use of Windows Hello Biometrics, select (dot) Disabled, click/tap on OK.
 5.  When finished, you can close the Local Group Policy Editor.
@@ -318,7 +318,7 @@ If You do not see option in Settings, use the Local Group Policy Editor.
     The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
     
 1.  Open the Local Group Policy Editor.
-2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuraion** > **Windows Components** > **Windows Logon Options**. 
+2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuration** > **Windows Components** > **Windows Logon Options**. 
 3.  In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the **Sign-in and lock last interactive user automatically after a system-initiated restart** policy to edit it. 
 4.  To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.
 5.  When finished, you can close the Local Group Policy Editor.
@@ -341,8 +341,8 @@ If You do not see option in Settings, use the Local Group Policy Editor.
     The Local Group Policy Editor is only available in the Windows 10 Pro, Enterprise, and Education editions.
     
 1.  Open the Local Group Policy Editor.
-2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuraion** > **Windows Components** > **Windows Logon Options**. 
-3.  In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the **Configure the mode of automatically signing in and locking last interactive user after a restart or cold boot** policy to edit it. 
+2.  In the left panel of Local Group Policy Editor, navigate to the location : **Computer Configuration** > **Windows Components** > **Windows Logon Options**. 
+3.  In the right panel of Windows Logon Options in Local Group Policy Editor, double click/tap on the **Configure the mode of automatically signing in and locking last interactive user after a restart or cold boot** policy to edit it.
 4.  To Disable Use of Autologon after update and reboot, select (dot) Disabled, click/tap on OK.
 5.  When finished, you can close the Local Group Policy Editor.
 6.  Restart computer to apply settings.
@@ -415,15 +415,15 @@ Then second rules are used as first.
 
 For further information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-### I miss session on token when I am logged manually
+### I miss session on token when I am logged in manually
 
-Excalibur processes logining/sessions in two ways. Online, OTP and Tokenless login are processed continually during a day. User sees a session on the token. Manual logins are delayed and processed in Night mode between 3:00-4:00 am. Due to this reason, User does not see a session on token after manual login. After the next successful online login, the session is displayed on token. If you wish to process a manual session at another time, launch the Night mode.  
+Excalibur stores sessions in two ways. Online, OTP and Tokenless logins are processed continuously during a day. User sees a session on the token. Manual logins are delayed and processed in night mode between 3:00-4:00 am. Due to this reason, user does not see a session on token after manual login. After the next successful online login, the session is displayed on token. If you wish to process a manual session at another time, launch the night mode.
 
 For further information read: [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 ### I see the same sessions on token
 
-Sometime may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after seven days or you can try launch the Night mode. If Night mode does not help, wait a few days that Excalibur closes invalid sessions.
+Sometime may happen that a token displays the same sessions with an online or lock indicator. It can indicate that sessions were not correctly processed. Excalibur automatically closes expired sessions after seven days or you can try launch the night mode. If night mode does not help, wait a few days that Excalibur closes invalid sessions.
 
 For further information read: [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
@@ -437,13 +437,13 @@ For further information read:
 
 [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-### Unsuccessfull Tokenless login on local account
+### Unsuccessful Tokenless login on local account
 
 Excalibur works with unique AD attributes in the user's account such as email, name. In case that local accounts on PC's were created with the same name but different passwords, Excalibur can't determine the account, because it misses the email attribute
 
-### Unsuccessfull login to Dasboard
+### Unsuccessful login to Dashboard
 
-Login to the dashboard is allowed with online token only. After scanning the login QR, you are informed that login to the dashboard with OTP code is not supported. If you perform online login /Token shows successfully logged/ And you still are not logged into Dashboard, please refresh the webpage on your browser. 
+Login to the dashboard is allowed with online token only. After scanning the login QR, you are informed that login to the dashboard with OTP code is not supported. If you perform online login /Token shows successfully logged/ And you still are not logged into Dashboard, please refresh the webpage on your browser.
 
 ## Further materials
 
