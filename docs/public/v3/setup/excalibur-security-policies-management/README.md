@@ -28,7 +28,7 @@ Required steps to assign policy:
 
 1.  **Create policy** - Described in this document
 
-2.  **Greate a User group with users** - Desribed in [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+2.  **Greate a User group with users** - Described in [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 3.  **Assign policy to User group** - Described in this document
 
@@ -305,7 +305,7 @@ Once done with creating a new Security policy click on the **Save** button, a p
 
 ###  How to create copy of policy
 
-The simplest way how to create policies with the same settings is to create a copy of the policy. Excalibur dashboard provides the option to create a copy of policy if it is needed. If you want to make a copy of the policy, hover with mouse cursor over selected policy and click on ![](images/image17.png)  button. Set the new name of policy and save it.
+The simplest way how to create policies with the same settings is to create a copy of the policy. Excalibur dashboard provides the option to create a copy of policy, if it is needed. If you want to make a copy of the policy, hover with mouse cursor over selected policy and click on ![](images/image17.png) button. Set the new name of policy and save it.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -377,7 +377,7 @@ Excalibur has an option to disable any action when it is needed. For instance: W
 
 ###  Security policy history 
 
-Administrator may also review all changes of policy from the History tab. All administrators can see there a name of the person who made a change, timestamp and changes of rules.
+Administrator may also review all changes of policy from the **history** tab. Administrators can see there, person who made the change, timestamp and changed rule.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -411,7 +411,7 @@ Administrator may also see a list of already assigned groups and if needed, admi
 
 Administrator may assign a group of users and also to select multiple groups at the same time. To confirm selection, click on the Add button.
 
-Groups are managed in the “Groups section” and for more information please read Excalibur Dashboard Administrator Manual.
+Groups are managed in the “Groups section”, for more information please read [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md).
 
 ## Further materials
 

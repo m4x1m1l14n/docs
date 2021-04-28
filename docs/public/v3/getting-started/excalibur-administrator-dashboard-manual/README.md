@@ -139,7 +139,7 @@ Dashboard functionality is organized into logical sections to make navigation ea
   </ul></div>
 </div>
 
-At the bottom next to the Login button there is a countdown timer. User is logged out after 15 minutes of inactivity.
+There is a countdown timer, located at the bottom, next to the Login button. User is logged out after 15 minutes of inactivity.
 
 ## General
 ### Overview 
@@ -655,7 +655,7 @@ By clicking on the + button on the top right corner, Administrator can create PA
 <tr><td>Hostname</td><td>IP or hostname</td></tr>
 <tr><td>Port</td><td>Range 0 - 65535</td></tr>
 <tr><td>Recording time limit</td><td>Duration how long the session has to be stored</td></tr>
-<tr><td>Tresk</td><td>Select Tresk if you wish to create security tunel</td></tr>
+<tr><td>Tresk</td><td>Select Tresk if you wish to create secure tunnel</td></tr>
 </table> 
 
 For detailed information about PAM resources please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md). 
@@ -1063,7 +1063,7 @@ Incidents page lists all registered Incidents in Excalibur. By clicking on an in
 
 Configuration for sending email consists of following steps:
 
-​1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
+​1. Create SMTP configuration used for sending emails - Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
 ​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 
@@ -1222,7 +1222,7 @@ Most common interactions with Logger are analyzing action flows. Those flows are
 
 Configuration for sending email consists of following steps:
 
-1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
+1. Create SMTP configuration used for sending emails - Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
 ​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 
@@ -1266,7 +1266,7 @@ History tab shows a list of email notifications sent.
 
 Configuration for sending email consists of following steps:
 
-​1. Create SMTP configuration used for sending emails- Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
+​1. Create SMTP configuration used for sending emails - Chapter [Configurations](../../getting-started/excalibur-administrator-dashboard-manual/README.md#configuration-in-progress)
 
 ​2. Create notification definition, which includes recipients (group of users) - Chapter [Notification](../../getting-started/excalibur-administrator-dashboard-manual/README.md#notifications-in-progress)
 

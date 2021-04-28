@@ -6,7 +6,7 @@ Welcome to Excalibur documentation. This section contains documents that address
 
 Before the start, make sure that you have installed Excalibur on your phone and computer. If not, install them or ask your administrator to install client to your computer.
 
-**User Manual** provides guide to register a user, work with the Excalibir as well as a description of Excalibur Token functionalities. 
+**User Manual** provides guide to register a user, work with the Excalibur as well as a description of Excalibur Token functionalities.
 
 **User Dashboard Manual** provides guide to review user's activity and access to PAM resources.
 

@@ -123,17 +123,19 @@ You will be prompted to confirm your action:
 
 
 ## Configurations
+You can find here manuals for configuring Excalibur SAML IDP with a few SPs.
+Excalibur IDP should work with any standard SAML Service Providers, but we <ins>cannot</ins> actively test and maintain all SAML Service Providers implementations.
+Supported services have configuration manual here.
+If something is not right, outdated, or you need our help, you can contact us at <xclbr@xclbr.com>
+
 #### Supported services:
 - [Fortinet Fortigate](#fortigate-configuration)
 - [Pulse Secure](#pulse-configuration)
 - [Cisco ASA](#cisco-asa-configuration)
-- [Office 365](#office-365)
-- [Google](#google)
 - [Alliance Web Platform (SWIFT)](#alliance-web-platform-swift)
 - [RSA SAML Test Service Provider configuration](#rsa-saml-test-service-provider-configuration)
-
-Excalibur as SAML Identity Provider should also work with all standard SAML Service Providers, but we <ins>do not</ins> actively test and maintain it to stay it that way.
-All of the supported services will also have configuration manual here.
+- [Office 365](#office-365)
+- [Google](#google)
 
 ### Fortigate configuration
 Resources:  

@@ -1,4 +1,4 @@
-# User Dashboard Manual
+# User Dashboard manual
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
@@ -20,7 +20,7 @@ In spite of the fact that User might have a multiple User roles, everyone who is
 
 <img align="center" src="images/image12.png" style="margin:0 auto; display: block;">
 
-In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the user. Each Role implies its own range of capabilities available in the Dashboard.There are 4 different pages User may choose:
+In Dashboard User Interface (UI) in the top left corner, there is a drop-down menu to choose among different User Roles assigned to the user. Each Role implies its own range of capabilities available in the Dashboard. There are 4 different pages User may choose:
 
 <table class="center">
   <tr><th>Section</th><th>Description</th></tr>

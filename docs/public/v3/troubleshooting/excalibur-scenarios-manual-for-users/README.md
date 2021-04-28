@@ -10,14 +10,14 @@ This document is like a pilot manual. It describes step by step how to use Excal
 
 For full use of Excalibur, you need to have Excalibur Enterprise installed on your phone. The application is available for Android and iOS mobile platforms that can be downloaded from Google Play and Apple Store. Supported versions of mobile platform are Android 5.0 and up and iOS 9 and up. Recommended version of Android is Android 6.0 due to fingerprint support.
 
-Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.getexcalibur.com](https://getexcalibur.com/), scroll down and click on required platform you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.
+Open your mobile browser (Chrome, Safari, Opera, etc.) and type [www.getexcalibur.com](https://getexcalibur.com/), scroll down and click on required platform, you will be automatically redirected to Google Play or Apple Store to download the latest version of Excalibur application, or open store, find Excalibur application and install it.
 
 ## Installation of Excalibur application
 
 #### How to install application from web browser
 
-1.  Type to browser [www.getexcalibur.com](https://getexcalibur.com/) 
-2.  Select required platform 
+1.  Type to browser [www.getexcalibur.com](https://getexcalibur.com/)
+2.  Select required platform
 3.  Click on “Install” button and install application
 4.  Click on “Open” button to run application
 
@@ -58,7 +58,7 @@ Open your mobile browser / Chrome, Safari, Opera, etc. / and type [www.getexcali
 ### Run and initialization of application
 
 !!! attention
-    **After installation is necessary to initialize mobile phone /token/ for Excalibur.**
+    **After installation is necessary to initialize mobile phone (token) for Excalibur.**
 
 #### How to run and initialize Excalibur application
 
@@ -142,7 +142,7 @@ version.
 
 #### App theme
 
-Excalibur application provides an option to set the theme of Application. By default, theme is preset by device's mode. You can choose between device or dark and light theme
+Excalibur application provides an option to set the theme of Application. By default, theme is preset by device's mode. You can choose between device or dark/light theme
 
 ##### How to change app theme
 
@@ -348,6 +348,9 @@ Unlock option is only available at the location of last performed login. In case
 
 ### How to install Excalibur client
 
+<!---
+TODO nechceme tu dat nejaky odkaz alebo obrazky, bo na nieco mame tutorialy?
+-->
 To install Excalibur client on your computer, please ask your administrator
 
 ### How to minimize/maximize client
@@ -362,11 +365,15 @@ On the bottom bar on the right side, the Excalibur logo is located. It represent
 
 Next the connectivity icon is connection selector. 
 
+<!---
+TODO nejake zmysluplnejsie commenty tu - take ako v excalibur-scenarios-manual-for-administrators?
+-->
+
 1.  Hoover with mouse over selector
 2.  Select preferred connection
   1.  LAN - If you have connected fibre cable, then this connection is preferred.
-  2.  Wifi - If you wish to use Wifi, unplug cable and select wifi connection. Please chceck that your computer has internet coonection via wifi
-  3.  VPN - If Cisco Anyconnect is installed on your computer, then you have option to select this connection. If you selecct it, the Cisco Anyconnect window shows up.
+  2.  WiFi - If you wish to use WiFi, unplug cable and select WiFi connection. Please check that your computer has internet coonection via WiFi
+  3.  VPN - If Cisco AnyConnect is installed on your computer, then you have option to select this connection. If you select it, the Cisco AnyConnect window shows up.
 3.  Client should be connected via selected connection.
 
 ### How to select language

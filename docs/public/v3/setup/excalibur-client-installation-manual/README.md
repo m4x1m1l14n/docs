@@ -1,4 +1,4 @@
-# Client Installation Manual
+# Client Installation manual
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
