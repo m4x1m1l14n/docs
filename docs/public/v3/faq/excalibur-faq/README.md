@@ -447,7 +447,7 @@ Login to the dashboard is allowed with online token only. After scanning the log
 
 ### Why do I have to enable GPS / device location?
 
-Excalibur evaluates Location as one of the factors for all actions, whereby no collecting of location is performed in the background.  
+Excalibur evaluates Location as one of authentication factors for all actions, whereby no collecting of location is performed in the background.  
 
 ## Further materials
 
