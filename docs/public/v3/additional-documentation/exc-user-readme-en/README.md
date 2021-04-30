@@ -9,7 +9,7 @@
 **Requirements for trouble free functioning of Excalibur application:**
 
 1. Excalibur application **has to have** allowed all permissions, which includes:
-    1. Excalibur evaluates **Localization** as one of factors **during login ONLY**, whereby no collecting of localization is not performed in the background.
+    1.Excalibur evaluates **Location** as one of the factors for all actions, whereby no collecting of location is performed in the background..
     2. **Camera**, which is used by an integrated QR scanner.
     3. **Fingerprint (Face)**, if the phone supports it and it is properly configured.
     4. **Notifications**.
