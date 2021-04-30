@@ -445,7 +445,7 @@ Excalibur works with unique AD attributes in the user's account such as email, n
 
 Login to the dashboard is allowed with online token only. After scanning the login QR, you are informed that login to the dashboard with OTP code is not supported. If you perform online login /Token shows successfully logged/ And you still are not logged into Dashboard, please refresh the webpage on your browser.
 
-### Why I have to enable GPS / device location?
+### Why do I have to enable GPS / device location?
 
 Excalibur evaluates Location as one of the factors for all actions, whereby no collecting of location is performed in the background.  
 
