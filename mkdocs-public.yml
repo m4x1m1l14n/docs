@@ -145,3 +145,6 @@ nav:
     - User README:                          v3/additional-documentation/exc-user-readme-en/README.md
     - Change Logs:                          v3/additional-documentation/excalibur-change-log/README.md
     - Video Manual:                         v3/additional-documentation/excalibur-video-manual/README.md
+  
+  - FAQ:                              
+    - FAQ:                                  v3/faq/excalibur-faq/README.md
