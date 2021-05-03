@@ -175,7 +175,7 @@ New-ADServiceAccount
   <tr><td><b>Enabled</b></td><td>flag simply tells cmdlet to enable gMSA after creation</td></tr>
 </table>
 
-Whole documentation to the New-ADServiceAccount cmdlet can be found [here](https://www.google.com/url?q=https://docs.microsoft.com/en-us/powershell/module/addsadministration/new-adserviceaccount&sa=D&ust=1596446730096000&usg=AOvVaw1rYJPmJ_I5YqrrModfbB35).
+Whole documentation to the New-ADServiceAccount cmdlet can be found [here](https://docs.microsoft.com/en-us/powershell/module/activedirectory/new-adserviceaccount?view=windowsserver2019-ps).
 
 ###### Configure required permissions for Group Managed Service Account
 
