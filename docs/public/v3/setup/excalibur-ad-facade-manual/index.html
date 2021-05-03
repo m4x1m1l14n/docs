@@ -879,7 +879,7 @@
   <tr><td><b>Enabled</b></td><td>flag simply tells cmdlet to enable gMSA after creation</td></tr>
 </table>
 
-<p>Whole documentation to the New-ADServiceAccount cmdlet can be found <a href="https://www.google.com/url?q=https://docs.microsoft.com/en-us/powershell/module/addsadministration/new-adserviceaccount&amp;sa=D&amp;ust=1596446730096000&amp;usg=AOvVaw1rYJPmJ_I5YqrrModfbB35">here</a>.</p>
+<p>Whole documentation to the New-ADServiceAccount cmdlet can be found <a href="https://docs.microsoft.com/en-us/powershell/module/activedirectory/new-adserviceaccount?view=windowsserver2019-ps">here</a>.</p>
 <h6 id="configure-required-permissions-for-group-managed-service-account">Configure required permissions for Group Managed Service Account<a class="headerlink" href="#configure-required-permissions-for-group-managed-service-account" title="Permanent link">&para;</a></h6>
 <p>Excalibur AD Facade requires permissions for replicating changes from AD. Replicating changes enables Excalibur AD Facade to collect information about organizational units, where user objects are stored and about user groups as well. This information is sent to Excalibur Server and subsequently used in Excalibur Dashboard for inviting users, creating groups, policies etc. It is necessary for Excalibur to work properly thus it is a must.</p>
 <p>Excalibur AD Facade also requires permission to replicate all changes from AD. This permission is used during validating account credentials. Instead of passwords, NTLM hashes are sent to facade and are compared against replicated NTLM hashes from AD. NTLM hashes are NOT stored by facade. Hashes are replicated only for time required to validate an account.</p>
