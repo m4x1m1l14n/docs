@@ -136,7 +136,7 @@ nav:
   - Troubleshooting:
     - Overview:                             v3/troubleshooting/README.md
     - Excalibur Errors Manual:              v3/troubleshooting/excalibur-errors-manual/README.md
-    - FAQ:                                  v3/troubleshooting/excalibur-faq/README.md
+    - FAQ:                                  v3/faq/excalibur-faq/README.md
     - Scenarios Manual for Users:           v3/troubleshooting/excalibur-scenarios-manual-for-users/README.md
     - Scenarios Manual for Administrators:  v3/troubleshooting/excalibur-scenarios-manual-for-administrators/README.md
 
