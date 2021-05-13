@@ -387,8 +387,49 @@ Excalibur allows you to set static credentials for access to the PAM resource or
       <a href="images/image47.png">
       <img alt="!Description" src="images/image47.png" />
     </a>
+  </div>
+</p>
+
+##### Expired / Static password
+
+When the password is expired or reseted, Excalibur asks you to provide a new password. After successful change, close the PAM session tab and open the new. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image72.png">
+      <img alt="!Description" src="images/image72.png" />
+    </a>
+      <a href="images/image73.png">
+      <img alt="!Description" src="images/image73.png" />
+    </a>
+      <a href="images/image74.png">
+      <img alt="!Description" src="images/image74.png" />
+    </a>
+     </div>
+</p>
+
+Excalibur informs you if the password is incorrect or does not meet the password policy requirements.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image75.png">
+      <img alt="!Description" src="images/image75.png" />
+    </a>
+      <a href="images/image76.png">
+      <img alt="!Description" src="images/image76.png" />
+    </a>
+  </div>
+</p>
+
+Authorization to the PAM resource as well as access with incorrect credentials are recorded into tabs.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
       <a href="images/image36.png">
       <img alt="!Description" src="images/image36.png" />
+    </a>
+      <a href="images/image036.png">
+      <img alt="!Description" src="images/image036.png" />
     </a>
      </div>
 </p>
@@ -490,7 +531,7 @@ The next step is to assign the Computer group to the User Group. Click on Users 
 
 ### How to view shared session 
 
-Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-share-alt-square:{: .share } button and shared connection is opened in a new tab.
+Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-share-alt-square:{: .share } button and shared connection is opened in a new tab. In this case, User can not interact with the PAM resource. User only sees what another user is doing.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -570,7 +611,7 @@ In the PAM session it is not possible to use shortcuts for straight copying text
 
 ### How to review and download transferred file 
 
-Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only.
+Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only. The transferred files are stored in the internal Excalibur space, regardless of the recorded sessions. Files are still available after deleting a sessions.   
 
 Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or :fontawesome-solid-download:{: .download } / :fontawesome-solid-upload:{: .upload } button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
 
