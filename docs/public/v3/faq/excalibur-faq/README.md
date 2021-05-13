@@ -77,7 +77,7 @@ Excalibur can combine all kinds of factors and thus provide **Massive Multi-fact
 
 ### <a name='WhatisOTP'></a>What is OTP?
 
-**One-Time Password (OTP)** is single-use (pseudo) random password or code. Uniqueness and validity of an OTP for a single operation are properties that address corresponding problems of static passwords (their immutability among numerous verifications). For additional security, OTPs might be further restricted - e.g. linked to specific operation details or to have a short expiration (validity) span. Therefore, OTPs in various forms are often utilized as an additional identity verification measure (authentication factor). Excalibur utilizes OTP principle and properties for 2 different purposes:
+**One-Time Password (OTP)** is a single-use (pseudo) random password or code. Uniqueness and validity of an OTP for a single operation are properties that address corresponding problems of static passwords (their immutability among numerous verifications). For additional security, OTPs might be further restricted - e.g. linked to specific operation details or to have a short expiration (validity) span. Therefore, OTPs in various forms are often utilized as an additional identity verification measure (authentication factor). Excalibur utilizes OTP principle and properties for 2 different purposes:
 
 -   **offline login**, in which case a short expiration OTP is issued to a successfully authenticated user for offline login using Excalibur (user enters this OTP into a full-screen Excalibur login screen).
 
@@ -95,7 +95,7 @@ In addition to the above, Excalibur integrates McAfee Drive Encryption, **where 
 
 ### <a name='WhatdoIneedtostartusingExcalibur'></a>What do I need to start using Excalibur?
 
-**If you are an end-user**, to start using Excalibur you need Excalibur mobile application that you need to initialize (register) for use with Excalibur in your company. After successful initialization (registration), you can sign with Excalibur to all systems your company supports.
+**If you are an end-user**, to start using Excalibur you need an Excalibur mobile application that you need to initialize (register) for use with Excalibur in your company. After successful initialization (registration), you can sign with Excalibur to all systems your company supports.
 
 If you are unsure or you don’t have Excalibur mobile application installed, please see:
 
@@ -117,7 +117,7 @@ Also, all Excalibur components must be installed and configured for you by your 
 
 - **Client environment (client)** - is a component (a set of components or simply an integration), which is a part of infrastructure within your company that allows a variety of authentication / authorization actions by Excalibur. From an end-user perspective, it might be e.g. in case of domain login the Excalibur login screen on the user's computer.
 
-- **Mobile application (token)** - is a component that becomes user's personal hardware token and replaces conventional hardware tokens such as a smart card / credit card, USB token, and so on. From a moment of initialization of user's identity becomes linked to a specific smartphone and stored in a secure storage of that smartphone. In case of centralized business smartphones administration via Mobile Device Management (MDM) solution, we recommend to automatically distribute this component to employees phones, so that they won’t need to install the mobile application themselves.
+- **Mobile application (token)** - is a component that becomes a user's personal hardware token and replaces conventional hardware tokens such as a smart card / credit card, USB token, and so on. From a moment of initialization of user's identity becomes linked to a specific smartphone and stored in a secure storage of that smartphone. In case of centralized business smartphones administration via Mobile Device Management (MDM) solution, we recommend to automatically distribute this component to employees phones, so that they won’t need to install the mobile application themselves.
 
 If you want to try or start using Excalibur, please contact us at xclbr@xclbr.com
 
@@ -159,7 +159,7 @@ On your Windows computer, you can check installed programs, among which you shou
 
 ### <a name='HowdoIinstallExcaliburonmysmartphone'></a>How do I install Excalibur on my smartphone?
 
-Excalibur mobile application will be **installed automatically** if your company manages business phones centrally (remotely) using Mobile Device Management (MDM). Otherwise, please install it yourself **from a respective official app store for your platform** ([Android](https://play.google.com/store/apps/details?id=com.getexcalibur.enterprise) or [iOS](https://apps.apple.com/us/app/excalibur/id1377064612)), just search for application Excalibur Enterprise and install it.
+Excalibur mobile application will be **installed automatically** if your company manages business phones centrally (remotely) using Mobile Device Management (MDM). Otherwise, please install it yourself **from a respective official app store for your platform** ([Android](https://play.google.com/store/apps/details?id=com.getexcalibur.enterprise) or [iOS](https://apps.apple.com/us/app/excalibur/id1377064612)), just search for the application Excalibur Enterprise and install it.
 
 The mobile application can ask for runtime permissions necessary for its proper functioning according to your company’s security policy rules, such as access to a camera (scanning the QR code), receiving a location (geolocation as an authentication factor) and so on. In the ideal scenario, it is necessary to allow these permissions only before the first execution of the operation which requires them. However, you might be prompted to allow these permissions (again) if you rejected them in the first place, withdrawn them in application settings, deleted (cleared) application data, reinstalls the application, transferred your identity to a new phone, or if a need for a new permissions from updating the application or your phone’s OS.
 
@@ -197,7 +197,7 @@ In the mobile application you will be asked to provide all authentication factor
 
 ### <a name='HowdoIlogintoacomputerweborRDP'></a>How do I log into a computer, web, or RDP?
 
-**For logging in a registered user, simply scan the QR code by your phone with initialized Excalibur mobile application and then provide all authentication factors** that the application will require based on company security policies for login. Verification of factors may require enabling verification related services such as permission to turn on location or position acquisition.
+**For logging in a registered user, simply scan the QR code by your phone with the initialized Excalibur mobile application and then provide all authentication factors** that the application will require based on company security policies for login. Verification of factors may require enabling verification related services such as permission to turn on location or position acquisition.
 
 Your mobile application informs you about successful login. If an error occurs, click on "More info" for more information. This will open a help with a description of the error.
 
@@ -205,25 +205,25 @@ Your mobile application informs you about successful login. If an error occurs, 
 
 The administrator has the option to enable offline Excalibur login security policy. If you have enabled offline login and your computer or phone is having issues with an Internet connection or Internet connection is currently not available, Excalibur will allow you to **log in using offline One-Time Password (OTP)**.
 
-Authentication begins with a standard QR code scan using Excalibur mobile application and verification of all required authentication factors. Security policy rules for offline log may (or may not) be different from those for online login - it can be multiple authentication factors or restriction when and where it is possible to perform offline login. After successful verification of authentication factors, there is a different procedure - instead of automatic login mobile application will generate **OTP** which you have **to manually rewrite to the box under QR code in Excalibur full-screen mode login screen on the computer** and press "ENTER". If you see only registration QR code in the corner of the standard login screen, clicking on it will open Excalibur full-screen mode login screen.
+Authentication begins with a standard QR code scan using Excalibur mobile application and verification of all required authentication factors. Security policy rules for offline log may (or may not) be different from those for online login - there can be multiple authentication factors or restrictions when and where it is possible to perform offline login. After successful verification of authentication factors, there is a different procedure - instead of automatic login, mobile application will generate **OTP** which you have **to manually rewrite to the box under QR code in Excalibur full-screen mode login screen on the computer** and press "ENTER". If you see only registration QR code in the corner of the standard login screen, clicking on it will open Excalibur full-screen mode login screen.
 
-Offline login has several limitations. The main limitation is that the **first offline login is possible to realize only after the first successful online login**. Therefore, please try online login immediately after successful registration with a stable Internet connection of phone and computer. OTP has a limited validity and is valid only for one offline login to your account. OTP validity timer is shown in the Excalibur mobile application. In the mobile application, you will not see your current online session (connection) immediately after logging in, as is the case with online login, but only after the computer and the phone connect to the Internet and synchronize their status with company Excalibur server.
+Offline login has several limitations. The main limitation is that the **first offline login is possible to realize only after the first successful online login**. Therefore, please try online login immediately after successful registration with a stable Internet connection of phone and computer. OTP has a limited validity and is valid only for one offline login to your account. OTP validity timer is shown in the Excalibur mobile application. In the mobile application, you will not see your current online session (connection) immediately after logging in, as is the case with online login, but only after the computer and the phone connect to the Internet and synchronize their status with the company Excalibur server.
 
 ### <a name='HowdoIlogoutlockacomputer'></a>How do I log out / lock a computer?
 
-Active session (login) can be locked or terminated remotely from a mobile application. **The session is created by logging in to your computer and expires by signing out or by computer shutdown**. For online login, the session on your phone appears immediately after a successful login. For offline login, session appears after your computer and phone connect and synchronize with your company Excalibur server. For a quick overview and access, your active sessions appear in the notification.
+Active session (login) can be locked or terminated remotely from a mobile application. **The session is created by logging in to your computer and expires by signing out or by computer shutdown**. For online login, the session on your phone appears immediately after a successful login. For offline login, a session appears after your computer and phone connect and synchronize with your company Excalibur server. For a quick overview and access, your active sessions appear in the notification.
 
 **You can lock an active session** manually from the computer Start menu. After starting your session again you can return to your work, just as you left it before locking. Ending a **session will cause logging off** from your computer, which means that your open programs will be closed and unsaved changes will be lost as well as the manual log off or shutdown from the computer Start menu.
 
 The bottom of the Excalibur mobile application main screen displays cards with all your active and locked sessions. On the right side of each card with notification there is the icon (button) to lock or cancel the active session. Your choice will then be to confirm or cancel the confirmation dialogue. If the session is still active, the offer will be two choices - logout or lock, and if you select logout you will be asked for confirmation of this action.  
 
-**Sessions notification (Android)** gives you quick access to your sessions - clicking on the notification will open the main application screen, from where you can control individual sessions, but also offers you to lock all sessions button directly from the notification. When choosing lock all sessions from the notification you will be redirected to the application, which then ask you to confirm this action.
+**Sessions notification (Android)** gives you quick access to your sessions - clicking on the notification will open the main application screen, from where you can control individual sessions. <!--, but also offers you to lock all sessions button directly from the notification. When choosing lock all sessions from the notification you will be redirected to the application, which then asks you to confirm this action.-->
 
 ### <a name='HowdoIchangeacomputerpassword'></a>How do I change a computer password?
 
 Excalibur can work with passwords in one of two modes - with static and dynamic password. This setting selects your system administrator.
 
-**In the case of a static password**, your original password preserves - it will be still possible log in manually in exceptional cases. When you first log in with Excalibur and also each time you change your password, Excalibur will ask you to enter it. If your company has a security policy to have password expiration - after the period during which it must change, Excalibur asks you to set a new password.
+**In the case of a static password**, your original password preserves - it will be still possible to log in manually in exceptional cases. When you first log in with Excalibur and also each time you change your password, Excalibur will ask you to enter it. If your company has a security policy to have password expiration - after the period during which it must change, Excalibur asks you to set a new password.
 
 **In the case of a dynamic password**, Excalibur takes full control over the management of your passwords and automatically changes it to a random long sequence (without user intervention) in the background which then automatically applies only the next time you log in and repeats the process. In this case, the user no longer uses his original password (user does not need to remember it anymore), the entire process is done automatically by Excalibur. Manual change of password by users or password expiration is in this case prohibited.
 
@@ -233,7 +233,7 @@ You can change your PIN or other authentication factors in the Excalibur mobile 
 
 ### <a name='WhattodoifIforgotmyphoneandIneedtologin'></a>What to do if I forgot my phone and I need to login?
 
-If you have forgotten your phone or for some reason, it is not available / functional, **in the full-screen mode of your Excalibur login screen, select "Forgotten phone"**. If you can see only registration QR code in the corner of the standard login screen, clicking on it will open Excalibur full-screen mode login screen. Then enter your login name, your Excalibur PIN and the reason why you can not use your phone and how long it will not be available, and then press the "Login". Your manager / administrator will be contacted and asked to confirm or reject your request. Such authorization may be one-time or allowed to login for the next hour or the whole day.
+If you have forgotten your phone or for some reason, it is not available / functional, **in the full-screen mode of your Excalibur login screen, select "Forgotten phone"**. If you can see only the login  QR code in the corner of the standard login screen, clicking on it will open Excalibur full-screen mode login screen. Then enter your login name, your Excalibur PIN and the reason why you can not use your phone and how long it will not be available, and then press the "Login". Your manager / administrator will be contacted and asked to confirm or reject your request. Such authorization may be one-time or allowed to login for the next hour or the whole day.
 
 The ability to login without a mobile phone with Excalibur may be prohibited by the administrator under the company security policies.
 
@@ -245,7 +245,7 @@ In the event of a lost or stolen phone **first contact your system administrator
 
 [How to install Excalibur on a smartphone?](#how-do-i-install-excalibur-on-my-smartphone)
 
-As soon as you re-register (on another phone), the original registration will automatically become invalid - Excalibur will deregister (deinitialize) your original phone and  you will only be able to login with the currently registered phone. Your Excalibur identity is always bound to only currently registered phone.
+As soon as you re-register (on another phone), the original registration will automatically become invalid - Excalibur will deregister (deinitialize) your original phone and  you will only be able to login with the currently registered phone. Your Excalibur identity is always bound to only the currently registered phone.
 
 ### <a name='WhatisanExcaliburDashboard'></a>What is an Excalibur Dashboard?
 
@@ -255,7 +255,7 @@ For detailed information about Dashboard please see [Excalibur Administrator Das
 
 ### <a name='Howtochangelanguageinapplication'></a>How to change language in application?
 
-To change language open Excalibur application and click on **settings (gear wheel icon)**. By clicking on the Language button, the settings window will open. You may change language from the list of supported languages (currently Slovak and English).
+To change language, open Excalibur application and click on **settings (gear wheel icon)**. By clicking on the Language button, the settings window will open. You may change language from the list of supported languages (currently Slovak and English).
 
 ### <a name='Doestheapplicationcollectdataonbackground'></a>Does the application collect data on background?
 
@@ -267,7 +267,7 @@ Application has an option: Running on the background. If this option is enabled,
 
 ### <a name='WhattodowhenExcaliburCPUIwasnotloadedproperly'></a>What to do when Excalibur CPUI was not loaded properly?
 
-In case, that Excalibur CPUI was not loaded properly from suspend, try suspend PC Client and resume it again. Excalibur CPUI should be loaded properly. If the problem with Excalibur CPUI still persists, contact the administrator please.
+In case that Excalibur CPUI was not loaded properly from suspend, try suspend PC Client and resume it again. Excalibur CPUI should be loaded properly. If the problem with Excalibur CPUI still persists, contact the administrator please.
 
 ### <a name='WhatistheExcaliburPAM'></a>What is the Excalibur PAM?
 
