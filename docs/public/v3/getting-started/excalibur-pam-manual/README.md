@@ -529,14 +529,17 @@ The next step is to assign the Computer group to the User Group. Click on Users 
      </div>
 </p>
 
-### How to view shared session 
+### How to see what another user is doing 
 
-Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-share-alt-square:{: .share } button and shared connection is opened in a new tab. In this case, User can not interact with the PAM resource. User only sees what another user is doing.
+Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-eye:{: .share } button and you will attached on selected PAM session in new tab. In this case, you can not interact with the PAM resource. You can only see what another user is doing.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image59.png">
       <img alt="!Description" src="images/image59.png" />
+    </a>
+      <a href="images/image059.png">
+      <img alt="!Description" src="images/image059.png" />
     </a>
      </div>
 </p>
@@ -584,7 +587,7 @@ Click on device and select destination where you want to upload/download the fil
 
 ### How to download file (RDP example) 
 
-Principle of the file transfer on an RDP connection is the same as SSH. If it is needed to download a file from another destination as is set on PAM Setting, copy required file to “Shared drive on Excalibur” at the first, and then copy file to Download folder. The file is downloaded to your computer immediately.
+Principle of the file transfer on an RDP connection is the same as SSH. If it is needed to download a file from another destination as is set on PAM Setting, copy required file to “Shared drive on Excalibur” at the first /you can found it in This PC window/, and then copy file to Download folder. The file is downloaded to your computer immediately.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -596,7 +599,7 @@ Principle of the file transfer on an RDP connection is the same as SSH. If it is
 
 ### How to use clipboard (RDP)
 
-In the PAM session it is not possible to use shortcuts for straight copying text via browser from the target. Due to this fact, the PAM has integrated Clipboard from where it is possible to copy required text. Select required text in the target location and right click on it. Choose copy or cut and click on the setting button at the top of the target screen. The selected text is located in Clipboard from where it is possible to copy it to the PC.
+Some browsers /FF etc/ do not support to use the shortcuts for straight copying text via browser to the target. Due to this fact, the PAM has integrated Clipboard from where it is possible to copy required text. If you wish to copy text to the target, select required text, click on the setting button at the top of the target screen and copy paste it to the Clipboard. Close the left panel with Clipboard and right click on required place on target  to paste text. To copy text from the target, select text and right click on it. Choose copy or cut and click on the setting button at the top of the target screen. The selected text is located in Clipboard from where it is possible to copy it to the PC /on SSH target the text is copyied by selecting text/.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
