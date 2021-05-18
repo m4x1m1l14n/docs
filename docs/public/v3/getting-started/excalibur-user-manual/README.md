@@ -63,6 +63,8 @@ Prerequisities:
 1.  Local / Domain account
 2.  Password
 
+Steps:
+
 1.  Click “Register” on your computer’s Login screen (If there is only small QR code on your computer’s screen you can always click on it to maximize the Excalibur Login screen)
 2.  Fill in your username, password and click “Register”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
@@ -84,6 +86,8 @@ Prerequisities:
 1.  Domain account
 2.  Password
 
+Steps:
+
 1.  Type on browser <b>https://<span></span>yourdomain/register</b> to visit registration page
 2.  Fill in your username in shape DOMAIN\username, password and click “Submit”
 3.  Open Excalibur phone application and scan the QR code from computer’s screen
@@ -103,8 +107,7 @@ Prerequisities:
 As a part of a registration, you are required to set your authentication factors. You will be asked to allow device location detection.
 
 1.  Scan your fingerprint or provide Face ID (if available)
-2.  Create your PIN code which will be used to confirm actions using
-    Excalibur
+2.  Create your PIN code which will be used to confirm actions using Excalibur
 
 <p>
   <div class="lightgallery" style="text-align:center;">
