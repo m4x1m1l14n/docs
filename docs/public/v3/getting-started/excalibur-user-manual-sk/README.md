@@ -63,6 +63,8 @@ Predpoklady:
 1.  Lokálny / Doménový účet
 2.  Heslo
 
+Kroky:
+
 1.  Kliknite “Registrovať” na prihlasovacej obrazovke vášho počítača (Ak máte na obrazovke len malý QR kód, kliknutím naň môžete maximalizovať prihlasovaciu obrazovku Excalibur)
 2.  Vyplňte užívateľské meno, heslo a kliknite “Registrovať”
 3.  Otvorte mobilnú aplikáciu Excalibur a naskenujte QR kód z obrazovky počítača
@@ -83,6 +85,8 @@ Predpoklady:
 
 1.  Doménový účet
 2.  Heslo
+
+Kroky
 
 1.  Napíšte do prehliadača <b>https://<span></span>vasadomena/register</b> pre prístup k registrácii.
 2.  Vyplňte používateľské meno v tvare DOMÉNA\používateľské meno, heslo a kliknite “Submit".
