@@ -112,6 +112,7 @@ nav:
 
   - Setup:
     - Overview:                         v3/setup/README.md
+    - Deployment documentation:         v3/setup/excalibur-deployment-documentation/README.md
     - AD Facade Manual:                 v3/setup/excalibur-ad-facade-manual/README.md
     - Client Installation Manual:       v3/setup/excalibur-client-installation-manual/README.md
     - Roles Description:                v3/setup/excalibur-enterprise-roles-description/README.md
