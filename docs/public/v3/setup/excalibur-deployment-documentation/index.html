@@ -1,0 +1,1536 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/setup/excalibur-deployment-documentation/">
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.1.0">
+    
+    
+      
+        <title>Excalibur MFA/PAM - Deployment documentation - Excalibur Private Docs</title>
+      
+    
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.33e2939f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ef6f36e2.min.css">
+        
+          
+          
+          <meta name="theme-color" content="#4051b5">
+        
+      
+    
+    <link rel="stylesheet" href="../../../../css/lightgallery.min.css">
+
+    
+    
+    <script src="../../../../js/lightgallery.min.js"></script>
+
+    
+      
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
+        <style>:root{--md-text-font-family:"Roboto";--md-code-font-family:"Roboto Mono"}</style>
+      
+    
+    
+    
+    
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <script>function __prefix(e){return new URL("../../../..",location).pathname+"."+e}function __get(e,t=localStorage){return JSON.parse(t.getItem(__prefix(e)))}</script>
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#excalibur-mfapam-deployment-documentation" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="Excalibur Private Docs" class="md-header__button md-logo" aria-label="Excalibur Private Docs" data-md-component="logo">
+      
+  <img src="../../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Excalibur Private Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Excalibur MFA/PAM - Deployment documentation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      </label>
+      
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
+      <label class="md-search__icon md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </label>
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs" data-md-component="logo">
+      
+  <img src="../../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    Excalibur Private Docs
+  </label>
+  
+    <div class="md-nav__source">
+      
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        Home
+      </a>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_2" type="checkbox" id="__nav_2" >
+      
+      <label class="md-nav__link" for="__nav_2">
+        Version specific docs
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
+        <label class="md-nav__title" for="__nav_2">
+          <span class="md-nav__icon md-icon"></span>
+          Version specific docs
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../README.md" class="md-nav__link">
+        V3 (Public)
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3.5/" class="md-nav__link">
+        V3.5
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v4/" class="md-nav__link">
+        V4
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" type="checkbox" id="__nav_3" >
+      
+      <label class="md-nav__link" for="__nav_3">
+        Schemes and diagrams
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Schemes and diagrams" data-md-level="1">
+        <label class="md-nav__title" for="__nav_3">
+          <span class="md-nav__icon md-icon"></span>
+          Schemes and diagrams
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/diagrams/" class="md-nav__link">
+        Shemes and Diagrams
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" type="checkbox" id="__nav_4" >
+      
+      <label class="md-nav__link" for="__nav_4">
+        Customers
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Customers" data-md-level="1">
+        <label class="md-nav__title" for="__nav_4">
+          <span class="md-nav__icon md-icon"></span>
+          Customers
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/customers/" class="md-nav__link">
+        Customers
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" type="checkbox" id="__nav_5" >
+      
+      <label class="md-nav__link" for="__nav_5">
+        Tools, tips, links
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Tools, tips, links" data-md-level="1">
+        <label class="md-nav__title" for="__nav_5">
+          <span class="md-nav__icon md-icon"></span>
+          Tools, tips, links
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/tips/" class="md-nav__link">
+        Tools, tips, links
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_6" type="checkbox" id="__nav_6" >
+      
+      <label class="md-nav__link" for="__nav_6">
+        Infrastructure
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Infrastructure" data-md-level="1">
+        <label class="md-nav__title" for="__nav_6">
+          <span class="md-nav__icon md-icon"></span>
+          Infrastructure
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/infrastructure/" class="md-nav__link">
+        XCLBR infrastructure
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_7" type="checkbox" id="__nav_7" >
+      
+      <label class="md-nav__link" for="__nav_7">
+        Public
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Public" data-md-level="1">
+        <label class="md-nav__title" for="__nav_7">
+          <span class="md-nav__icon md-icon"></span>
+          Public
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/public/" class="md-nav__link">
+        Excalibur Public
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_8" type="checkbox" id="__nav_8" >
+      
+      <label class="md-nav__link" for="__nav_8">
+        Playground
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Playground" data-md-level="1">
+        <label class="md-nav__title" for="__nav_8">
+          <span class="md-nav__icon md-icon"></span>
+          Playground
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/playground/" class="md-nav__link">
+        Playground
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3/xclbr-client-installation-manual-EN-v1.0/" class="md-nav__link">
+        Excalibur Client Installation Manual Version 3.3.3
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3/xclbr-enterprise-roles-description-EN-v1.4/" class="md-nav__link">
+        Excalibur Enterprise Roles Description Version 1.4
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    Introduction
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#architecture-overview" class="md-nav__link">
+    Architecture overview
+  </a>
+  
+    <nav class="md-nav" aria-label="Architecture overview">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#main-components" class="md-nav__link">
+    Main components
+  </a>
+  
+    <nav class="md-nav" aria-label="Main components">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-server" class="md-nav__link">
+    Excalibur Server
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur Server">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-token" class="md-nav__link">
+    Excalibur Token
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur Token">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_1" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-client" class="md-nav__link">
+    Excalibur Client
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur Client">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_2" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-facade" class="md-nav__link">
+    Excalibur Facade
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur Facade">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_3" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#database" class="md-nav__link">
+    Database
+  </a>
+  
+    <nav class="md-nav" aria-label="Database">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_4" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-ca" class="md-nav__link">
+    Excalibur CA
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur CA">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_5" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deployment-types" class="md-nav__link">
+    Deployment types
+  </a>
+  
+    <nav class="md-nav" aria-label="Deployment types">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#on-premise-deployment" class="md-nav__link">
+    On-premise deployment
+  </a>
+  
+    <nav class="md-nav" aria-label="On-premise deployment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_6" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hybrid-cloud-deployment" class="md-nav__link">
+    Hybrid-cloud deployment
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#network-communication" class="md-nav__link">
+    Network communication
+  </a>
+  
+    <nav class="md-nav" aria-label="Network communication">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#incoming-connections" class="md-nav__link">
+    Incoming connections
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#outgoing-connections" class="md-nav__link">
+    Outgoing connections
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cluster-connections" class="md-nav__link">
+    Cluster connections
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#high-availability" class="md-nav__link">
+    High availability
+  </a>
+  
+    <nav class="md-nav" aria-label="High availability">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-server_1" class="md-nav__link">
+    Excalibur Server
+  </a>
+  
+    <nav class="md-nav" aria-label="Excalibur Server">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#automatic-failover" class="md-nav__link">
+    Automatic failover
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transparent-recovery" class="md-nav__link">
+    Transparent Recovery
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_7" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#database_1" class="md-nav__link">
+    Database
+  </a>
+  
+    <nav class="md-nav" aria-label="Database">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#automatic-failover_1" class="md-nav__link">
+    Automatic failover
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#transparent-recovery_1" class="md-nav__link">
+    Transparent Recovery
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_8" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#features" class="md-nav__link">
+    Features
+  </a>
+  
+    <nav class="md-nav" aria-label="Features">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#os-login" class="md-nav__link">
+    OS Login
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tresk" class="md-nav__link">
+    TRESK
+  </a>
+  
+    <nav class="md-nav" aria-label="TRESK">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tresk-server" class="md-nav__link">
+    TRESK-Server
+  </a>
+  
+    <nav class="md-nav" aria-label="TRESK-Server">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_9" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tresk-vm" class="md-nav__link">
+    TRESK-VM
+  </a>
+  
+    <nav class="md-nav" aria-label="TRESK-VM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_10" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tresk-client" class="md-nav__link">
+    TRESK-Client
+  </a>
+  
+    <nav class="md-nav" aria-label="TRESK-Client">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_11" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saml" class="md-nav__link">
+    SAML
+  </a>
+  
+    <nav class="md-nav" aria-label="SAML">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_12" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pam" class="md-nav__link">
+    PAM
+  </a>
+  
+    <nav class="md-nav" aria-label="PAM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_13" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#virtual-browser" class="md-nav__link">
+    Virtual Browser
+  </a>
+  
+    <nav class="md-nav" aria-label="Virtual Browser">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_14" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#http-proxy" class="md-nav__link">
+    HTTP-Proxy
+  </a>
+  
+    <nav class="md-nav" aria-label="HTTP-Proxy">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#deployment-considerations_15" class="md-nav__link">
+    Deployment considerations
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    References
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content" data-md-component="content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                  <a href="https://github.com/excalibur-enterprise/docs/edit/master/docs/public/v3/setup/excalibur-deployment-documentation/README.md" title="Edit this page" class="md-content__button md-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25z"/></svg>
+                  </a>
+                
+                
+                <h1 id="excalibur-mfapam-deployment-documentation">Excalibur MFA/PAM - Deployment documentation<a class="headerlink" href="#excalibur-mfapam-deployment-documentation" title="Permanent link">&para;</a></h1>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>Excalibur utilizes the mobile phone to act as a secure hardware token for any and all authentication and authorization needs inside of the enterprise. The ultimate goal is to move all forms of authentication and authorization away from passwords, replacing them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur’s unique value is in providing backward compatibility with all the applications, Operating System (OS) and services the enterprise uses today creating a bridge between the password-based present day and password-free future.</p>
+<p>Excalibur is not limited to OS login. Excalibur Privileged Access Management (PAM) and SAM provide web-based access to Enterprise resources – acting as a HTML5 to other protocols proxy server (Remote Desktop Protocol (RDP), SSH, Telnet, Virtual Network Computing (VNC) or even Browser access).</p>
+<p>One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the mobile phone – using it to provide various authentication factors as required by the defined security policy.</p>
+<p>In Excalibur PAM - zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser. The client machine doesn’t get access to the internal network so viruses, malware, ransomware etc. cannot spread.</p>
+<p>As Excalibur is passwordless the user authentication is zero-trust too, the user has no way to delegate the access granted to him as access is tied to his smartphone (ownership factor), location factor (such as his branch office), knowledge factor (his Personal Identification Number (PIN) code) and ideally some form of biometry (HW on device biometric sensor and/or front facing camera facial recognition).</p>
+<p>Excalibur PAM considers all sessions “privileged” and by default recorded. That’s why we also tend to call it SAM - Streamed Access Management. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. With no way to delegate access or claim it was some other user. Excalibur is by itself zero-trust, all credentials are cryptographically distributed across the server and the user phone so that they can not leak from the Excalibur server – protecting data at rest. Every action performed by Excalibur is verified on all elements participating in its execution meaning that even if the Excalibur server would be compromised the attacker would not be able to leak any useful information nor impersonate any other user. </p>
+<p>Even despite all precautions – Excalibur PAM can function without the need to store any credentials in it – in that case it just creates a proxy and the authentication itself will be performed in the PAM session. For example – imagine an RDP session with Network Level Authentication (NLA) disabled – Excalibur PAM creates just an RDP to HTML5 proxy – the Windows login screen will be displayed. Excalibur has industry unique Windows integration – making it completely password-less to login to any Windows machine / resource – if our windows component is installed on the destination server the user will just see a QR code to login exactly as everywhere else in Excalibur. This way the Excalibur PAM can be completely password-free / have no stored credentials – effectively creating a zero-trust PAM.</p>
+<p>Rather than separating PAM/SAM and authentication, in Excalibur PAM/SAM and authentication is understood as strongly coupled, related, security measures, which best work together. Excalibur is conceptually designed to operate using the whitelisting principle. This means that everything that is not explicitly allowed is denied. Hiding assets behind Excalibur allows combining PAM/SAM and authentication into one element. Assets do not need to be exposed anymore, so attacking them directly is no longer possible.</p>
+<p>Excalibur's preferred deployment model is hybrid-cloud in which server and database are located in a cloud that is run by Excalibur or a partner of Excalibur, other components such as Active Directory (AD) Facade, OS clients etc are located in the customer network. To allow for PAM/SAM to work in a hybrid cloud environment - automated tunneling utilizing the SSH protocol is used (TRESK).</p>
+<p>There are several use cases for Excalibur:</p>
+<p>​1. Windows Multi Factor Authentication (MFA) login;</p>
+<p>​2. Integration with existing infrastructure / 3<sup>rd</sup> party applications via standard protocols and technologies (such as AD, Fast IDentity Online (FIDO), Lightweight Directory Access Protocol (LDAP), Single Sign On (SSO), Security Assertion Markup Language (SAML) etc.);</p>
+<p>​3. PAM/SAM for remote access to standard protocols (such as HTTP/HTTPS, RDP, SSH, VNC, Telnet, Kubernetes etc.</p>
+<p>The aim of this document is to help understand the available deployment options and associated considerations.</p>
+<h2 id="architecture-overview">Architecture overview<a class="headerlink" href="#architecture-overview" title="Permanent link">&para;</a></h2>
+<h3 id="main-components">Main components<a class="headerlink" href="#main-components" title="Permanent link">&para;</a></h3>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
+    </a>
+  </div>
+</p>
+<p>-</p>
+<h4 id="excalibur-server">Excalibur Server<a class="headerlink" href="#excalibur-server" title="Permanent link">&para;</a></h4>
+<p>Provides a persistent network and storage central point, and therefore must be accessible from all components. It also provides a web-based management interface - the Dashboard, as well as API (WebSDK, SAML, …), which takes care of communication and operations with integration components. Excalibur PAM is part of Excalibur Dashboard running on the Excalibur server. More details in <a href="../../getting-started/excalibur-administrator-dashboard-manual">Excalibur Administrator Dashboard Manual</a></p>
+<h5 id="deployment-considerations">Deployment considerations<a class="headerlink" href="#deployment-considerations" title="Permanent link">&para;</a></h5>
+<ul>
+<li>hybrid-cloud<ul>
+<li>no extra infrastructure needed for Excalibur Server on customer's side</li>
+</ul>
+</li>
+<li>on-premise<ul>
+<li>single or multi-node<ul>
+<li>8 CPU cores</li>
+<li>8 GB of RAM</li>
+<li>100 GB of disk for OS / application / internal DB use.</li>
+</ul>
+</li>
+<li>The preferred Excalibur Server Operating System is the latest Ubuntu Server LTS at the time of deployment. Other Linux distributions can also be used with prior notice before deployment for compatibility testing.</li>
+<li>Excalibur Server is shipped as Docker Swarm stack so the latest Docker Engine should be installed on the host machine.</li>
+<li>PAM<ul>
+<li>at least 200GB of disk capacity (capacity sufficient for pilot including the PAM session recordings)</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h4 id="excalibur-token">Excalibur Token<a class="headerlink" href="#excalibur-token" title="Permanent link">&para;</a></h4>
+<p>The Excalibur mobile application utilizes the user’s mobile phone as a hardware security token - therefore in Excalibur, we call the mobile phone the token. It is primarily used to interact with the user - input of authentication factors, viewing of sessions and their history as well as providing remote locking / logout of sessions. Excalibur Token uses the biometric sensors if available and HW secure element if supported by the phone. More details in <a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a>.</p>
+<h5 id="deployment-considerations_1">Deployment considerations<a class="headerlink" href="#deployment-considerations_1" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Mobile app can be distributed via platform specific app stores (PlayStore, AppleStore) or via corporate MDA.</li>
+<li>Android 6 and newer are preferred due to native fingerprint support.</li>
+<li>iOS 10 and newer.</li>
+<li>Hardware biometric sensor is strongly preferred on all devices.</li>
+</ul>
+<h4 id="excalibur-client">Excalibur Client<a class="headerlink" href="#excalibur-client" title="Permanent link">&para;</a></h4>
+<p>In the context of Excalibur, the client is usually a PC with installed specialized software (Excalibur Client). The client component provides the Excalibur login screen that is displayed on top of the default Operating System login screen / lock screen. This is achieved utilizing the Excalibur Credential Provider (CP). More details in <a href="../../setup/excalibur-client-installation-manual">Excalibur Client</a> documentation.</p>
+<h5 id="deployment-considerations_2">Deployment considerations<a class="headerlink" href="#deployment-considerations_2" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Windows is the preferred Client OS.</li>
+<li>any Windows 7 / Windows 2008R2 and newer</li>
+<li>both 32 and 64 bit OS versions are supported.</li>
+<li>For zero-trust Excalibur PAM – Excalibur client must be installed on the Windows server where RemoteApps will be executing – <strong>this way Excalibur PAM does not need to ever handle any credentials</strong>.</li>
+</ul>
+<h4 id="excalibur-facade">Excalibur Facade<a class="headerlink" href="#excalibur-facade" title="Permanent link">&para;</a></h4>
+<p>Component that interacts with the Active Directory (AD) and thus must be installed on at least one domain-joined server, preferably on a Domain Controller (AD DS role). It runs as a system service and interacts with the AD utilizing the Remote Protocol Directory Replication Service (DRS) or LDAP as a backup option. Facade also performs cryptographic operations for most of Excalibur actions. More details in <a href="../../setup/excalibur-ad-facade-manual">Excalibur AD Facade Manual</a>.</p>
+<h5 id="deployment-considerations_3">Deployment considerations<a class="headerlink" href="#deployment-considerations_3" title="Permanent link">&para;</a></h5>
+<ul>
+<li>OS: Microsoft Windows Server 2008 R2 or newer</li>
+<li>64bit only</li>
+<li>gMSA or ADDC</li>
+<li>Facade must be installed on an Active Directory Server in the domain where the pilot users are and pilot machines are domain-joined.</li>
+<li>Facade does perform cryptographic operations for which the server should have sufficient CPU capacity to accommodate.</li>
+</ul>
+<h4 id="database">Database<a class="headerlink" href="#database" title="Permanent link">&para;</a></h4>
+<p>Built-in single/multi-node high availability MariaDB database. If requested any of the following database engines can be used as external storage for backup snapshots:</p>
+<ul>
+<li>Oracle SQL</li>
+<li>MySQL / MariaDB</li>
+</ul>
+<h5 id="deployment-considerations_4">Deployment considerations<a class="headerlink" href="#deployment-considerations_4" title="Permanent link">&para;</a></h5>
+<ul>
+<li>on-premise - appropriate HW resources are needed</li>
+<li>hybrid-cloud - by default completely created and maintained by Excalibur</li>
+</ul>
+<h4 id="excalibur-ca">Excalibur CA<a class="headerlink" href="#excalibur-ca" title="Permanent link">&para;</a></h4>
+<p>Excalibur Certificate Authority (CA) issues certificates to other Excalibur components. For security reasons, Excalibur provides a cloud-based CA - so that even if the customer is fully compromised the attacker will not gain control over provisioning of new user tokens or impersonating existing tokens. More details in <a href="../../whitepapers/excalibur-whitepaper">Excalibur Whitepaper</a> documentation.</p>
+<h5 id="deployment-considerations_5">Deployment considerations<a class="headerlink" href="#deployment-considerations_5" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Excalibur CA is fully maintained by Excalibur in a cloud environment so the only requirement is direct network connection with Excalibur Tokens.</li>
+</ul>
+<h3 id="deployment-types">Deployment types<a class="headerlink" href="#deployment-types" title="Permanent link">&para;</a></h3>
+<h4 id="on-premise-deployment">On-premise deployment<a class="headerlink" href="#on-premise-deployment" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
+    </a>
+  </div>
+</p>
+
+<h5 id="deployment-considerations_6">Deployment considerations<a class="headerlink" href="#deployment-considerations_6" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Components are located in customer’s network</li>
+<li>Only CA is in cloud</li>
+<li>Customer is responsible for maintaining / operation of all components in their network</li>
+<li>Support is complex, remote access is necessary</li>
+<li>Software updates are delayed as they have to go thru several DEV/INT/PROD environments</li>
+</ul>
+<h4 id="hybrid-cloud-deployment">Hybrid-cloud deployment<a class="headerlink" href="#hybrid-cloud-deployment" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
+    </a>
+  </div>
+</p>
+
+<p>Deployment considerations</p>
+<ul>
+<li>Excalibur/Partner managed service</li>
+<li>Minimal deployment complexity for customer</li>
+<li>Software updates are immediate</li>
+<li>Support is immediate, remote access into customer infrastructure is not necessary</li>
+<li>TRESK component is necessary for PAM/SAM access to resources inside of customer network</li>
+</ul>
+<h3 id="network-communication">Network communication<a class="headerlink" href="#network-communication" title="Permanent link">&para;</a></h3>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image7.png">
+      <img alt="!Description" src="images/image7.png" />
+    </a>
+  </div>
+</p>
+
+<h4 id="incoming-connections">Incoming connections<a class="headerlink" href="#incoming-connections" title="Permanent link">&para;</a></h4>
+<p><strong>Application server port</strong> - connections on this port handles core communication by main components thus must be reachable by all clients and tokens (ideally reachable from the public Internet). Connection properties are:</p>
+<ul>
+<li>port - 6632</li>
+<li>type - TCP</li>
+<li>protocol - HTTP upgraded to Websocket</li>
+<li>security - mutually authenticated TLS</li>
+</ul>
+<p><strong>Facade port</strong> - connections on this port are used only by Facade components to exchange messages with Excalibur Server thus must be reachable only from the Active Directory Server or domain joined controller on which Facade component is installed (strictly reachable from internal network). Connections properties are:</p>
+<ul>
+<li>port - 65321</li>
+<li>type - TCP</li>
+<li>protocol - HTTP upgraded to Websocket</li>
+<li>security - mutually authenticated TLS</li>
+</ul>
+<p><strong>Dashboard/API port</strong> - resources accessible on this port are used by end users (employee - PAM, administrator - Dashboard administration) or external systems (API, SAML SP, …) thus must be reachable from networks where accessing entities are situated. Connections properties are:</p>
+<ul>
+<li>port - 443</li>
+<li>type - TCP</li>
+<li>protocol - HTTP</li>
+<li>security - TLS v3</li>
+</ul>
+<p><strong>TRESK-Server port</strong> - connections on this port are only used by TRESK-VM or TRESK-Client to establish a secured forwarding tunnel thus must be reachable from networks where those components are situated. Connections properties are:</p>
+<ul>
+<li>port - 43022</li>
+<li>type - TCP</li>
+<li>protocol - SSH</li>
+<li>security - PKI</li>
+</ul>
+<h4 id="outgoing-connections">Outgoing connections<a class="headerlink" href="#outgoing-connections" title="Permanent link">&para;</a></h4>
+<p><strong>Excalibur connects to push notification servers</strong> to send push notifications to registered Tokens. Firewall must be configured to allow this Excalibur Server outgoing communication.</p>
+<ul>
+<li>Firebase cloud messaging (Android) - all IP ranges from AS15169, destination ports 5228, 5229, 5230 (TCP)<sup><a href="#references">[1]</a></sup></li>
+<li>Apple Push (iPhone) - 17.0.0.0/8, destination ports 443, 2195, 2196, 2197, 5223 (TCP)<sup><a href="#references">[2]</a></sup></li>
+</ul>
+<p><strong>Database</strong> - in case that external database is used over build-in instance or external database is used as a backup storage, then appropriate port must be allowed on the firewall.</p>
+<h4 id="cluster-connections">Cluster connections<a class="headerlink" href="#cluster-connections" title="Permanent link">&para;</a></h4>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+  </div>
+</p>
+
+<p><strong>Swarm overlay network</strong> - distributed network among multiple Docker daemon hosts (in case of multi-node deployment). This network sits on top of (overlays) the host-specific networks, allowing containers connected to it (including swarm service containers) to communicate securely when encryption is enabled. Docker transparently handles routing of each packet to and from the correct Docker daemon host and the correct destination container.</p>
+<p>You need the following ports open to traffic to and from each Docker host participating on an overlay network:</p>
+<ul>
+<li>TCP port 2377 for cluster management communications</li>
+<li>TCP and UDP port 7946 for communication among nodes</li>
+<li>UDP port 4789 for overlay network traffic</li>
+</ul>
+<p>When you enable overlay encryption, Docker creates IPSEC tunnels between all the nodes where tasks are scheduled for services attached to the overlay network. These tunnels also use the AES algorithm in GCM mode and manager nodes automatically rotate the keys every 12 hours.</p>
+<h3 id="high-availability">High availability<a class="headerlink" href="#high-availability" title="Permanent link">&para;</a></h3>
+<p>The architecture of Excalibur Server is fully based on Docker which includes swarm mode for natively managing a cluster of Docker Engines called a <strong>swarm</strong><sup><a href="#references">[3]</a></sup>. A swarm consists of multiple Docker hosts which run in swarm mode and act as managers and workers. If any node becomes unavailable, Docker schedules that node’s tasks on other nodes. The swarm manager uses ingress load balancing to expose the services you want to make available externally to the swarm. Each node in the swarm enforces TLS mutual authentication and encryption to secure communications between itself and all other nodes. One of the key advantages of swarm services is that you can modify a service’s configuration, including the networks and volumes it is connected to, without the need to manually restart the service. Docker will update the configuration, stop the service tasks with the out of date configuration, and create new ones matching the desired configuration. This technology is used for Excalibur to ensure high availability of service across multiple data centers.</p>
+<h4 id="excalibur-server_1">Excalibur Server<a class="headerlink" href="#excalibur-server_1" title="Permanent link">&para;</a></h4>
+<p>High availability of Excalibur Server consists of two (or more) master swarm nodes. Nodes are situated in different data centers interconnected with an overlay network and they are operating in ACTIVE-PASSIVE mode. Services on both active and passive nodes are fully operational all the time to ensure the shortest possible transition time after a failure of an active node.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image1.png">
+      <img alt="!Description" src="images/image1.png" />
+    </a>
+    <a href="images/image12.png">
+      <img alt="!Description" src="images/image12.png" />
+    </a>
+  </div>
+</p>
+
+<h5 id="automatic-failover">Automatic failover<a class="headerlink" href="#automatic-failover" title="Permanent link">&para;</a></h5>
+<p>In case an active node fails or is unavailable, the DNS load balancer is automatically forwarding all inbound network communication to endpoints on secondary node (Data Center #2). All client and token connections are seamlessly moved to the secondary node by using an internal reconnect mechanism.</p>
+<h5 id="transparent-recovery">Transparent Recovery<a class="headerlink" href="#transparent-recovery" title="Permanent link">&para;</a></h5>
+<p>The automatic failover process ensures high availability of service endpoints, however some client and token operations are not fully stateless and could be aborted during the recovery process.</p>
+<h5 id="deployment-considerations_7">Deployment considerations<a class="headerlink" href="#deployment-considerations_7" title="Permanent link">&para;</a></h5>
+<p>A docker cluster offers multiple rollout/rollback strategies, for example</p>
+<ul>
+<li>services on multiple nodes can be updated at once</li>
+<li>services can be updated sequentially by following internal upgrade process</li>
+</ul>
+<h4 id="database_1">Database<a class="headerlink" href="#database_1" title="Permanent link">&para;</a></h4>
+<p>Database layer of Excalibur Server is based on MariaDB Platform, which supports multi-master clustering via MariaDB Cluster (i.e., Galera Cluster). The originating node assigns a transaction a GTID, and during the commit phase, sends all of the rows modified by it (i.e., writes) to every node within the cluster, including itself. If the writes are accepted by every node within the cluster, the originating node applies the writes and commits the transaction. The other nodes will apply the writes and commit the transaction asynchronously.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+  </div>
+</p>
+
+<h5 id="automatic-failover_1">Automatic failover<a class="headerlink" href="#automatic-failover_1" title="Permanent link">&para;</a></h5>
+<p>If there is a node failure, the cluster will automatically remove it and the database proxy, MariaDB MaxScale, will stop routing queries to it. If the database proxy was routing reads and writes to the failed node, and because every node can accept reads and writes, the database proxy will select a different node and begin routing reads and writes to it.</p>
+<h5 id="transparent-recovery_1">Transparent Recovery<a class="headerlink" href="#transparent-recovery_1" title="Permanent link">&para;</a></h5>
+<p>The automatic failover process ensures the database is always available, but it is not transparent to applications because they have to create new connections and retry queries/transactions if the master fails. However, the database proxy includes advanced options to prevent applications from being interrupted by a failed database server with or without automatic failover.</p>
+<h5 id="deployment-considerations_8">Deployment considerations<a class="headerlink" href="#deployment-considerations_8" title="Permanent link">&para;</a></h5>
+<p>A cluster can be deployed across multiple data centers if</p>
+<ul>
+<li>there is enough network bandwidth between them to minimize latency and</li>
+<li>the write sets are small (i.e., transactions to not change a lot of rows).</li>
+</ul>
+<h2 id="features">Features<a class="headerlink" href="#features" title="Permanent link">&para;</a></h2>
+<h3 id="os-login">OS Login<a class="headerlink" href="#os-login" title="Permanent link">&para;</a></h3>
+<p>Most basic feature of Excalibur is login into the Operating System. Login (authentication) is performed by scanning the dynamically changing (by default every 15 seconds, with 90 seconds validity) QR code from the display of the device where Excalibur Client was installed. The login QR code contains all necessary parameters to perform action and by its dynamic nature provides a proximity feature - the user must be physically at the device to be able to scan it as it has limited time validity. During authentication all security factors defined by security policy are verified and after successful verification password is securely reconstructed at the place and injected into the login process.</p>
+<p>With Excalibur Client user can perform three types of authentications <a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a>:</p>
+<ul>
+<li><strong>online login</strong> - Excalibur Token and Excalibur Client participating on authentication must have active (and stable) connectivity to the server. </li>
+<li><strong>offline login</strong> - one or both interacting components have problem with connectivity and Excalibur will allow you to log in using offline One-Time Password (OTP).</li>
+<li><strong>token-less login</strong> - fallback option/feature of Excalibur Client in cases when phone is missing or non functional.</li>
+</ul>
+<p>Deployment considerations</p>
+<ul>
+<li>Currently only Windows implementation of Excalibur Client is available.</li>
+<li>First offline login is possible to realize only after the first successful online login.</li>
+<li>OTP has a limited validity and is valid only for one offline login to the computer.</li>
+<li>The ability to login without a mobile phone with Excalibur may be prohibited by the administrator under the company security policies.</li>
+</ul>
+<h3 id="tresk">TRESK<a class="headerlink" href="#tresk" title="Permanent link">&para;</a></h3>
+<p>In the Excalibur context TRESK (Tunnel Resolver Component) allows access to any Target inside the Intranet with almost zero infrastructure or policy (re)configuration! More details in <a href="../../whitepapers/excalibur-tresk-whitepaper">Excalibur Tresk Whitepaper</a> documentation.</p>
+<p>TRESK consisting of several components:</p>
+<ul>
+<li>cloud infrastructure<ul>
+<li>TRESK-Server</li>
+</ul>
+</li>
+<li>customer`s infrastructure<ul>
+<li>TRESK-VM</li>
+<li>TRESK-Client</li>
+</ul>
+</li>
+</ul>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image11.png">
+      <img alt="!Description" src="images/image11.png" />
+    </a>
+  </div>
+</p>
+
+<h4 id="tresk-server">TRESK-Server<a class="headerlink" href="#tresk-server" title="Permanent link">&para;</a></h4>
+<p>TRESK-Server provides an endpoint which serves TRESK-VM or TRESK-Client SSH tunnel initialization and handles actions needed for successful SSH tunnel establishment, such as creating temporary users with appropriate public/private key pair authentication etc.</p>
+<h5 id="deployment-considerations_9">Deployment considerations<a class="headerlink" href="#deployment-considerations_9" title="Permanent link">&para;</a></h5>
+<ul>
+<li>TRESK-Server is integrated into Excalibur Server since version 3.3.5.</li>
+</ul>
+<h4 id="tresk-vm">TRESK-VM<a class="headerlink" href="#tresk-vm" title="Permanent link">&para;</a></h4>
+<p>The purpose of TRESK-VM is to provide access to the Targets from the TRESK-Server side, since the Targets are usually inaccessible from the Cloud environment. It is implemented as a Docker container, deployed in the customer's internal network (Intranet). TRESK-VM provides an encrypted connection between the target service or computer (target) in the Intranet and the TRESK-Server component on the Excalibur Cloud side, via the so-called SSH port forwarding (or SSH tunneling).</p>
+<h5 id="deployment-considerations_10">Deployment considerations<a class="headerlink" href="#deployment-considerations_10" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Operating system: Any OS capable of running Docker</li>
+<li>TRESK-VM must be able to connect to the TRESK Server</li>
+<li>Targets must be accessible by TRESK-VM host</li>
+</ul>
+<h4 id="tresk-client">TRESK-Client<a class="headerlink" href="#tresk-client" title="Permanent link">&para;</a></h4>
+<p>TRESK-Client component is realized as a script (Bash on Linux or PowerShell on Windows) installed directly on Target, with no further dependencies needed from the OS. TRESK-Client initializes SSH tunnel to TRESK-Server. After successful SSH tunnel initialization Target’s services are available from TRESK-Server through TRESK-Client via specific ports.</p>
+<h5 id="deployment-considerations_11">Deployment considerations<a class="headerlink" href="#deployment-considerations_11" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Operating system: Windows 7 or later, Linux </li>
+<li>TRESK-Client must be able to connect to the TRESK-Server (Excalibur Server)</li>
+<li>Running TRESK-Client script does not require any special OS permissions nor any further OS dependencies</li>
+<li>The use of TRESK-Client is dedicated to extreme cases when connection to TRESK-Server is not possible thru TRESK-VM established tunnel.</li>
+</ul>
+<h3 id="saml">SAML<a class="headerlink" href="#saml" title="Permanent link">&para;</a></h3>
+<p>Security Assertion Markup Language (SAML) is an open standard for exchanging authentication and authorization data between parties, in particular, between an identity provider and a service provider. SAML is an XML-based markup language for security assertions (statements that service providers use to make access-control decisions) .</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+  </div>
+</p>
+
+<p>Excalibur Server acts as identity provider (IDP), so authentication can be unified across all service providers (SP) providing a secure and seamless Excalibur authentication experience. Service Providers are services like Office365, Cisco ASA, Gmail etc to which Excalibur provides users. Those providers are configured metadata stored on Excalibur Server. Administrators can add/edit/remove SPs properties through the SAML dashboard section (<a href="../../getting-started/excalibur-administrator-dashboard-manual">Excalibur Administrator Dashboard Manual</a>).</p>
+<p>Flow which user experience during authentication by using Excalibur SAML as authentication authority is almost identical to the process of login into the operating system by using Excalibur Client logon screen (<a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a>). During authentication process two system calls to Excalibur Server API are made:</p>
+<ul>
+<li>SAML post - SAML authentication request from SP is sent from user’s browser to the IDP by using html form.</li>
+<li>SAML redirect - redirection is returned upon authentication call to SP. Authentication request is part of URL parameters.</li>
+</ul>
+<p>More advanced description of Excalibur SAML IDP is in the <a href="../../integrations/excalibur-saml-integration-manual">Excalibur SAML Integration</a> documentation. </p>
+<h5 id="deployment-considerations_12">Deployment considerations<a class="headerlink" href="#deployment-considerations_12" title="Permanent link">&para;</a></h5>
+<!--- -   User management is -->
+
+<h3 id="pam">PAM<a class="headerlink" href="#pam" title="Permanent link">&para;</a></h3>
+<p>Excalibur PAM (Privileged Access Management) is able to provide controlled access to most services / servers / applications by supporting a wide range of protocols. All these applications can be accessed by any web browser supporting HTML5, even mobile web browsers are supported.</p>
+<p>Access to PAM protected resources is granted only on a whitelitest basis. Clients can not access the protected resource directly, only via Excalibur PAM after being strongly multi-factor authenticated into Excalibur Dashboard. More details in <a href="../../getting-started/excalibur-pam-manual">Excalibur PAM Manual</a>.</p>
+<p>Protocols currently supported by Excalibur heavily customized Apache Guacamole<sup><a href="#references">[4]</a></sup>:</p>
+<ul>
+<li>Standard<ul>
+<li>SSH</li>
+<li>VNC</li>
+<li>RDP</li>
+</ul>
+</li>
+<li>Web resources:<ul>
+<li>Virtual Browser</li>
+<li>HTTP-Proxy</li>
+</ul>
+</li>
+</ul>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image8.png">
+      <img alt="!Description" src="images/image8.png" />
+    </a>
+  </div>
+</p>
+
+<h5 id="deployment-considerations_13">Deployment considerations<a class="headerlink" href="#deployment-considerations_13" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Virtual Browser and HTTP-Proxy are both capable of authenticating user via the SAML protocol.</li>
+<li>Access to Excalibur can be further restricted by requiring a VPN that would configure the default gateway in a way that would route all traffic thru the VPN to the effect that only Excalibur would be accessible from the PC when the VPN would be connected - thus the PC would not have Internet connectivity when connected to the VPN - effectively defeating a wide range of potential attacks where the PC could be compromised and remotely controlled by an malicious third party.</li>
+<li>All access to PAM resources is recorded.</li>
+<li>SAML authentication is integrated directly into the HTTP-Proxy / Virtual Browser.</li>
+</ul>
+<h4 id="virtual-browser">Virtual Browser<a class="headerlink" href="#virtual-browser" title="Permanent link">&para;</a></h4>
+<p>Virtual Browser (VB) is Excalibur’s implementation of Remote Browser Isolation (RBI). It works by streaming vector images from a server-based instance of Chromium while allowing full remote control of this browser instance by the user directly from his web browser. This is beneficial mainly for security reasons, since the client's browser <strong>does not have access</strong> to the original HTML page, nor Javascript or cookies etc. DOM is executed in the Virtual Browser, so a web page is completely isolated from the client's browser, thus the name -- <strong>Virtual Browser</strong>. In contrast to video codecs - Virtual browser works with vector graphics and only the modified parts of the image are transfered. This means that the image / text quality presented to the end user is always lossless, no matter the resolution, frame-rate or other factors. As with all Excalibur PAM components - Virtual Browser records all sessions (server-side recording). User input is indexed and saved, so it can be used for pattern matching, or other analytics purposes.</p>
+<h5 id="deployment-considerations_14">Deployment considerations<a class="headerlink" href="#deployment-considerations_14" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Attacker can not attack the protected web resource as all access to it is just “streamed” to the user, also the user is protected from any malicious activity from the web resource as DOM is isolated on the server.</li>
+<li>Server-side recording.</li>
+<li>USB token authentication solutions can’t be used, because DOM is completely isolated - aka not running on the computer where the USB token is plugged in.</li>
+</ul>
+<h4 id="http-proxy">HTTP-Proxy<a class="headerlink" href="#http-proxy" title="Permanent link">&para;</a></h4>
+<p>HTTP-Proxy is a light-weight alternative to Virtual Browser. It serves a similar purpose as Virtual Browser, but <strong>does not share the same security advantages</strong> such as complete DOM isolation, yet it has its own benefits - mostly compatibility wise. It terminates HTTP(S) connection from the client and creates a new one to the server, effectively acting as a Man-in-the-Middle. Main difference between HTTP-Proxy and Virtual Browser is where HTML DOM is executed / interpreted. Virtual Browser executes all code on the server side, which has its security benefits and compatibility limitations. On the other hand HTTP-Proxy just proxies traffic, so the <strong>code is executed in the client’s browser</strong>.</p>
+<h5 id="deployment-considerations_15">Deployment considerations<a class="headerlink" href="#deployment-considerations_15" title="Permanent link">&para;</a></h5>
+<ul>
+<li>Client-side recording.</li>
+<li>DOM is executed directly on the client.</li>
+<li>HTTP / HTTPS is proxied via Excalibur.</li>
+<li>Excalibur smartphone based multi-factor authentication (MFA) can be combined with other authentication mechanisms such as USB authentication tokens.</li>
+<li>Benefit of <code>HTTP-Proxy</code> approach over <code>Virtual Browser</code> is that existing PKI-based authentication mechanisms continue to function while providing the same “business value” - recording of all user activity, no direct connectivity, connectivity only after being strongly multi-factor authenticated.</li>
+</ul>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<p><a href="../../whitepapers/excalibur-whitepaper">Excalibur Whitepaper</a></p>
+<p><a href="../../getting-started/excalibur-administrator-dashboard-manual">Excalibur Administrator Dashboard Manual</a></p>
+<p><a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a></p>
+<p><a href="../../setup/excalibur-client-installation-manual">Excalibur Client Installation manual</a></p>
+<p><a href="../../setup/excalibur-ad-facade-manual">Excalibur AD Facade Manual</a></p>
+<p><a href="../../whitepapers/excalibur-tresk-whitepaper">Excalibur Tresk Whitepaper</a></p>
+<p><a href="../../integrations/excalibur-saml-integration-manual">Excalibur SAML Integration</a> </p>
+<p><a href="../../getting-started/excalibur-pam-manual">Excalibur PAM Manual</a></p>
+<hr />
+<p><a href="#ftnt_ref1">[1]</a> <a href="https://firebase.google.com/docs/cloud-messaging/concept-options">https://firebase.google.com/docs/cloud-messaging/concept-options</a></p>
+<p><a href="#ftnt_ref2">[2]</a> <a href="https://support.apple.com/en-gb/HT203609">https://support.apple.com/en-gb/HT203609</a></p>
+<p><a href="#ftnt_ref3">[3]</a> [<a href="https://docs.docker.com/engine/swarm/]https://docs.docker.com/engine/swarm/">https://docs.docker.com/engine/swarm/]https://docs.docker.com/engine/swarm/</a>)</p>
+<p><a href="#ftnt_ref4">[4]</a> <a href="https://guacamole.apache.org/">https://guacamole.apache.org/</a></p>
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+        
+      </main>
+      
+        
+<footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+          </div>
+        
+        Made with
+        <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+          Material for MkDocs
+        </a>
+        
+      </div>
+      
+  <div class="md-footer-social">
+    
+      
+      
+        
+        
+      
+      <a href="https://github.com/excalibur-enterprise/docs" target="_blank" rel="noopener" title="github.com" class="md-footer-social__link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
+      </a>
+    
+  </div>
+
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../../../../assets/javascripts/workers/search.fe42c31b.min.js", "version": null}</script>
+    
+    
+    
+      <script src="../../../../assets/javascripts/bundle.d892486b.min.js"></script>
+      
+    
+    <script>
+    var elements = document.getElementsByClassName("lightgallery");
+    for(var i=0; i<elements.length; i++) {
+       lightGallery(elements[i]);
+    }
+    </script>
+
+  </body>
+</html>

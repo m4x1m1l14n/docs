@@ -1,0 +1,889 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/troubleshooting/excalibur-app-monitoring/">
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.1.0">
+    
+    
+      
+        <title>Application monitoring - Excalibur Private Docs</title>
+      
+    
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.33e2939f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ef6f36e2.min.css">
+        
+          
+          
+          <meta name="theme-color" content="#4051b5">
+        
+      
+    
+    <link rel="stylesheet" href="../../../../css/lightgallery.min.css">
+
+    
+    
+    <script src="../../../../js/lightgallery.min.js"></script>
+
+    
+      
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700%7CRoboto+Mono&display=fallback">
+        <style>:root{--md-text-font-family:"Roboto";--md-code-font-family:"Roboto Mono"}</style>
+      
+    
+    
+    
+    
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <script>function __prefix(e){return new URL("../../../..",location).pathname+"."+e}function __get(e,t=localStorage){return JSON.parse(t.getItem(__prefix(e)))}</script>
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#application-monitoring" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="Excalibur Private Docs" class="md-header__button md-logo" aria-label="Excalibur Private Docs" data-md-component="logo">
+      
+  <img src="../../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3V6m0 5h18v2H3v-2m0 5h18v2H3v-2z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Excalibur Private Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Application monitoring
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+      </label>
+      
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
+      <label class="md-search__icon md-icon" for="__search">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
+      </label>
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="Excalibur Private Docs" class="md-nav__button md-logo" aria-label="Excalibur Private Docs" data-md-component="logo">
+      
+  <img src="../../../../private/images/logo.svg" alt="logo">
+
+    </a>
+    Excalibur Private Docs
+  </label>
+  
+    <div class="md-nav__source">
+      
+<a href="https://github.com/excalibur-enterprise/docs/" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81z"/></svg>
+  </div>
+  <div class="md-source__repository">
+    excalibur-enterprise/docs
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        Home
+      </a>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_2" type="checkbox" id="__nav_2" >
+      
+      <label class="md-nav__link" for="__nav_2">
+        Version specific docs
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Version specific docs" data-md-level="1">
+        <label class="md-nav__title" for="__nav_2">
+          <span class="md-nav__icon md-icon"></span>
+          Version specific docs
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../README.md" class="md-nav__link">
+        V3 (Public)
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3.5/" class="md-nav__link">
+        V3.5
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v4/" class="md-nav__link">
+        V4
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_3" type="checkbox" id="__nav_3" >
+      
+      <label class="md-nav__link" for="__nav_3">
+        Schemes and diagrams
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Schemes and diagrams" data-md-level="1">
+        <label class="md-nav__title" for="__nav_3">
+          <span class="md-nav__icon md-icon"></span>
+          Schemes and diagrams
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/diagrams/" class="md-nav__link">
+        Shemes and Diagrams
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_4" type="checkbox" id="__nav_4" >
+      
+      <label class="md-nav__link" for="__nav_4">
+        Customers
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Customers" data-md-level="1">
+        <label class="md-nav__title" for="__nav_4">
+          <span class="md-nav__icon md-icon"></span>
+          Customers
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/customers/" class="md-nav__link">
+        Customers
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_5" type="checkbox" id="__nav_5" >
+      
+      <label class="md-nav__link" for="__nav_5">
+        Tools, tips, links
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Tools, tips, links" data-md-level="1">
+        <label class="md-nav__title" for="__nav_5">
+          <span class="md-nav__icon md-icon"></span>
+          Tools, tips, links
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/tips/" class="md-nav__link">
+        Tools, tips, links
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_6" type="checkbox" id="__nav_6" >
+      
+      <label class="md-nav__link" for="__nav_6">
+        Infrastructure
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Infrastructure" data-md-level="1">
+        <label class="md-nav__title" for="__nav_6">
+          <span class="md-nav__icon md-icon"></span>
+          Infrastructure
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/infrastructure/" class="md-nav__link">
+        XCLBR infrastructure
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_7" type="checkbox" id="__nav_7" >
+      
+      <label class="md-nav__link" for="__nav_7">
+        Public
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Public" data-md-level="1">
+        <label class="md-nav__title" for="__nav_7">
+          <span class="md-nav__icon md-icon"></span>
+          Public
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/public/" class="md-nav__link">
+        Excalibur Public
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+      
+      
+      
+
+  
+  
+  
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+      
+        <input class="md-nav__toggle md-toggle" data-md-toggle="__nav_8" type="checkbox" id="__nav_8" >
+      
+      <label class="md-nav__link" for="__nav_8">
+        Playground
+        <span class="md-nav__icon md-icon"></span>
+      </label>
+      <nav class="md-nav" aria-label="Playground" data-md-level="1">
+        <label class="md-nav__title" for="__nav_8">
+          <span class="md-nav__icon md-icon"></span>
+          Playground
+        </label>
+        <ul class="md-nav__list" data-md-scrollfix>
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/playground/" class="md-nav__link">
+        Playground
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3/xclbr-client-installation-manual-EN-v1.0/" class="md-nav__link">
+        Excalibur Client Installation Manual Version 3.3.3
+      </a>
+    </li>
+  
+
+          
+            
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../private/v3/xclbr-enterprise-roles-description-EN-v1.4/" class="md-nav__link">
+        Excalibur Enterprise Roles Description Version 1.4
+      </a>
+    </li>
+  
+
+          
+        </ul>
+      </nav>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    Introduction
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dashboard-overview" class="md-nav__link">
+    Dashboard Overview
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ping-servlet" class="md-nav__link">
+    Ping Servlet
+  </a>
+  
+    <nav class="md-nav" aria-label="Ping Servlet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#calls" class="md-nav__link">
+    Calls
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#description-of-xml-elements" class="md-nav__link">
+    Description of XML elements:
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#authentication" class="md-nav__link">
+    Authentication
+  </a>
+  
+    <nav class="md-nav" aria-label="Authentication">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#excalibur-api-token" class="md-nav__link">
+    Excalibur API Token
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output-displaying" class="md-nav__link">
+    Output displaying
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#refernces" class="md-nav__link">
+    Refernces
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content" data-md-component="content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                  <a href="https://github.com/excalibur-enterprise/docs/edit/master/docs/public/v3/troubleshooting/excalibur-app-monitoring/README.md" title="Edit this page" class="md-content__button md-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75L3 17.25z"/></svg>
+                  </a>
+                
+                
+                <h1 id="application-monitoring">Application monitoring<a class="headerlink" href="#application-monitoring" title="Permanent link">&para;</a></h1>
+<p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>This document describes the application monitoring capabilities of the Excalibur Enterprise system. We recognize two ways of monitoring, namely:</p>
+<ol>
+<li>Dashboard Overview - Integrated monitoring in dashboard GUI. </li>
+<li>Ping Servlet - monitoring API calls using external tools.</li>
+</ol>
+<h2 id="dashboard-overview">Dashboard Overview<a class="headerlink" href="#dashboard-overview" title="Permanent link">&para;</a></h2>
+<p>The Excalibur Enterprise system also includes its own application monitoring, which is available within the Dasboard administration console in the Overview section [1]. Currently monitored parameters are:</p>
+<ul>
+<li>
+<p>Analytics</p>
+<ul>
+<li>users - count</li>
+<li>sessions - type (online, manual, OTP), count, occurences (Local, AD)</li>
+<li>incidents - type (low, medium, high), count, occurences (client, token)</li>
+<li>actions - type, state, count</li>
+<li>clienti - version, state, OS, count</li>
+<li>tokeny - version, state, OS, count</li>
+</ul>
+</li>
+<li>
+<p>Monitoring</p>
+<ul>
+<li>report - count of licences, performance, count</li>
+<li>server - process utilization, processing of manual and lost sessions, server restart</li>
+<li>facades - state, utilization, facade logs</li>
+<li>PAM - allocating disk space capacity for recordings, Tresk monitoring</li>
+</ul>
+</li>
+</ul>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+      <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
+    </a>
+    </div>
+</p>
+
+<h2 id="ping-servlet">Ping Servlet<a class="headerlink" href="#ping-servlet" title="Permanent link">&para;</a></h2>
+<p>The Excalibur Enterprise system publishes data on the status and performance of individual components via (XML). App (HTTP request) will provide a valid XML file  on demand that contains information about the status of all its components, the status of its internal environment (DB connection, connected facades ...), and performance parameters. The XML is valid against the attached basic XSD schema.</p>
+<h3 id="calls">Calls<a class="headerlink" href="#calls" title="Permanent link">&para;</a></h3>
+<p>Request: standard HTTP request to URL: <em>excalibur.example.com/api/ping</em></p>
+<p>Security: Authentication using Excalibur API Tokens</p>
+<p>Response: XML report from application's monitoring</p>
+<p>Call sample:</p>
+<div class="highlight"><pre><span></span><code>curl \\
+  --request POST \\
+  --data ‘api_token=61592B2E5C01ABF7C83E0EBA9E88CA706996419A07D1BAB6F9E51F97E49C63B6’\https://excalibur.example.com/api/ping
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>curl \\
+  --request GET \\
+    https://excalibur.example.com/api/ping?api_token=61592B2E5C01ABF7C83E0EBA9E88CA706996419A07D1BAB6F9E51F97E49C63B6
+</code></pre></div>
+<p>Output sample:</p>
+<div class="highlight"><pre><span></span><code>&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;?xml-stylesheet type=&quot;text/xsl&quot; href=&quot;https://excalibur.example.com:443/dashboard/static/xsl/xclbr.xsl&quot;?&gt;
+&lt;applicationStatus xsi:noNamespaceSchemaLocation=&quot;pingServletSchema.xsd&quot; xmlns:xsi=&quot;http://www.w3.org/2001/XMLSchema-instance&quot;&gt;
+&lt;components&gt;
+  &lt;component&gt;
+    &lt;area&gt;Application&lt;/area&gt;
+    &lt;infoType&gt;Online&lt;/infoType&gt;
+    &lt;name&gt;Verzia aplikácie&lt;/name&gt;
+    &lt;value&gt;3.3.6&lt;/value&gt;
+  &lt;/component&gt;
+  &lt;component&gt;
+    &lt;area&gt;Interface&lt;/area&gt;
+    &lt;inteface&gt;DB&lt;/inteface&gt;
+    &lt;infoType&gt;Online&lt;/infoType&gt;
+    &lt;name&gt;Stav konekcie na databázu&lt;/name&gt;
+    &lt;status&gt;OK&lt;/status&gt;
+    &lt;message&gt;mysql&lt;/message&gt;
+  &lt;/component&gt;
+  ...
+</code></pre></div>
+<h3 id="description-of-xml-elements">Description of XML elements:<a class="headerlink" href="#description-of-xml-elements" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>&lt;area&gt;</code> - Type of area , dial is attached <a href="https://docs.google.com/spreadsheets/d/1a19GqUqlmyjGMfzlZbbVrMsNiTtPyDXt/edit#gid=652728874">here</a></li>
+<li><code>&lt;interface&gt;</code> - Type of attribute, dial is attached <a href="https://docs.google.com/spreadsheets/d/1a19GqUqlmyjGMfzlZbbVrMsNiTtPyDXt/edit#gid=652728874">here</a>, required in case that <code>area = Interface</code></li>
+<li><code>&lt;infoType&gt;</code> - Type of attribute, obtained online, or value from cache (Online/Cache)</li>
+<li><code>&lt;infoTypeDate&gt;</code> - The date of the last synchronization of the Cache attribute, if online, does not need to be filled in<ul>
+<li>Shape of date: CYYMMDDHHMMSSmmm<ul>
+<li>C - century</li>
+<li>YY - year</li>
+<li>MM - month</li>
+<li>DD - day</li>
+<li>HH - hour</li>
+<li>SS - second</li>
+<li>mmm - millisecond</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><code>&lt;name&gt;</code> - The name of a specific element, e.g. XYZ database status, or number of requests per hour</li>
+<li><code>&lt;status&gt;</code><ul>
+<li><span style="color:green">OK</span></li>
+<li><span style="color:red">ERROR</span></li>
+<li><span style="color:orange">WARNING</span></li>
+<li>RUNNING</li>
+</ul>
+</li>
+<li><code>&lt;message&gt;</code> - In case of ERROR status, WARNING displays an error messageu</li>
+<li><code>&lt;value&gt;</code> - Real value, data for selected types of attributes, e.g. number of requests to the application</li>
+<li><code>&lt;overall_status&gt;</code> - conjunction of state components, if any is ERROR, also overall_status will be in ERROR state.</li>
+</ul>
+<h3 id="authentication">Authentication<a class="headerlink" href="#authentication" title="Permanent link">&para;</a></h3>
+<p>Authentication using the Excalibur API Token is required to access the ping servlet data, where the access token is a parameter part of the HTTP request (GET, POST).</p>
+<h4 id="excalibur-api-token">Excalibur API Token<a class="headerlink" href="#excalibur-api-token" title="Permanent link">&para;</a></h4>
+<p>To access external API calls, it is necessary to generate and enable an API token in the Excalibur system, which is used for later access to the calls themselves.</p>
+<p>In the case of a Ping Servlet, the API token is generated in the Dashboard administration console in the API access tokens section.</p>
+<p>Creating a API token:</p>
+<ol>
+<li>Click on the "+" button and fill in  the name</li>
+<li>Select /api/ping</li>
+<li>Select Active</li>
+<li>Click on the <em>Generate token</em>.</li>
+<li>Save</li>
+</ol>
+<p>The displayed link must be saved, as it will no longer be displayed the next time you access the token settings. If this link is lost, a new one must be generated.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image3.png">
+      <img alt="!Description" src="images/image3.png" />
+    </a>
+      <a href="images/image1.png">
+      <img alt="!Description" src="images/image1.png" />
+    </a>
+    </div>
+</p>
+
+<h3 id="output-displaying">Output displaying<a class="headerlink" href="#output-displaying" title="Permanent link">&para;</a></h3>
+<p>In XML is a (configurable) link to an XSL file , which ensures an automatic overview representation in a web browser. The Excalibur system provides in a standard a default XSL template of the XSLTB2019.</p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
+    </a>
+      <a href="images/image6.png">
+      <img alt="!Description" src="images/image6.png" />
+    </a>
+    </div>
+</p>
+
+<h2 id="refernces">Refernces<a class="headerlink" href="#refernces" title="Permanent link">&para;</a></h2>
+<p>[1] <a href="../../getting-started/excalibur-administrator-dashboard-manual/#overview_1">Excalibur Administrator Dashboard Manual</a></p>
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+        
+      </main>
+      
+        
+<footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 <a href="http://xclbr.com">Excalibur</a>
+          </div>
+        
+        Made with
+        <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+          Material for MkDocs
+        </a>
+        
+      </div>
+      
+  <div class="md-footer-social">
+    
+      
+      
+        
+        
+      
+      <a href="https://github.com/excalibur-enterprise/docs" target="_blank" rel="noopener" title="github.com" class="md-footer-social__link">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512"><path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/></svg>
+      </a>
+    
+  </div>
+
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../../../../assets/javascripts/workers/search.fe42c31b.min.js", "version": null}</script>
+    
+    
+    
+      <script src="../../../../assets/javascripts/bundle.d892486b.min.js"></script>
+      
+    
+    <script>
+    var elements = document.getElementsByClassName("lightgallery");
+    for(var i=0; i<elements.length; i++) {
+       lightGallery(elements[i]);
+    }
+    </script>
+
+  </body>
+</html>
