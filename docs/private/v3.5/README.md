@@ -21,8 +21,8 @@ $ NODE_ENV=production node dist/service.js
 
 ## [Security Audit](security_audit/README.md)
 
+## [GitHub Package Publish](package_publish/README.md)
+
 ## Best practices
 
-### expressjs
-
-[https://expressjs.com/en/advanced/best-practice-performance.html](https://expressjs.com/en/advanced/best-practice-performance.html)
+### [expressjs](https://expressjs.com/en/advanced/best-practice-performance.html)
