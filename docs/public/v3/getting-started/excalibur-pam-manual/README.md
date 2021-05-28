@@ -597,6 +597,21 @@ Principle of the file transfer on an RDP connection is the same as SSH. If it is
      </div>
 </p>
 
+### How to review and download transferred file 
+
+Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only. The transferred files are stored in the internal Excalibur space, regardless of the recorded sessions. Files are still available after deleting a sessions.   
+
+Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or :fontawesome-solid-download:{: .download } / :fontawesome-solid-upload:{: .upload } button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
+    </a>
+     </div>
+</p>
+
+
 ### How to use clipboard (RDP)
 
 Some browsers /FF etc/ do not support to use the shortcuts for straight copying text via browser to the target. Due to this fact, the PAM has integrated Clipboard from where it is possible to copy required text. If you wish to copy text to the target, select required text, click on the setting button at the top of the target screen and copy paste it to the Clipboard. Close the left panel with Clipboard and right click on required place on target  to paste text. To copy text from the target, select text and right click on it. Choose copy or cut and click on the setting button at the top of the target screen. The selected text is located in Clipboard from where it is possible to copy it to the PC /on SSH target the text is copyied by selecting text/.
@@ -612,19 +627,21 @@ Some browsers /FF etc/ do not support to use the shortcuts for straight copying 
      </div>
 </p>
 
-### How to review and download transferred file 
+### How to use a Virtual keyboard
 
-Excalibur PAM displays all files which are transferred by users in PAM sessions. Each role has presetted rules to show transferred files. For Administrators, Service desks and Auditors are shown all files, managers have access to their own and subordinate’s files. Users have access to their own files only. The transferred files are stored in the internal Excalibur space, regardless of the recorded sessions. Files are still available after deleting a sessions.   
-
-Switch to File transfers tab on PAM section and there is a list of transferred files with further information about file and its destination; user who upload/download file; client; date and time of transfer. By clicking on the specific file or :fontawesome-solid-download:{: .download } / :fontawesome-solid-upload:{: .upload } button, the file is downloaded immediately. By clicking on the user name or client, further information is shown.
+In some cases is not possible to use a straight shortcuts from the user's keyboard. Due this fact Excalibur allows to use a virtual keyboard by which is possible to insert a shortcuts such as CTR+ALT+DEL, ALT+TAB etc. To activate a Virtual keyboard, open the session settings and click on **On-screen keyboard** and Virtual keyboard shows up. Close the session settings. Click on required keys to insert a shortcut. Yellow lightened keys mean that keys are holded and user can insert alphanumerical keys from virtual or own keyboard.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
-      <a href="images/image2.png">
-      <img alt="!Description" src="images/image2.png" />
+      <a href="images/image77.png">
+      <img alt="!Description" src="images/image77.png" />
+    </a>
+      <a href="images/image78.png">
+      <img alt="!Description" src="images/image78.png" />
     </a>
      </div>
 </p>
+
 
 ### How to search word in performed session 
 
