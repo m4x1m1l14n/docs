@@ -919,7 +919,7 @@ Po resetovaní hesla token nie je schopný zobraziť heslo, kým nebude vložen�
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
 
 <script>
     function readyPage() {
