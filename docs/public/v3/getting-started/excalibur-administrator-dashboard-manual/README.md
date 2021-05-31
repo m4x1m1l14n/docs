@@ -1382,6 +1382,6 @@ Syslog is a tool which provides recording of logs which have occured. To add a n
 
 [Excalibur USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
 
 [Excalibur Tresk Whitepaper](../../whitepapers/excalibur-tresk-whitepaper/README.md)
