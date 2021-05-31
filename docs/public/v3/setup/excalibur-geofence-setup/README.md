@@ -148,4 +148,4 @@ Click on specific group to show group's details.
 
 [Excalibur Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
 
-[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
