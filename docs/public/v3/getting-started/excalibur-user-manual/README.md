@@ -922,7 +922,7 @@ When password has been reseted, the token is unable to show password, until the 
 
 [EXC USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
 
 <script>
     function readyPage() {
