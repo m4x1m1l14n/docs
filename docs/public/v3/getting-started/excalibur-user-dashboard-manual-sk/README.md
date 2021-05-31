@@ -469,4 +469,4 @@ Blue highlighted interval on the timeline is the place of the required keyword y
 
 [Excalibur USER README EN](../../additional-documentation/exc-user-readme-en/README.md)
 
-[Excalibur FAQ](../../troubleshooting/excalibur-faq/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
