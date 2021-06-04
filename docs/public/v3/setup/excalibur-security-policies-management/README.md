@@ -418,3 +418,5 @@ Groups are managed in the “Groups section”, for more information please read
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 [Excalibur Roles Description](../../setup/excalibur-enterprise-roles-description/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
