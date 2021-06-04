@@ -579,6 +579,13 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    Introduction
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#excalibur-design" class="md-nav__link">
     Excalibur Design
   </a>
@@ -748,6 +755,13 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#further-materials" class="md-nav__link">
+    Further materials
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -767,6 +781,12 @@
                 
                 <h1 id="excalibur-whitepaper">Excalibur Whitepaper<a class="headerlink" href="#excalibur-whitepaper" title="Permanent link">&para;</a></h1>
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur's unique value is in providing backward compatibility with all the applications, Operating Systems (OS) and services used today thus creating a bridge between the password-based present and password-free future.</p>
+<p>One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy.</p>
+<p>Clearly for such a scheme to work - compatibility is the decisive factor. Excalibur supports all major platforms and authentication protocols – yet there always might be some legacy apps that require custom integration. To deal with such situations and allow for a gradual rollout - Excalibur supports on-demand displaying of a randomly generated password after successful authentication. This means even if there are systems not supported by Excalibur, the user will just need to retype a OTP password which will be changed after use.</p>
+<p>There are several ways how Excalibur is able to handle on-boarding, either via sending a registration QR via email or if password based authentication is still used self-registration can be performed.</p></p>
+<p>During self-registration, the user is asked to provide the current password. This password is used for a purpose of authenticating the user – at the moment when initialization is performed – the user is still using password based authentication. Passwords are verified – and changed automatically.</p>
 <h2 id="excalibur-design">Excalibur Design<a class="headerlink" href="#excalibur-design" title="Permanent link">&para;</a></h2>
 <p>Excalibur was designed to overcome limitations of existing authentication systems, core design elements can be summarized as:</p>
 <ul>
@@ -887,20 +907,24 @@
 <li>
 <p><strong>User certificates</strong></p>
 <ol>
-<li><strong>userCompany</strong> certificate</li>
+<li>
+<p><strong>userCompany</strong> certificate</p>
+<ul>
 <li>issued by <strong>CA</strong> during registration</li>
 <li>privateKey is known only to <strong>Token</strong></li>
 <li>used for <strong>Signing the DB entries</strong></li>
-<li>
-<p>publicKey can be obtained by any authenticated component from <strong>Server</strong></p>
+<li>publicKey can be obtained by any authenticated component from <strong>Server</strong></li>
+</ul>
 </li>
 <li>
 <p><strong>userClient</strong> certificate</p>
-</li>
+<ul>
 <li>issued by <strong><em>CA</em></strong> during registration</li>
 <li>privateKey is known only to <strong>Token</strong></li>
 <li>used for <strong>Signing the DB entries and User Intents</strong></li>
 <li><strong>publicKey is only shared with paired clients</strong></li>
+</ul>
+</li>
 </ol>
 </li>
 </ol>
@@ -917,21 +941,22 @@
 <li><strong>Token</strong> establishes a mutually authenticated TLS connection (verified by built-in CA chain) to the <strong>Server</strong> using a built-in certificate issued by <strong>CA</strong>.</li>
 <li><strong>Server</strong> verifies the <strong>Token</strong> based on defined policy (for example Token must be connecting to the Server from the Internal network).</li>
 <li><strong>Token</strong> generates private key and certificate signing requests (CSR) containing L=companyID, OU=token, CN=tokenID and sends them to the <strong>CA</strong>.</li>
-<li><strong>CA</strong> issues certificates from CSR`s and sends them back to the <strong>token</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Token DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>random id generated by Server</td></tr>
-    <tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
-    <tr><td>name</td><td>string</td><td>token name</td></tr>
-    <tr><td>platform</td><td>string</td><td>Android, iOS, WindowsPhone</td></tr>
-    <tr><td>certificate</td><td>string</td><td>tokenPublicKey certificate used for TLS connection</td></tr>
-    <tr><td>active</td><td>unit</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Server Signature of the Token DB entry</td></tr>
-</table>
-
-<ol>
-<li><strong>Token</strong> reconnects using a newly issued certificate and <strong>Server</strong> authenticates it.</li>
+<li>
+<p><strong>CA</strong> issues certificates from CSR`s and sends them back to the <strong>token</strong>.</p>
+<p><table class="center">
+<tr><th>Token DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>random id generated by Server</td></tr>
+<tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
+<tr><td>name</td><td>string</td><td>token name</td></tr>
+<tr><td>platform</td><td>string</td><td>Android, iOS, WindowsPhone</td></tr>
+<tr><td>certificate</td><td>string</td><td>tokenPublicKey certificate used for TLS connection</td></tr>
+<tr><td>active</td><td>unit</td><td>active status ( 0 / 1 )</td></tr>
+<tr><td>signature</td><td>string</td><td>Server Signature of the Token DB entry</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Token</strong> reconnects using a newly issued certificate and <strong>Server</strong> authenticates it.</p>
+</li>
 </ol>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -946,22 +971,23 @@
 <li><strong>Client</strong> establishes a mutually authenticated TLS connection to the <strong>Server</strong> using a built-in certificate issued by <strong>CA</strong>, generates new private key and certificate signing request (CSR) for L=<em>companyID</em>, OU=<em>client</em>, CN=<em>clientID</em>. This CSR  is sent with its <em>name, udid, objectGUID, objectSID</em> ** to the <strong>server</strong>.</li>
 <li><strong>Server</strong> verifies the <strong>Client</strong> based on defined policy (for example Client must be connecting to the Server from the Internal network) and that data from CSR are valid.</li>
 <li>Server forwards the received data to the <strong>Facade</strong>.</li>
-<li><strong>Facade</strong> verifies that such client (name, uid, objectGUID, objectSID) is known to ActiveDirectory domain, generates Client DB entry to be stored in <em>DB</em> and <strong>signs the DB entry</strong> with <strong>facadePrivateKey</strong> and sends it to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Client DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>clientID</td><td>uint64</td><td>random id generated by Facade</td></tr>
-    <tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
-    <tr><td>name</td><td>string</td><td>client name</td></tr>
-    <tr><td>type</td><td>string</td><td>client type ( workstation / web / ... )</td></tr>
-    <tr><td>data</td><td>string</td><td>additional json encoded data ( domain, objectGUID, ... )</td></tr>
-    <tr><td>certificate</td><td>string</td><td>clientPublicKey certificate used for TLS connection</td></tr>
-    <tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Facade Signature of the Client DB entry</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> verifies the Client DB entry signature using <strong>facadePublicKey</strong>, stores the entry in <strong>DB</strong> and issues certificate from CSR using <strong>serverPrivateKey</strong> *** and sends it back to the Client.</li>
+<li>
+<p><strong>Facade</strong> verifies that such client (name, uid, objectGUID, objectSID) is known to ActiveDirectory domain, generates Client DB entry to be stored in <em>DB</em> and <strong>signs the DB entry</strong> with <strong>facadePrivateKey</strong> and sends it to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Client DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>clientID</td><td>uint64</td><td>random id generated by Facade</td></tr>
+<tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
+<tr><td>name</td><td>string</td><td>client name</td></tr>
+<tr><td>type</td><td>string</td><td>client type ( workstation / web / ... )</td></tr>
+<tr><td>data</td><td>string</td><td>additional json encoded data ( domain, objectGUID, ... )</td></tr>
+<tr><td>certificate</td><td>string</td><td>clientPublicKey certificate used for TLS connection</td></tr>
+<tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
+<tr><td>signature</td><td>string</td><td>Facade Signature of the Client DB entry</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> verifies the Client DB entry signature using <strong>facadePublicKey</strong>, stores the entry in <strong>DB</strong> and issues certificate from CSR using <strong>serverPrivateKey</strong> *** and sends it back to the Client.</p>
+</li>
 <li><strong>Client</strong> reconnects using the issued client certificate and Server authenticates it.</li>
 </ol>
 <p>** <em>Assigned to the client when joining into the domain</em></p>
@@ -997,7 +1023,7 @@
 <p>PIN <strong>privateKey</strong> is only accessible after entering the correct PIN, rate limit is applied both locally and on the <strong>Server</strong>.</p>
 <p>Location <strong>privateKey</strong> is used to sign the location sent to the <strong>Server</strong>.</p>
 <h3 id="factor-verification">Factor Verification<a class="headerlink" href="#factor-verification" title="Permanent link">&para;</a></h3>
-<p>When verifying the factor for some intent (see Excalibur Actions User Intent) the <strong>factorPrivateKey</strong> is first retrieved from the secure enclave by providing fingerprint or correct PIN, which is then used to sign intent encoded in JSON format (keys sorted alphabetically). Factor signature is then appended to the intent and sent to the <strong>Server</strong> which can verify that signature with <strong>factorPublicKey</strong> for the given user and factor.</p>
+<p>When verifying the factor for some intent (see <b><u>Excalibur Actions</u></b>: User Intent) the <strong>factorPrivateKey</strong> is first retrieved from the secure enclave by providing fingerprint or correct PIN, which is then used to sign intent encoded in JSON format (keys sorted alphabetically). Factor signature is then appended to the intent and sent to the <strong>Server</strong> which can verify that signature with <strong>factorPublicKey</strong> for the given user and factor.</p>
 <p>When verifying location {latitude, longitude, accuracy} JSON is signed with <strong>locationPrivateKey</strong> and sent to the Server to prove that location was indeed reported from the <strong>Token</strong>.</p>
 <p>Every Excalibur action is represented by an intent DB entry which is signed by the <strong>User</strong> with <strong>userCompanyPrivateKey</strong> and sent to the <strong>Server. Server</strong> verifies the intent’s signature and user's right to perform the requested action, then asks the <strong>User</strong> to provide all necessary factors according to the matching security policy.</p>
 <table class="center">
@@ -1028,67 +1054,65 @@
 <ol>
 <li><strong>User</strong> begins self-registration by entering his credentials on any <strong>Client</strong> connected to the <strong>Server. Client</strong> verifies the credentials using system methods, on success sends the registration request containing the domain, username and password encrypted by <strong>facadePublicKey</strong> to the <strong>Server</strong>.</li>
 <li><strong>Server</strong> forwards the received data to the <strong>Facade</strong>.</li>
-<li><strong>Facade</strong> decrypts the password using its <strong>facadePrivateKey</strong>, verifies the credentials for the account against Active Directory, generates the <strong>Account DB Entry</strong>, <strong>Registration DB Entry</strong>, signs them with <strong>facadePrivateKey</strong> and sends them back to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Account DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>accountID</td><td>uint64</td><td>random id generated by Facade</td></tr>
-    <tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
-    <tr><td>clientID</td><td>uint64</td><td>0 for AD account, clientID for local account</td></tr>
-    <tr><td>type</td><td>string</td><td>account type ( active directory / local / ... )</td></tr>
-    <tr><td>data</td><td>string</td><td>additional json encoded data ( username, domain, objectGUID, ... )</td></tr>
-    <tr><td>username</td><td>string</td><td>username / domain\username / email / ...</td></tr>
-    <tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Facade Signature of the Account DB entry</td></tr>
-</table>
-
-<p></p>
-
-<table class="center">
-    <tr><th>Registration DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>registrationID</td><td>uint64</td><td>random id generated by Facade</td></tr>
-    <tr><td>userID</td><td>string</td><td>0 for any user, userID for a specific user only</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>accountID</td></tr>
-    <tr><td>creator</td><td>string</td><td>registration origin - client / dashboard / ...</td></tr>
-    <tr><td>validUntil</td><td>uint64</td><td>validity timestamp - max 24h from creation</td></tr>
-    <tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Facade Signature of the Registration DB entry</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> verifies the signatures, stores the <strong>Account DB entry</strong> and <strong>Registration DB entry</strong> and generates <strong>Registration QR Code</strong> containing encrypted payload consisting of <em>companyID, registrationID</em> and server IP address which is then sent back to the <strong>Client</strong>.</li>
+<li>
+<p><strong>Facade</strong> decrypts the password using its <strong>facadePrivateKey</strong>, verifies the credentials for the account against Active Directory, generates the <strong>Account DB Entry</strong>, <strong>Registration DB Entry</strong>, signs them with <strong>facadePrivateKey</strong> and sends them back to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Account DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>accountID</td><td>uint64</td><td>random id generated by Facade</td></tr>
+<tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
+<tr><td>clientID</td><td>uint64</td><td>0 for AD account, clientID for local account</td></tr>
+<tr><td>type</td><td>string</td><td>account type ( active directory / local / ... )</td></tr>
+<tr><td>data</td><td>string</td><td>additional json encoded data ( username, domain, objectGUID, ... )</td></tr>
+<tr><td>username</td><td>string</td><td>username / domain\username / email / ...</td></tr>
+<tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
+<tr><td>signature</td><td>string</td><td>Facade Signature of the Account DB entry</td></tr>
+</table></p>
+<p><p></p></p>
+<p><table class="center">
+<tr><th>Registration DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>registrationID</td><td>uint64</td><td>random id generated by Facade</td></tr>
+<tr><td>userID</td><td>string</td><td>0 for any user, userID for a specific user only</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>accountID</td></tr>
+<tr><td>creator</td><td>string</td><td>registration origin - client / dashboard / ...</td></tr>
+<tr><td>validUntil</td><td>uint64</td><td>validity timestamp - max 24h from creation</td></tr>
+<tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
+<tr><td>signature</td><td>string</td><td>Facade Signature of the Registration DB entry</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> verifies the signatures, stores the <strong>Account DB entry</strong> and <strong>Registration DB entry</strong> and generates <strong>Registration QR Code</strong> containing encrypted payload consisting of <em>companyID, registrationID</em> and server IP address which is then sent back to the <strong>Client</strong>.</p>
+</li>
 <li><strong>Client</strong> renders the <strong>Registration QR code</strong>.</li>
 <li><strong>User</strong> using his <strong>Token</strong> scans the generated <strong>Registration QR code</strong>, decrypts it and proceeds with setting / verifying his factors (<em>face, fingerprint, pin, location</em>). After successful factor verification / setup -  registrationID is sent to the <em>Server</em>.</li>
 <li><strong>Server</strong> retrieves stored <strong>Registration DB Entry</strong> using <em>registrationID</em>, verifies its signature and generates <em>registrationToken</em> = <em>{userID: userID, timestamp: currentTimestamp, accountID: accountID}</em>) which is signed with <strong>serverPrivateKey</strong> and sent back to the <strong>Token</strong> together with <strong>serverPrivateKey</strong> signed <strong>Registration DB Entry</strong>.</li>
 <li><strong>Token</strong> generates private key and certificate signing requests (CSR) for <strong>userCompany</strong> and <strong>userClient</strong> certificates containing L=<em>companyID</em>, OU=<em>user</em>, CN=<em>userID</em>. Signed <strong>Registration DB Entry</strong> together with RegistrationToken, <strong>userCompany</strong> and <strong>userClient</strong> CSR`s are forwarded to the <strong>CA</strong>.</li>
 <li><strong>CA</strong> verifies signatures of <strong>Registration DB entry</strong> proving that both <strong>Server</strong> and <strong>Facade</strong> signed it, verifies signature of the <em>registrationToken</em> with <em>serverPublicKey</em>, verifies that it matches data in <strong>Registration DB entry</strong> proving its authenticity, checks <em>timestamp</em>, verifies data in the CSR`s and on success issues <strong>userCompany</strong> and <strong>userClient</strong> certificates. Both certificates are then sent back to the <strong>Token</strong>.</li>
-<li><strong>Token</strong> stores <strong>userCompany</strong> and <strong>userClient</strong> certificates, creates <strong>Registration Intent</strong> and <strong>UserAccount DB Entry</strong> and signes them with <strong>userCompanyPrivateKey</strong>. The signed <strong>Registration Intent</strong>, <strong>UserAccount DB Entry</strong> together with <strong>userCompanyPublic Certificate</strong> are sent to <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Registration Intent</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>accountID of the registered account</td></tr>
-    <tr><td>action</td><td>string</td><td>“registration”</td></tr>
-    <tr><td>actionToken</td><td>uint64</td><td>registrationID</td></tr>
-    <tr><td>targetID</td><td>uint64</td><td>registrationID</td></tr>
-    <tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Registration DB entry</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>userCompany Signature of the registration intent</td></tr>
-</table>
-
-<p></p>
-
-<table class="center">
-    <tr><th>UserAccount DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>accountID from registration</td></tr>
-    <tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>UserCompany Signature of the UserAccount DB entry</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> verifies that the <strong>userCompanyPublic</strong> certificate was issued by the <strong>CA</strong>, on success uses it to verify the signature of <strong>User Account DB entry</strong>, verifies that information in the issued certificate match Registration / User Account DB entries then forwards <strong>userCompanyPublic Certificate</strong> and <strong>UserAccount DB Entry</strong> to the Facade.</li>
+<li>
+<p><strong>Token</strong> stores <strong>userCompany</strong> and <strong>userClient</strong> certificates, creates <strong>Registration Intent</strong> and <strong>UserAccount DB Entry</strong> and signes them with <strong>userCompanyPrivateKey</strong>. The signed <strong>Registration Intent</strong>, <strong>UserAccount DB Entry</strong> together with <strong>userCompanyPublic Certificate</strong> are sent to <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Registration Intent</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>accountID of the registered account</td></tr>
+<tr><td>action</td><td>string</td><td>“registration”</td></tr>
+<tr><td>actionToken</td><td>uint64</td><td>registrationID</td></tr>
+<tr><td>targetID</td><td>uint64</td><td>registrationID</td></tr>
+<tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Registration DB entry</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>userCompany Signature of the registration intent</td></tr>
+</table></p>
+<p><p></p></p>
+<p><table class="center">
+<tr><th>UserAccount DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>accountID from registration</td></tr>
+<tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
+<tr><td>signature</td><td>string</td><td>UserCompany Signature of the UserAccount DB entry</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> verifies that the <strong>userCompanyPublic</strong> certificate was issued by the <strong>CA</strong>, on success uses it to verify the signature of <strong>User Account DB entry</strong>, verifies that information in the issued certificate match Registration / User Account DB entries then forwards <strong>userCompanyPublic Certificate</strong> and <strong>UserAccount DB Entry</strong> to the Facade.</p>
+</li>
 <li><strong>Facade</strong> verifies that the <strong>userCompanyPublic</strong> certificate was issued by the <strong>CA</strong>, on success uses it to verify the signature of <strong>User Account DB</strong>, verifies that information in the issued certificate match Registration / <strong>User Account DB</strong> entries, signs the signature of <strong>User Account DB</strong> entry with its <strong>facadePrivateKey</strong> and sends the updated signature back to the <strong>Server</strong>.</li>
 <li><strong>Server</strong> may perform additional signing of the <strong>UserAccount DB Entry</strong> based on security policies (for example additional verification by Administrator, Manager or Service Desk operator may follow with each party further signing the signature with its <strong>userCompanyPrivateKey</strong>). Then, it stores the updated <strong>UserAccount DB Entry</strong> to the DB and informs the <strong>Token</strong> about successful registration.</li>
 </ol>
@@ -1101,11 +1125,11 @@
 </table>
 
 <h4 id="registration-by-admin-manager-or-service-desk-operator">Registration by Admin, Manager or Service Desk Operator<a class="headerlink" href="#registration-by-admin-manager-or-service-desk-operator" title="Permanent link">&para;</a></h4>
-<ol>
-<li><strong>Administrator, Manager</strong> or <strong>Service Desk Operator</strong> (<em>initiator</em>) begins registration by selecting the user via Excalibur Dashboard. <strong>Server</strong> verifies the permissions of the initiator to perform the registration and then sends the registration request containing the domain, username and initiator’s UserAccount entry signed by <strong>serverPrivateKey</strong> to the <strong>Facade</strong>.</li>
-<li><strong>Facade</strong> verifies signature of the initiator’s UserAccount entry after that verifies permissions to perform the registration for the user. On success generates the <strong>Account DB Entry, Registration DB Entry</strong> with creator equal to initiator (<strong>see step 3 of Self Registration using password</strong>) and sends them back to the <strong>Server</strong>.</li>
-<li><strong>Server</strong> verifies the signatures and stores the Account DB entry and <strong>Registration DB entry</strong>, generates <strong>Registration QR Code</strong> containing encrypted payload consisting of companyID, registrationID and server IP address which is then sent to user’s email address or rendered in Excalibur Dashboard / on Initiator’s token.</li>
-<li><strong>User</strong> using his Token scans the <strong>Registration QR Code</strong> and continues in step 6 of <strong>Self Registration using password.</strong></li>
+<ol style="color:#0070c0;padding-left:25px" >
+    <li><b>Administrator, Manager</b> or <b>Service Desk Operator</b> (<i>initiator</i>) begins registration by selecting the user via Excalibur Dashboard. <b>Server</b> verifies the permissions of the <i>initiator</i> to perform the registration and then sends the registration request containing the <i>domain</i>, <i>username</i> and <i>initiator’s UserAccount</i> entry signed by <b>serverPrivateKey</b> to the <b>Facade</b>.</li>
+    <li><b>Facade</b> verifies signature of the <i>initiator’s UserAccount</i> entry after that verifies permissions to perform the registration for the user. On success generates the <b>Account DB Entry, Registration DB Entry</b> with creator equal to <i>initiator</i> (see step 3 of <u>Self Registration using password</u>) and sends them back to the <b>Server</b>.</li>
+    <li><b>Server</b> verifies the signatures and stores the Account DB entry and <b>Registration DB entry</b>, generates <b>Registration QR Code</b> containing encrypted payload consisting of <i>companyID</i>, <i>registrationID</i> and <i>server IP address</i> which is then sent to user’s email address or rendered in Excalibur Dashboard / on <i>Initiator’s token</i>.</li>
+    <li><b>User</b> using his Token scans the <b>Registration QR Code</b> and continues in step 6 of <b><u>Self Registration using password</u></b>.</li>
 </ol>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1122,32 +1146,36 @@
 <li><strong>Server</strong> then retrieves each linked account that can be used to perform authentication at the Client (clientID) for the user from DB and sends them back to the <strong>Token</strong>.</li>
 <li><strong>User</strong> then selects which account (accountID) will be used for the authentication procedure (if there is only one account it is automatically selected) and replies to the <strong>Server</strong> with <strong>userClientPrivateKey</strong> signed authentication intent for selected account and token cryptopart T encrypted with <strong>facadePublicKey</strong>. </li>
 <li><strong>Server</strong> verifies the authentication intent, performs <strong>factors verification</strong> against matching authentication policy and if successful, sends server cryptopart S fetched from DB, token cryptopart T encrypted with <strong>facadePublicKey</strong>, the client DB entry and the authentication intent to the <strong>Facade</strong>.</li>
-<li><strong>Facade</strong> verifies the authentication intent - signature, and data, on success verifies the signature of the client DB entry, on success decrypts token cryptopart T using <strong>facadePrivateKey</strong>, performs XOR operation on cryptoparts S and T to get P (P = S ⊕ T), verifies against Active Directory that P for the given user is correct, on success generates random passphrase R, and sends AESencrypt(R, P) together with R encrypted using <strong>clientPublicKey</strong> fetched from client DB entry to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Authentication Intent</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>selected accountID</td></tr>
-    <tr><td>action</td><td>string</td><td>“authentication”</td></tr>
-    <tr><td>actionToken</td><td>uint64</td><td>authenticationToken</td></tr>
-    <tr><td>targetID</td><td>uint64</td><td>clientID</td></tr>
-    <tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Client DB entry</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> forwards <em>AESencrypt(R, P)</em>, Authentication Intent and R encrypted with <strong>clientPublicKey</strong> to the <strong>Client</strong>.</li>
-<li><strong>Client</strong> checks if it has got the <strong>userClientPublicKey</strong> and <strong>userCompanyPublicKey</strong> stored in its secure storage. If not, it proceeds with the <strong>Pairing procedure</strong>:<ol>
-<li><strong>Client</strong> sends pairing request containing <em>authenticationToken</em> and <em>tokenID</em> to the <strong>Server</strong>.</li>
-<li><strong>Server</strong> forwards the pairing request to the <strong>Token</strong> (<em>tokenID</em>).</li>
-<li><strong>Token</strong> retrieves the pairingToken corresponding to the <em>authenticationToken</em> and sends <strong>AES Encrypted userCompanyPublicKey</strong> and <strong>userClientPublicKey</strong> with <em>phairingToken</em> as passphrase back to the <strong>Server</strong>.</li>
-<li>As pairingToken is only known to the <strong>Token</strong> and the <strong>Client</strong>, <strong>Server</strong> is unable to decrypt the certificates, it just forwards them <strong>AES Encrypted</strong> to the <strong>Client</strong>.</li>
-<li><strong>Client</strong> then uses corresponding <em>pairingToken</em> as passphrase <strong>AESDecrypts</strong> the <strong>userCompanyPublicKey</strong> and <strong>userClientPublicKey</strong>, and securely stores them.</li>
-</ol>
+<li>
+<p><strong>Facade</strong> verifies the authentication intent - signature, and data, on success verifies the signature of the client DB entry, on success decrypts token cryptopart T using <strong>facadePrivateKey</strong>, performs XOR operation on cryptoparts S and T to get P (P = S ⊕ T), verifies against Active Directory that P for the given user is correct, on success generates random passphrase R, and sends AESencrypt(R, P) together with R encrypted using <strong>clientPublicKey</strong> fetched from client DB entry to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Authentication Intent</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>selected accountID</td></tr>
+<tr><td>action</td><td>string</td><td>“authentication”</td></tr>
+<tr><td>actionToken</td><td>uint64</td><td>authenticationToken</td></tr>
+<tr><td>targetID</td><td>uint64</td><td>clientID</td></tr>
+<tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Client DB entry</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
+</table></p>
 </li>
+<li>
+<p><strong>Server</strong> forwards <em>AESencrypt(R, P)</em>, Authentication Intent and R encrypted with <strong>clientPublicKey</strong> to the <strong>Client</strong>.</p>
+</li>
+<li><strong>Client</strong> checks if it has got the <strong>userClientPublicKey</strong> and <strong>userCompanyPublicKey</strong> stored in its secure storage. If not, it proceeds with the <b style="color:#0070c0">Pairing procedure</b>:</li>
 </ol>
+<p>
+    <ol style="color:#0070c0;padding-left:25px" >
+        <li value="81"><b>Client</b> sends pairing request containing <i>authenticationToken</i> and <i>tokenID</i> to the <b>Server</b>.</li>
+        <li value="82"><b>Server</b> forwards the pairing request to the <b>Token</b> (<i>tokenID</i>).</li>
+        <li value="83"><b>Token</b> retrieves the pairingToken corresponding to the <i>authenticationToken</i> and sends <b>AES Encrypted userCompanyPublicKey</b> and <b>userClientPublicKey</b> with <i>phairingToken</i> as passphrase back to the <b>Server</b>.</li>
+        <li value="84">As pairingToken is only known to the <b>Token</b> and the <b>Client</b>, <b>Server</b> is unable to decrypt the certificates, it just forwards them <b>AES Encrypted</b> to the <b>Client</b>.</li>
+        <li value="85"><b>Client</b> then uses corresponding <i>pairingToken</i> as passphrase <b>AESDecrypts</b> the <b>userCompanyPublicKey</b> and <b>userClientPublicKey</b>, and securely stores them.</li>
+    </ol> 
+</p>
+
 <p>Using the <strong>userCompanyPublicKey Client</strong> verifies the authentication intent, then verifies the <strong>Account DB Entry</strong> and using the <strong>clientPrivateKey</strong> decrypts passphrase R, AES Decrypts using R and gets password P. P is then used to log into the account.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1162,7 +1190,7 @@
 <li>If the password is not correct, it’s expired or there were no cryptoparts S, T present in the <strong>Authentication</strong> request, <strong>Client</strong> proceeds by asking the <strong>User</strong> for the current password for the account (and new one in case of expired password). <strong>Client</strong> then verifies the current password submitted by the <strong>User</strong> (and sets the new password if it was expired). Domain, username and password encrypted by <strong>facadePublicKey</strong> are then sent to the <strong>Server</strong> and <strong>User</strong> is being logged in.</li>
 <li><strong>Server</strong> forwards the received data to the <strong>Facade</strong>.</li>
 <li><strong>Facade</strong> decrypts the password using its <strong>facadePrivateKey</strong>, verifies the credentials for the account against Active Directory and generates random S which is then XORed with the password P so we get T (P = S ⊕ T). <strong>Facade</strong> then encrypts the token cryptopart T with <strong>userCompanyPublicKey</strong> and sends it together with S to the <strong>Server</strong>.</li>
-<li><strong>Server</strong> then stores cryptopart S for the account in DB and forwards encrypted token cryptopart T to the Token.</li>
+<li><strong>Server</strong> then stores cryptopart S for the account in <strong>DB</strong> and forwards encrypted token cryptopart T to the Token.</li>
 <li><strong>Token</strong> then decrypts encrypted T using its <strong>userCompanyPrivateKey</strong> and stores it securely.</li>
 </ol>
 <p>
@@ -1193,29 +1221,34 @@
 <ol>
 <li><strong>Authorization</strong> starts by any supported component (for example RADIUS integration component) requesting access on behalf of <strong>User’s</strong> account. <strong>Facade</strong> receives the authorization request, generates <em>authorizationToken</em> and forwards it together with account and component info to the <strong>Server</strong>.</li>
 <li><strong>Server</strong> fetches accountID for the account, componentID for the component, verifies authorization request of the component, compares it against policy and sends <em>authorizationToken</em>, accountID and component entry to the <strong>Token</strong> via Push message or via TLS connection if the <strong>Token</strong> is currently connected.</li>
-<li><strong>Token</strong> receives the authorization request and displays Authorization dialog (containing Account and Component information) for the User with Cancel and Confirm options. After confirming <strong>Token</strong> generates Authorization Intent, sings it with <em>userCompanyPrivateKey</em> and sends it to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Authorization Intent</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>selected accountID</td></tr>
-    <tr><td>action</td><td>string</td><td>“authorization”</td></tr>
-    <tr><td>actionToken</td><td>uint64</td><td>authorizationToken</td></tr>
-    <tr><td>targetID</td><td>uint64</td><td>componentID</td></tr>
-    <tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Component entry</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> then verifies the Authorization Intent, performs <strong>factors verification</strong> against matching authorization policy and if successful forwards verified Authorization Intent to the <strong>Facade</strong>.</li>
+<li>
+<p><strong>Token</strong> receives the authorization request and displays Authorization dialog (containing Account and Component information) for the User with Cancel and Confirm options. After confirming <strong>Token</strong> generates Authorization Intent, sings it with <em>userCompanyPrivateKey</em> and sends it to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Authorization Intent</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>selected accountID</td></tr>
+<tr><td>action</td><td>string</td><td>“authorization”</td></tr>
+<tr><td>actionToken</td><td>uint64</td><td>authorizationToken</td></tr>
+<tr><td>targetID</td><td>uint64</td><td>componentID</td></tr>
+<tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Component entry</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> then verifies the Authorization Intent, performs <strong>factors verification</strong> against matching authorization policy and if successful forwards verified Authorization Intent to the <strong>Facade</strong>.</p>
+</li>
 <li><strong>Facade</strong> again verifies the intent and then sends Access-Granted reply to the Component.</li>
 </ol>
-<p>Supported components can also communicate with the <strong>Server</strong> instead of <strong>Facade</strong>. In that case, some steps in the flow change as follows:
-    1.  <strong>Authorization</strong> starts by any supported component (for example RADIUS integration component) requesting access on behalf of <strong>User’s</strong> account. <strong>Server</strong> receives the authorization request, generates <em>authorizationToken</em>, associates it with received account and component info, and proceeds with the regular step 2.
-    5.  <strong>Facade</strong> again verifies the intent and then sends Access-Granted reply to the <strong>Server</strong>.
-    6.  <strong>Server</strong> forwards Access-Granted to the Component.</p>
+<p style="color:#0070c0">Supported components can also communicate with the <b>Server</b> instead of <b>Facade</b>. In that case, some steps in the flow change as follows:
+
+<ol style="color:#0070c0"><li><b>Authorization</b> starts by any supported component (for example RADIUS integration component) requesting access on behalf of <b>User’s</b> account. <b>Server</b> receives the authorization request, generates <i>authorizationToken<i>, associates it with received account and component info, and proceeds with the regular step 2.</li></ol>
+
+<ol start="5" style="color:#0070c0"><li><b>Facade</b> again verifies the intent and then sends Access-Granted reply to the <b>Server</b>.</li>
+<li><b>Server</b> forwards Access-Granted to the Component.</li></ol>
+</p>
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image6.png">
@@ -1227,33 +1260,34 @@
 <p>RSA SecurID is just a specific variation of this scheme where Excalibur AD Facade acts as a RADIUS client and communicates utilizing the RADIUS protocol with RSA SecureID server acting as a RADIUS server. As part of the authorization a dialog is opened asking the user to enter the OTP token from the RSA HW token which is then checked via Excalibur AD Facade against the RSA SecureID server.</p>
 <h3 id="verification">Verification<a class="headerlink" href="#verification" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>Verification</strong> starts by a) making any relevant changes via Excalibur Dashboard (setting new policies, creating geofences, allowing access for <strong>User</strong>) or b) by some <strong>User</strong> performing action (on Initiator’s token) which is not allowed without further verification (Verification request might be sent to manager or Service desk operator via push message or TLS connection) or c) by scanning verification QR by verifier. <strong>Server</strong> creates Verification DB entry containing the data which is to be verified (policyID, userID - initiator) and sends it with signed related entries (User entry, Policy Entry) to Verifier’s token.</li>
-</ol>
-<table class="center">
-    <tr><th>Verification DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>verificationID</td><td>uint64</td><td>verificationID generated by the Server. Each entryID related to verification: policyID, userID, violation, etc...</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>Server Signature of the Verification DB Entry</td></tr>
-</table>
-
-<ol>
-<li>Verifier’s token verifies (signature of) each related entry and then displays the content of verification (information about user, details regarding the policy and action which is to be performed) and asks for user’s confirmation. When confirmed, Verifier’s token generates verification intent, signs it and any updated DB entry with its <strong>userCompanyPrivateKey</strong>, and sends it to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Verification Intent</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>0</td></tr>
-    <tr><td>action</td><td>string</td><td>“verification”</td></tr>
-    <tr><td>actionToken</td><td>uint64</td><td>verificationToken</td></tr>
-    <tr><td>targetID</td><td>uint64</td><td>verificationID</td></tr>
-    <tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Verification DB entry</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> then verifies the verification intent, performs <strong>factors verification</strong> against matching authentication policy and it verifies the action of the Initiator or updates the DB entry.</li>
+<li>
+<p><strong>Verification</strong> starts by a) making any relevant changes via Excalibur Dashboard (setting new policies, creating geofences, allowing access for <strong>User</strong>) or b) by some <strong>User</strong> performing action (on Initiator’s token) which is not allowed without further verification (Verification request might be sent to manager or Service desk operator via push message or TLS connection) or c) by scanning verification QR by verifier. <strong>Server</strong> creates Verification DB entry containing the data which is to be verified (policyID, userID - initiator) and sends it with signed related entries (User entry, Policy Entry) to Verifier’s token.</p>
+<p><table class="center">
+<tr><th>Verification DB Entry</th><th>Value</th><th>Description</th></tr>
+<tr><td>verificationID</td><td>uint64</td><td>verificationID generated by the Server.
+<tr><td><br><br><br>...</td><td></td><td>Each entryID related to verification: <br><br>policyID,<br>userID,<br>violation,<br>etc...</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>Server Signature of the Verification DB Entry</td></tr>
+</table></p>
+</li>
+<li>
+<p>Verifier’s token verifies (signature of) each related entry and then displays the content of verification (information about user, details regarding the policy and action which is to be performed) and asks for user’s confirmation. When confirmed, Verifier’s token generates verification intent, signs it and any updated DB entry with its <strong>userCompanyPrivateKey</strong>, and sends it to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Verification Intent</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>0</td></tr>
+<tr><td>action</td><td>string</td><td>“verification”</td></tr>
+<tr><td>actionToken</td><td>uint64</td><td>verificationToken</td></tr>
+<tr><td>targetID</td><td>uint64</td><td>verificationID</td></tr>
+<tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Verification DB entry</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>userCompany Signature of the authentication intent</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> then verifies the verification intent, performs <strong>factors verification</strong> against matching authentication policy and it verifies the action of the Initiator or updates the DB entry.</p>
+</li>
 </ol>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1265,26 +1299,30 @@
 
 <h3 id="factor-reset">Factor reset<a class="headerlink" href="#factor-reset" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>User</strong> begins the factor reset procedure by clicking “Factor reset” button in his registered <strong>Token</strong>. <strong>Token</strong> then generates Factor Reset Intent and sends it together  with factorType to the <strong>Server</strong>.</li>
-</ol>
-<table class="center">
-    <tr><th>Factor reset Intent</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
-    <tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
-    <tr><td>accountID</td><td>uint64</td><td>0</td></tr>
-    <tr><td>action</td><td>string</td><td>“reset”</td></tr>
-    <tr><td>actionToken</td><td>uint64</td><td>flowID</td></tr>
-    <tr><td>targetID</td><td>uint64</td><td>tokenID</td></tr>
-    <tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Token DB entry</td></tr>
-    <tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
-    <tr><td>signature</td><td>string</td><td>userCompany Signature of the factor reset intent</td></tr>
-</table>
-
-<ol>
-<li><strong>Server</strong> verifies the factor reset intent, performs <strong>factors verification</strong> against matching factor reset policy and if successful, asks a token to set up a new factor.</li>
+<li>
+<p><strong>User</strong> begins the factor reset procedure by clicking “Factor reset” button in his registered <strong>Token</strong>. <strong>Token</strong> then generates Factor Reset Intent and sends it together  with factorType to the <strong>Server</strong>.</p>
+<p><table class="center">
+<tr><th>Factor reset Intent</th><th>Value</th><th>Description</th></tr>
+<tr><td>tokenID</td><td>uint64</td><td>tokenID generated by the Server</td></tr>
+<tr><td>userID</td><td>uint64</td><td>userID from userCompany certificate</td></tr>
+<tr><td>accountID</td><td>uint64</td><td>0</td></tr>
+<tr><td>action</td><td>string</td><td>“reset”</td></tr>
+<tr><td>actionToken</td><td>uint64</td><td>flowID</td></tr>
+<tr><td>targetID</td><td>uint64</td><td>tokenID</td></tr>
+<tr><td>targetSignature</td><td>string</td><td>userCompany Signature of the Token DB entry</td></tr>
+<tr><td>timestamp</td><td>uint64</td><td>current timestamp</td></tr>
+<tr><td>signature</td><td>string</td><td>userCompany Signature of the factor reset intent</td></tr>
+</table></p>
+</li>
+<li>
+<p><strong>Server</strong> verifies the factor reset intent, performs <strong>factors verification</strong> against matching factor reset policy and if successful, asks a token to set up a new factor.</p>
+</li>
 <li>After the user provides a new factor (PIN,Fingerprint) <strong>Token</strong> generates privateKey, <strong>publicKey</strong> pairs for the factor using HW-backed secure enclave. <strong>PublicKey</strong> is then signed by <strong>Token</strong> with <strong>userCompanyPrivateKey</strong> and sent to the <strong>Server</strong>.</li>
 <li><strong>Server</strong> verifies the signature and stores the <strong>publicKey</strong> for updated factor.</li>
 </ol>
+<h2 id="further-materials">Further materials<a class="headerlink" href="#further-materials" title="Permanent link">&para;</a></h2>
+<p><a href="../excalibur-tresk-whitepaper/">Excalibur Tresk Whitepaper</a></p>
+<p><a href="../../faq/excalibur-faq/">Excalibur FAQ</a></p>
                 
               
               
