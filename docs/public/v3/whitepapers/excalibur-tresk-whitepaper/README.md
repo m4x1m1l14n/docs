@@ -226,3 +226,11 @@ Prerequisites:
 
 -   TRESK-Client must be able to connect to the TRESK-Server either directly or via firewall.
 -   Running TRESK-Client script does not require any special OS permissions nor any further OS dependencies.
+
+## Further materials
+
+[Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
+
+[Excaliur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
