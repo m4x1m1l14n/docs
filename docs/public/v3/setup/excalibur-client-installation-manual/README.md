@@ -246,6 +246,9 @@ Get-Process -Id (Get-NetTCPConnection -LocalPort 6000).OwningProcess
 </p>
 
 ##  Further materials
+
 [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
