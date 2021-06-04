@@ -267,3 +267,9 @@ Service desk is role for technical support of Users. Sevice desk has same access
 ### Peer
 
 Peer is a special term which is used in policy for verification of users. Peer is not a real role, but it means that user’s accounts created in Active Directory are on the same hierarchy and have the same manager. Users without the same assigned manager are not peers.
+
+## Further materials
+
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
