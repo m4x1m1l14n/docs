@@ -11,7 +11,7 @@ This document describes the application monitoring capabilities of the Excalibur
 
 ## Dashboard Overview
 
-The Excalibur Enterprise system also includes its own application monitoring, which is available within the Dasboard administration console in the Overview section [1]. Currently monitored parameters are:
+The Excalibur Enterprise system also includes its own application monitoring, which is available within the Dasboard administration console in the Overview section [1](#references). Currently monitored parameters are:
 
 -   Analytics
     -   users - count
