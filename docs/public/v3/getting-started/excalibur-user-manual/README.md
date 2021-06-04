@@ -321,7 +321,35 @@ For the unlock/logout just:
 !!! info
     Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.
 
+!!! info
+    Offline unlock is unable. When token is offline and user is trying to unlock PC from the session, the app asks for scanning QR.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image114.png">
+      <img alt="!Description" src="images/image114.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+!!! info
+    Lock / Unlock option is not available on PAM sessions. Session does not have a <img align="center" src="images/image6.png" width="15px"> button  
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image115.png">
+      <img alt="!Description" src="images/image115.png" width="30%" />
+    </a>
+  </div>
+</p
+
 ### Sessions history
+
+Excalibur lets you inspect your session history
+
+1.  Click on the Session History button on the left side of bottom panel <img align="center" src="images/image16.png" width="24px%">
+2.  Scroll through your session history or change the month
+3.  Select specific session to see it on map and see session details
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -330,12 +358,6 @@ For the unlock/logout just:
     </a>
   </div>
 </p>
-
-Excalibur lets you inspect your session history
-
-1.  Click on the Session History button on the left side of bottom panel <img align="center" src="images/image16.png" width="24px%">
-2.  Scroll through your session history or change the month
-3.  Select specific session to see it on map and see session details
 
 ### Reset PIN
 

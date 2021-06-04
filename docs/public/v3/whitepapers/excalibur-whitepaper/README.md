@@ -540,3 +540,9 @@ RSA SecurID is just a specific variation of this scheme where Excalibur AD Facad
 2.  **Server** verifies the factor reset intent, performs **factors verification** against matching factor reset policy and if successful, asks a token to set up a new factor.
 3.  After the user provides a new factor (PIN,Fingerprint) **Token** generates privateKey, **publicKey** pairs for the factor using HW-backed secure enclave. **PublicKey** is then signed by **Token** with **userCompanyPrivateKey** and sent to the **Server**.
 4.  **Server** verifies the signature and stores the **publicKey** for updated factor.
+
+## Further materials
+
+[Excalibur Tresk Whitepaper](../../whitepapers/excalibur-tresk-whitepaper/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)

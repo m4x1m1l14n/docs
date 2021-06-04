@@ -32,7 +32,7 @@ There are several use cases for Excalibur:
 
 The aim of this document is to help understand the available deployment options and associated considerations.
 
-## Architecture overview 
+## Deployment types
 
 ### Main components
 

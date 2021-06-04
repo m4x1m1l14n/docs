@@ -930,6 +930,17 @@ Date of release: 22.02.2017
 
 ## Android application
 
+### 3.4.14
+
+!!! done "Fixes"
+    -   Notifications refactored
+    -   Camera stop preview on bg
+    -   Status screen UI fixes
+    -   Pincode template by theme
+
+!!! tip "Features"
+    -   Clickable login QR
+
 ### 3.4.13
 
 Date of release: 31.3.2021
