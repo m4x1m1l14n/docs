@@ -425,3 +425,13 @@ By default, changes will be applied after reboot of server / pc client. If is ne
 ```
 
 After successful loading of policies, run this command on the PC client too.
+
+## Further materials
+
+[Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur Deployment Documentation](../../setup/excalibur-deployment-documentation/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
+
+[Excalibur Dashboard Administrator Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
