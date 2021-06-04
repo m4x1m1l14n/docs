@@ -1727,3 +1727,5 @@ Facade's logs are available from Excalibur Dashboard. To get logs from AD Facade
 [Excalibur Dashboard Administrator Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
 [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
