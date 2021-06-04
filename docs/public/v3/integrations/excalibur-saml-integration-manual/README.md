@@ -443,3 +443,5 @@ To be added.
 ## Further Materials
 
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
