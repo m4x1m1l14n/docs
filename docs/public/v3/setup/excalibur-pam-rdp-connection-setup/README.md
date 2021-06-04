@@ -122,3 +122,11 @@ Key: SecurityLayer :   
 2 - TLS
 
 Terminal Server reads this value - whatever the system configuration UI is showing, this registry value will be used on the next start of the Terminal Server.
+
+## Further materials
+
+[Excalibur Administrator Dashboard Manual](../../gettting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur PAM Manual](../../gettting-started/excalibur-pam-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
