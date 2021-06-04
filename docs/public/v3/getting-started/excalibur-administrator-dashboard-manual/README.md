@@ -659,7 +659,7 @@ By clicking on the + button on the top right corner, Administrator can create PA
 </table> 
 
 For detailed information about PAM resources please see [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md). 
-Learn more about [Tresk](../../whitepapers/excalibur-tresk-whitepaper/README.md)
+For detailed information about Tresk please see [Excalibur Tresk Whitepaper](../../whitepapers/excalibur-tresk-whitepaper/README.md)
 
 #### List
 
