@@ -761,3 +761,5 @@ Users may have the option to set their own locations by default policy.
 [Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
