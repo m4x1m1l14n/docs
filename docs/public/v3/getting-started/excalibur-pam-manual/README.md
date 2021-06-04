@@ -629,7 +629,7 @@ Some browsers /FF etc/ do not support to use the shortcuts for straight copying 
 
 ### How to use a Virtual keyboard
 
-In some cases is not possible to use a straight shortcuts from the user's keyboard. Due this fact Excalibur allows to use a virtual keyboard by which is possible to insert a shortcuts such as CTR+ALT+DEL, ALT+TAB etc. To activate a Virtual keyboard, open the session settings and click on **On-screen keyboard** and Virtual keyboard shows up. Close the session settings. Click on required keys to insert a shortcut. Yellow lightened keys mean that keys are holded and user can insert alphanumerical keys from virtual or own keyboard.
+In some cases is not possible to use a straight shortcuts from the user's keyboard. Due this fact Excalibur allows to use a virtual keyboard by which is possible to insert a shortcuts such as CTR+ALT+DEL, ALT+TAB etc. To activate a Virtual keyboard, open the session settings and click on **On-screen keyboard** and Virtual keyboard shows up. Close the session settings. By clicking on required combination of keys you are able to insert a shortcut. Yellow lightened keys mean that keys are holded and user can insert alphanumerical keys from virtual or own keyboard. Virtual keyboard allows to switch to another keyboard language. To change keyboard language, click on the selector located in the right top corner of virtual keyboard. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -722,6 +722,21 @@ To show detail of the rule, click on the specific rule and detail shows up. Hist
      </div>
 </p>
 
+### How to get logs from the PAM session
+  
+When PAM resource setup is incorrect or anything happens with the connection, then you are informed on PAM tab. To show logs click on **Show logs**.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image79.png">
+      <img alt="!Description" src="images/image79.png" />
+    </a>
+      <a href="images/image80.png">
+      <img alt="!Description" src="images/image80.png" />
+    </a>
+     </div>
+</p>
+
 ## RDP proxy connection
 
 The native Remote client can be used for Excalibur PAM RDP proxy connection, which provides text clipboard and file transfer drive / folder sharing. All proxy sessions are recorded by default.
@@ -799,10 +814,12 @@ Excalibur PAM allows use the keyboard shortcuts (CTRL+C, CTRL+X, CTRL+V) to tran
 
 ## Further materials
 
-[User manual](../../getting-started/excalibur-user-manual/README.md)
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
 [Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
 
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[White paper](../../whitepapers/excalibur-whitepaper/README.md)
+[Excalibur White Paper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
