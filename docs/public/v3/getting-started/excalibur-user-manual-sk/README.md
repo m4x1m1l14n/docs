@@ -317,7 +317,38 @@ Pre odomknutie/odhlásenie jednoducho:
 !!! info
     Možnosť odomknutia je možná iba z miesta redchádzajúceho prihlásenia. V prípade, že Užívateľ zmenil polohu, musí pre prihlásenie znovu naskenovať QR kód.
 
+!!! info
+    Offline odomknutie z relácie nie je možné. Ak je token offline a používateľ sa pokúša odomknúť PC, aplikácia vyžiada oskenovanie QR kódu.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image114.png">
+      <img alt="!Description" src="images/image114.png" width="30%" />
+    </a>
+  </div>
+</p>
+
+!!! info
+    PAM relácia nemá možnosť Odomknutia/Uzamknutia. Relácia nemá <img align="center" src="images/image6.png" width="15px"> tlačidlo. Pre ukončenie PAM relácie, zatvorte PAM tab v prehliadači.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image115.png">
+      <img alt="!Description" src="images/image115.png" width="30%" />
+    </a>
+  </div>
+</p
+
+<p>
+</p>
+
 ### História relácií
+
+Excalibur vám umožňuje zobraziť si históriu vašich relácií
+
+1.  Kliknite na tlačidlo Histórie relácií na ľavej strane spodného panelu aplikácie <img align="center" src="images/image16.png" width="24px%">
+2.  Skrolujte vašu históriou prípadne si zmeňte zvolený mesiac.
+3.  Po zvolení špecifickej relácie zo zoznamu sa zobrazí detail a poloha relácie.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -326,12 +357,6 @@ Pre odomknutie/odhlásenie jednoducho:
     </a>
   </div>
 </p>
-
-Excalibur vám umožňuje zobraziť si históriu vašich relácií
-
-1.  Kliknite na tlačidlo Histórie relácií na ľavej strane spodného panelu aplikácie <img align="center" src="images/image16.png" width="24px%">
-2.  Skrolujte vašu históriou prípadne si zmeňte zvolený mesiac.
-3.  Po zvolení špecifickej relácie zo zoznamu sa zobrazí detail a poloha relácie.
 
 ### Zmena PIN kódu
 
@@ -549,14 +574,14 @@ Od verzie 3.4.8 poskytuje aplikácia Excalibur možnosť nastaviť tému Tokenu.
 
 Excalibur aplikácia poskytuje možnosť vypnúť / zapnúť Beh na pozadí a Vibrácie. Predvolene sú tieto nastavenia zapnuté.. 
 
-!!! info
-    Od verzie 3.4.8 sú tieto nastavenia predvolene vypnuté.
-
 **Beh na pozadí**
 
 1.  Kliknite na nastavenia aplikácie :octicons-gear-16:
 2.  Kliknite na tlačidlo “Background running”.
 3.  Povoľte alebo kliknite na "Disable" 
+
+!!! info
+    Od verzie 3.4.8 sú tieto nastavenia predvolene vypnuté.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -909,6 +934,24 @@ Po resetovaní hesla token nie je schopný zobraziť heslo, kým nebude vložen�
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image107.png">
       <img alt="!Description" src="images/image107.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Neúspešné prihlásenie - Expirované QR
+
+Pokiaľ vidíte túto chybovú správu:
+
+1.  Ak sa pokúšate prihlásiť do Dashboardu, refrešnite váš prehliadač. 
+2.  Ak sa pokúšate prihlásiť do Clienta, skúste minimalizovať / maximalizovať obrazovku clienta alebo reštartovať váš počítač.
+
+!!! attention "Upozornenie"
+      Ak problém pretrváva, kontaktujte vášho administrátora.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image116.png">
+      <img alt="!Description" src="images/image116.png" width="30%" />
     </a>
     </div>
 </p>
