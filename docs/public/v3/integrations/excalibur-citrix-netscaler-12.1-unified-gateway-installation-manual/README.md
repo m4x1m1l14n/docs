@@ -108,6 +108,8 @@ cp /var/excalibur/login.js /netscaler/ns_gui/vpn/login.js
 # chmod 777 /nsconfig/rc.netscaler 
 ```
 
-## Further documentation
+## Further materials
 
-[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
+
+[Excaliur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
