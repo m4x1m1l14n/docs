@@ -322,7 +322,7 @@ For the unlock/logout just:
     Unlock option is only available at the location of last performed login. In case that User changed location, he / she has to scan the QR code again to be able to log in.
 
 !!! info
-    Offline unlock is unable. When token is offline and user is trying to unlock PC from the session, the app asks for scanning QR.
+    Offline unlock from the session is unable. When token is offline and user is trying to unlock PC from the session, the app asks to scan QR code.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -333,7 +333,7 @@ For the unlock/logout just:
 </p>
 
 !!! info
-    Lock / Unlock option is not available on PAM sessions. Session does not have a <img align="center" src="images/image6.png" width="15px"> button  
+    Lock / Unlock option is not available on the PAM session. Session does not have a <img align="center" src="images/image6.png" width="15px"> button. To terminate PAM session, close the PAM tab on the browser.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -342,6 +342,9 @@ For the unlock/logout just:
     </a>
   </div>
 </p
+
+<p>
+</p>
 
 ### Sessions history
 
@@ -577,14 +580,14 @@ Since version 3.4.8, Excalibur application provides an option to set the theme o
 
 Excalibur application provides option to disable / enable Run on background and Vibrations. 
 
-!!! info
-    Since versions 3.4.8 these settings are disabled by default.
-
 **Run on background**
 
 1.  Click on application settings :octicons-gear-16:
 2.  Click on “Background running” button
 3.  Click on Disable
+
+!!! info
+    Since versions 3.4.8 these settings are disabled by default.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -649,7 +652,7 @@ Following functionalities are limited:
 1.  Users can not see their own position on the map.
 2.  Set Home location is blocked. 
 
-!!! warning inline end
+!!! warning
     While you see this information dialogue, check your device please.
 
 <p>
@@ -934,6 +937,24 @@ When password has been reseted, the token is unable to show password, until the 
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image107.png">
       <img alt="!Description" src="images/image107.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+### Unsuccessful login - Expired QR
+
+When you see this error message:
+
+1.  If you are trying to login to the Dashboard, refresh your webbrowser. 
+2.  If you are trying to login to the Client, try to minimize/maximize client screen or restart your computer.
+
+!!! attention
+      If problem persists, contact your administrator.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image116.png">
+      <img alt="!Description" src="images/image116.png" width="30%" />
     </a>
     </div>
 </p>
