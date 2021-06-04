@@ -1778,3 +1778,9 @@ Other errors are errors that occur outside of the actions described above and ha
 <tr><td>Desc</td><td> The client is not loaded after starting the PC</td></tr>
 <tr><td>Fix</td><td> The CPUI load path may not be available, or the Client may not be available on the specified path. Possible uninstallation or incorrect installation of the Client</td></tr>
 </table>
+
+## Further materials
+
+[Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur FAQ](../../faq/excalibur-faq/README.md)
