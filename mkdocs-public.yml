@@ -141,6 +141,7 @@ nav:
     - FAQ:                                  v3/faq/excalibur-faq/README.md
     - Scenarios Manual for Users:           v3/troubleshooting/excalibur-scenarios-manual-for-users/README.md
     - Scenarios Manual for Administrators:  v3/troubleshooting/excalibur-scenarios-manual-for-administrators/README.md
+    - Disaster Recovery Procedures:         v3/troubleshooting/excalibur-disaster-recovery-procedures/README.md
 
   - Additional documentation:
     - Overview:                             v3/additional-documentation/README.md
