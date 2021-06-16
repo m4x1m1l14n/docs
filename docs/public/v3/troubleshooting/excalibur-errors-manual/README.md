@@ -136,6 +136,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize, terminate (lock, logout), show password, set geofence</th></tr>
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful due to network problem.</td></tr>
@@ -145,6 +146,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: cancelled (Token) 
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>{ACTION} was cancelled.</td></tr>
@@ -154,6 +156,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, reset, verify, authorize, terminate (lock,logout), show password, set geofence</th></tr>
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>{ACTION} isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
@@ -163,6 +166,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: invalid_credentials (Facade)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, expired pass reset</th></tr>
 <tr><td>Resolver</td><td>User - retry with correct credentials</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful because entered username or password isn't correct.</td></tr>
@@ -172,6 +176,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize, show password, set geofence</th></tr>
 <tr><td>Resolver</td><td> User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
@@ -184,6 +189,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: invalid_qr (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register</th></tr>
 <tr><td>Resolver</td><td>User and Admin - report a bug, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Scanned QR code for {ACTION} is invalid.</td></tr>
@@ -196,6 +202,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: outdated_version (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register</th></tr>
 <tr><td>Resolver</td><td>Admin - assist with compatibility issues / report a bug</td></tr>
 <tr><td>Desc</td><td>You try to interact with an old (incompatible) version of Excalibur.</td></tr>
@@ -206,6 +213,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: unknown_user (Token, Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, verify</th></tr>
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful because your User data on this phone are corrupted or missing, which might be due to a registration that didn’t finish successfully.</td></tr>
@@ -215,6 +223,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>User - report, Admin and Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful due to Excalibur system error.</td></tr>
@@ -224,6 +233,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: factor_initialization_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>register, reset</th></tr>
 <tr><td>Resolver</td><td>User - retry / report, Admin and Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful because factors initialization failed.</td></tr>
@@ -233,6 +243,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
@@ -242,6 +253,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error.  {ACTION} was unsuccessful because {ACTION} intent data were missing digital signature.</td></tr>
@@ -251,6 +263,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. {ACTION} was unsuccessful because {ACTION} intent data are missing.</td></tr>
@@ -260,6 +273,7 @@ This category groups all the errors that might occur for various Actions but hav
 #### err: bad_message (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, terminate(lock, logout)</th></tr>
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. {ACTION} was unsuccessful because Server sent a message with a bad format, corrupted or no data.</td></tr>
@@ -273,6 +287,7 @@ Statuses describe application state rather than show an error to the User. Statu
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your {ACTION}.</td></tr>
@@ -282,6 +297,7 @@ Statuses describe application state rather than show an error to the User. Statu
 #### stat: otp
 
 <table class="center">
+  <col width="20%">
 <tr><th>Action</th><th>authenticate</th></tr>
 <tr><td>Resolver</td><td>User - wait / use OTP / check connection and retry</td></tr>
 </table>
@@ -289,6 +305,7 @@ Statuses describe application state rather than show an error to the User. Statu
 #### err: token_offline (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><th>Action</th><th>authentication</th></tr>
 <tr><td>Resolver</td><td>User - wait / use OTP / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Login is taking longer than usual due to phone connection issues. Meanwhile, you can also log in with this OTP code.</td></tr>
@@ -297,6 +314,7 @@ Statuses describe application state rather than show an error to the User. Statu
 
 #### err: client_offline (Server)
 <table class="center">
+  <col width="20%">
 <tr><th>Action</th><th>authentication</th></tr>
 <tr><td>Resolver</td><td>User - wait / use OTP / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Login is taking longer than usual because of computer connection issues. You can log in with this OTP code.</td></tr>
@@ -306,11 +324,13 @@ Statuses describe application state rather than show an error to the User. Statu
 #### stat: networking 
 
 <table class="center">
+  <col width="20%">
 <tr><th>Actions</th><th>authenticate, register, reset, verify, transfer identity, terminate(lock, logout)</th></tr>
 </table>
 
 #### err: connectivity (Token)
 <table class="center">
+  <col width="20%">
 <tr><th>Action</th><th>authenticate, register, reset, verify, authorize</th></tr>
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>{ACTION} is taking longer than usual due to phone connection issues. Retrying…</td></tr>
@@ -338,6 +358,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### err: invalid_qr (Token) 
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User and Admin - report a bug, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Scanned QR code for login is invalid.</td></tr>
 <tr><td>Fix</td><td>The QR code was scanned properly, but its content is invalid, which is an unexpected behaviour. It is likely that the user scans the code that is not generated by Excalibur. Please report this issue to your Administrator.</td></tr>
@@ -347,6 +368,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Login isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -355,6 +377,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### err: request_timeout] (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful due to the network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the login again.</td></tr>
@@ -363,6 +386,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### err: outdated_version (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - assist with compatibility issues / report a bug</td></tr>
 <tr><td>Desc</td><td>You try to interact with an old (incompatible) version of Excalibur.</td></tr>
 <tr><td>Fix</td><td>Please address compatibility issues with your Administrator.</td></tr>
@@ -372,6 +396,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### stat: networking > err: connectivity (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Login is taking longer than usual due to phone connection issues. Retrying …</td></tr>
 <tr><td>Fix</td><td>Please wait until your login attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -380,6 +405,7 @@ This phase is initiated by User after scanning Excalibur login QR with his token
 #### stat: OTP > err: token_offline (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / use OTP / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Login is taking longer than usual due to phone connection issues. Meanwhile, you can also log in with this OTP code.</td></tr>
 <tr><td>Fix</td><td>Even though your phone’s internet connection seems to be unstable at the moment, your authentication attempt still continues in the background until it expires. You can either wait until your online login attempt finishes or use this OTP code for offline login meanwhile. Please check your phone’s connection after this action.</td></tr>
@@ -392,6 +418,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: unknown_account (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because your User data on the Server are corrupted or missing, which might be due to a registration that didn’t finish successfully.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -400,6 +427,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: unknown_user (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because your User data on this phone are corrupted or missing, which might be due to a registration that didn’t finish successfully.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -408,6 +436,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: unknown_company_key (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because your Company data on this phone are corrupted or missing, which might be due to a registration that didn’t finish successfully.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -416,6 +445,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -424,6 +454,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this login attempt due to the failed factors verification.</td></tr>
@@ -435,6 +466,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - debug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the login again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -443,6 +475,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Authentication was unsuccessful because authentication intent data are missing.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -451,6 +484,7 @@ If authentication flow comes into this phase, we can call it from now online log
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Authentication was unsuccessful because authentication intent data were missing digital signature.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -463,6 +497,7 @@ During authentication user must verify his identity by providing security factor
 #### err: policy_failed (Server, Token) 
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this login attempt due to the failed factors verification.</td></tr>
@@ -474,6 +509,7 @@ During authentication user must verify his identity by providing security factor
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your authentication.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively, your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
 </table>
@@ -485,6 +521,7 @@ Errors in this section comes from credentials verification on Active Directory c
 #### err: invalid_credentials (Facade)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry with correct credentials</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because entered username or password isn't correct.</td></tr>
 <tr><td>Fix</td><td>Please provide correct credentials and try again.</td></tr>
@@ -493,6 +530,7 @@ Errors in this section comes from credentials verification on Active Directory c
 #### err: no_such_user (Facade)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry with correct credentials / contact Admin, Admin - Enroll user into AD</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the provided username doesn't exist in the company's Active Directory.</td></tr>
 <tr><td>Fix</td><td>Please provide an existing AD user or contact your Administrator to enrol a user into the AD.</td></tr>
@@ -501,6 +539,7 @@ Errors in this section comes from credentials verification on Active Directory c
 #### err: signature_verification_failed (Facade)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>{ACTION} was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -513,6 +552,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### stat: OTP > err: client_offline (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / use OTP / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Login is taking longer than usual because of computer connection issues. You can log in with this OTP code.</td></tr>
 <tr><td>Fix</td><td>Even though your computer’s internet connection seems to be unstable at the moment, your authentication attempt still continues in the background until it expires. You can either wait until your online login attempt finishes or use this OTP code for offline login meanwhile. Please check your computer’s connection after this action.</td></tr>
@@ -521,6 +561,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: bad_message (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Authentication was unsuccessful because the Server sent a message with the bad format, corrupted or no data.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -529,6 +570,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: cp_not_found (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-connect to RDP and retry</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because Excalibur Login screen is no longer active on your computer. Your RDP connection dropped or ended.</td></tr>
 <tr><td>Fix</td><td>Please, re-connect to the desired RDP and try to login again.</td></tr>
@@ -537,6 +579,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: bad_login_token (Client) 
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the login QR you used had expired.</td></tr>
 <tr><td>Fix</td><td>Please scan a new login QR code and try to log in again.</td></tr>
@@ -545,6 +588,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: bad_token_id (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because an invalid phone was used for the login attempt.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -553,6 +597,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: pair_error (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the pairing of Excalibur on your phone and computer failed.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -561,6 +606,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: pair_timeout (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the pairing of Excalibur on your phone and computer has timeout.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in self-registration. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -569,6 +615,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: password_decrypt_error (Client)-
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because Excalibur was unable to decrypt the login password.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in self-registration. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -577,6 +624,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: no_cp_response (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - restart and retry, Admin - report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because Excalibur login screen on your computer doesn't respond at the moment.</td></tr>
 <tr><td>Fix</td><td>Please try to restart your computer and try to login again. If the new attempt fails again, please contact your Administrator.</td></tr>
@@ -585,6 +633,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: system_locked (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait for log off and retry</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the computer is locked by another user.</td></tr>
 <tr><td>Fix</td><td>Please wait until another user logs off from the computer and try to login again.</td></tr>
@@ -593,6 +642,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: decrypt_failed (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - try another login</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because the computer has corrupted configuration.</td></tr>
 <tr><td>Fix</td><td>Please try to login again and if it is not succeed, then contact your administrator.</td></tr>
@@ -601,6 +651,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: already_logged (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Desc</td><td>User - user sees successful authentication on his/hers phone screen. Admin - admin sees error generated for debug purposes.</td></tr>
 <tr><td>Fix</td><td>No action must be done.</td></tr>
 </table>
@@ -608,6 +659,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: login_failed (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - check Excalibur Login screen than retry login.</td></tr>
 <tr><td>Desc</td><td>Probably something on system inhibits to show Excalibur logon screen, or login to the computer</td></tr>
 <tr><td>Fix</td><td>If a problem is shown on the client, solve the problem. Retry login</td></tr>
@@ -616,6 +668,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: account_disabled (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact administrator, Administrator - debug and resolve</td></tr>
 <tr><td>Desc</td><td>Your account has been disabled in Active Directory or Excalibur Dashboard . Please contact your administrator.</td></tr>
 <tr><td>Fix</td><td>Enable account in Active Directory / Excalibur Dashboard for current user.</td></tr>
@@ -624,6 +677,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: no_ldap_for_domain (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact administrator, Administrator - debug and resolve</td></tr>
 <tr><td>Desc</td><td>Determine what is shown to user; client doesn't access on requested domain</td></tr>
 <tr><td>Fix</td><td>Problem with domain configuration. Configure your domain</td></tr>
@@ -632,6 +686,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: bad_signature (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry and contact administrator, Admin - report a bug</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because ? cryptography inconsistency ?. Please try again and contact your administrator.</td></tr>
 <tr><td>Fix</td><td>Try to login again. If the new attempt also fails, please contact your Administrator.</td></tr>
@@ -640,6 +695,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: not_supported (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry online</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because offline Excalibur authentication with OTP isn’t supported on this device.</td></tr>
 <tr><td>Fix</td><td>For some use-cases like RDP, Storefront and such, offline authentication might not be needed or desired, thus some devices might not support it. Please make sure your smartphone has an internet connection and try again.</td></tr>
@@ -648,6 +704,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: invalid_data (WebSDK)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin and Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because data used for login was invalid or targeted Client (integration) isn’t available.</td></tr>
 <tr><td>Fix</td><td>Please report this issue to your Administrator</td></tr>
@@ -656,6 +713,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### Err: expired_credentials (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Type a new password into form shown on Excalibur logon screen</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because user’s current credentials has expired and need to be changed</td></tr>
 <tr><td>Fix</td><td>Type old and new password when you are asked by Excalibur Client, if it is not succeed, then contact your administrator.</td></tr>
@@ -664,6 +722,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### Err: static_credentials (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - type new password</td></tr>
 <tr><td>Desc</td><td>Login was unsuccessful because User’s password has been changed in Active Directory or locally in Windows and needs to be provided.</td></tr>
 <tr><td>Fix</td><td>Type the new password when you are asked by Excalibur Client, if it is not successful contact your administrator.</td></tr>
@@ -672,6 +731,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### Err: ldap_error (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact administrator, Administrator - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error with directory service server happened. Please contact your administrator.</td></tr>
 <tr><td>Fix</td><td>Check if LDAP/AD server is running and client has direct connection to it and verify LDAP/AD server configuration.</td></tr>
@@ -682,6 +742,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: no_such_domain
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact administrator, Administrator - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Find out what is displayed to the user, User does not have access to the required domain</td></tr>
 <tr><td>Fix</td><td>Domain configuration problem. Please configure the domain</td></tr>
@@ -690,6 +751,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: secret_decrypt_failed (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re register account, Administrator - assistance with re-registration / report an error</td></tr>
 <tr><td>Desc</td><td>Login has been unsuccessful. Excalibur can’t decrypt the login password.</td></tr>
 <tr><td>Fix</td><td>To resolve this error, the new registration is needed. Please, start with scanning of registration QR code given by selfregistration. If the problem persists or you are unable to self-register, please contact your Administrator</td></tr>
@@ -698,6 +760,7 @@ Final phase of authentication is to log in User into their operating system or w
 #### err: unknown_client (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report to Service Desk, Service Desk- report error, Administrator - reinstall client</td></tr>
 <tr><td>Desc</td><td>Login failed because the Excalibur client has a corrupted certificate.</td></tr>
 <tr><td>Fix</td><td>Uninstall client from PC and install new client again.</td></tr>
@@ -718,6 +781,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: invalid_qr (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User and Admin - report a bug, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Scanned QR code for registration is invalid.</td></tr>
 <tr><td>Fix</td><td>The QR code was scanned properly, but its content is invalid, which is an unexpected behaviour. It is likely that the user scans the code that is not generated by Excalibur. Please report this issue to your Administrator.</td></tr>
@@ -727,6 +791,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Registration was unsuccessful due to a network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the registration again.</td></tr>
@@ -735,6 +800,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Registration was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the registration again.</td></tr>
@@ -743,6 +809,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: outdated_version (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - assist with compatibility issues / report a bug</td></tr>
 <tr><td>Desc</td><td>You try to interact with an old (incompatible) version of Excalibur.</td></tr>
 <tr><td>Fix</td><td>Please address compatibility issues with your Administrator.</td></tr>
@@ -752,6 +819,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### stat: networking > err: connectivity (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Registration is taking longer than usual due to phone connection issues. Retrying…</td></tr>
 <tr><td>Fix</td><td>Please wait until your registration attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -762,6 +830,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: invitation_invalid (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry / report a bug, Admin, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Scanned registration QR code isn’t valid.</td></tr>
 <tr><td>Fix</td><td>Please try to scan the registration QR code again and if the problem persists, please report this issue to your Administrator.</td></tr>
@@ -771,6 +840,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: unknown_cert (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Registration was unsuccessful because your company certificate is corrupted.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -779,6 +849,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Registration was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -787,6 +858,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this registration attempt due to the failed factors verification.</td></tr>
@@ -798,6 +870,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - debug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Registration was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the registration again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -806,6 +879,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix </td></tr>
 <tr><td>Desc</td><td>Unexpected error. Registration was unsuccessful because registration intent data are missing.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -814,6 +888,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Registration was unsuccessful because registration intent data were missing digital signature.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -824,6 +899,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this registration attempt due to the failed factors verification.</td></tr>
@@ -835,6 +911,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: factor_initialization_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - debug(DB error), Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Registration was unsuccessful because factors initialization failed.</td></tr>
 <tr><td>Fix</td><td>Please try the registration again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -843,6 +920,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your registration.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively, your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -853,6 +931,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: unknown_registration (Token) 
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry registration</td></tr>
 <tr><td>Desc</td><td>Token reports an error after registration</td></tr>
 <tr><td>Fix</td><td>Probably corrupted certificate during registration</td></tr>
@@ -861,6 +940,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### err: invalid_registration (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry registration, check network connection</td></tr>
 <tr><td>Desc</td><td>Token reports an error after registration</td></tr>
 <tr><td>Fix</td><td>Registration unsuccesfull due problems with network</td></tr>
@@ -869,6 +949,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### Error: bad_certificate
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry registration, report to admin</td></tr>
 <tr><td>Desc</td><td>Token reports an error during registration</td></tr>
 <tr><td>Fix</td><td>Registration unsuccesfull, Control certificate </td></tr>
@@ -877,6 +958,7 @@ The same as applicable for all the Basic Actions, Registration might involve an 
 #### Error: PrivateEncrypt failed!
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry registration, report to admin</td></tr>
 <tr><td>Desc</td><td>Token reports an error during registration</td></tr>
 <tr><td>Fix</td><td>Registration unsuccesfull, try again</td></tr>
@@ -896,6 +978,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Factors reset isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -904,6 +987,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Factors reset was unsuccessful due to network problem. </td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the factors reset again.</td></tr>
@@ -912,6 +996,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Factors reset was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the factors reset again.</td></tr>
@@ -920,6 +1005,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### stat: networking > err: connectivity) (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Factors reset is taking longer than usual due to phone connection issues. Retrying …</td></tr>
 <tr><td>Fix</td><td>Please wait until your factors reset attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -930,6 +1016,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Factors reset was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -938,6 +1025,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this factors reset attempt due to the failed factors verification.</td></tr>
@@ -949,6 +1037,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - debug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Factors reset was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the factors reset again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -957,6 +1046,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Factors reset was unsuccessful because factors reset intent data are missing.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -965,6 +1055,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error.  Factors reset was unsuccessful because factors reset intent data were missing digital signature.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -975,6 +1066,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this factors reset attempt due to the failed factors verification.</td></tr>
@@ -986,6 +1078,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your factor’s reset.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively,your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -996,6 +1089,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this factors reset attempt due to the failed factors verification.</td></tr>
@@ -1007,6 +1101,7 @@ Factors reset is one of the Basic Actions available to Users on their initializ
 #### err: factor_initialization_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - debug(DB error), Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Factors reset was unsuccessful because factors initialization failed.</td></tr>
 <tr><td>Fix</td><td>Please try the factors reset again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -1025,6 +1120,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Show password isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1033,6 +1129,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Show password was unsuccessful due to network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the factors reset again.</td></tr>
@@ -1041,6 +1138,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Show password was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the Show password again.</td></tr>
@@ -1051,6 +1149,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this show password attempt due to the failed factors verification.</td></tr>
@@ -1064,6 +1163,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this show password attempt due to the failed factors verification.</td></tr>
@@ -1075,6 +1175,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your action show password.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively,your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -1085,6 +1186,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: expired_credentials (token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Type a new password into form shown on Excalibur logon screen</td></tr>
 <tr><td>Desc</td><td>Show password was unsuccessful because user’s current credentials has expired and need to be changed</td></tr>
 <tr><td>Fix</td><td>Type old and new password when you are asked by Excalibur Client, if it is not succeed, then contact your administrator.</td></tr>
@@ -1093,6 +1195,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: invalid_credentials (token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>  User - retry with correct credentials</td></tr>
 <tr><td>Desc</td><td>Show password was unsuccessful because User’s password has been changed in Active Directory or locally in Windows and needs to be provided.</td></tr>
 <tr><td>Fix</td><td>Type the new password when you are asked by Excalibur Client, if it is not successful contact your administrator.</td></tr>
@@ -1101,6 +1204,7 @@ Show password is one of the Basic Actions available to Users on their initializ
 #### err: no_such_domain
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact administrator, Administrator - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Find out what is displayed to the user, User does not have access to the required domain</td></tr>
 <tr><td>Fix</td><td>Domain configuration problem. Please configure the domain</td></tr>
@@ -1119,6 +1223,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Set geofence isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1127,6 +1232,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Set geofence was unsuccessful due to a network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the factors reset again.</td></tr>
@@ -1135,6 +1241,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Set geofence was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the set geofence again.</td></tr>
@@ -1145,6 +1252,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this set geofence attempt due to the failed factors verification.</td></tr>
@@ -1158,6 +1266,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this show password attempt due to the failed factors verification.</td></tr>
@@ -1169,6 +1278,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your action show password.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively,your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -1179,6 +1289,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: reached_max_locations (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - delete unnecessary location and try again</td></tr>
 <tr><td>Desc</td><td>Set geofence was unsuccessful due to reaching maximum number of positions.</td></tr>
 <tr><td>Fix</td><td>If you want to set a new position, delete unnecessary ones and try to set again</td></tr>
@@ -1187,6 +1298,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: insert_failed (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report error</td></tr>
 <tr><td>Desc</td><td>Synchronization of Set geofence  was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the set geofence again and if it repeatedly fails, contact your Administrator</td></tr>
@@ -1195,6 +1307,7 @@ Set geofence is one of the Basic Actions available to Users on their initialize
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report error, Admin a Service Desk- debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Set geofence  was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the set geofence again and if it repeatedly fails, contact your Administrator</td></tr>
@@ -1216,6 +1329,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Authorization isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1224,6 +1338,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Authorization was unsuccessful due to network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the authorization again.</td></tr>
@@ -1232,6 +1347,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Authorization was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the authorization again.</td></tr>
@@ -1240,6 +1356,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### stat: networking > err: connectivity (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Authorization is taking longer than usual due to phone connection issues. Retrying …</td></tr>
 <tr><td>Fix</td><td>Please wait until your authorization attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -1250,6 +1367,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: timeout (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Authorization was unsuccessful because a time to perform it has elapsed.</td></tr>
 <tr><td>Fix</td><td>Please try the action again and authorize it before it times out.</td></tr>
@@ -1258,6 +1376,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Authorization was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -1266,6 +1385,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this authorization attempt due to the failed factors verification.</td></tr>
@@ -1277,6 +1397,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - debug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Authorization was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the authorization again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -1285,6 +1406,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Authorization was unsuccessful because authorization intent data are missing.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -1293,6 +1415,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Authorization was unsuccessful because authorization intent data were missing digital signature.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -1303,6 +1426,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this authorization attempt due to the failed factors verification.</td></tr>
@@ -1314,6 +1438,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your authorization.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively, your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -1322,6 +1447,7 @@ Authorization is one of the Basic Actions in which contrary to the Authenticatio
 #### err: unknown_client (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report to Service Desk, Service Desk- report error, Administrator - reinstall client</td></tr>
 <tr><td>Desc</td><td>Authorization failed because the Excalibur client has a corrupted certificate.</td></tr>
 <tr><td>Fix</td><td>Uninstall client from PC and install new client again.</td></tr>
@@ -1341,6 +1467,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>Verification isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1349,6 +1476,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful due to network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the verification again.</td></tr>
@@ -1357,6 +1485,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: cancelled (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Verification was cancelled.</td></tr>
 <tr><td>Fix</td><td>If you wish so, try the verification again.</td></tr>
@@ -1365,6 +1494,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### stat: networking > err: connectivity (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Verification is taking longer than usual due to phone connection issues. Retrying …</td></tr>
 <tr><td>Fix</td><td>Please wait until your verification attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -1375,6 +1505,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: unknown_verification (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry / report to Admin, Admin and Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because verification request wasn’t registered by the Server.</td></tr>
 <tr><td>Fix</td><td>Please make sure your device has good Internet connection and try the action again. If it fails repeatedly, please contact your Administrator.</td></tr>
@@ -1383,6 +1514,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: failed_verification (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry / report to Admin, Admin and Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because verification request failed.</td></tr>
 <tr><td>Fix</td><td>Please make sure your device has good Internet connection and try the action again. If it fails repeatedly, please contact your Administrator.</td></tr>
@@ -1391,6 +1523,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: verified_verification (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Unsolvable - already solved by someone else</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because this verification request has already been verified by someone else.</td></tr>
 <tr><td>Fix</td><td>Action is no longer needed.</td></tr>
@@ -1399,6 +1532,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: timeouted_verification (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because verification request has timeouted.</td></tr>
 <tr><td>Fix</td><td>Please wait for a new verification request from your subordinate.</td></tr>
@@ -1407,6 +1541,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: unknown_user (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because your User data on this phone are corrupted or missing, which might be due to a registration that didn’t finish successfully.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -1415,6 +1550,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: no_verify_privileges (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - contact Admin if justified, Admin - give privileges</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because you don’t have appropriate privileges.</td></tr>
 <tr><td>Fix</td><td>If you should have privileges to verify your subordinates’ actions, please contact your Administrator.</td></tr>
@@ -1423,6 +1559,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: signature_verification_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - re-register, Admin - assist with re-register / report a bug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful because Excalibur detected a corrupted certificate used to sign data.</td></tr>
 <tr><td>Fix</td><td>This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process. If the problem persists or you cannot self-register, please contact your Administrator.</td></tr>
@@ -1431,6 +1568,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this verification attempt due to the failed factors verification.</td></tr>
@@ -1442,6 +1580,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: system_error (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin - debug, Support - bugfix</td></tr>
 <tr><td>Desc</td><td>Verification was unsuccessful due to Excalibur system error.</td></tr>
 <tr><td>Fix</td><td>Please try the verification again and if it repeatedly fails, contact your Administrator.</td></tr>
@@ -1450,6 +1589,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: unknown_intent (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Verification was unsuccessful because verification intent data are missing.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -1458,6 +1598,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: missing_signature (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error.  Verification was unsuccessful because verification intent data were missing digital signature.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a bug to our Support.</td></tr>
@@ -1468,6 +1609,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### err: policy_failed (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry, Admin - assist with policy</td></tr>
 <tr><td>Desc</td><td></td></tr>
 <tr><td>default</td><td>Security Policy blocked this verification attempt due to the failed factors verification.</td></tr>
@@ -1479,6 +1621,7 @@ Verification is one of the Special Actions that might be involved in any Basic A
 #### stat: verify
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Colleague / Supervisor (Manager) / Service Desk / Admin - verify user</td></tr>
 <tr><td>Desc</td><td>Please ask your supervisor to scan this QR code with Excalibur on his/hers phone and confirm your verification.</td></tr>
 <tr><td>Fix</td><td>This action requires your supervisor’s approval via Excalibur on his/hers phone. When you request your nearby colleague or supervisor, provide him/her this verification QR code or alternatively, your Manager, Administrator or Service Desk operator might approve the action remotely via the Dashboard.</td></tr>
@@ -1497,6 +1640,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: company_not_initialized (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - register and retry</td></tr>
 <tr><td>Desc</td><td>{ACTION} isn't possible until you first register (initialize) Excalibur on this phone.</td></tr>
 <tr><td>Fix</td><td>To register (initialize) Excalibur on this phone please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1505,6 +1649,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: request_timeout (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - retry</td></tr>
 <tr><td>Desc</td><td>Lock/Logout was unsuccessful due to a network problem.</td></tr>
 <tr><td>Fix</td><td>Please verify your phone’s connection (e.g. by visiting a new website) and make sure your phone doesn’t indicate a limited connection. To verify your Token has no problem connecting to your company’s Excalibur Server, visit app settings which should indicate a green dot next to your registered company. If connection seems OK, please try the lock/logout again.</td></tr>
@@ -1513,6 +1658,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### stat: networking > err: connectivity (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - wait / check connection and retry</td></tr>
 <tr><td>Desc</td><td>Lock/Logout is taking longer than usual due to phone connection issues. Retrying …</td></tr>
 <tr><td>Fix</td><td>Please wait until your lock/logout attempt finishes and if it fails, check your phone’s connection and try again.</td></tr>
@@ -1523,6 +1669,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: no_accounts (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report and re-register, Admin - report and assist with re-register, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Session {ACTION} was unsuccessful because associated accounts are missing.</td></tr>
 <tr><td>Fix</td><td>Please report the issue to your Administrator. This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1532,6 +1679,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: no_session (Server)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Unsolvable - session already terminated</td></tr>
 <tr><td>Desc</td><td>Session {ACTION} was unsuccessful because there is no session anymore.</td></tr>
 <tr><td>Fix</td><td>Action is no longer needed.</td></tr>
@@ -1542,6 +1690,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: bad_message (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Admin + Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Unexpected error. Termination was unsuccessful because Server sent a message with bad format, corrupted or no data.</td></tr>
 <tr><td>Admin Fix</td><td>This is an unexpected behaviour that might be caused by a corrupt data, an occasional bug or an attack attempt. Please report a ug to our Support.</td></tr>
@@ -1550,6 +1699,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: account_not_found (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report and re-register, Admin - report and assist with re-register, Support - debug and bugfix</td></tr>
 <tr><td>Desc</td><td>Session {ACTION} was unsuccessful because account requested to {ACTION} was not found on the computer with logged on session.</td></tr>
 <tr><td>Fix</td><td>Please report the issue to your Administrator. This error requires a new registration. Please start by scanning a registration QR code obtained in the self-registration process.</td></tr>
@@ -1561,6 +1711,7 @@ If the Client / integration component supports sessioning, Excalibur keeps track
 #### err: app_hang (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - report</td></tr>
 <tr><td>Desc</td><td>Termination of session was unsuccessful, because the application terminated prematurely.</td></tr>
 <tr><td>Fix</td><td>Report to Excalibur Administrator</td></tr>
@@ -1576,6 +1727,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: keystore_not_configured (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - set up secure screen lock</td></tr>
 <tr><td>Desc</td><td>Excalibur requires an enabled system lock to provide sufficient data protection.</td></tr>
 <tr><td>Fix</td><td>To use Excalibur, please set up a secure system lock screen mechanism (swipe unlock gesture isn’t sufficient).</td></tr>
@@ -1584,6 +1736,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: fingerprint_detected (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - configure fingerprint</td></tr>
 <tr><td>Desc</td><td>Fingerprint hardware was detected, but it's not configured.</td></tr>
 <tr><td>Fix</td><td>Please configure fingerprint lock in settings and enrol your fingerprints to enable its usage in Excalibur.</td></tr>
@@ -1594,6 +1747,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: keystore_authenticate (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - lock and unlock</td></tr>
 <tr><td>Desc</td><td>Excalibur utilizes your phone’s secure keystore, which locked after a while. Please unlock it with your screen lock to continue using Excalibur.</td></tr>
 <tr><td>Fix</td><td>To unlock your phone's secure keystore please lock your phone and unlock it with your secure screen lock. Please note that Smart Lock or other vendor specific unlock extensions might not unlock the keystore.</td></tr>
@@ -1602,6 +1756,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: playservices_resolvable (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - fix PlayServices</td></tr>
 <tr><td>Desc</td><td>Problem with Google Play Services was detected.</td></tr>
 <tr><td>Fix</td><td>Please fix detected problem according to Google Play Services instructions.</td></tr>
@@ -1610,6 +1765,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: playservices_fatal (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>Unsolvable</td></tr>
 <tr><td>Desc</td><td>Unfortunately, this device doesn't support Google Play Services required to run this app.</td></tr>
 <tr><td>Fix</td><td>There’s no action to take if Google Play Services aren’t supported by the device vendor.</td></tr>
@@ -1618,6 +1774,7 @@ This is a set of platform-specific errors on Excalibur Android app. These errors
 #### err: auto_date_time (Token)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td>User - enable time sync</td></tr>
 <tr><td>Desc</td><td>Time and date on this device aren’t automatically synchronized. Accurate time is required for some Excalibur operations, such as OTP offline logins.</td></tr>
 <tr><td>Fix</td><td>Please enable time and date synchronization with online sources in device settings.</td></tr>
@@ -1630,6 +1787,7 @@ Authentication is one of the Basic Actions which is based on a User intent of sc
 #### err: Client not found (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> Service Desk - report to administrator</td></tr>
 <tr><td>Desc</td><td> Client report an error after QR code scanning, Client is not connected to the server</td></tr>
 <tr><td>Fix</td><td> Corrupted registry, Client can not register on server. Delete registry and reinstall client.</td></tr>
@@ -1638,6 +1796,7 @@ Authentication is one of the Basic Actions which is based on a User intent of sc
 #### err: wrong_otp (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Try again with right OTP code, Reregister account and try again, Service Desk - report to administrator</td></tr>
 <tr><td>Desc</td><td> Client displays an error after rewriting OTP code</td></tr>
 <tr><td>Fix</td><td> The OTP code is probably wrong rewrited. OTP code is uppercase sensitive. Character set: 0-9, a-z, A-Z. Large i, small L can be interchanged as well as zero and large O. Certificates may be corrupted.</td></tr>
@@ -1650,6 +1809,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: wrong_logon_name (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Try again with correct credentials. Service Desk, Administrator Administrator  - check account in Active Directory</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing</td></tr>
 <tr><td>Fix</td><td> Probably wrong credentials, or account is not created in Active Directory, or is it deleted</td></tr>
@@ -1658,6 +1818,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: no_such_user(Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Try again with correct credentials. Service Desk, Administrator Administrator  - check account in Active Directory</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing</td></tr>
 <tr><td>Fix</td><td> Probably wrong credentials, or account is not created in Active Directory, or is it deleted</td></tr>
@@ -1666,6 +1827,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: invalid_credentials (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - Try again with correct credentials. Service Desk, Administrator  - check account in Active Directory</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing</td></tr>
 <tr><td>Fix</td><td> Probably wrong credentials, or account is not created in Active Directory, or is it deleted.</td></tr>
@@ -1674,6 +1836,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: timeout (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - try again</td></tr>
 <tr><td>Desc</td><td> Client displays an error</td></tr>
 <tr><td>Fix</td><td> Time for action elapsed</td></tr>
@@ -1682,6 +1845,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: ldap_error (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - report error, Administrator - debug a bugfix</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing. An unexpected error occurred with the directory service server.</td></tr>
 <tr><td>Fix</td><td> Check that LDAP / AD server is launched, Check connection between client and server, Check configuration of LDAP / AD server</td></tr>
@@ -1690,6 +1854,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: sql (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> Service Desk - report to Administrator, Administrator - check connection with database</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing. </td></tr>
 <tr><td>Fix</td><td> Excalibur database is not available</td></tr>
@@ -1698,6 +1863,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: Please try again later(Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - check network connection, Service Desk - report to Administrator, Administrator  - check server / facade availability</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing.</td></tr>
 <tr><td>Fix</td><td> The client cannot connect to the server during registration. There may be a problem with internet connection</td></tr>
@@ -1706,6 +1872,7 @@ Registration is one of the Basic Actions which needs to be done before any other
 #### err: You can't register the account because email attribute is not set (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> Service Desk - report to Administrator, Administrator - add an email to AD account. User- try registration again</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing.v
 <tr><td>Fix</td><td> You may have forgotten to write the user's email when creating the account. Email serves as a unique identifier for generating a registration QR</td></tr>
@@ -1718,6 +1885,7 @@ If the password has been changed or expired, Excalibur will prompt the user to c
 #### err: timeout (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - try again with correct password</td></tr>
 <tr><td>Desc</td><td> Client displays an error</td></tr>
 <tr><td>Fix</td><td> Time for action elapsed</td></tr>
@@ -1726,6 +1894,7 @@ If the password has been changed or expired, Excalibur will prompt the user to c
 #### err: Passwords does not match (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User- try again with correct password</td></tr>
 <tr><td>Desc</td><td> Client displays an error after change of expired credentials.</td></tr>
 <tr><td>Fix</td><td> Probably, the password for verification does not match with previous one</td></tr>
@@ -1734,6 +1903,7 @@ If the password has been changed or expired, Excalibur will prompt the user to c
 #### err: The password does not meet the password policy requirements. Check the minimum password length , password complexity and password history requirements (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User- try again with correct password which agree with security policy, Service Desk - Find out the rules for creating new passwords in the company. Assistance during password changing</td></tr>
 <tr><td>Desc</td><td> Client displays an error after change of expired credentials.</td></tr>
 <tr><td>Fix</td><td> Probably the new password has already been used, or does not reach the required length or does not comply with the security policy</td></tr>
@@ -1746,6 +1916,7 @@ Tokenless login is one of the Basic Actions which is based on a User intent of f
 #### err: wrong_logon_name (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - try again with correct credentials. Service Desk, Administrator - check account in AD</td></tr>
 <tr><td>Desc</td><td> Client displays an error after credentials providing</td></tr>
 <tr><td>Fix</td><td> Probably wrong credentials, or account is not created in Active Directory, or is it deleted. For Tokenless login, the account must be registered on at least one phone, otherwise the client will report this error</td></tr>
@@ -1754,6 +1925,7 @@ Tokenless login is one of the Basic Actions which is based on a User intent of f
 #### err: PIN is incorrect (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - try again with correct PIN</td></tr>
 <tr><td>Desc</td><td> Client displays an error after providing the PIN</td></tr>
 <tr><td>Fix</td><td> Probably wrong PIN</td></tr>
@@ -1766,6 +1938,7 @@ Other errors are errors that occur outside of the actions described above and ha
 #### err: Connection problem (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User - check the network connection, choose other network if it is available, Login with OTP password, Service Desk - report to Administrator - check server availability</td></tr>
 <tr><td>Desc</td><td> Client displays that is not connected to Excalibur server</td></tr>
 <tr><td>Fix</td><td> PC is not connected to network, or Excalibur Server is not available</td></tr>
@@ -1774,6 +1947,7 @@ Other errors are errors that occur outside of the actions described above and ha
 #### err: CPUI is not loaded (Client)
 
 <table class="center">
+  <col width="20%">
 <tr><td>Resolver</td><td> User, Service Desk - Check that client is installed on the client, Service Desk - report to Administrator -  Check the path for loading of CPUI,</td></tr>
 <tr><td>Desc</td><td> The client is not loaded after starting the PC</td></tr>
 <tr><td>Fix</td><td> The CPUI load path may not be available, or the Client may not be available on the specified path. Possible uninstallation or incorrect installation of the Client</td></tr>
