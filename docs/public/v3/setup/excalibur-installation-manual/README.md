@@ -99,3 +99,17 @@ Installation under gMSA account:
 #### Automated installation:
 
 -   There is also a fully autonomous installer that can be deployed using automated tools.
+
+## Further materials
+
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+[Excalibur Administrattor Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur Client Installation Manua](../../setup/excalibur-client-installation-manual/README.md)
+
+[Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md)
+
+[Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur Tresk Whitepaper](../../whitepapers/excalibur-tresk-whitepaper/README.md)
