@@ -2,9 +2,9 @@
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
-## Basic functionality description
+## Description
 
-Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication.. 
+Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication.
 
 One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy.
 
@@ -13,8 +13,6 @@ Excalibur supports all main platforms and authentication protocols - due this fa
 This allows a heterogeneous implementation - e.g. - Login with Excalibur to the Windows , or login with password to old applications which are not the part of SSO Excalibur system
 
 Static \ Dynamic mode can be configured for selected or all users by the needs of the company.
-
-In Static password mode is implementation 
 
 In static password mode, deployments develop easily and pose no risk to the organization - because a password can always be used.
 
@@ -45,7 +43,7 @@ In static password mode, deployments develop easily and pose no risk to the orga
 -   securing and control of licensing - in the form of the period of validity of the company certificate, which is issued only for the contractual / agreed period.
 -   elimination of single point of failure - placement of the company certificate in the cloud (outside the company administration) increases the security of the system in case of company compromise. In this case, the attacker is unable to issue valid user certificates.
 
-## User managment
+## User management
 
 User roles in Excalibur Enterprise system- Dashboard.
 
@@ -92,12 +90,12 @@ There are also user roles with specific permissions in the Dashboard, such as **
 
 -   :file_folder: `3.2.1*` - folder with Excalibur Server aplication files. *( * Number of current installed version of Excalibur Server)*
 -   :file_folder: `config` - folder contains the configuration files  for the server and individual subsystems. 
--   :file_folder: `excalibur.sh` - start script servera.
--   :file_folder: `gorush.sh` - start script pre gorush server (push messaging).
+-   :file_folder: `excalibur.sh` - script to start server.
+-   :file_folder: `gorush.sh` - script to start gorush server (push messaging).
 
 **/opt/excalibur/config/excalibur.json** - main server configuraton.
 
--   `version` - current installed vesrsion.
+-   `version` - current installed version.
 -   `hostname` - hostname of excalibur server.
 -   `port` - port settings for individual system components.
 -   `tls` - certificate settings for pre https (dashboard).
@@ -108,7 +106,7 @@ There are also user roles with specific permissions in the Dashboard, such as **
 !!! Warning
     Changes in the main configuration will not take effect until the server is restarted!
 
-**/opt/excalibur/config/logger.json** - logging configuration (eg. levels).
+**/opt/excalibur/config/logger.json** - logging configuration (e.g. levels).
 
 **/etc/logrotate.d/excalibur** - configuration of rotation of logged records. 
 
@@ -136,7 +134,7 @@ Clients (currently) do not have any editable configuration and are delivered pre
 
 #### Excalibur Facade
 
-The façade (currently) does not have any editable configuration and is delivered preconfigured for a specific company as part of the installation delivery.
+The facade (currently) does not have any editable configuration and is delivered preconfigured for a specific company as part of the installation delivery.
 
 **Directory structure** - `C:\Program Files\Excalibur Enterprise AD Facade`
 
@@ -437,7 +435,7 @@ This chapter describes the most common errors. A list of all errors and their de
 </td></tr>
   <tr><td>Cause</td><td>{ACTION} failed due to a connection problem.</td></tr>
   <tr><td>Sollution</td><td><b>User</b> - try again</td></tr>
-  <tr><td>Measure</td><td>Please check your phone's connection (eg by visiting a new website) and make sure that your phone does not indicate a limited connection. To verify that your Token has no problem connecting to your corporate Excalibur Server, please visit the application settings, which should indicate a green dot at your registered company. If the connection looks OK, please try {ACTION} again.</td></tr>
+  <tr><td>Measure</td><td>Please check your phone's connection (e.g. by visiting a new website) and make sure that your phone does not indicate a limited connection. To verify that your Token has no problem connecting to your corporate Excalibur Server, please visit the application settings, which should indicate a green dot at your registered company. If the connection looks OK, please try {ACTION} again.</td></tr>
 </table>
 
 ##### err: company_not_initialized
@@ -703,3 +701,17 @@ Administrator - report a bug</td></tr>
 <b>Administrator</b> - assist with re-registration / report bug</td></tr>
   <tr><td>Measure</td><td>This error requires a new registration. Please start by scanning the registration QR code obtained during self-registration. If the problem persists or you are unable to self-register, please contact your Administrator.</td></tr>
 </table>
+
+## Further materials
+
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+[Excalibur Administrattor Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur Client Installation Manua](../../setup/excalibur-client-installation-manual/README.md)
+
+[Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md)
+
+[Excalibur Whitepaper](../../whitepapers/excalibur-whitepaper/README.md)
+
+[Excalibur Errors Documentation](../../troubleshooting/excalibur-errors-manual/README.md)
