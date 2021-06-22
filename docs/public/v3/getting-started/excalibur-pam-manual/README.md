@@ -529,9 +529,12 @@ The next step is to assign the Computer group to the User Group. Click on Users 
      </div>
 </p>
 
-### How to see what another user is doing 
+### How to see what another user is doing 1
 
-Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-eye:{: .share } button and you will attached on selected PAM session in new tab. In this case, you can not interact with the PAM resource. You can only see what another user is doing.
+Excalibur PAM provides an option to see activity of another user during the user's PAM session. Click on the List tab on the PAM section, click on the required PAM resource and PAM details show up. Hover over the required active PAM session and buttons show up. Click on :fontawesome-solid-eye:{: .share } button and you will attached on selected PAM session in new tab. In this case, you can not interact with the PAM resource. You can only see what another user is doing. 
+
+!!! Note
+    HTTP proxy session can not be previeved 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -540,6 +543,21 @@ Excalibur PAM provides an option to see activity of another user during the user
     </a>
       <a href="images/image059.png">
       <img alt="!Description" src="images/image059.png" />
+    </a>
+     </div>
+</p>
+
+### How to see what another user is doing 2
+
+The active PAM sessions can be previewed in Mosaic tab. In case that the PAM session is closed / opened then preview screen is automatically removed / added. Preview screen contains: Name of user who works in PAM resource, Name of the PAM resource, date and time. As in a previous chapter, the event of attaching to the PAM session is recorded in the Incident tab of the specific PAM resource. Manager can attach to subordinates session. Administrator and Service Desk can attach to all sessions
+
+!!! Note
+    HTTP proxy session can not be previeved. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="images/image81.png">
+      <img alt="!Description" src="images/image81.png" />
     </a>
      </div>
 </p>
