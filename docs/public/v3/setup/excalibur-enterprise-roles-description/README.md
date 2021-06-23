@@ -88,6 +88,7 @@ By default, each account which is created in Active Directory has a user role. U
 **Overview**
 
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Own Overview</td><td> Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
   <tr><td>Actions</td><td> List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset and Tokenless Authentication.</td></tr>
@@ -103,6 +104,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 
 **Overview**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval.</td></tr>
   <tr><td>Users</td><td> List of all subordinates who are assigned to manager. Manager sees name of geofence fromwhere is user logged.</td></tr>
@@ -115,6 +117,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 
 **Security**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Incidents</td><td> Lists of all registered incidents by manager group in Excalibur.</td></tr>
   <tr><td>Verifications</td><td> List of all verifications that happened or are currently happening at manager group in Excalibur.</td></tr>
@@ -122,6 +125,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 
 **Status**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in manager group, as well as a summary of all versions currently used.</td></tr>
   <tr><td>Errors</td><td> Lists of all errors that happened in the manager group under every component.</td></tr>
@@ -135,6 +139,7 @@ Administrator is a person in the company who has access to all settings at Excal
 
 **Overview**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Overview </td><td> Page with statistics, which provides information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a tab with server information too. Server can be rebooted from this place and show Logs from Active Directory Facade.</td></tr>
   <tr><td>Users</td><td> List of all Active Directory users with their registered Tokens. Administrator sees name of geofence fromwhere is user logged.</td></tr>
@@ -149,6 +154,7 @@ Administrator is a person in the company who has access to all settings at Excal
 
 **Groups**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
   <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
@@ -157,6 +163,7 @@ Administrator is a person in the company who has access to all settings at Excal
 
 **Security**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
   <tr><td>Security policies</td><td> Page to view, edit, add or remove individual policies.</td></tr>
@@ -169,6 +176,7 @@ Administrator is a person in the company who has access to all settings at Excal
 
 **Status**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.</td></tr>
   <tr><td>API Access tokens</td><td>Setting page for API tokens</td></tr>
@@ -184,6 +192,7 @@ Some companies can require a role for a person who will control the settings of 
 
 **Overview**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions and incidents. They can be shown by date interval. There is a table with server information.</td></tr>
   <tr><td>Users</td><td> List of all Active Directory users with their registered Tokens. Auditor sees name of geofence fromwhere is user logged.</td></tr>
@@ -197,6 +206,7 @@ Some companies can require a role for a person who will control the settings of 
 
 **Groups**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
   <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
@@ -205,6 +215,7 @@ Some companies can require a role for a person who will control the settings of 
 
 **Security**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
   <tr><td>Security policies</td><td> Page to view, edit, add or remove individual policies.</td></tr>
@@ -217,6 +228,7 @@ Some companies can require a role for a person who will control the settings of 
 
 **Status**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used. </td></tr>
 </table>
@@ -228,6 +240,7 @@ Service desk is role for technical support of Users. Sevice desk has same access
 #### Service desk: Sections summary
 **Overview**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Overview </td><td> Page with statistics tabs which provide information about Actions, Devices, Sessions, Incidents and Report. They can be shown by date interval.</td></tr>
   <tr><td>Users</td><td> List of all Active Directory users with Excalibur app installed and registered into Excalibur. Service desk sees that geofence fromwhere is user logged is checked.</td></tr>
@@ -241,6 +254,7 @@ Service desk is role for technical support of Users. Sevice desk has same access
 
 **Groups**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Users</td><td> List of all groups of users created in Excalibur.</td></tr>
   <tr><td>Computers</td><td> List of all computers groups created in Excalibur.</td></tr>
@@ -249,6 +263,7 @@ Service desk is role for technical support of Users. Sevice desk has same access
 
 **Security**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Roles</td><td> List of all roles from the company's Active Directory.</td></tr>
   <tr><td>Security policies</td><td> Page to view, edit, add or remove individualpolicies.</td></tr>
@@ -260,6 +275,7 @@ Service desk is role for technical support of Users. Sevice desk has same access
 
 **Status**
 <table class="center">
+  <col width="20%">
   <tr><th>Section</th><th>Description</th></tr>
   <tr><td>Versions</td><td> List of all Operating System (OS) versions, Statuses and Excalibur versions (version of a respective component) of every device in Excalibur ecosystem, as well as a summary of all versions currently used.</td></tr>
 </table>
