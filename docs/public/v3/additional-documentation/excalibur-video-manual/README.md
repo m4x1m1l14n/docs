@@ -6,6 +6,7 @@
 
 
 <table class="center">
+<col width="30%">
 <tr><th>Video</th><th>Description</th></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/plm1yvsO5c8" >3rd Party Integration</a></td><td>3rd party integration</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/tOwxqzjewdc" >Audit</a></td><td>Audit description in Dashboard</td></tr>
@@ -33,6 +34,7 @@
 ## Privileged Access Management (PAM)
 
 <table class="center">
+<col width="30%">
 <tr><th>Video</th><th>Description</th></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/Z6FvjQmFA20" >PAM: Launch application </a></td><td>How to launch preview PAM resource, find text in session</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/elibSmca52s" >PAM application edit delete</a></td><td>How to edit/delete PAM resource</td></tr>
@@ -51,6 +53,7 @@
 ## Token
 
 <table class="center">
+<col width="30%">
 <tr><th>Video</th><th>Description</th></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/GIaYfAH0kzQ" >Session history</a></td><td>How to preview sessions in the Token</td></tr>
 <tr><td><a class="lightGallery" data-iframe="true" href="https://www.youtube.com/embed/cdtXfRYICwM" >Reset PIN</a></td><td>How to reset PIN</td></tr>
