@@ -9,6 +9,7 @@ Fore more information about Security policy please see : [Excalibur Security Pol
 List of geofences:
 
 <table class="center">
+<col width="20%">
 <tr><th>Geofence</th><th>Description</th></tr>
 <tr><td><b>Home</b></td><td>Every user may have 2 Home location which are setup in user's detail.</td></tr>
 <tr><td><b>Temporary</b></td><td>Temporary location with date of expiration setup in user's detail.</td></tr> 
@@ -20,6 +21,7 @@ List of geofences:
     Remember, Temporary location expires 23:59:59 by server time. If you will be logged from another time zone you must select another day. Home location has 60m radius, and it is not possible to change it.
 
 <table class="center">
+<col width="20%">
 <tr><th>Role</th><th>Description</th></tr>
 <tr><td><b>User</b></td><td>can create an own Home and Temporary location</td></tr>
 <tr><td><b>Manager</b></td><td>can create an own Home and Temporary location, as well as his/her subordinates</td></tr>
@@ -36,6 +38,7 @@ List of geofences:
 ## Set geofence rules
 
 <table class="center">
+<col width="20%">
 <tr><th>Geofence</th><th>Description</th></tr>
 <tr><td><b>New geofence type</b></td><td>*Geofence, Home, Temporary, Office* - It defines which type of geofence user can create.
 <tr><td><b>New Geofence scope</b></td><td>*All, Subordinates, Self* - It defines for who can user create geofence
