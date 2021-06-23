@@ -202,32 +202,20 @@ Basic setting tab.
 #### SSH type
 
 <table class="center">
-  <tr>
-    <th>Field</th><th>Description</th></tr>
-  <tr>
-    <td><b>Name</b></td><td>Name of application.</td></tr>
-  <tr>
-    <td><b>Type</b></td><td>SSH</td></tr>
-  <tr>
-    <td><b>Hostname</b></td><td>IP or hostname.</td></tr>
-  <tr>
-    <td><b>Port</b></td><td>Range 0 - 65535</td></tr>
-  <tr>
-    <td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
-  <tr>
-    <td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
-   <tr>
-    <td><b>Username</b></td><td>Fill username as Authentication factor.</td></tr>
-    <tr>
-    <td><b>Command</b></td><td>Type required command.</td></tr>
-  <tr>
-    <td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
-  <tr>
-    <td><b>Private key</b></td><td>Fill your private key.</td></tr>
-  <tr>
-    <td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
-  <tr>
-    <td><b>Enable file transfer</b></td><td>If you want transfer file, check this option.</td></tr>
+<col width="20%">
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>Name of application.</td></tr>
+  <tr><td><b>Type</b></td><td>SSH</td></tr>
+  <tr><td><b>Hostname</b></td><td>IP or hostname.</td></tr>
+  <tr><td><b>Port</b></td><td>Range 0 - 65535</td></tr>
+  <tr><td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
+  <tr><td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
+  <tr><td><b>Username</b></td><td>Fill username as Authentication factor.</td></tr>
+  <tr><td><b>Command</b></td><td>Type required command.</td></tr>
+  <tr><td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
+  <tr><td><b>Private key</b></td><td>Fill your private key.</td></tr>
+  <tr><td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
+  <tr><td><b>Enable file transfer</b></td><td>If you want transfer file, check this option.</td></tr>
 </table>
 
 <p>
@@ -241,40 +229,24 @@ Basic setting tab.
 #### RDP type
 
 <table class="center">
-  <tr>
-    <th>Field</th><th>Description</th></tr>
-  <tr>
-    <td><b>Name</b></td><td>Name of application.</td></tr>
-  <tr>
-    <td><b>Type</b></td><td>RDP</td></tr>
-  <tr>
-    <td><b>Hostname</b></td><td>IP or hostname.</td></tr>
-  <tr>
-    <td><b>Port</b></td><td>Range 0 - 65535</td></tr>
-  <tr>
-    <td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
-  <tr>
-    <td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
-  <tr>
-    <td><b>Security</b></td><td>Any, NLA, NLA-EXT, TLS, RDP</td></tr>
-  <tr>
-    <td><b>Ignore certificate</b></td><td>needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM.</td></tr>
-  <tr>
-    <td><b>RemoteApp</b></td><td>Fill application which will be used (ex. paint.exe).</td></tr>
-  <tr>
-    <td><b>RemoteApp dir</b></td><td>Fill destination where application is located.</td></tr>
-  <tr>
-    <td><b>RemoteApp args</b></td><td>Set arguments for application.</td></tr>
-  <tr>
-    <td><b>Domain</b></td><td>Fill domain.</td></tr>
-  <tr>
-    <td><b>Username</b></td><td>Fill username as Authentication factor.</td></tr>
-  <tr>
-    <td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
-  <tr>
-    <td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
-  <tr>
-    <td><b>Enable file transfer</b></td><td>If you want transfer file, check this option.</td></tr>
+<col width="20%">
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>Name of application.</td></tr>
+  <tr><td><b>Type</b></td><td>RDP</td></tr>
+  <tr><td><b>Hostname</b></td><td>IP or hostname.</td></tr>
+  <tr><td><b>Port</b></td><td>Range 0 - 65535</td></tr>
+  <tr><td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
+  <tr><td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
+  <tr><td><b>Security</b></td><td>Any, NLA, NLA-EXT, TLS, RDP</td></tr>
+  <tr><td><b>Ignore certificate</b></td><td>needs to be checked if the Terminal Server does not use a trusted CA certificate or the CA certificate it uses was not manually imported into the Excalibur PAM.</td></tr>
+  <tr><td><b>RemoteApp</b></td><td>Fill application which will be used (ex. paint.exe).</td></tr>
+  <tr><td><b>RemoteApp dir</b></td><td>Fill destination where application is located.</td></tr>
+  <tr><td><b>RemoteApp args</b></td><td>Set arguments for application.</td></tr>
+  <tr><td><b>Domain</b></td><td>Fill domain.</td></tr>
+  <tr><td><b>Username</b></td><td>Fill username as Authentication factor.</td></tr>
+  <tr><td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
+  <tr><td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
+  <tr><td><b>Enable file transfer</b></td><td>If you want transfer file, check this option.</td></tr>
 </table>
 
 <p>
@@ -294,28 +266,18 @@ RDP PAM configuration description can be found in [Excalibur PAM - RDP connectio
 #### VNC type
 
 <table class="center">
-  <tr>
-    <th>Field</th><th>Description</th></tr>
-  <tr>
-    <td><b>Name</b></td><td>Name of application.</td></tr>
-  <tr>
-    <td><b>Type</b></td><td>VNC</td></tr>
-  <tr>
-    <td><b>Hostname</b></td><td>IP or hostname.</td></tr>
-  <tr>
-    <td><b>Port</b></td><td>Range 0 - 65535</td></tr>
-  <tr>
-    <td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
-  <tr>
-    <td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
-  <tr>
-    <td><b>Encodings</b></td><td>Format which will be used.</td></tr>
-  <tr>
-    <td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
-  <tr>
-    <td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
-  <tr>
-    <td><b>Enable file transfer</b></td><td>If you want to transfer file, check this option and fill the fields below.</td></tr>
+<col width="20%">
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>Name of application.</td></tr>
+  <tr><td><b>Type</b></td><td>VNC</td></tr>
+  <tr><td><b>Hostname</b></td><td>IP or hostname.</td></tr>
+  <tr><td><b>Port</b></td><td>Range 0 - 65535</td></tr>
+  <tr><td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
+  <tr><td><b>Use Tresk</b></td><td>If you wish to use a Tresk check this box.</td></tr>
+  <tr><td><b>Encodings</b></td><td>Format which will be used.</td></tr>
+  <tr><td><b>Password/Passphrase</b></td><td>Fill Password/Passphrase as Authentication factor.</td></tr>
+  <tr><td><b>Use Excalibur managed credentials</b></td><td>If this option is checked, the access to the PAM resource is verified by the user.</td></tr>
+  <tr><td><b>Enable file transfer</b></td><td>If you want to transfer file, check this option and fill the fields below.</td></tr>
 </table>
 
 <p>
@@ -331,26 +293,12 @@ RDP PAM configuration description can be found in [Excalibur PAM - RDP connectio
 Web type uses a HTTP Proxy protocol and provides an accesss to resources with recording of user's activity.
 
 <table class="center">
-  <tr>
-    <th>Field</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td><b>Name</b></td>
-    <td>Name of application.</td>
-  </tr>
-  <tr>
-    <td><b>Type</b></td>
-    <td>WEB</td>
-  </tr>
-  <tr>
-    <td><b>Hostname</b></td>
-    <td>IP or hostname. Type with protocol e.g. https://</td>
-  </tr>
-  <tr>
-    <td><b>Recording time limit</b></td>
-    <td>Time limit how long will be recorded session stored on the server.</td>
-  </tr>
+<col width="20%">
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>Name of application.</td></tr>
+  <tr><td><b>Type</b></td><td>WEB</td></tr>
+  <tr><td><b>Hostname</b></td><td>IP or hostname. Type with protocol e.g. https://</td></tr>
+  <tr><td><b>Recording time limit</b></td><td>Time limit how long will be recorded session stored on the server.</td></tr>
 </table>
 
 <p>
@@ -441,21 +389,11 @@ Excalibur PAM allows use an additional authentication such as SecurID. This solu
 Click on the Components on the left menu and create a new Radius client component and define fields:
 
 <table class="center">
-  <tr>
-    <th>Field</th><th>Description</th>
-  </tr>
-  <tr>
-    <td><b>Component name</b></td><td>Name of component.</td>
-  </tr>
-  <tr>
-    <td><b>Platform</b></td><td>Select Radius client.</td>
-  </tr>
-  <tr>
-    <td><b>Secret</b></td><td>Type Secret.</td>
-  </tr>
-  <tr>
-    <td><b>IP</b></td><td>Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.</td>
-  </tr>
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Component name</b></td><td>Name of component.</td></tr>
+  <tr><td><b>Platform</b></td><td>Select Radius client.</td></tr>
+  <tr><td><b>Secret</b></td><td>Type Secret.</td></tr>
+  <tr><td><b>IP</b></td><td>Address of the RADIUS server where the OTP code from the RSA SecureID token is verified.</td></tr>
 </table>
 
 <p>
@@ -705,21 +643,12 @@ Excalibur PAM is able to monitor the user input and terminate the session when t
 To add a rule for detection, click on the + button and define the fields:
 
 <table class="center">
-  <tr>
-    <th>Field</th><th>Description</th>
-  </tr>
-  <tr>
-    <td><b>Name</b></td><td>Name of the rule.</td>
-  </tr>
-  <tr>
-    <td><b>Action</b></td><td>Terminate, Incident, Notice</td>
-  </tr>
-  <tr>
-    <td><b>Rule</b></td><td>Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm.</td>
-  </tr>
-  <tr>
-    <td><b>PAM resource</b></td><td>ASelect PAM resources to apply rules for detection.</td>
-  </tr>
+<col width="20%">
+  <tr><th>Field</th><th>Description</th></tr>
+  <tr><td><b>Name</b></td><td>Name of the rule.</td></tr>
+  <tr><td><b>Action</b></td><td>Terminate, Incident, Notice</td></tr>
+  <tr><td><b>Rule</b></td><td>Type the rules which will be detected. For example: pwd=/var/log AND cmd=rm.</td></tr>
+  <tr><td><b>PAM resource</b></td><td>ASelect PAM resources to apply rules for detection.</td></tr>
 </table>
 
 <p>
