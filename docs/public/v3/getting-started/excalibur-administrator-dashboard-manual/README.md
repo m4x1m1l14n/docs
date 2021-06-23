@@ -8,6 +8,7 @@ Excalibur Dashboard is part of the Excalibur Enterprise system, which serves to 
 
 **Roles**:
 <table class="center">
+<col width="20%">
 <tr><th>Role</th><th>Description</th></tr>
 <tr><td>Superadministrator</td><td>First person registered in Excalibur Dashboard.</td></tr>
 <tr><td>Administrator</td><td>Role who can manage all Excalibur system.</td></tr>
@@ -24,6 +25,7 @@ For more information read: [Excalibur Enterprise Roles Description](../../setup/
 Excalibur works with User Groups for which it is possible to assign other groups, roles and policies.
 
 <table class="center">
+<col width="20%">
 <tr><th>Group</th><th>Description</th></tr>
 <tr><td>Users Group</td><td>Section where is possible to create UserGrups and assign Users, policies and ComputersGroups. By default, Default User Grup contains all users registered in Excalibur. Default policy is applied on Default User Group.</td></tr>
 <tr><td>Computers Group</td><td>Section where is possible to create Computers Groups and assign Computers and PAM resources. By default, Default Computers Group contains all Computers registered in Excalibur.</td></tr>
@@ -47,6 +49,7 @@ Excalibur allows you to define Location /Geofence/ from where a user can execute
 For more information read: [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
 <table class="center">
+<col width="20%">
 <tr><th>Type of geofence</th><th>Description</th></tr>
 <tr><td>Home</td><td>Every user can have 2 locations. Home location is possible to set in the User's detail or via its token.</td></tr>
 <tr><td>Temporary</td><td>Temporary location can be used for business meetings etc. Temporary location is possible to set in user's detail. Validity of temporary location ends on 23:59:59 server time.</td></tr>
@@ -649,6 +652,7 @@ By clicking on the + button on the top right corner, Administrator can create PA
 </p>
 
 <table class="center">
+<col width="20%">
 <tr><th>Field</th><th>Description</th></tr>
 <tr><td>Name</td><td>Name of application</td></tr>
 <tr><td>Type</td><td>SSH/RDP/VNC</td></tr>
@@ -1072,6 +1076,7 @@ Configuration for sending email consists of following steps:
 To specify incidents for email notifications click on the + button and define required fields:
 
 <table class="center">
+<col width="20%">
 <tr><th>Field</th><th>Description</th></tr>
 <tr><td>Name</td><td>Name for Incident notification group.</td></tr>
 <tr><td>Incidents</td><td>Select incidents which will trigger the configured notification</td></tr>
@@ -1231,6 +1236,7 @@ Configuration for sending email consists of following steps:
 Notifications allow you to create a connection for sending email notifications to the User group. To create a connection, click on the + button and define required fields:
 
 <table class="center">
+<col width="20%">
 <tr><th>Field</th><th>Description</th></tr>
 <tr><td>Name</td><td>Name of the connection.</td></tr>
 <tr><td>Transfer agent</td><td>Select SMTP server created in Configuration part.</td></tr>
@@ -1275,6 +1281,7 @@ Configuration for sending email consists of following steps:
 To configure SMTP server click on the + button and fill the required fields:
 
 <table class="center">
+<col width="20%">
 <tr><th>Field</th><th>Description</th></tr>
 <tr><td>Name</td><td>Name of the SMTP server.</td></tr>
 <tr><td>Hostname</td><td>IP or hostname.</td></tr>
