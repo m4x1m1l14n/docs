@@ -185,7 +185,7 @@ To restart the Server, please click on the “Restart” button.
      </div>
 </p>
 
-Server tab providess to process a delayed sessions /manual sessions/. By default, these sessions are processed in the nigth time interval /Night mode button is Off/. If is needed to process delayed sessions in another time, set the Night mode button to On. Inactive sessions or sessions which last more than 7 days are automatically closed.  
+Server tab providess to process a delayed sessions /manual sessions/. By default, these sessions are processed in the nigth time interval /Night mode button is Off/. If is needed to process delayed sessions in another time, set the Night mode button to On. Inactive sessions or sessions which last more than 7 days are automatically closed. Computers which were not logged more than 90 days are automatically disabled.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -556,6 +556,8 @@ Clicking on the computer name shows detailed information, including all Sessions
 
 Incidents tab lists all Incidents associated with a chosen computer. By clicking on Incident, detailed information shows up.
 
+#### Get computer logs
+
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image0130.png">
@@ -568,6 +570,25 @@ Excalibur dashboard provides option for administrators to download logs from any
 
 !!! attention
     Computer has to be connected /online/ and supported version of Excalibur client application has to be installed on selected computer to download logs.
+
+
+#### Disable/Enable computers
+
+Excalibur disables computers which were not logged more than 90 days automatically. Administrator has option to to disable computer manually. To disable client, click on the Disable client button and confirm your action. To display disabled computers select the Status in the Computer list and set it to Disable. In case that you need to enable computer, select it from the list and click on Enabled client button. 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image0131.png">
+      <img alt="!Description" src="images/image0131.png" />
+    </a>
+     <a href="images/image0133.png">
+      <img alt="!Description" src="images/image0133.png" />
+    </a>
+      <a href="images/image0132.png">
+      <img alt="!Description" src="images/image0132.png" />
+    </a>
+     </div>
+</p>
 
 ### Components
 
