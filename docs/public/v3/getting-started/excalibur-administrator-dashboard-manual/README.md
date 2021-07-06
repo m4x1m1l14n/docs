@@ -574,7 +574,7 @@ Excalibur dashboard provides option for administrators to download logs from any
 
 #### Disable/Enable computers
 
-Excalibur disables computers which were not logged more than 90 days automatically. Administrator has option to to disable computer manually. To disable client, click on the Disable client button and confirm your action. To display disabled computers select the Status in the Computer list and set it to Disable. In case that you need to enable computer, select it from the list and click on Enabled client button. 
+Excalibur automatically disables computers which were not logged more than 90 days. Administrator has option to to disable computer manually. To disable client, click on the Disable client button and confirm your action. To display disabled computers select the Status in the Computer list and set it to Disabled. In case that you need to enable computer, select it from the list and click on Enabled client button. 
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -710,7 +710,7 @@ If is needed to edit resource, go with mouse cursor over the row and :octicons-p
      </div>
 </p>
 
-Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or ![](images/image77.png) button. If another user has active PAM connection, administrator may see activity of this user by clicking on :fontawesome-solid-share-alt-square:{: .share } button.
+Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or ![](images/image77.png) button. If another user has active PAM connection, administrator may see activity of this user by clicking on :fontawesome-solid-eye:{: .share } button.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
