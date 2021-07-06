@@ -125,8 +125,8 @@ Terminal Server reads this value - whatever the system configuration UI is showi
 
 ## Further materials
 
-[Excalibur Administrator Dashboard Manual](../../gettting-started/excalibur-administrator-dashboard-manual/README.md)
+[Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
 
-[Excalibur PAM Manual](../../gettting-started/excalibur-pam-manual/README.md)
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
 [Excalibur FAQ](../../faq/excalibur-faq/README.md)
