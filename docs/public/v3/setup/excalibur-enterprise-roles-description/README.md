@@ -18,7 +18,112 @@ In Dashboard User Interface (UI) in the top left corner, there is a drop-down me
       </div>
 </p>
 
-Roles in Excalibur are created in two ways. The first is setting from Active Directory (AD) where the user is defined with his/her level on the company's hierarchy. By default, each account created in the Active Directory has a user role in the Excalibur. Manager role and relation between peers are defined too. Second way is to assign the roles for users in the Excalibur dashboard such as Administrator, Service desk and Auditor. In case that User, Manager, Auditor or Service role are combined with Administrator role, then they are able to edit fields in non-admin role page, or are redirected to Administrator role page.
+Roles in Excalibur are created in two ways. The first is setting from Active Directory (AD) where the user is defined with his/her level on the company's hierarchy. By default, each account created in the Active Directory has a user role in the Excalibur. Manager role and relation between peers are defined too. Second way is to assign the roles for users in the Excalibur dashboard such as Administrator, Service desk and Auditor. 
+
+!!! info
+    In case that User, Manager, Auditor or Service role are combined with Administrator role, then they are able to edit fields in non-admin role page, or are redirected to Administrator role page.
+
+### Summary
+
+<table class="center">
+  <col width="20%">
+  <tr><th>Role</th><th>Description</th></tr>
+  <tr><td>User</td><td>Person who is registered in Excalibur. User has access to own resources only.</td></tr>
+  <tr><td>Manager</td><td>Role based on hierarchy in AD structure. Manager has access to own and subordinates resources.</td></tr>
+  <tr><td>Administrator</td><td>High privileged person who has access to all section and it is possible to set Excalibur. Administrator sees activity of all users.<br> <b>Superadministrator</b> is first person registered in Excalibur and is unable to disable administrator role for this person. Due this fact we recommend to use an universal account for first registration.</td></tr>
+  <tr><td>Auditor</td><td>Read only role. Auditor has access to the all sections but can not change the setup.</td></tr>
+  <tr><td>Service desk</td><td>Read only role. Service Desk has a limited access to sections, and can not see the current PAM activity of another user as well as recorded sessions and files</td></tr>
+  <tr><td>Peer</td><td>Role based on hierarchy in AD structure. Peers are people under the same manager.</td></tr>
+</table>
+
+
+### Available sections for speciffic role
+
+<table class="center">
+  <col width="25%">
+  <tr><th>Screen \ Role</th><th>User</th><th>Manager</th><th>Administrator</th><th>Auditor</th><th>Service desk</th></tr>
+  <tr><td>Overview</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Me</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Users</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Timeline</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Actions</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Sessions</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Computers</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Components</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>PAM</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>SAML</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Groups users</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Groups computers</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Groups geofences</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Roles</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Security policies</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Incidents</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Verifications</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Geofences</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Audit</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✗</td></tr>
+  <tr><td>Logger</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Versions</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>API access tokens</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Syslog</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+</table>
+
+
+#### Roles who can edit Excalibur
+
+<table class="center">
+  <col width="25%">
+  <tr><th>Action \ Role</th><th>User</th><th>Manager</th><th>Administrator</th><th>Auditor</th><th>Service desk</th></tr>
+  <tr><td>Create policy</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Edit policy</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove policy</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Add group to policy</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove group to policy</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create user location</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Edit user location</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Remove user location</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Create component</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Edit component</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove component</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create user group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Edit user group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>>Remove user group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Add policies to group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove policies to group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create geofence group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Edit geofence group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove geofence group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create computer group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Edit computer group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove computer group</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Add groups to role</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove groups to role</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create geofence</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Edit geofence</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Remove geofence</td><td>✗</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Lock User sessions</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Logout User sessions</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+  <tr><td>Restart server</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Update server</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Enable/Disable Client</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create PAM</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Update PAM</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove PAM</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Attach to another PAM</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✗  </td></tr>
+  <tr><td>See another transferred files</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✗ </td></tr>
+  <tr><td>Create SAML</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Update SAML</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove SAML</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create API access tokens</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Update API access tokens</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove API access tokens</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Create Syslog</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Update Syslog</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+  <tr><td>Remove Syslog</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr>
+</table>
+
+
+
+
 
 ## How to assign a Manager role in Active Directory
 
@@ -93,7 +198,7 @@ By default, each account which is created in Active Directory has a user role. U
   <tr><td>Own Overview</td><td> Contains user’s Sessions, Actions, Incidents, Tokens, Computers, Accounts, Policies, Groups, Roles and Subordinates organized in tabs.</td></tr>
   <tr><td>Actions</td><td> List of all Actions took by a user, such as Authentication, Authorization, Verification, Registration, Factor reset and Tokenless Authentication.</td></tr>
   <tr><td>Sessions</td><td>List of all Logged, Active, and Manual sessions, as well as their History.</td></tr>
-  <tr><td>PAM</td><td>List of PAM resources which are assigned to user</td></tr>
+  <tr><td>PAM</td><td>List of PAM resources which are assigned to user. User can see only the own activity, transferred files and search fords in PAM sessions</td></tr>
 </table>
 
 ### Manager
@@ -112,7 +217,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
   <tr><td>Actions</td><td> List of all actions took by subordinates.</td></tr>
   <tr><td>Sessions</td><td> List of all managers and subordinates logged, active, and manual sessions, as well as their history.</td></tr>
   <tr><td>Computers</td><td> List of all computers at manager group, with their names, Excalibur version, OS and current status information.</td></tr>
-  <tr><td>PAM</td><td> List of PAM resources which are assigned to user</td></tr>
+  <tr><td>PAM</td><td> List of PAM resources which are assigned to user. Manager sees own and subordinates activities, transferred files and can search words in own and subordinates PAM sessions</td></tr>
 </table>
 
 **Security**
@@ -133,7 +238,7 @@ Manager is a person who uses Excalibur to Authenticate and Authorize against Com
 
 ### Administrator
 
-Administrator is a person in the company who has access to all settings at Excalibur Dashboard and who is responsible for the administration of Excalibur system. Administrator can manage all settings in the Excalibur Dashboard. Detailed description for Administrator Dashboard interface is in Excalibur Administrator’s Dashboard Manual document
+Administrator is a person in the company who has access to all settings at Excalibur Dashboard and who is responsible for the administration of Excalibur system. Administrator can manage all settings in the Excalibur Dashboard. Detailed description for Administrator Dashboard interface is in Excalibur Administrator’s Dashboard Manual document. Super administrator is first person registered in Excalibur.
 
 #### Administrator: Sections summary
 
@@ -148,7 +253,7 @@ Administrator is a person in the company who has access to all settings at Excal
   <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well as their history.</td></tr>
   <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
   <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
-  <tr><td>PAM </td><td> List of all PAM resources. Administrator can create PAM resources, sees File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions</td></tr>
+  <tr><td>PAM </td><td> List of all PAM resources. Administrator can create PAM resources, sees all transferred files and can search a words in all PAM session as well as preview a recorded PAM sessions</td></tr>
   <tr><td>SAML</td><td>Page for SAML setup</td></tr>
 </table>
 
@@ -201,7 +306,7 @@ Some companies can require a role for a person who will control the settings of 
   <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well astheir history.</td></tr>
   <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
   <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
-  <tr><td>PAM</td><td> List of all PAM resources. Auditor sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions.</td></tr>
+  <tr><td>PAM</td><td> List of all PAM resources. Auditor sees PAM detial, all transferred files and can search a words in PAM session as well as preview a recorded PAM sessions.</td></tr>
 </table>
 
 **Groups**
@@ -235,7 +340,7 @@ Some companies can require a role for a person who will control the settings of 
 
 ### Service desk
 
-Service desk is role for technical support of Users. Sevice desk has same access to Excalibur dashboard like Administrator, but It has restricted access to edit data in account and fields such as Policies, Groups, etc. 
+Service desk is role for technical support of Users. Sevice desk has same access to Excalibur dashboard like Administrator, but It has restricted access to edit data in account and fields such as Policies, Groups, etc. Service desk has also a denied access to see recorded PAM session and attach to them.  
 
 #### Service desk: Sections summary
 **Overview**
@@ -249,7 +354,7 @@ Service desk is role for technical support of Users. Sevice desk has same access
   <tr><td>Sessions</td><td> List of all logged, active, and manual sessions, as well as their history.</td></tr>
   <tr><td>Computers</td><td> List of all computers with their names, Excalibur version, OS and current status information.</td></tr>
   <tr><td>Components</td><td> Lists of all currently deployed Excalibur components and their versions.</td></tr>
-  <tr><td>PAM</td><td> List of all PAM resources. Service desk sees PAM detial, File transfer and cen search a words in PAM session as wel as preview a recorded PAM sessions.</td></tr>
+  <tr><td>PAM</td><td> List of all PAM resources. Service desk sees PAM detial, and can search a words in PAM session. In File transfer, the Service desk sees only ofn files.</td></tr>
 </table>
 
 **Groups**
@@ -286,6 +391,10 @@ Peer is a special term which is used in policy for verification of users. Peer i
 
 ## Further materials
 
+[Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
 [Excalibur Administrator Dashboard Manual](../../getting-started/excalibur-administrator-dashboard-manual/README.md)
+
+[Excalibur PAM Manual](../../getting-started/excalibur-pam-manual/README.md)
 
 [Excalibur FAQ](../../faq/excalibur-faq/README.md)
