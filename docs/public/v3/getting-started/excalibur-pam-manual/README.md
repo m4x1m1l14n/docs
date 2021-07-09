@@ -98,7 +98,7 @@ Sessions tab lists all the past and active user sessions as well as their start 
 
 It’s also possible to filter Sessions by Account, Computer, Status or Start time in the top right corner.
 
-All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or <img alt="!Description" src="images/image1.png" width="22px"/> button.
+All PAM sessions are by default recorded. By hovering over specified session, the :material-play-box:{: .play } button shows up. Click on :material-play-box:{: .play } to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the :material-download-box:{: .timeout } or <img alt="!Description" src="images/image1.png" width="22px"/> button. Service Desk has not accesst to see recorded sessions.
 
 
 <p>
@@ -487,7 +487,7 @@ Excalibur PAM provides an option to see activity of another user during the user
 
 ### How to see what another user is doing 2
 
-The active PAM sessions can be previewed in Mosaic tab. In case that the PAM session is closed / opened then preview screen is automatically removed / added. Preview screen contains: Name of user who works in PAM resource, Name of the PAM resource, date and time. As in a previous chapter, the event of attaching to the PAM session is recorded in the Incident tab of the specific PAM resource. Manager can attach to subordinates session. Administrator and Service Desk can attach to all sessions
+The active PAM sessions can be previewed in Mosaic tab. In case that the PAM session is closed / opened then preview screen is automatically removed / added. Preview screen contains: Name of user who works in PAM resource, Name of the PAM resource, date and time. As in a previous chapter, the event of attaching to the PAM session is recorded in the Incident tab of the specific PAM resource. Manager can attach to subordinates session. Administrator and Auditor can attach to all sessions. 
 
 !!! Note
     HTTP proxy session can not be previeved. 
