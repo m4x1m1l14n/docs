@@ -956,6 +956,21 @@ Pokiaľ vidíte túto chybovú správu:
     </div>
 </p>
 
+### Bezpečnostní aktualizácia
+
+Ak update aplikácie obsahuje bezpečnostný update, potom vás Excalibur Token požiada o resetovanie faktorov (PIN a Biometria). 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image117.png">
+      <img alt="!Description" src="images/image117.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+!!! Attention "Upozornenie"
+    **Dialóog sa zobrazí na zariadeniach kde má Excalibur Token inicializovanú biometriu ako faktor.**
+
 ## Ďalšia dokumentácia
 
 [Excalibur User Dashboard Manual SK](../../getting-started/excalibur-user-dashboard-manual-sk/README.md)
