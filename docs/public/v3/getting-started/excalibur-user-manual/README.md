@@ -959,6 +959,21 @@ When you see this error message:
     </div>
 </p>
 
+### Security update
+
+If the update includes the security update, then Excalibur Token will asks you to reset your factors (PIN and Biometry). 
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image117.png">
+      <img alt="!Description" src="images/image117.png" width="30%" />
+    </a>
+    </div>
+</p>
+
+!!! Attention
+    **The dialog will be displayed on devices where the Excalibur Token has initialized biometrics as a factor.**
+
 ## Further documentation
 
 [Excalibur User Dashboard Manual](../../getting-started/excalibur-user-dashboard-manual/README.md)
