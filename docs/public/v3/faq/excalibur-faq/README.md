@@ -47,7 +47,11 @@
 	* [I am trying to set location but Excalibur blocks my attempt](#IamtryingtosetlocationbutExcaliburblocksmyattempt)
 	* [Unsuccessful Tokenless login on local account](#UnsuccessfulTokenlessloginonlocalaccount)
 	* [Unsuccessful login to Dashboard](#UnsuccessfullogintoDashboard)
-	* [Why do I have to enable GPS / device location?¶](#WhydoIhavetoenableGPSdevicelocation)
+	* [Why do I have to enable GPS / device location?](#WhydoIhavetoenableGPSdevicelocation)
+	* [Why Excalibur asks me to reset Factors?](#WhyExcaliburasksmetoresetFactors)
+	* [Why Excalibur does not allow to set geofence?](#WhyExcaliburdoesnotallowtosetgeofence)
+	* [Excalibur Token shows that device is rooted](#ExcaliburTokenshowsthatdeviceisrooted)
+	* [Excalibur Token shows that device has mocked location](#ExcaliburTokenshowsthatdevicehasmockedlocation)
 * [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -502,6 +506,22 @@ Login to the dashboard is allowed with online token only. After scanning the log
 ### <a name='WhydoIhavetoenableGPSdevicelocation'></a>Why do I have to enable GPS / device location?
 
 Excalibur evaluates Location as one of authentication factors for all actions, whereby no collecting of location is performed in the background.
+
+### <a name='WhyExcaliburasksmetoresetFactors'></a>Why Excalibur asks me to reset Factors?
+
+Excalibur may ask you to reset your factors when you add a new fingerprint in your mobile phone. Some Excalibur app updates include security improvements which require resetting factors.  
+
+### <a name='WhyExcaliburdoesnotallowtosetgeofence'></a>Why Excalibur does not allow to set geofence?
+
+Adding a Geofence (Home, Temporary, Geofence) depends by Security policy on your Company. By default, the Security policy disallow to set any type of geofence. Privileged persons such as Manager or Administrator may have option to set geofence for anoter users.
+
+### <a name='ExcaliburTokenshowsthatdeviceisrooted'></a>Excalibur Token shows that device is rooted
+
+In case that your device is rooted, the Excalibur Token informs you about it. Data in your device can be corrupted. Due security reasons, please change your device. If device is rooted, the Excalibur Token restrics some functionalities. For more information read [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+### <a name='ExcaliburTokenshowsthatdevicehasmockedlocation'></a>Excalibur Token shows that device has mocked location
+
+Excalibur may use a location as a one of the security factors. Due this fact, Excalibur Token detects the validity of your location. If location is mocked, the Excalibur Token restrics some functionalities. For more information read [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
 
 ## <a name='Furthermaterials'></a>Further materials
 
