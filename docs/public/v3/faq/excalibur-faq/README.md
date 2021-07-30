@@ -49,9 +49,11 @@
 	* [Unsuccessful login to Dashboard](#UnsuccessfullogintoDashboard)
 	* [Why do I have to enable GPS / device location?](#WhydoIhavetoenableGPSdevicelocation)
 	* [Why Excalibur asks me to reset Factors?](#WhyExcaliburasksmetoresetFactors)
-	* [Why Excalibur does not allow to set geofence?](#WhyExcaliburdoesnotallowtosetgeofence)
 	* [Excalibur Token shows that device is rooted](#ExcaliburTokenshowsthatdeviceisrooted)
 	* [Excalibur Token shows that device has mocked location](#ExcaliburTokenshowsthatdevicehasmockedlocation)
+	* [Why the Default User group does not contain the Default Computer group?](#WhytheDefaultUsergroupdoesnotcontaintheDefaultComputergroup)
+	* [Can I try a demo version?](#CanItryademoversion)
+	* [Why I should to enable sending logs from Excalibur Token?](#WhyIshouldtoenablesendinglogsfromExcaliburToken)
 * [Further materials](#Furthermaterials)
 
 <!-- vscode-markdown-toc-config
@@ -487,7 +489,7 @@ For further information read: [Excalibur Administrator Dashboard Manual](../../g
 
 ### <a name='IamtryingtosetlocationbutExcaliburblocksmyattempt'></a>I am trying to set location but Excalibur blocks my attempt
 
-If Excalibur blocks attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence. For the Home location it is possible to set 2 locations.
+If Excalibur blocks your attempt to create location or geofence, please check your Security policy. By default, Default policy has disabled rules for Set geofence policy. Privileged persons such as Manager or Administrator may have option to set geofence for anoter users. User can setup only 2 Home locations.
 
 For further information read: 
 
@@ -511,10 +513,6 @@ Excalibur evaluates Location as one of authentication factors for all actions, w
 
 Excalibur may ask you to reset your factors when you add a new fingerprint in your mobile phone. Some Excalibur app updates include security improvements which require resetting factors.  
 
-### <a name='WhyExcaliburdoesnotallowtosetgeofence'></a>Why Excalibur does not allow to set geofence?
-
-Adding a Geofence (Home, Temporary, Geofence) depends by Security policy on your Company. By default, the Security policy disallow to set any type of geofence. Privileged persons such as Manager or Administrator may have option to set geofence for anoter users.
-
 ### <a name='ExcaliburTokenshowsthatdeviceisrooted'></a>Excalibur Token shows that device is rooted
 
 In case that your device is rooted, the Excalibur Token informs you about it. Data in your device can be corrupted. Due security reasons, please change your device. If device is rooted, the Excalibur Token restrics some functionalities. For more information read [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
@@ -522,6 +520,18 @@ In case that your device is rooted, the Excalibur Token informs you about it. Da
 ### <a name='ExcaliburTokenshowsthatdevicehasmockedlocation'></a>Excalibur Token shows that device has mocked location
 
 Excalibur may use a location as a one of the security factors. Due this fact, Excalibur Token detects the validity of your location. If location is mocked, the Excalibur Token restrics some functionalities. For more information read [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+### <a name='WhytheDefaultUsergroupdoesnotcontaintheDefaultComputergroup'></a>Why the Default User group does not contain the Default Computer group?
+
+The Default groups collect all registered users/computers in the Company. To associate a Default policy is necessary to collect users/computers to the Default group. Access of all users to the all computers/PAM resources is not desirable. Due this fact the Default User group does not contain the Default Computer group. 
+
+### <a name='CanItryademoversion'></a>Can I try a demo version?
+
+Excalibur does not have a public demo. If you are an interested customer, please contact us via form on our [website](https://getexcalibur.com/)
+
+### <a name='WhyIshouldtoenablesendinglogsfromExcaliburToken'></a>Why I should to enable sending logs from Excalibur Token?
+
+Based on Token logs, Administrator may troubleshoot problems which occurred on the Token during execution of any action. User has option to enable/disable sending of logs at any time.
 
 ## <a name='Furthermaterials'></a>Further materials
 
