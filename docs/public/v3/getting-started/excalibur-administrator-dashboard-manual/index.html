@@ -833,6 +833,26 @@
     Computers
   </a>
   
+    <nav class="md-nav" aria-label="Computers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#get-computer-logs" class="md-nav__link">
+    Get computer logs
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#disableenable-computers" class="md-nav__link">
+    Disable/Enable computers
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
@@ -1280,7 +1300,7 @@
      </div>
 </p>
 
-<p>Server tab providess to process a delayed sessions /manual sessions/. By default, these sessions are processed in the nigth time interval /Night mode button is Off/. If is needed to process delayed sessions in another time, set the Night mode button to On. Inactive sessions or sessions which last more than 7 days are automatically closed.  </p>
+<p>Server tab providess to process a delayed sessions /manual sessions/. By default, these sessions are processed in the nigth time interval /Night mode button is Off/. If is needed to process delayed sessions in another time, set the Night mode button to On. Inactive sessions or sessions which last more than 7 days are automatically closed. Computers which were not logged more than 90 days are automatically disabled.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image060.png">
@@ -1585,6 +1605,7 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
 <p>Computers page consists of all computers with their names, Excalibur version, OS and current status information. It’s possible to search for a computer by its name in the top right corner.</p>
 <p>Clicking on the computer name shows detailed information, including all Sessions, Incidents, Users and Groups. The same as on the Sessions page, hovering over the session shows buttons to lock or end a session.</p>
 <p>Incidents tab lists all Incidents associated with a chosen computer. By clicking on Incident, detailed information shows up.</p>
+<h4 id="get-computer-logs">Get computer logs<a class="headerlink" href="#get-computer-logs" title="Permanent link">&para;</a></h4>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image0130.png">
@@ -1598,6 +1619,22 @@ Let’s say that User’s tokenless duration is set up to 8 hours. If user click
 <p class="admonition-title">Attention</p>
 <p>Computer has to be connected /online/ and supported version of Excalibur client application has to be installed on selected computer to download logs.</p>
 </div>
+<h4 id="disableenable-computers">Disable/Enable computers<a class="headerlink" href="#disableenable-computers" title="Permanent link">&para;</a></h4>
+<p>Excalibur automatically disables computers which were not logged more than 90 days. Administrator has option to to disable computer manually. To disable client, click on the Disable client button and confirm your action. To display disabled computers select the Status in the Computer list and set it to Disabled. In case that you need to enable computer, select it from the list and click on Enabled client button. </p>
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image0131.png">
+      <img alt="!Description" src="images/image0131.png" />
+    </a>
+     <a href="images/image0133.png">
+      <img alt="!Description" src="images/image0133.png" />
+    </a>
+      <a href="images/image0132.png">
+      <img alt="!Description" src="images/image0132.png" />
+    </a>
+     </div>
+</p>
+
 <h3 id="components">Components<a class="headerlink" href="#components" title="Permanent link">&para;</a></h3>
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -1701,7 +1738,7 @@ For detailed information about Tresk please see <a href="../../whitepapers/excal
      </div>
 </p>
 
-<p>Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> button shows up. Click on <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the <span class="twemoji timeout"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2m3 14h8v-2H8v2m8-7h-2.5V7h-3v3H8l4 4 4-4z"/></svg></span> or <img alt="" src="images/image77.png" /> button. If another user has active PAM connection, administrator may see activity of this user by clicking on <span class="twemoji share"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M448 80v352c0 26.51-21.49 48-48 48H48c-26.51 0-48-21.49-48-48V80c0-26.51 21.49-48 48-48h352c26.51 0 48 21.49 48 48zM304 296c-14.562 0-27.823 5.561-37.783 14.671l-67.958-40.775a56.339 56.339 0 0 0 0-27.793l67.958-40.775C276.177 210.439 289.438 216 304 216c30.928 0 56-25.072 56-56s-25.072-56-56-56-56 25.072-56 56c0 4.797.605 9.453 1.74 13.897l-67.958 40.775C171.823 205.561 158.562 200 144 200c-30.928 0-56 25.072-56 56s25.072 56 56 56c14.562 0 27.823-5.561 37.783-14.671l67.958 40.775a56.088 56.088 0 0 0-1.74 13.897c0 30.928 25.072 56 56 56s56-25.072 56-56C360 321.072 334.928 296 304 296z"/></svg></span> button.</p>
+<p>Sessions tab lists all the past and active user sessions as well as their start / end time. All PAM sessions are by default recorded. By hovering over specified session, the <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> button shows up. Click on <span class="twemoji play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .89-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5a2 2 0 0 0-2-2m-9 13V8l5 4"/></svg></span> to play the session. For SSH connections, it is also possible to download typescript and typescript timing information by clicking on the <span class="twemoji timeout"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14c0 1.11-.89 2-2 2H5a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2m3 14h8v-2H8v2m8-7h-2.5V7h-3v3H8l4 4 4-4z"/></svg></span> or <img alt="" src="images/image77.png" /> button. If another user has active PAM connection, administrator may see activity of this user by clicking on <span class="twemoji share"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path d="M572.52 241.4C518.29 135.59 410.93 64 288 64S57.68 135.64 3.48 241.41a32.35 32.35 0 0 0 0 29.19C57.71 376.41 165.07 448 288 448s230.32-71.64 284.52-177.41a32.35 32.35 0 0 0 0-29.19zM288 400a144 144 0 1 1 144-144 143.93 143.93 0 0 1-144 144zm0-240a95.31 95.31 0 0 0-25.31 3.79 47.85 47.85 0 0 1-66.9 66.9A95.78 95.78 0 1 0 288 160z"/></svg></span> button.</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image122.png">
