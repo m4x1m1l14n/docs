@@ -12,7 +12,7 @@ theme:
   features:
     - tabs
   palette:
-    scheme: slate
+    scheme: default
     primary: indigo
     accent: indigo
   custom_dir: 'theme'
@@ -24,7 +24,7 @@ extra:
       link: https://github.com/excalibur-enterprise/docs
 
 markdown_extensions:
-  - lightgallery
+  #- lightgallery
   - markdown.extensions.admonition
   - markdown.extensions.attr_list
   - markdown.extensions.codehilite:

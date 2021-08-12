@@ -50,7 +50,7 @@ Installation under gMSA account:
     -   Docker: >= 20.10.x
 
 !!! important  
-    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partner is almost impossible. Please contact developers to plan and support installation process.
+    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers to plan and support installation process.
 
 Copy the installation package to the server and unpackage it.  
 
