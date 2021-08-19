@@ -47,6 +47,9 @@ Requirements:
 | OS |     Ubuntu 18.06, RHEL 7.x |
 | Docker | >= 20.10.x |
 
+!!! note ""
+    For Single node variant use `primary` configuration.
+
 !!! important  
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
