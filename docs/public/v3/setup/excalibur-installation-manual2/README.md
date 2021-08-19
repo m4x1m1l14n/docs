@@ -16,41 +16,39 @@
 
 **SERVER** ( *excalibur\_server\_\<version\>.zip* ) - provides a persistent network and storage central point as well as a web management interface - Dashboard.
 
+-   #### Installation with two phases
+    -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
+
+    ``` bash
+    ./excalibur.sh install -o -r primary
+    ```
+
+    -  After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.
+
+    ``` bash
+    ./excalibur.sh update -r
+    ```
+
 **FACADE** ( *excalibur\_activedirectory\_facade\_\<version\>.msi* ) - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).
 
 **CLIENT** ( *excalibur\_client\_\<version\>.msi* ) - any endpoint that requires a user to log in or authorize using their token.
 
 **TOKEN** ( *PlayStore: Excalibur, AppStore: Excalibur* ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.
-
-### Facade installation
-
--   Requirements:
-    -   OS: Microsoft Windows Server 2008 R2 alebo novší
-    -   gMSA, alebo ADDC
-
-Installation under gMSA account:
-
--   Install gMSA to the computer, which is domain controller.
--   Install AD modul for Windows PowerShell.
--   Create a gMSA account on AD.
--   Assign the appropriate rights to the created account [Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md).
--   Configure created account to the target computer (AD).
--   Install delivered installation package to the AD domain controller.
-
-!!! note
-    Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
  
 ### Server installation
 
--   Requirements:
-    -   CPU cores: 8
-    -   RAM (min.): 8GB
-    -   Disc space (min.): 100GB
-    -   OS: Ubuntu 18.06, RHEL 7.x
-    -   Docker: >= 20.10.x
+Requirements:
+
+|  | primary, secondary   | arbiter   |
+|--|:--------------------:|:---------:|
+| CPU cores  | 8        | 2       |
+| RAM (min.) | 8GB      |  4GB    |
+| Disc space (min.) | 100GB | 20GB |
+| OS |     Ubuntu 18.06, RHEL 7.x |
+| Docker | >= 20.10.x |
 
 !!! important  
-    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers to plan and support installation process.
+    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
 Copy the installation package to the server and unpackage it.  
 
@@ -61,18 +59,6 @@ Copy the installation package to the server and unpackage it.
     -  **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
     -  **config/** - directory with application configurations/customizations
 
-#### Installation with two phases
-First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
-
-``` bash
-./excalibur.sh install -o -r primary
-```
-
-After that phase there is a space for (TLS) certification fine-tuning. You can swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.
-
-``` bash
-./excalibur.sh update -r
-```
 #### **Installation steps - Single node variant**
 
 -   Generate application certificates and create local Docker swarm:
@@ -86,9 +72,6 @@ After that phase there is a space for (TLS) certification fine-tuning. You can s
     ```
 
 #### **Installation steps - HA variant**
-
-!!! attention
-    3 nodes with same configuration is required to install the HA environment
 
 -   **ha1** - _primary node_
     -  Generate application certificates and create Docker swarm:
@@ -152,32 +135,21 @@ After that phase there is a space for (TLS) certification fine-tuning. You can s
       ./excalibur.sh ha mongo -s
       ```
 
-???+ example "Useful commands"  
-     ``` bash
-     # Services status
-     ./excalibur.sh ha services -s
-     ```
-     ``` bash
-     # Moving all application releated services to primary node.
-     ./excalibur.sh ha services -P
-     ```
-     ``` bash
-     # Moving all application releated services to secondary node.
-     ./excalibur.sh ha services -S
-     ```
-
 #### **Additional configuration options**
 
-If Docker operates behind proxy update xxx file...
+If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service`
 ```
 [Service]
   Environment="HTTPS_PROXY=https://proxy.example.com:443/"
   Environment="NO_PROXY=docker-registry.local"
+  .
+  .
+  .
 ```
 
 Optional logging - rsyslogd configuration
 ``` bash
-cat <<EOF > /etc/rsyslog.d/excalibur-logger.conf
+cat << EOF > /etc/rsyslog.d/excalibur-logger.conf
 # provides UDP syslog reception
 module(load="imudp")
 input(type="imudp" port="514")
@@ -198,6 +170,8 @@ if( $syslogtag startsWith 'excalibur') then {
   stop
 }
 EOF
+```
+```
 systemctl restart rsylog.service
 ```
 
@@ -212,7 +186,40 @@ volumes:
       device: /my-custom-location
 ```
 
+### Server maintenance
 
+???+ example "Useful commands"  
+     ``` bash
+     # Services status
+     ./excalibur.sh ha services -s
+     ```
+     ``` bash
+     # Moving all application releated services to primary node.
+     ./excalibur.sh ha services -P
+     ```
+     ``` bash
+     # Moving all application releated services to secondary node.
+     ./excalibur.sh ha services -S
+     ```
+
+
+### Facade installation
+
+-   Requirements:
+    -   OS: Microsoft Windows Server 2008 R2 alebo novší
+    -   gMSA, alebo ADDC
+
+Installation under gMSA account:
+
+-   Install gMSA to the computer, which is domain controller.
+-   Install AD modul for Windows PowerShell.
+-   Create a gMSA account on AD.
+-   Assign the appropriate rights to the created account [Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md).
+-   Configure created account to the target computer (AD).
+-   Install delivered installation package to the AD domain controller.
+
+!!! note
+    Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
 
 ### Administrator registration - Dashboard
 
