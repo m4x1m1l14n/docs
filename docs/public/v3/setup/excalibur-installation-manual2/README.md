@@ -38,14 +38,38 @@
 ### Server installation
 
 Requirements:
-
-|  | primary, secondary   | arbiter   |
-|--|:--------------------:|:---------:|
-| CPU cores  | 8        | 2       |
-| RAM (min.) | 8GB      |  4GB    |
-| Disc space (min.) | 100GB | 20GB |
-| OS |     Ubuntu 18.06, RHEL 7.x |
-| Docker | >= 20.10.x |
+<div align="center">
+  <table>
+    <tr>
+			<th></th>
+			<th>primary, secondary</th>
+			<th>arbiter</th>
+		</tr>
+		<tr align="center">
+			<td align="left">CPU cores</td>
+			<td>8</td>
+			<td>2</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM (min.)</td>
+			<td>8GB</td>
+			<td>4GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>100GB</td>
+			<td>20GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Docker</td>
+			<td colspan="2">>= 20.10.x</td>
+		</tr>
+  </table>
+</div>
 
 !!! note ""
     For Single node variant use `primary` configuration.
@@ -140,7 +164,7 @@ Copy the installation package to the server and unpackage it.
 
 #### **Additional configuration options**
 
-If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service`
+If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service` and restart docker service.
 ```
 [Service]
   Environment="HTTPS_PROXY=https://proxy.example.com:443/"
@@ -148,6 +172,9 @@ If Docker operates behind proxy update docker service file located at `/lib/syst
   .
   .
   .
+```
+``` bash
+systemctl restart docker.service
 ```
 
 Optional logging - rsyslogd configuration
