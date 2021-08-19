@@ -598,12 +598,18 @@
     Architecture of system and content of installation deployment
   </a>
   
-</li>
+    <nav class="md-nav" aria-label="Architecture of system and content of installation deployment">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#facade-installation" class="md-nav__link">
-    Facade installation
+  <a href="#installation-with-two-phases" class="md-nav__link">
+    Installation with two phases
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
         
@@ -614,13 +620,6 @@
   
     <nav class="md-nav" aria-label="Server installation">
       <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#installation-with-two-phases" class="md-nav__link">
-    Installation with two phases
-  </a>
-  
-</li>
         
           <li class="md-nav__item">
   <a href="#installation-steps-single-node-variant" class="md-nav__link">
@@ -645,6 +644,20 @@
         
       </ul>
     </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#server-maintenance" class="md-nav__link">
+    Server maintenance
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#facade-installation" class="md-nav__link">
+    Facade installation
+  </a>
   
 </li>
         
@@ -724,44 +737,65 @@
 </p>
 
 <p><strong>SERVER</strong> ( <em>excalibur_server_\&lt;version>.zip</em> ) - provides a persistent network and storage central point as well as a web management interface - Dashboard.</p>
+<ul>
+<li>
+<h4 id="installation-with-two-phases">Installation with two phases<a class="headerlink" href="#installation-with-two-phases" title="Permanent link">&para;</a></h4>
+<ul>
+<li>First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>./excalibur.sh install -o -r primary
+</code></pre></div>
+<ul>
+<li>After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>./excalibur.sh update -r
+</code></pre></div>
+</li>
+</ul>
 <p><strong>FACADE</strong> ( <em>excalibur_activedirectory_facade_\&lt;version>.msi</em> ) - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).</p>
 <p><strong>CLIENT</strong> ( <em>excalibur_client_\&lt;version>.msi</em> ) - any endpoint that requires a user to log in or authorize using their token.</p>
 <p><strong>TOKEN</strong> ( <em>PlayStore: Excalibur, AppStore: Excalibur</em> ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.</p>
-<h3 id="facade-installation">Facade installation<a class="headerlink" href="#facade-installation" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Requirements:<ul>
-<li>OS: Microsoft Windows Server 2008 R2 alebo novší</li>
-<li>gMSA, alebo ADDC</li>
-</ul>
-</li>
-</ul>
-<p>Installation under gMSA account:</p>
-<ul>
-<li>Install gMSA to the computer, which is domain controller.</li>
-<li>Install AD modul for Windows PowerShell.</li>
-<li>Create a gMSA account on AD.</li>
-<li>Assign the appropriate rights to the created account <a href="../excalibur-ad-facade-manual/">Excalibur AD Facade manual</a>.</li>
-<li>Configure created account to the target computer (AD).</li>
-<li>Install delivered installation package to the AD domain controller.</li>
-</ul>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. </p>
-</div>
 <h3 id="server-installation">Server installation<a class="headerlink" href="#server-installation" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Requirements:<ul>
-<li>CPU cores: 8</li>
-<li>RAM (min.): 8GB</li>
-<li>Disc space (min.): 100GB</li>
-<li>OS: Ubuntu 18.06, RHEL 7.x</li>
-<li>Docker: &gt;= 20.10.x</li>
-</ul>
-</li>
-</ul>
+<p>Requirements:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th align="center">primary, secondary</th>
+<th align="center">arbiter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPU cores</td>
+<td align="center">8</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td>RAM (min.)</td>
+<td align="center">8GB</td>
+<td align="center">4GB</td>
+</tr>
+<tr>
+<td>Disc space (min.)</td>
+<td align="center">100GB</td>
+<td align="center">20GB</td>
+</tr>
+<tr>
+<td>OS</td>
+<td align="center">Ubuntu 18.06, RHEL 7.x</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td>Docker</td>
+<td align="center">&gt;= 20.10.x</td>
+<td align="center"></td>
+</tr>
+</tbody>
+</table>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-<p>Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers to plan and support installation process.</p>
+<p>Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.</p>
 </div>
 <p>Copy the installation package to the server and unpackage it.  </p>
 <ul>
@@ -774,13 +808,6 @@
 </ul>
 </li>
 </ul>
-<h4 id="installation-with-two-phases">Installation with two phases<a class="headerlink" href="#installation-with-two-phases" title="Permanent link">&para;</a></h4>
-<p>First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.</p>
-<div class="highlight"><pre><span></span><code>./excalibur.sh install -o -r primary
-</code></pre></div>
-<p>After that phase there is a space for (TLS) certification fine-tuning. You can swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.</p>
-<div class="highlight"><pre><span></span><code>./excalibur.sh update -r
-</code></pre></div>
 <h4 id="installation-steps-single-node-variant"><strong>Installation steps - Single node variant</strong><a class="headerlink" href="#installation-steps-single-node-variant" title="Permanent link">&para;</a></h4>
 <ul>
 <li>Generate application certificates and create local Docker swarm:
@@ -792,10 +819,6 @@
 </code></pre></div></li>
 </ul>
 <h4 id="installation-steps-ha-variant"><strong>Installation steps - HA variant</strong><a class="headerlink" href="#installation-steps-ha-variant" title="Permanent link">&para;</a></h4>
-<div class="admonition attention">
-<p class="admonition-title">Attention</p>
-<p>3 nodes with same configuration is required to install the HA environment</p>
-</div>
 <ul>
 <li>
 <p><strong>ha1</strong> - <em>primary node</em></p>
@@ -873,24 +896,17 @@ Script generates swarm join token for installation on other HA nodes.</p>
 </ul>
 </li>
 </ul>
-<details class="example" open="open"><summary>Useful commands</summary><p><div class="highlight"><pre><span></span><code><span class="c1"># Services status</span>
-./excalibur.sh ha services -s
-</code></pre></div>
- <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to primary node.</span>
-./excalibur.sh ha services -P
-</code></pre></div>
- <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to secondary node.</span>
-./excalibur.sh ha services -S
-</code></pre></div></p>
-</details>
 <h4 id="additional-configuration-options"><strong>Additional configuration options</strong><a class="headerlink" href="#additional-configuration-options" title="Permanent link">&para;</a></h4>
-<p>If Docker operates behind proxy update xxx file...
+<p>If Docker operates behind proxy update docker service file located at <code>/lib/systemd/system/docker.service</code>
 <div class="highlight"><pre><span></span><code>[Service]
   Environment=&quot;HTTPS_PROXY=https://proxy.example.com:443/&quot;
   Environment=&quot;NO_PROXY=docker-registry.local&quot;
+  .
+  .
+  .
 </code></pre></div></p>
 <p>Optional logging - rsyslogd configuration
-<div class="highlight"><pre><span></span><code>cat <span class="s">&lt;&lt;EOF &gt; /etc/rsyslog.d/excalibur-logger.conf</span>
+<div class="highlight"><pre><span></span><code>cat <span class="s">&lt;&lt; EOF &gt; /etc/rsyslog.d/excalibur-logger.conf</span>
 <span class="s"># provides UDP syslog reception</span>
 <span class="s">module(load=&quot;imudp&quot;)</span>
 <span class="s">input(type=&quot;imudp&quot; port=&quot;514&quot;)</span>
@@ -911,7 +927,8 @@ Script generates swarm join token for installation on other HA nodes.</p>
 <span class="s">  stop</span>
 <span class="s">}</span>
 <span class="s">EOF</span>
-systemctl restart rsylog.service
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>systemctl restart rsylog.service
 </code></pre></div></p>
 <p>To store Recordings on custom host location please update volume section in <code>excalibur-stack.yml</code> file.
 <div class="highlight"><pre><span></span><code>volumes:
@@ -922,6 +939,38 @@ systemctl restart rsylog.service
       o: bind
       device: /my-custom-location
 </code></pre></div></p>
+<h3 id="server-maintenance">Server maintenance<a class="headerlink" href="#server-maintenance" title="Permanent link">&para;</a></h3>
+<details class="example" open="open"><summary>Useful commands</summary><p><div class="highlight"><pre><span></span><code><span class="c1"># Services status</span>
+./excalibur.sh ha services -s
+</code></pre></div>
+ <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to primary node.</span>
+./excalibur.sh ha services -P
+</code></pre></div>
+ <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to secondary node.</span>
+./excalibur.sh ha services -S
+</code></pre></div></p>
+</details>
+<h3 id="facade-installation">Facade installation<a class="headerlink" href="#facade-installation" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Requirements:<ul>
+<li>OS: Microsoft Windows Server 2008 R2 alebo novší</li>
+<li>gMSA, alebo ADDC</li>
+</ul>
+</li>
+</ul>
+<p>Installation under gMSA account:</p>
+<ul>
+<li>Install gMSA to the computer, which is domain controller.</li>
+<li>Install AD modul for Windows PowerShell.</li>
+<li>Create a gMSA account on AD.</li>
+<li>Assign the appropriate rights to the created account <a href="../excalibur-ad-facade-manual/">Excalibur AD Facade manual</a>.</li>
+<li>Configure created account to the target computer (AD).</li>
+<li>Install delivered installation package to the AD domain controller.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. </p>
+</div>
 <h3 id="administrator-registration-dashboard">Administrator registration - Dashboard<a class="headerlink" href="#administrator-registration-dashboard" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Load the Excalibur Dashboard on the browser.</li>
