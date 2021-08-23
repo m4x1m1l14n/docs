@@ -12,7 +12,7 @@
         <link rel="canonical" href="https://vitro.xclbr.com/docs/public/v3/setup/excalibur-deployment-documentation/">
       
       <link rel="icon" href="../../../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.2.2, mkdocs-material-7.2.4">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-7.1.0">
     
     
       
@@ -21,10 +21,10 @@
     
     
     
-      <link rel="stylesheet" href="../../../../assets/stylesheets/main.f7f47774.min.css">
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.33e2939f.min.css">
       
         
-        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.3f5d1f46.min.css">
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.ef6f36e2.min.css">
         
           
           
@@ -50,8 +50,6 @@
     
     
       
-
-
     
     
   </head>
@@ -62,7 +60,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <script>function __prefix(e){return new URL("../../../..",location).pathname+"."+e}function __get(e,t=localStorage){return JSON.parse(t.getItem(__prefix(e)))}</script>
@@ -119,18 +117,14 @@
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" data-md-state="active" required>
       <label class="md-search__icon md-icon" for="__search">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.516 6.516 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5z"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11h12z"/></svg>
       </label>
-      <nav class="md-search__options" aria-label="Search">
-        
-        <button type="reset" class="md-search__icon md-icon" aria-label="Clear" tabindex="-1">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
-        </button>
-      </nav>
-      
+      <button type="reset" class="md-search__icon md-icon" aria-label="Clear" tabindex="-1">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
     </form>
     <div class="md-search__output">
       <div class="md-search__scrollwrap" data-md-scrollfix>
@@ -575,7 +569,6 @@
 <nav class="md-nav md-nav--secondary" aria-label="Table of contents">
   
   
-  
     
   
   
@@ -857,36 +850,30 @@
                 <h1 id="excalibur-mfapam-deployment-documentation">Excalibur MFA/PAM - Deployment documentation<a class="headerlink" href="#excalibur-mfapam-deployment-documentation" title="Permanent link">&para;</a></h1>
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
-<p>Excalibur utilizes the mobile phone to act as a secure hardware token for any and all authentication and authorization needs inside of the enterprise. The ultimate goal is to move all forms of authentication and authorization away from passwords, replacing them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur’s unique value is in providing backward compatibility with all the applications, Operating System (OS) and services the enterprise uses today creating a bridge between the password-based present day and password-free future.</p>
-<p>Excalibur is not limited to OS login. Excalibur Privileged Access Management (PAM) and SAM provide web-based access to Enterprise resources – acting as a HTML5 to other protocols proxy server (Remote Desktop Protocol (RDP), SSH, Telnet, Virtual Network Computing (VNC) or even Browser access).</p>
-<p>One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the mobile phone – using it to provide various authentication factors as required by the defined security policy.</p>
-<p>In Excalibur PAM - zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser. The client machine doesn’t get access to the internal network so viruses, malware, ransomware etc. cannot spread. </p>
-<p>As Excalibur is passwordless the user authentication is zero-trust too, the user has no way to delegate the access granted to him as access is tied to his smartphone (ownership factor), location factor (such as his branch office), knowledge factor (his Personal Identification Number (PIN) code) and ideally some form of biometry (HW on device biometric sensor and/or front facing camera facial recognition).</p>
-<p>Excalibur PAM considers all sessions “privileged” and by default recorded. That’s why we also tend to call it SAM - Streamed Access Management. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. With no way to delegate access or claim it was some other user. Excalibur is by itself zero-trust, all credentials are cryptographically distributed across the server and the user phone so that they can not leak from the Excalibur server – protecting data at rest. Every action performed by Excalibur is verified on all elements participating in its execution meaning that even if the Excalibur server would be compromised the attacker would not be able to leak any useful information nor impersonate any other user.</p>
-<p>Even despite all precautions – Excalibur PAM can function without the need to store any credentials in it – in that case it just creates a proxy and the authentication itself will be performed in the PAM session. For example – imagine an RDP session with Network Level Authentication (NLA) disabled – Excalibur PAM creates just an RDP to HTML5 proxy – the Windows login screen will be displayed. Excalibur has industry unique Windows integration – making it completely password-less to login to any Windows machine / resource – if our windows component is installed on the destination server the user will just see a QR code to login exactly as everywhere else in Excalibur. This way the Excalibur PAM can be completely password-free / have no stored credentials – effectively creating a zero-trust PAM.</p>
-<p>Rather than separating PAM/SAM and authentication, in Excalibur PAM/SAM and authentication is understood as strongly coupled, related, security measures, which best work together. Excalibur is conceptually designed to operate using the whitelisting principle. This means that everything that is not explicitly allowed is denied. Hiding assets behind Excalibur allows combining PAM/SAM and authentication into one element. Assets do not need to be exposed anymore, so attacking them directly is no longer possible.</p>
-<p>Excalibur's preferred deployment model is hybrid-cloud in which server and database are located in a cloud that is run by Excalibur or a partner of Excalibur, other components such as Active Directory (AD) Facade, OS clients etc are located in the customer network. To allow for PAM/SAM to work in a hybrid cloud environment - automated tunneling utilizing the SSH protocol is used (TRESK).</p>
+<p>Excalibur utilizes the mobile phone to act as a secure hardware token for any and all authentication and authorization needs inside of the enterprise. The ultimate goal is to move all forms of authentication and authorization away from passwords, replacing them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur’s unique value is in providing backward compatibility with all the applications, Operating System (OS) and services the enterprise uses today creating a bridge between the password-based present day and password-free future.  </p>
+<p>Excalibur is not limited to OS login. Excalibur Privileged Access Management (PAM) and SAM provide web-based access to Enterprise resources – acting as a HTML5 to other protocols proxy server (Remote Desktop Protocol (RDP), SSH, Telnet, Virtual Network Computing (VNC) or even Browser access).  </p>
+<p>One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the mobile phone – using it to provide various authentication factors as required by the defined security policy.  </p>
+<p>In Excalibur PAM - zero-trust means the client machine doesn’t need to be trusted as nothing is installed on it and all access from it goes via browser. The client machine doesn’t get access to the internal network so viruses, malware, ransomware etc. cannot spread.  </p>
+<p>As Excalibur is passwordless the user authentication is zero-trust too, the user has no way to delegate the access granted to him as access is tied to his smartphone (ownership factor), location factor (such as his branch office), knowledge factor (his Personal Identification Number (PIN) code) and ideally some form of biometry (HW on device biometric sensor and/or front facing camera facial recognition).  </p>
+<p>Excalibur PAM considers all sessions “privileged” and by default recorded. That’s why we also tend to call it SAM - Streamed Access Management. Every action taken by the user is cryptographically signed to certify it was performed by the authenticated user. The effect of this is that there is continuous matching of every user action (as every user action and user PAM session is recorded and cryptographically signed) to strongly multi-factor authenticated identity. With no way to delegate access or claim it was some other user. Excalibur is by itself zero-trust, all credentials are cryptographically distributed across the server and the user phone so that they can not leak from the Excalibur server – protecting data at rest. Every action performed by Excalibur is verified on all elements participating in its execution meaning that even if the Excalibur server would be compromised the attacker would not be able to leak any useful information nor impersonate any other user.  </p>
+<p>Even despite all precautions – Excalibur PAM can function without the need to store any credentials in it – in that case it just creates a proxy and the authentication itself will be performed in the PAM session. For example – imagine an RDP session with Network Level Authentication (NLA) disabled – Excalibur PAM creates just an RDP to HTML5 proxy – the Windows login screen will be displayed. Excalibur has industry unique Windows integration – making it completely password-less to login to any Windows machine / resource – if our windows component is installed on the destination server the user will just see a QR code to login exactly as everywhere else in Excalibur. This way the Excalibur PAM can be completely password-free / have no stored credentials – effectively creating a zero-trust PAM.  </p>
+<p>Rather than separating PAM/SAM and authentication, in Excalibur PAM/SAM and authentication is understood as strongly coupled, related, security measures, which best work together. Excalibur is conceptually designed to operate using the whitelisting principle. This means that everything that is not explicitly allowed is denied. Hiding assets behind Excalibur allows combining PAM/SAM and authentication into one element. Assets do not need to be exposed anymore, so attacking them directly is no longer possible.  </p>
+<p>Excalibur's preferred deployment model is hybrid-cloud in which server and database are located in a cloud that is run by Excalibur or a partner of Excalibur, other components such as Active Directory (AD) Facade, OS clients etc are located in the customer network. To allow for PAM/SAM to work in a hybrid cloud environment - automated tunneling utilizing the SSH protocol is used (TRESK).  </p>
 <p>There are several use cases for Excalibur:</p>
 <ol>
-<li>
-<p>Windows Multi Factor Authentication (MFA) login;</p>
-</li>
-<li>
-<p>Integration with existing infrastructure / 3<sup>rd</sup> party applications via standard protocols and technologies (such as AD, Fast IDentity Online (FIDO), Lightweight Directory Access Protocol (LDAP), Single Sign On (SSO), Security Assertion Markup Language (SAML) etc.);</p>
-</li>
-<li>
-<p>PAM/SAM for remote access to standard protocols (such as HTTP/HTTPS, RDP, SSH, VNC, Telnet, Kubernetes etc</p>
-</li>
+<li>Windows Multi Factor Authentication (MFA) login;</li>
+<li>Integration with existing infrastructure / 3<sup>rd</sup> party applications via standard protocols and technologies (such as AD, Fast IDentity Online (FIDO), Lightweight Directory Access Protocol (LDAP), Single Sign On (SSO), Security Assertion Markup Language (SAML) etc.);</li>
+<li>PAM/SAM for remote access to standard protocols (such as HTTP/HTTPS, RDP, SSH, VNC, Telnet, Kubernetes etc.</li>
 </ol>
-<p>The aim of this document is to help understand the available deployment options and associated considerations.  </p>
+<p>The aim of this document is to help understand the available deployment options and associated considerations.</p>
 <h2 id="deployment-types">Deployment types<a class="headerlink" href="#deployment-types" title="Permanent link">&para;</a></h2>
-<p>Excalibur has two deployment models. Traditionally on-premise deployment was used, but the hybrid-cloud deployment model is preferred recently. Hybrid-cloud deployment model enables us to update and troubleshoot our services faster and more easily. Choosing a deployment model is an essential first step in deploying the Excalibur system.</p>
+<p>Excalibur has two deployment models. Traditional on-premise deployment, or our currently prefered hybrid-cloud deployment model. Hybrid-cloud deployment model enables us to update and troubleshoot our services faster and more easily. Choosing a deployment model is an essential first step in deploying the Excalibur system. To better understation and dedication of main Excalibur components please refer to section Main Excalibur Components within this document.  </p>
 <h3 id="on-premise-deployment">On-premise deployment<a class="headerlink" href="#on-premise-deployment" title="Permanent link">&para;</a></h3>
-<p>In the on-premise deployment model every Excalibur component (except Excalibur CA) is installed in the customer network, what creates a lot of responsibilities for the customer and their IT department. Customer is responsible for maintaining all the components and also for creating support channels for Excalibur teams. Multiple environments (e.g. DEV/INT/PROD) in the customer network are recommended what can significantly delay software updates. This deployment model is recommended for customers with a strong IT department and strong desire to manage all the components and data by themself.</p>
+<p>In the on-premise deployment model every Excalibur component (except Excalibur CA) is installed in the customer network, what creates a lot of responsibilities for the customer and their IT department. Customer is responsible for maintaining all the components and also for creating support channels for Excalibur teams. Multiple environments (e.g. DEV/INT/PROD) in the customer network are recommended what can significantly delay software updates. This deployment model is recommended for customers with a strong IT department and strong desire to manage all the components and data by themself.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image4.png">
-      <img alt="!Description" src="images/image4.png" />
+    <a href="images/image8.png">
+      <img alt="!Description" src="images/image8.png" />
     </a>
   </div>
 </p>
@@ -900,11 +887,11 @@
 <li>Software updates are delayed as they have to go through several DEV/INT/PROD environments.</li>
 </ul>
 <h3 id="hybrid-cloud-deployment">Hybrid-cloud deployment<a class="headerlink" href="#hybrid-cloud-deployment" title="Permanent link">&para;</a></h3>
-<p>Hybrid-cloud deployment model is our novel approach. Excalibur Server together with database is located in our cloud environment and just the Facade, Clients and TRESK server (if present) is installed in the customer network. This enables us to better troubleshoot problems and deliver updates faster, since the server is in our cloud environment. Data are stored in our optimized cloud database, what speeds up Excalibur actions, but the data backups are stored in the customer database.</p>
+<p>Hybrid-cloud deployment model is our recommended approach. Excalibur Server together with the database are located in our cloud environment and just the AD Facade, Clients and TRESK server are installed in the customer network. This enables us to better troubleshoot problems and deliver updates faster. Data is stored in our optimized cloud database, which speeds up Excalibur actions, yet data backups can be stored in the customer database if need be.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image10.png">
-      <img alt="!Description" src="images/image10.png" />
+    <a href="images/image9.png">
+      <img alt="!Description" src="images/image9.png" />
     </a>
   </div>
 </p>
@@ -915,20 +902,20 @@
 <li>Minimalized deployment complexity for the customer.</li>
 <li>Software updates are immediate.</li>
 <li>Support is immediate, remote access into customer infrastructure is not necessary.</li>
-<li>The TRESK component is necessary for PAM/SAM access to resources inside of the customer network.</li>
+<li>The TRESK component is necessary for PAM/SAM access to resources inside of the customer network and for Facade/Clients connections to access server.</li>
 </ul>
 <h2 id="main-excalibur-components">Main Excalibur Components<a class="headerlink" href="#main-excalibur-components" title="Permanent link">&para;</a></h2>
-<p>Here are the main Excalibur components, their functions and some options or frequent questions that need to be considered when deploying Excalibur. The Excalibur system is quite modular, so more components can be added and even removed from some specific deployments. However, components listed in this chapter are typically part of the deployment. Component considerations can be different based on the <a href="#deployment-types">deployment type</a>.</p>
+<p>In this section the main Excalibur components, their functions, options and frequently asked questions are discussed. The Excalibur system architecture is modular, components can be added and even removed from some specific deployments. However, components listed in this section are typically part of every deployment. Component considerations can be different based on the <a href="#deployment-types">deployment type</a>.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image9.png">
-      <img alt="!Description" src="images/image9.png" />
+    <a href="images/image7.png">
+      <img alt="!Description" src="images/image7.png" />
     </a>
   </div>
 </p>
 
 <h3 id="excalibur-server">Excalibur Server<a class="headerlink" href="#excalibur-server" title="Permanent link">&para;</a></h3>
-<p>Provides a persistent network and storage central point, and therefore must be accessible from all components. It also provides a web-based management interface - the Dashboard, as well as API (WebSDK, SAML, …), which takes care of communication and operations with integration components. Excalibur PAM is part of Excalibur Dashboard running on the Excalibur server. More details in <a href="../../getting-started/excalibur-administrator-dashboard-manual">Excalibur Administrator Dashboard Manual</a></p>
+<p>Excalibur Server provides a persistent network and storage central point, and therefore must be accessible from all components. It also provides a web-based management interface - the Dashboard, as well as API (WebSDK, SAML, …), which takes care of communication and operations with integration components. Excalibur PAM is part of Excalibur Dashboard running on the Excalibur server. More details in <a href="../../getting-started/excalibur-administrator-dashboard-manual">Excalibur Administrator Dashboard Manual</a></p>
 <p><strong>Deployment considerations</strong></p>
 <ul>
 <li><a href="#hybrid-cloud-deployment">hybrid-cloud</a><ul>
@@ -950,11 +937,13 @@
 </li>
 </ul>
 </li>
-<li>on-premise - multi-node (HA architecture)</li>
+<li>on-premise - multi-node (HA architecture)<ul>
 <li>see section <a href="#high-availability">High availability</a> section within this document.</li>
 </ul>
+</li>
+</ul>
 <h3 id="excalibur-token">Excalibur Token<a class="headerlink" href="#excalibur-token" title="Permanent link">&para;</a></h3>
-<p>The Excalibur mobile application utilizes the user’s mobile phone as a hardware security token - therefore in Excalibur, we call the mobile phone the token. It is primarily used to interact with the user - input of authentication factors, viewing of sessions and their history as well as providing remote locking / logout of sessions. Excalibur Token uses the biometric sensors if available and HW secure element if supported by the phone. More details in <a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a>.</p>
+<p>The Excalibur mobile application utilizes the user’s mobile phone as a hardware security token - therefore in Excalibur, we call the mobile phone the token. It is primarily used to interact with the user - input of authentication factors, viewing of sessions and their history as well as providing capability to remote lock / logout sessions. Excalibur Token uses the biometric sensors if available and the hardware secure element if supported by the phone. More details in <a href="../../getting-started/excalibur-user-manual">Excalibur User Manual</a>.</p>
 <p><strong>Deployment considerations</strong></p>
 <ul>
 <li>Mobile app can be distributed via platform specific app stores (PlayStore, AppleStore) or via corporate MDM.</li>
@@ -963,7 +952,7 @@
 <li>Hardware biometric sensor is recommended on all devices.</li>
 </ul>
 <h3 id="excalibur-client">Excalibur Client<a class="headerlink" href="#excalibur-client" title="Permanent link">&para;</a></h3>
-<p>In the context of Excalibur, the client is usually a PC with installed specialized software (Excalibur Client). The client component provides the Excalibur login screen that is displayed on top of the default Operating System login screen / lock screen. This is achieved utilizing the Excalibur Credential Provider (CP). More details in <a href="../../setup/excalibur-client-installation-manual">Excalibur Client</a> documentation.</p>
+<p>In the context of Excalibur, the client is usually a PC with our software package called the Excalibur Client installed. The client component provides the Excalibur login screen that is displayed on top of the default Operating System login screen / lock screen. This is achieved utilizing the Excalibur Credential Provider (CP). More details in <a href="../../setup/excalibur-client-installation-manual">Excalibur Client</a> documentation.</p>
 <p><strong>Deployment considerations</strong></p>
 <ul>
 <li>any Windows 7 / Windows 2008R2 and newer</li>
@@ -989,32 +978,31 @@
 <p><strong>Deployment considerations</strong></p>
 <ul>
 <li>on-premise - appropriate HW resources are needed</li>
-<li>hybrid-cloud - by default completely created and maintained by Excalibur</li>
+<li>hybrid-cloud - completely created and maintained by Excalibur or a partner of Excalibur</li>
 </ul>
 <h3 id="excalibur-ca">Excalibur CA<a class="headerlink" href="#excalibur-ca" title="Permanent link">&para;</a></h3>
 <p>Excalibur Certificate Authority (CA) issues certificates to other Excalibur components. For security reasons, Excalibur provides a cloud-based CA - so that even if the customer is fully compromised the attacker will not gain control over provisioning of new user tokens or impersonating existing tokens. More details in <a href="../../whitepapers/excalibur-whitepaper">Excalibur Whitepaper</a> documentation.</p>
 <p><strong>Deployment considerations</strong></p>
 <ul>
-<li>Excalibur CA is fully maintained by Excalibur in a cloud environment so the only requirement is direct network connection with Excalibur Tokens.</li>
+<li>Excalibur CA is fully maintained by Excalibur in a cloud environment so the only requirement is direct network connection for Excalibur Tokens.</li>
 </ul>
 <h2 id="high-availability">High availability<a class="headerlink" href="#high-availability" title="Permanent link">&para;</a></h2>
-<p>The architecture of Excalibur Server is fully based on Docker which includes swarm mode for natively managing a cluster of Docker Engines called a <strong>swarm</strong><sup><a href="#references">1</a></sup> . As a part of this cluster there are two execution nodes which operate in <strong>active - passive</strong> mode and thus only one node at the time is responsible for all core operations. All incoming connections must be also routed to this node</p>
+<p>The architecture of Excalibur Server is fully based on Docker which includes swarm mode for natively managing a cluster of Docker Engines called a <strong>swarm</strong><sup><a href="#references">1</a></sup>. As a part of this cluster there are two execution nodes which operate in <strong>active - passive</strong> mode and thus only one node at the time is responsible for all core operations. All incoming connections must be also routed to this node</p>
 <h3 id="docker-swarm">Docker Swarm<a class="headerlink" href="#docker-swarm" title="Permanent link">&para;</a></h3>
-<p>A Docker Swarm consists of multiple Docker hosts (nodes) which run in swarm mode and act as managers and workers. There is no need for additional orchestration software to create or manage a swarm. If any node becomes unavailable, Docker schedules that node’s tasks on other nodes. The swarm manager uses ingress load balancing to expose the services that need to be available externally to the swarm. Each node in the swarm enforces TLS mutual authentication and encryption to secure communications between itself and all other nodes. One of the key advantages of swarm services is that a service’s configuration can be modified, including the networks and volumes it is connected to, without the need to manually restart the service. Docker will update the configuration, stop the service tasks with the out of date configuration, and create new ones matching the desired configuration. This technology is used for Excalibur to ensure high availability of services.</p>
+<p>A Docker Swarm consists of multiple Docker hosts (nodes) which run in swarm mode and act as managers and workers. There is no need for additional orchestration software to create or manage a swarm. If any node becomes unavailable, Docker schedules that node’s tasks on other nodes. The swarm manager uses ingress load balancing to expose the services that need to be available externally to the swarm. Each node in the swarm enforces TLS mutual authentication and encryption to secure communications between itself and all other nodes. One of the key advantages of swarm services is that a service’s configuration can be modified, including the networks and volumes it is connected to, without the need to manually restart the service. Docker will update the configuration, stop the service tasks with the out of date configuration, and create new ones matching the desired configuration. This technology is used for Excalibur to ensure high availability of services.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image13.png">
-      <img alt="!Description" src="images/image13.png" />
+    <a href="images/image2.png">
+      <img alt="!Description" src="images/image2.png" />
     </a>
   </div>
 </p>
 
-<p>
-The basic configuration of the Excalibur Docker swarm to ensure high availability of Excalibur consists of a cluster of at least 4 nodes. Where a pair of nodes (node #1,#2) take over the role of execution and control nodes, the other nodes (node #3,#4) are used only for the management of the swarm services. The minimum number of manager nodes is due to the fact that internally Docker swarm creates a quorum of manager nodes (managers) based on the Raft consensus <b>algorithm</b><sup><a href="#references">2</a></sup> , where to ensure high availability it is necessary to allocate an odd number of managers and at a given moment must be a majority of manager nodes active. The minimum hardware requirements for such nodes are therefore different:</p>
+<p>The basic configuration of the Excalibur Docker swarm to ensure high availability of Excalibur consists of a cluster of at least 3 nodes. Where a pair of nodes (node #1,#2) take over the role of execution and control nodes, the other node (node #3) is used only for the management of the swarm services. The minimum number of manager nodes is due to the fact that internally Docker swarm creates a quorum of manager nodes (managers) based on the Raft consensus  <b>algorithm</b><sup><a href="#references">2</a></sup>, where to ensure high availability it is necessary to allocate an odd number of managers and at a given moment must be a majority of manager nodes active. The minimum hardware requirements for such nodes are therefore different:</p>
 
 <ul>
   <li><b>node #1, #2</b> - because these nodes act as manager and worker at the same time, the hardware requirements are defined in the deployment considerations of <a href="#excalibur-server">Excalibur Server</a> section within this document.</li>
-  <li><b>node #3, #4</b> - the role of these nodes is to maintain a consistent quorum of managers and by performing only tasks related to the management of tasks/services their hardware requirements are as follows:</li>
+  <li><b>node #3</b> - the role of these nodes is to maintain a consistent quorum of managers and by performing only tasks related to the management of tasks/services their hardware requirements are as follows:</li>
     <ul>
       <li>2 CPU cores</li>
       <li>2 GB of RAM</li>
@@ -1022,20 +1010,19 @@ The basic configuration of the Excalibur Docker swarm to ensure high availabilit
     </ul>
 </ul>
 
-<p>Such a swarm configuration can be identically applied to multiple physical (virtual) machines within a single data center as well as across multiple data centers. The communication connection of nodes is secured by a network overlay.</p>
+<p>Such a swarm configuration can be identically applied to multiple physical (virtual) machines within a single data center as well as across multiple data centers. The communication connection of nodes is secured by an overlay network.</p>
 <h3 id="service-migration">Service migration<a class="headerlink" href="#service-migration" title="Permanent link">&para;</a></h3>
 <p>Due to the current architecture of the Excalibur system, it is not possible/efficient to distribute the load of internal processes through several nodes, therefore the execution nodes operate in active - passive mode and in case of failure of the active node, the running services are automatically migrated to the passive node, which becomes active at that moment. Service availability of the primary node is checked by an internal healthcheck mechanism and the new placement of services/containers is automatically enforced by the internal orchestration mechanism of the swarm and defined by constraints and placement preferences<sup><a href="#references">3</a></sup> . Existing connections to the inactive node need to be explicitly terminated to force the re-connection of external components (Excalibur Client, Excalibur Token, Excalibur Facade) to the new active node.</p>
 <h3 id="database_1">Database<a class="headerlink" href="#database_1" title="Permanent link">&para;</a></h3>
-<p>
-To ensure high availability of the database, a local instance of the database is present on each execution node (#1,#2) within the cluster and the data is replicated (master-master) on the secondary site. In case of larger deployments or increased requirements for high availability, it is possible to create a Galera Cluster<sup><a href ="#references">4</a></sup>. This solution requires a higher number of execution nodes that will be part of the database cluster. Additional database backup can be provided by using active connection to an external database repository where snapshots of the active database are stored at regular intervals. Alternatively, it is possible to export database dumps to a secured external storage. To minimize data loss, it is also possible to store binary database logs that contain information about data modifications in the time interval between two snapshots.</p>
+<p>To ensure high availability of the database, a local instance of the database is present on each execution node (#1,#2) within the cluster and the data is replicated (master-master) on the secondary site. In case of larger deployments or increased requirements for high availability, it is possible to create a Galera Cluster<sup><a href ="#references">4</a></sup>. This solution requires a higher number of execution nodes that will be part of the database cluster. Additional database backup can be provided by using active connection to an external database repository where snapshots of the active database are stored at regular intervals. Alternatively, it is possible to export database dumps to a secured external storage. To minimize data loss, it is also possible to store binary database logs that contain information about data modifications in the time interval between two snapshots.</p>
 
 <h3 id="automatic-failover">Automatic failover<a class="headerlink" href="#automatic-failover" title="Permanent link">&para;</a></h3>
-<p>In this case, all services are running only on the current primary / active node. All traffic is routed to this node. Service availability is checked by the primary / active node using an internal health-check mechanism. Also, a quorum of managers monitors the availability of the active node itself. In case of service/container unavailability failure after the timeout interval, the service is automatically rescheduled to the next (passive) node by the primary management node. At this point, a short service drop occurs which is caused by the timeout and the time needed to start the container on the other node. The redirection of the traffic to the active node is ensured by monitoring the availability of the service on the current active node using the pingServlet (<a href="../../troubleshooting/excalibur-app-monitoring">Excalibur Application Monitoring</a>).
+<p>All services are running only on the current primary / active node. All traffic is routed to this node. Service availability is checked by the primary / active node using an internal health-check mechanism. Also, a quorum of managers monitors the availability of the active node itself. In case of service/container unavailability failure after the timeout interval, the service is automatically rescheduled to the next (passive) node by the primary management node. At this point, a short service drop occurs which is caused by the timeout and the time needed to start the container on the other node. The redirection of the traffic to the active node is ensured by monitoring the availability of the service on the current active node using the pingServlet (<a href="../../troubleshooting/excalibur-app-monitoring">Excalibur Application Monitoring</a>).<br />
 The master-master replication also ensures that in case of unavailability of the primary node, all data changes made to the secondary node database are replicated back to the primary node, or in the case of a galera cluster, to all remaining nodes.</p>
 <p><strong>Deployment considerations</strong></p>
 <ul>
-  <li>Minimum of 4 nodes participating in Excalibur Docker Swarm.</li>
-  <li>Failover managers (node #3, #4) must have HA properties and in case of failure, they must be re-spawned to accomplish managers quorum.</li>
+  <li>Minimum of 3 nodes participating in Excalibur Docker Swarm.</li>
+  <li>Failover manager (node #3) must have HA properties and in case of failure, must be re-spawned to accomplish managers quorum.</li>
   <li>All nodes must be reachable to each other with enough network bandwidth between them.</li>
   <li>Traffic must be forwarded to only active node.</li>
   <li>Service load can be partially balanced.</li>
@@ -1043,17 +1030,17 @@ The master-master replication also ensures that in case of unavailability of the
 </ul>
 
 <h2 id="network-communication">Network communication<a class="headerlink" href="#network-communication" title="Permanent link">&para;</a></h2>
-<p>This chapter describes connections from Excalibur Components or third-party services (Push Messages) to the Excalibur Server as well as connections between multiple Excalibur servers. Excalibur Server is built on top of the Docker Swarm technology which can be used for High Availability (HA), but corresponding connections need to be allowed by the customer IT department.</p>
+<p>This chapter describes network connections from Excalibur Components or third-party services (Push Messages) to/from the Excalibur Server as well as connections between multiple Excalibur servers. Excalibur Server is built on top of the Docker Swarm technology which can be used for achieving High Availability (HA), the corresponding connections need to be allowed by the customer IT department.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image7.png">
-      <img alt="!Description" src="images/image7.png" />
+    <a href="images/image4.png">
+      <img alt="!Description" src="images/image4.png" />
     </a>
   </div>
 </p>
 
 <h3 id="server-connections">Server connections<a class="headerlink" href="#server-connections" title="Permanent link">&para;</a></h3>
-<p>Most of the Excalibur components connect to the Excalibur Server, corresponding protocols, ports and other details are listed in this chapter. Excalibur Server connects to the PAM targets using multiple protocols, and these targets need to be accessible from the server. Excalibur Server is also connecting to the third-party (Google, Apple) service for the push messages.</p>
+<p>Most of the Excalibur components connect to the Excalibur Server, corresponding protocols, ports and other details are listed in this chapter. Excalibur Server connects to the PAM targets using multiple protocols, and these targets need to be accessible from the server or to the TRESK-VM in case TRESK is being used. Excalibur Server is also connecting to the third-party (Google, Apple) service for the push messages.</p>
 <p><strong>Application server port</strong> - connections on this port handle core communication by main components thus must be reachable by all clients and tokens (ideally reachable from the public Internet). Connection properties are:</p>
 <ul>
 <li>port - 6632</li>
@@ -1061,7 +1048,7 @@ The master-master replication also ensures that in case of unavailability of the
 <li>protocol - HTTP upgraded to Websocket</li>
 <li>security - mutually authenticated TLS</li>
 </ul>
-<p><strong>Facade port</strong> - connections on this port are used only by Facade components to exchange messages with Excalibur Server. This port must be reachable only from the Active Directory Server or domain joined server on which the Facade component is installed (strictly reachable from internal network). Connections properties are:</p>
+<p><strong>Facade port</strong> - connections on this port are used only by Facade components to exchange messages with Excalibur Server. This port must be reachable only from the Active Directory Server or domain joined server on which the Facade component is installed (strictly reachable from internal network). Tresk-VM can be used to tunnel this port. Connections properties are:</p>
 <ul>
 <li>port - 65321</li>
 <li>type - TCP</li>
@@ -1075,7 +1062,7 @@ The master-master replication also ensures that in case of unavailability of the
 <li>protocol - HTTPS</li>
 <li>security - TLS</li>
 </ul>
-<p><strong>TRESK-Server port</strong> - connections on this port are only used by TRESK-VM or TRESK-Client to establish a secured forwarding tunnel thus must be reachable from networks where those components are situated. Connections properties are:</p>
+<p><strong>TRESK-Server port</strong> - connections on this port are only used by TRESK-VM or TRESK-Client to establish a secure forwarding tunnel thus must be reachable from networks where those components are situated. Connections properties are:</p>
 <ul>
 <li>port - 43022</li>
 <li>type - TCP</li>
@@ -1087,13 +1074,13 @@ The master-master replication also ensures that in case of unavailability of the
 <li>Firebase cloud messaging (Android) - all IP ranges from AS15169, destination ports 5228, 5229, 5230 (TCP)<sup><a href="#references">5</a></sup></li>
 <li>Apple Push (iPhone) - 17.0.0.0/8, destination ports 443, 2195, 2196, 2197, 5223 (TCP)<sup><a href="#references">6</a></sup></li>
 </ul>
-<p><strong>Database</strong> - in case that external database is used instead of the build-in instance or external database is used as a backup storage, then appropriate port must be allowed on the firewall.</p>
+<p><strong>Database</strong> - in case that external database is used instead of the build-in instance or external database is used as a backup storage, then appropriate ports must be allowed on the firewall. Resp. TRESK tunneling can be set up for this purpose.</p>
 <h3 id="swarm-overlay-network">Swarm overlay network<a class="headerlink" href="#swarm-overlay-network" title="Permanent link">&para;</a></h3>
-<p>Distributed network among multiple Docker daemon hosts (in case of multi-node deployment). This network sits on top of (overlays) the host-specific networks, allowing containers connected to it (including swarm service containers) to communicate securely when encryption is enabled. Docker transparently handles routing of each packet to and from the correct Docker daemon host and the correct destination container.</p>
+<p>Distributed network among multiple Docker daemon hosts (in case of multi-node deployment). This network sits on top of (overlays) the host-specific networks, allowing containers connected to it (including swarm service containers) to communicate securely when encryption is enabled. Docker transparently handles routing of each packet to and from the correct Docker daemon host and the correct destination container.  </p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image2.png">
-      <img alt="!Description" src="images/image2.png" />
+    <a href="images/image5.png">
+      <img alt="!Description" src="images/image5.png" />
     </a>
   </div>
 </p>
@@ -1138,8 +1125,8 @@ The master-master replication also ensures that in case of unavailability of the
 </ul>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image11.png">
-      <img alt="!Description" src="images/image11.png" />
+    <a href="images/image10.png">
+      <img alt="!Description" src="images/image10.png" />
     </a>
   </div>
 </p>
@@ -1167,8 +1154,8 @@ The master-master replication also ensures that in case of unavailability of the
 <p>Security Assertion Markup Language (SAML) is an open standard for exchanging authentication and authorization data between parties, in particular, between an identity provider and a service provider. SAML is an XML-based markup language for security assertions (statements that service providers use to make access-control decisions).</p>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image3.png">
-      <img alt="!Description" src="images/image3.png" />
+    <a href="images/image1.png">
+      <img alt="!Description" src="images/image1.png" />
     </a>
   </div>
 </p>
@@ -1185,11 +1172,11 @@ The master-master replication also ensures that in case of unavailability of the
 <li>SAML is a standard, so any SAML Service Provider should be supported, but some SP implementations have specific requirements, so integrations need to be tested against each SP implementation.</li>
 <li>Users are typically managed by Excalibur and are created on demand in the given SP, but some SP implementations require users to be manually created before actual authentication.</li>
 <li>SAML is using certificates, which are stored on the server, therefore use of HSM is recommended.</li>
-<li>SAML messages are transferred through the user browser, so the IDP does not have to be able to reach SP and vice versa. Only the user’s browser needs to be able to access  both IDP and SP.</li>
+<li>SAML messages are transferred through the user browser, so the IDP does not have to be able to reach SP and vice versa. Only the user’s browser needs to be able to access both IDP and SP.</li>
 </ul>
 <h3 id="pam">PAM<a class="headerlink" href="#pam" title="Permanent link">&para;</a></h3>
 <p>Excalibur PAM (Privileged Access Management) is able to provide controlled access to most services / servers / applications by supporting a wide range of protocols. All these applications can be accessed by any web browser supporting <code>HTML5</code>, even mobile web browsers are supported.</p>
-<p>Access to PAM protected resources is granted only on a whitelitesd basis. Clients can not access the protected resource directly, only via Excalibur PAM after being strongly multi-factor authenticated into Excalibur Dashboard More details in <a href="../../getting-started/excalibur-pam-manual">Excalibur PAM Manual</a>.</p>
+<p>Access to PAM protected resources is granted only on a whitelitesd basis. Clients can not access the protected resource directly, only via Excalibur PAM after being strongly multi-factor authenticated into Excalibur Dashboard. More details in <a href="../../getting-started/excalibur-pam-manual">Excalibur PAM Manual</a>.</p>
 <p>Protocols currently supported by Excalibur heavily customized Apache Guacamole<sup><a href="#references">7</a></sup>:</p>
 <ul>
 <li>Standard<ul>
@@ -1206,8 +1193,8 @@ The master-master replication also ensures that in case of unavailability of the
 </ul>
 <p>
   <div class="lightgallery" style="text-align:center;">
-    <a href="images/image8.png">
-      <img alt="!Description" src="images/image8.png" />
+    <a href="images/image6.png">
+      <img alt="!Description" src="images/image6.png" />
     </a>
   </div>
 </p>
@@ -1307,11 +1294,11 @@ The master-master replication also ensures that in case of unavailability of the
     <div class="md-dialog" data-md-component="dialog">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
-    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing", "select.version.title": "Select version"}, "search": "../../../../assets/javascripts/workers/search.709b4209.min.js", "version": null}</script>
+    <script id="__config" type="application/json">{"base": "../../../..", "features": ["tabs"], "translations": {"clipboard.copy": "Copy to clipboard", "clipboard.copied": "Copied to clipboard", "search.config.lang": "en", "search.config.pipeline": "trimmer, stopWordFilter", "search.config.separator": "[\\s\\-]+", "search.placeholder": "Search", "search.result.placeholder": "Type to start searching", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.term.missing": "Missing"}, "search": "../../../../assets/javascripts/workers/search.fe42c31b.min.js", "version": null}</script>
     
     
     
-      <script src="../../../../assets/javascripts/bundle.febc23d1.min.js"></script>
+      <script src="../../../../assets/javascripts/bundle.d892486b.min.js"></script>
       
     
     <script>
