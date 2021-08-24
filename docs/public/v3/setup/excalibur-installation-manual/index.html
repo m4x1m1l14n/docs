@@ -60,7 +60,7 @@
     
     
     
-    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
   
     
     <script>function __prefix(e){return new URL("../../../..",location).pathname+"."+e}function __get(e,t=localStorage){return JSON.parse(t.getItem(__prefix(e)))}</script>
@@ -591,11 +591,58 @@
     Architecture of system and content of installation deployment
   </a>
   
+    <nav class="md-nav" aria-label="Architecture of system and content of installation deployment">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation-with-two-phases" class="md-nav__link">
+    Installation with two phases
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
         
           <li class="md-nav__item">
-  <a href="#database-installation" class="md-nav__link">
-    Database installation
+  <a href="#server-installation" class="md-nav__link">
+    Server installation
+  </a>
+  
+    <nav class="md-nav" aria-label="Server installation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#installation-steps-single-node-variant" class="md-nav__link">
+    Installation steps - Single node variant
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#installation-steps-ha-variant" class="md-nav__link">
+    Installation steps - HA variant
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#additional-configuration-options" class="md-nav__link">
+    Additional configuration options
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#server-maintenance" class="md-nav__link">
+    Server maintenance
   </a>
   
 </li>
@@ -603,13 +650,6 @@
           <li class="md-nav__item">
   <a href="#facade-installation" class="md-nav__link">
     Facade installation
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#server-installation" class="md-nav__link">
-    Server installation
   </a>
   
 </li>
@@ -690,28 +730,221 @@
 </p>
 
 <p><strong>SERVER</strong> ( <em>excalibur_server_\&lt;version>.zip</em> ) - provides a persistent network and storage central point as well as a web management interface - Dashboard.</p>
-<p><strong>DATABASE</strong> ( <em>excalibur_install_\&lt;version>.sql</em> )</p>
+<ul>
+<li>
+<h4 id="installation-with-two-phases">Installation with two phases<a class="headerlink" href="#installation-with-two-phases" title="Permanent link">&para;</a></h4>
+<ul>
+<li>First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>./excalibur.sh install -o -r primary
+</code></pre></div>
+<ul>
+<li>After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>./excalibur.sh update -r
+</code></pre></div>
+</li>
+</ul>
 <p><strong>FACADE</strong> ( <em>excalibur_activedirectory_facade_\&lt;version>.msi</em> ) - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).</p>
 <p><strong>CLIENT</strong> ( <em>excalibur_client_\&lt;version>.msi</em> ) - any endpoint that requires a user to log in or authorize using their token.</p>
 <p><strong>TOKEN</strong> ( <em>PlayStore: Excalibur, AppStore: Excalibur</em> ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.</p>
-<h3 id="database-installation">Database installation<a class="headerlink" href="#database-installation" title="Permanent link">&para;</a></h3>
+<h3 id="server-installation">Server installation<a class="headerlink" href="#server-installation" title="Permanent link">&para;</a></h3>
+<p>Requirements:</p>
+<div align="center">
+  <table>
+    <tr>
+            <th></th>
+            <th>primary, secondary</th>
+            <th>arbiter</th>
+        </tr>
+        <tr align="center">
+            <td align="left">CPU cores</td>
+            <td>8</td>
+            <td>2</td>
+        </tr>
+        <tr align="center">
+            <td align="left">RAM (min.)</td>
+            <td>8GB</td>
+            <td>4GB</td>
+        </tr>
+        <tr align="center">
+            <td align="left">Disc space (min.)</td>
+            <td>100GB</td>
+            <td>20GB</td>
+        </tr>
+        <tr align="center">
+            <td align="left">OS</td>
+            <td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+        </tr>
+        <tr align="center">
+            <td align="left">Docker</td>
+            <td colspan="2">>= 20.10.x</td>
+        </tr>
+  </table>
+</div>
+
+<div class="admonition note">
+<p>For Single node variant use <code>primary</code> configuration.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.</p>
+</div>
+<p>Copy the installation package to the server and unpackage it.  </p>
 <ul>
-<li>Requirements:<ul>
-<li>Database system: Oracle DB12.0.1+, MySQL, MariaDB</li>
-<li>Character set: UTF-8</li>
-<li>Allocated DB space: 1GB + up to 150 MB/annualy/user</li>
+<li>Installation package content<ul>
+<li><strong>excalibur.sh</strong> - installation and control script</li>
+<li><strong>excalibur-stack.yml</strong> - Excalibur Server service definiton</li>
+<li><strong>excalibur-stack-ha.yml</strong> - HA extra stack configuration</li>
+<li><strong>excalibur-stack-logging.yml</strong> - Syslog/Siem logging extra options</li>
+<li><strong>config/</strong> - directory with application configurations/customizations</li>
 </ul>
 </li>
-<li>Create 2 schemes (for instance EXCALIBUR and EXCALIBUR_APP).</li>
-<li>Assign rights for schema no.1 (EXCALIBUR) that it can create tables, procedures.</li>
-<li>Create tables according to the supplied schema, make insert default rows and assign rights for schema no.2 (EXCALIBUR_APP).</li>
-<li>Assign rights for schema no.2  (EXCALIBUR_APP).</li>
-<li>Set synonyms in schema no.2 (EXCALIBUR_APP) according delivered file.</li>
+</ul>
+<h4 id="installation-steps-single-node-variant"><strong>Installation steps - Single node variant</strong><a class="headerlink" href="#installation-steps-single-node-variant" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Generate application certificates and create local Docker swarm:
+    <div class="highlight"><pre><span></span><code>./excalibur.sh install -o
+</code></pre></div></li>
+<li>Update tls certs. <em>(recomended)</em></li>
+<li>Deploy (updated) stack configuration into local Docker Swarm:
+    <div class="highlight"><pre><span></span><code>./excalibur.sh update -l
+</code></pre></div></li>
+</ul>
+<h4 id="installation-steps-ha-variant"><strong>Installation steps - HA variant</strong><a class="headerlink" href="#installation-steps-ha-variant" title="Permanent link">&para;</a></h4>
+<ul>
+<li>
+<p><strong>ha1</strong> - <em>primary node</em></p>
+<ul>
+<li>Generate application certificates and create Docker swarm:
+   <div class="highlight"><pre><span></span><code>./excalibur.sh install -sor primary
+</code></pre></div></li>
 </ul>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
-<p>Customize the procedure when using different database users (eg installation and application).</p>
+<p>During installation you must provide ip address of ha1 node!<br />
+Script generates swarm join token for installation on other HA nodes.</p>
 </div>
+<ul>
+<li>
+<p>Update tls certs. <em>(recomended)</em></p>
+</li>
+<li>
+<p>Deploy (updated) stack configuration into Docker Swarm:
+   <div class="highlight"><pre><span></span><code>./excalibur.sh update -lsr
+</code></pre></div></p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>ha2</strong> - <em>secondary node</em></p>
+<ul>
+<li>Join node into already created swarm as secondary role:
+  <div class="highlight"><pre><span></span><code>./excalibur.sh install -sr secondary
+</code></pre></div></li>
+</ul>
+<div class="admonition note">
+<p>During installation you must provide ip address of ha1 (primary) node and swarm join token!</p>
+</div>
+</li>
+<li>
+<p><strong>ha3</strong> - <em>arbiter node</em></p>
+<ul>
+<li>Join node into already created swarm as arbiter role:
+  <div class="highlight"><pre><span></span><code>./excalibur.sh install -sr arbiter
+</code></pre></div></li>
+</ul>
+<div class="admonition note">
+<p>During installation you must provide ip address of ha1 (primary) node and swarm join token!</p>
+</div>
+</li>
+<li>
+<p><strong>Enable MariaDB replication</strong></p>
+<ul>
+<li><strong>ha2</strong> - <em>secondary node</em>
+  <div class="highlight"><pre><span></span><code>./excalibur.sh ha db -D
+./excalibur.sh ha db -C
+./excalibur.sh ha db -A
+</code></pre></div></li>
+<li><strong>ha1</strong> - <em>primary node</em>
+  <div class="highlight"><pre><span></span><code> ./excalibur.sh ha db -e
+</code></pre></div></li>
+<li><strong>Check replication status</strong><br />
+  <div class="highlight"><pre><span></span><code><span class="c1"># show master status</span>
+./excalibur.sh ha db -m
+
+<span class="c1"># show secondary status</span>
+./excalibur.sh ha db -s
+</code></pre></div></li>
+</ul>
+</li>
+<li>
+<p><strong>Enable MongoDB replication</strong>
+    <div class="highlight"><pre><span></span><code>./excalibur.sh ha mongo -r
+</code></pre></div></p>
+<ul>
+<li><strong>Check replication status</strong> .
+  <div class="highlight"><pre><span></span><code>./excalibur.sh ha mongo -s
+</code></pre></div></li>
+</ul>
+</li>
+</ul>
+<h4 id="additional-configuration-options"><strong>Additional configuration options</strong><a class="headerlink" href="#additional-configuration-options" title="Permanent link">&para;</a></h4>
+<p>If Docker operates behind proxy update docker service file located at <code>/lib/systemd/system/docker.service</code> and restart docker service.
+<div class="highlight"><pre><span></span><code>[Service]
+  Environment=&quot;HTTPS_PROXY=https://proxy.example.com:443/&quot;
+  Environment=&quot;NO_PROXY=docker-registry.local&quot;
+  .
+  .
+  .
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>systemctl restart docker.service
+</code></pre></div></p>
+<p>Optional logging - rsyslogd configuration
+<div class="highlight"><pre><span></span><code>cat <span class="s">&lt;&lt; EOF &gt; /etc/rsyslog.d/excalibur-logger.conf</span>
+<span class="s"># provides UDP syslog reception</span>
+<span class="s">module(load=&quot;imudp&quot;)</span>
+<span class="s">input(type=&quot;imudp&quot; port=&quot;514&quot;)</span>
+
+<span class="s"># provides TCP syslog reception</span>
+<span class="s">module(load=&quot;imtcp&quot;)</span>
+<span class="s">input(type=&quot;imtcp&quot; port=&quot;514&quot;)</span>
+
+<span class="s">if( re_match( $syslogtag, &#39;excalibur-(proxy|db-primary|db-secondary|mongodb-primary|mongodb-secondary|mongodb-arbiter)&#39;) ) then {</span>
+<span class="s">  # write to file</span>
+<span class="s">  action(type=&quot;omfile&quot; file=&quot;/var/log/excalibur-system.log&quot;)</span>
+<span class="s">  stop</span>
+<span class="s">}</span>
+
+<span class="s">if( $syslogtag startsWith &#39;excalibur&#39;) then {</span>
+<span class="s">  # write to file</span>
+<span class="s">  action(type=&quot;omfile&quot; file=&quot;/var/log/excalibur.log&quot;)</span>
+<span class="s">  stop</span>
+<span class="s">}</span>
+<span class="s">EOF</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>systemctl restart rsylog.service
+</code></pre></div></p>
+<p>To store Recordings on custom host location please update volume section in <code>excalibur-stack.yml</code> file.
+<div class="highlight"><pre><span></span><code>volumes:
+  exc-mongodb-data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /my-custom-location
+</code></pre></div></p>
+<h3 id="server-maintenance">Server maintenance<a class="headerlink" href="#server-maintenance" title="Permanent link">&para;</a></h3>
+<details class="example" open="open"><summary>Useful commands</summary><p><div class="highlight"><pre><span></span><code><span class="c1"># Services status</span>
+./excalibur.sh ha services -s
+</code></pre></div>
+ <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to primary node.</span>
+./excalibur.sh ha services -P
+</code></pre></div>
+ <div class="highlight"><pre><span></span><code><span class="c1"># Moving all application releated services to secondary node.</span>
+./excalibur.sh ha services -S
+</code></pre></div></p>
+</details>
 <h3 id="facade-installation">Facade installation<a class="headerlink" href="#facade-installation" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Requirements:<ul>
@@ -732,25 +965,6 @@
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. </p>
-</div>
-<h3 id="server-installation">Server installation<a class="headerlink" href="#server-installation" title="Permanent link">&para;</a></h3>
-<ul>
-<li>Requirements:<ul>
-<li>CPU cores: 8</li>
-<li>RAM (min.): 8GB</li>
-<li>Disc space (min.): 100GB</li>
-<li>OS: Ubuntu 18.06, RHEL 7.x</li>
-<li>System toolse: sudo, logrotate, cron, firewall, ntpd</li>
-</ul>
-</li>
-<li>Copy the installation package to the server an unpackage it.</li>
-<li>Check configuration file (config.json).</li>
-<li>Launch installation script (install.sh).</li>
-<li>Post-configure installation (/opt/excalibur/config/excalibur.json) and change the https certificates for Dashboard*.</li>
-</ul>
-<div class="admonition note">
-<p class="admonition-title">Note<p>Before starting the installation, it is critical to have a ready and active database environment!</p>
-</p>
 </div>
 <h3 id="administrator-registration-dashboard">Administrator registration - Dashboard<a class="headerlink" href="#administrator-registration-dashboard" title="Permanent link">&para;</a></h3>
 <ul>
