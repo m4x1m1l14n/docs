@@ -16,28 +16,222 @@
 
 **SERVER** ( *excalibur\_server\_\<version\>.zip* ) - provides a persistent network and storage central point as well as a web management interface - Dashboard.
 
-**DATABASE** ( *excalibur\_install\_\<version\>.sql* )
+-   #### Installation with two phases
+    -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
+
+    ``` bash
+    ./excalibur.sh install -o -r primary
+    ```
+
+    -  After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.
+
+    ``` bash
+    ./excalibur.sh update -r
+    ```
 
 **FACADE** ( *excalibur\_activedirectory\_facade\_\<version\>.msi* ) - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).
 
 **CLIENT** ( *excalibur\_client\_\<version\>.msi* ) - any endpoint that requires a user to log in or authorize using their token.
 
 **TOKEN** ( *PlayStore: Excalibur, AppStore: Excalibur* ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.
+ 
+### Server installation
 
-### Database installation
+Requirements:
+<div align="center">
+  <table>
+    <tr>
+			<th></th>
+			<th>primary, secondary</th>
+			<th>arbiter</th>
+		</tr>
+		<tr align="center">
+			<td align="left">CPU cores</td>
+			<td>8</td>
+			<td>2</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM (min.)</td>
+			<td>8GB</td>
+			<td>4GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>100GB</td>
+			<td>20GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Docker</td>
+			<td colspan="2">>= 20.10.x</td>
+		</tr>
+  </table>
+</div>
 
--   Requirements:
-    -   Database system: Oracle DB12.0.1+, MySQL, MariaDB
-    -   Character set: UTF-8
-    -   Allocated DB space: 1GB + up to 150 MB/annualy/user
--   Create 2 schemes (for instance EXCALIBUR and EXCALIBUR\_APP).
--   Assign rights for schema no.1 (EXCALIBUR) that it can create tables, procedures.
--   Create tables according to the supplied schema, make insert default rows and assign rights for schema no.2 (EXCALIBUR\_APP).
--   Assign rights for schema no.2  (EXCALIBUR\_APP).
--   Set synonyms in schema no.2 (EXCALIBUR\_APP) according delivered file.
+!!! note ""
+    For Single node variant use `primary` configuration.
 
-!!! Note
-    Customize the procedure when using different database users (eg installation and application).
+!!! important  
+    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
+
+Copy the installation package to the server and unpackage it.  
+
+-   Installation package content
+    -  **excalibur.sh** - installation and control script
+    -  **excalibur-stack.yml** - Excalibur Server service definiton
+    -  **excalibur-stack-ha.yml** - HA extra stack configuration
+    -  **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
+    -  **config/** - directory with application configurations/customizations
+
+#### **Installation steps - Single node variant**
+
+-   Generate application certificates and create local Docker swarm:
+    ``` bash
+    ./excalibur.sh install -o
+    ```
+-   Update tls certs. *(recomended)*
+-   Deploy (updated) stack configuration into local Docker Swarm:
+    ``` bash
+    ./excalibur.sh update -l
+    ```
+
+#### **Installation steps - HA variant**
+
+-   **ha1** - _primary node_
+    -  Generate application certificates and create Docker swarm:
+       ``` bash
+       ./excalibur.sh install -sor primary
+       ```
+    !!! note
+        During installation you must provide ip address of ha1 node!  
+        Script generates swarm join token for installation on other HA nodes.
+
+    -  Update tls certs. *(recomended)*
+
+    -  Deploy (updated) stack configuration into Docker Swarm:
+       ``` bash
+       ./excalibur.sh update -lsr
+       ```
+
+-   **ha2** - _secondary node_
+    - Join node into already created swarm as secondary role:
+      ``` bash
+      ./excalibur.sh install -sr secondary
+      ```
+    !!! note ""
+        During installation you must provide ip address of ha1 (primary) node and swarm join token!
+
+-   **ha3** - _arbiter node_
+    - Join node into already created swarm as arbiter role:
+      ``` bash
+      ./excalibur.sh install -sr arbiter
+      ```
+     
+    !!! note ""
+        During installation you must provide ip address of ha1 (primary) node and swarm join token!
+
+-   **Enable MariaDB replication**
+    - **ha2** - _secondary node_
+      ```
+      ./excalibur.sh ha db -D
+      ./excalibur.sh ha db -C
+      ./excalibur.sh ha db -A
+      ```
+    - **ha1** - _primary node_
+      ```
+       ./excalibur.sh ha db -e
+      ```
+    - **Check replication status**  
+      ``` bash
+      # show master status
+      ./excalibur.sh ha db -m
+
+      # show secondary status
+      ./excalibur.sh ha db -s
+      ```
+
+-   **Enable MongoDB replication**
+    ```
+    ./excalibur.sh ha mongo -r
+    ```
+    - **Check replication status** .
+      ```
+      ./excalibur.sh ha mongo -s
+      ```
+
+#### **Additional configuration options**
+
+If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service` and restart docker service.
+```
+[Service]
+  Environment="HTTPS_PROXY=https://proxy.example.com:443/"
+  Environment="NO_PROXY=docker-registry.local"
+  .
+  .
+  .
+```
+``` bash
+systemctl restart docker.service
+```
+
+Optional logging - rsyslogd configuration
+``` bash
+cat << EOF > /etc/rsyslog.d/excalibur-logger.conf
+# provides UDP syslog reception
+module(load="imudp")
+input(type="imudp" port="514")
+
+# provides TCP syslog reception
+module(load="imtcp")
+input(type="imtcp" port="514")
+
+if( re_match( $syslogtag, 'excalibur-(proxy|db-primary|db-secondary|mongodb-primary|mongodb-secondary|mongodb-arbiter)') ) then {
+  # write to file
+  action(type="omfile" file="/var/log/excalibur-system.log")
+  stop
+}
+
+if( $syslogtag startsWith 'excalibur') then {
+  # write to file
+  action(type="omfile" file="/var/log/excalibur.log")
+  stop
+}
+EOF
+```
+```
+systemctl restart rsylog.service
+```
+
+To store Recordings on custom host location please update volume section in ```excalibur-stack.yml``` file.
+```
+volumes:
+  exc-mongodb-data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: /my-custom-location
+```
+
+### Server maintenance
+
+???+ example "Useful commands"  
+     ``` bash
+     # Services status
+     ./excalibur.sh ha services -s
+     ```
+     ``` bash
+     # Moving all application releated services to primary node.
+     ./excalibur.sh ha services -P
+     ```
+     ``` bash
+     # Moving all application releated services to secondary node.
+     ./excalibur.sh ha services -S
+     ```
+
 
 ### Facade installation
 
@@ -56,22 +250,6 @@ Installation under gMSA account:
 
 !!! note
     Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
-
-### Server installation
-
--   Requirements:
-    -   CPU cores: 8
-    -   RAM (min.): 8GB
-    -   Disc space (min.): 100GB
-    -   OS: Ubuntu 18.06, RHEL 7.x
-    -   System toolse: sudo, logrotate, cron, firewall, ntpd
--   Copy the installation package to the server an unpackage it.
--   Check configuration file (config.json).
--   Launch installation script (install.sh).
--   Post-configure installation (/opt/excalibur/config/excalibur.json) and change the https certificates for Dashboard\*.
-
-!!! Note
-        Before starting the installation, it is critical to have a ready and active database environment!
 
 ### Administrator registration - Dashboard
 
