@@ -4,7 +4,7 @@
 
 ## Installation summary
 
-### Architecture of system and content of installation deployment
+### High level architecture of system
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -14,26 +14,20 @@
       </div>
 </p>
 
-**SERVER** ( *excalibur\_server\_\<version\>.zip* ) - provides a persistent network and storage central point as well as a web management interface - Dashboard.
+### Content of installation deployment
 
--   #### Installation with two phases
-    -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
+- :package: Blabla.zip
+	- :file_folder: **SERVER** - provides a persistent network and storage central point as well as a web management interface - Dashboard.
+		- :package: *excalibur\_server\_\<version\>.zip*
 
-    ``` bash
-    ./excalibur.sh install -o -r primary
-    ```
+	- :file_folder: **FACADE** - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).
+		- :package: *excalibur\_activedirectory\_facade\_\<version\>.msi*
 
-    -  After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.
+	- :file_folder: **CLIENT** - any endpoint that requires a user to log in or authorize using their token.
+		- :package: *excalibur\_client\_\<version\>.msi* 
 
-    ``` bash
-    ./excalibur.sh update -r
-    ```
-
-**FACADE** ( *excalibur\_activedirectory\_facade\_\<version\>.msi* ) - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).
-
-**CLIENT** ( *excalibur\_client\_\<version\>.msi* ) - any endpoint that requires a user to log in or authorize using their token.
-
-**TOKEN** ( *PlayStore: Excalibur, AppStore: Excalibur* ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.
+!!! note
+	**TOKEN** ( *PlayStore: Excalibur, AppStore: Excalibur* ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.
  
 ### Server installation
 
@@ -72,12 +66,12 @@ Requirements:
 </div>
 
 !!! note ""
-    For Single node variant use `primary` configuration.
+    For Single node variant uses `primary` configuration.
 
-!!! important  
+!!! important
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
-Copy the installation package to the server and unpackage it.  
+Copy the installation package to the server and unpackage it.
 
 -   Installation package content
     -  **excalibur.sh** - installation and control script
@@ -86,81 +80,155 @@ Copy the installation package to the server and unpackage it.
     -  **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
     -  **config/** - directory with application configurations/customizations
 
+#### Installation with two phases
+-  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
+
+	``` bash
+	./excalibur.sh install -o -r primary
+	```
+
+-  After that phase there is a space for (TLS) certification fine-tuning. You can  swap temporary/self-signed one's (automatically generated during first phase) with ones issued by real CA. To completely finish installation run main scrip again but now with update action.
+
+	``` bash
+	./excalibur.sh update -r
+	```
+
 #### **Installation steps - Single node variant**
 
--   Generate application certificates and create local Docker swarm:
-    ``` bash
-    ./excalibur.sh install -o
-    ```
--   Update tls certs. *(recomended)*
--   Deploy (updated) stack configuration into local Docker Swarm:
-    ``` bash
-    ./excalibur.sh update -l
-    ```
+Predpokladame ze mate pripraveny a rozbaleny instalacny balicek na ceste blabla a v terminaly sa nachadzate na workingdir.
+
+1. Generate application certificates and create local Docker swarm:
+
+	``` bash
+	./excalibur.sh install -o
+	```
+
+2. Update TLS/SSL (Dashboard) certificate and private key. *(recomended)*
+
+	``` bash
+	cp new_dashboard.crt ./certs/dashboard.crt
+	cp new_dashboard.key ./certs/dashboard.key
+	```
+
+	!!! note
+		krok sa da preskocit a spravit neskor, odkaz na administratorsku prirucku a tam na prislusnu sekciu
+
+3. Adjust main (server) configuration. *(optional)*
+
+	``` bash
+	vim ./config/excalibur.json
+	```
+
+	!!! note
+		popis configuracnych opsnov bude v administratorskej prirucke
+
+4. Deploy (updated) stack configuration into local Docker Swarm:
+
+	``` bash
+	./excalibur.sh update -l
+	```
+
+5. Check system status
+
+	``` bash
+	./excalibur.sh status
+	```
 
 #### **Installation steps - HA variant**
 
--   **ha1** - _primary node_
-    -  Generate application certificates and create Docker swarm:
-       ``` bash
-       ./excalibur.sh install -sor primary
-       ```
-    !!! note
-        During installation you must provide ip address of ha1 node!  
-        Script generates swarm join token for installation on other HA nodes.
+1. System installation steps on primary node - **ha1**
 
-    -  Update tls certs. *(recomended)*
+	1. Generate application certificates and create Docker swarm:
 
-    -  Deploy (updated) stack configuration into Docker Swarm:
-       ``` bash
-       ./excalibur.sh update -lsr
-       ```
+		``` bash
+		./excalibur.sh install -sor primary
+		```
 
--   **ha2** - _secondary node_
-    - Join node into already created swarm as secondary role:
-      ``` bash
-      ./excalibur.sh install -sr secondary
-      ```
-    !!! note ""
-        During installation you must provide ip address of ha1 (primary) node and swarm join token!
+		!!! note 
+			During installation you must provide ip address of ha1 node!
+			Script generates swarm join token for installation on other HA nodes.
 
--   **ha3** - _arbiter node_
-    - Join node into already created swarm as arbiter role:
-      ``` bash
-      ./excalibur.sh install -sr arbiter
-      ```
-     
-    !!! note ""
-        During installation you must provide ip address of ha1 (primary) node and swarm join token!
+	2. Update tls certs. *(recomended)*
 
--   **Enable MariaDB replication**
-    - **ha2** - _secondary node_
-      ```
-      ./excalibur.sh ha db -D
-      ./excalibur.sh ha db -C
-      ./excalibur.sh ha db -A
-      ```
-    - **ha1** - _primary node_
-      ```
-       ./excalibur.sh ha db -e
-      ```
-    - **Check replication status**  
-      ``` bash
-      # show master status
-      ./excalibur.sh ha db -m
+	3. Deploy (updated) stack configuration into Docker Swarm:
 
-      # show secondary status
-      ./excalibur.sh ha db -s
-      ```
+		``` bash
+		./excalibur.sh update -lsr
+		```
 
--   **Enable MongoDB replication**
-    ```
-    ./excalibur.sh ha mongo -r
-    ```
-    - **Check replication status** .
-      ```
-      ./excalibur.sh ha mongo -s
-      ```
+2. System installation steps on secondary node - **ha2**
+
+	1. Join node into already created swarm as secondary role:
+
+		``` bash
+		./excalibur.sh install -sr secondary
+		```
+
+		!!! note ""
+			During installation you must provide ip address of ha1 (primary) node and swarm join token!
+
+3. System installation steps on arbiter node - **ha3**
+
+	1. Join node into already created swarm as arbiter role:
+
+		``` bash
+		./excalibur.sh install -sr arbiter
+		```
+
+		!!! note ""
+			During installation you must provide ip address of ha1 (primary) node and swarm join token!
+
+4. Database replication steps on secondary node - **ha2**
+
+	1. Dump database from primary node
+
+		``` bash
+		./excalibur.sh ha db -D
+		```
+
+	2. Clear excalibur database on secondary node
+
+		``` bash
+		./excalibur.sh ha db -C
+		```
+
+	3. Apply database dump from primary node
+
+		``` bash
+		./excalibur.sh ha db -A
+		```
+
+5. Database replication steps on primary node - **ha1**
+
+	1. Enable database master-master replication
+
+		``` bash
+		./excalibur.sh ha db -e
+		```
+
+	- Check MariaDB replication status
+
+		``` bash
+		# show master status
+		./excalibur.sh ha db -m
+
+		# show secondary status
+		./excalibur.sh ha db -s
+		```
+
+6. Recordings storage replication steps on primary node - **ha1**
+
+	1. Enable recordings storage master-master replication
+
+		``` bash
+		./excalibur.sh ha mongo -r
+		```
+
+	- Check MongoDB replication status
+
+		``` bash
+		./excalibur.sh ha mongo -s
+		```
 
 #### **Additional configuration options**
 
@@ -173,6 +241,7 @@ If Docker operates behind proxy update docker service file located at `/lib/syst
   .
   .
 ```
+
 ``` bash
 systemctl restart docker.service
 ```
@@ -215,23 +284,6 @@ volumes:
       o: bind
       device: /my-custom-location
 ```
-
-### Server maintenance
-
-???+ example "Useful commands"  
-     ``` bash
-     # Services status
-     ./excalibur.sh ha services -s
-     ```
-     ``` bash
-     # Moving all application releated services to primary node.
-     ./excalibur.sh ha services -P
-     ```
-     ``` bash
-     # Moving all application releated services to secondary node.
-     ./excalibur.sh ha services -S
-     ```
-
 
 ### Facade installation
 
