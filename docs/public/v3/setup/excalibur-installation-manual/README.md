@@ -14,24 +14,30 @@
       </div>
 </p>
 
-### Content of installation deployment
+### Type of installation deployment
 
-- :package: Blabla.zip
-	- :file_folder: **SERVER** - provides a persistent network and storage central point as well as a web management interface - Dashboard.
-		- :package: *excalibur\_server\_\<version\>.zip*
+#### Single-node deployment
+#### High Availability deployment
 
-	- :file_folder: **FACADE** - integrated component to Active Directory (AD) and runs as system service via Directory Replication Service (DRS).
-		- :package: *excalibur\_activedirectory\_facade\_\<version\>.msi*
+### Content of installation deployment package
 
-	- :file_folder: **CLIENT** - any endpoint that requires a user to log in or authorize using their token.
-		- :package: *excalibur\_client\_\<version\>.msi* 
+- :package: excalibur-<customer\>-<version\>.zip
 
-!!! note
-	**TOKEN** ( *PlayStore: Excalibur, AppStore: Excalibur* ) - Excalibur mobile application, which is mainly used for user interaction - factor verification, session display, etc.
- 
-### Server installation
+	- :file_folder: **Server** - installation files for Excalibur Server component 
 
-Requirements:
+		- [directory content](#installation-package-content)
+
+	- :file_folder: **Facade** - installation binaries for Excalibur Facade component
+
+		- :package: *excalibur-ad-facade-<version\>-<x86|x64\>-<customer\>-<type\>.msi*
+
+	- :file_folder: **Client** - installation binaries for Excalibur Client component
+
+		- :package: *excalibur-client-<version\>-<x86|x64\>-<customer\>-<type\>.msi*
+
+### Excalibur Server installation
+
+#### Requirements
 <div align="center">
   <table>
     <tr>
@@ -71,14 +77,12 @@ Requirements:
 !!! important
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
-Copy the installation package to the server and unpackage it.
-
--   Installation package content
-    -  **excalibur.sh** - installation and control script
-    -  **excalibur-stack.yml** - Excalibur Server service definiton
-    -  **excalibur-stack-ha.yml** - HA extra stack configuration
-    -  **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
-    -  **config/** - directory with application configurations/customizations
+#### Installation package content
+- **excalibur.sh** - installation and control script
+- **excalibur-stack.yml** - Excalibur Server service definition
+- **excalibur-stack-ha.yml** - HA extra stack configuration
+- **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
+- **config/** - directory with application configuration/customization
 
 #### Installation with two phases
 -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
@@ -95,7 +99,7 @@ Copy the installation package to the server and unpackage it.
 
 #### **Installation steps - Single node variant**
 
-Predpokladame ze mate pripraveny a rozbaleny instalacny balicek na ceste blabla a v terminaly sa nachadzate na workingdir.
+Copy the installation package to the server and unpackage it. Precondition for all installation steps are, that your working directory/path is set to directory where you unpack deployment package. 
 
 1. Generate application certificates and create local Docker swarm:
 
@@ -285,7 +289,7 @@ volumes:
       device: /my-custom-location
 ```
 
-### Facade installation
+### Excalibur Facade component installation
 
 -   Requirements:
     -   OS: Microsoft Windows Server 2008 R2 alebo novší
@@ -313,7 +317,7 @@ Installation under gMSA account:
 !!! Note
         The registered administrator is automatically the Excalibur system administrator with the highest rights in the Dashboard console.
 
-### Endpoint clients installation
+### Excalibur Client component installation
 
 -   Requirements:
     -   OS: Windows 7 Service Pack 1 (SP1) and higher
