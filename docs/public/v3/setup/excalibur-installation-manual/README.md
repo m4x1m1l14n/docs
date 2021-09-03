@@ -4,18 +4,15 @@
 
 ## Installation summary
 
-Info about ... [Deployment documentation](../excalibur-deployment-documentation)
+You can find general information, technical description and deployment considerations about Excalibur components in [deployment documentation](../excalibur-deployment-documentation).
 
 High level steps:
 
-- Required:
-	- Excalibur Server installation
-	- Excalibur Facade installation 
-	- Admin registration
-
-- Optional:
-	- Excalibur Client(s) registration
-	- Excalibur TRESK installation
+1. Excalibur Server installation *(required)*
+2. Excalibur Facade installation  *(required)*
+3. Admin registration *(required)*
+4. Excalibur Client(s) registration *(optional)*
+5. Excalibur TRESK installation *(optional)*
 
 ### Content of deployment package
 
@@ -33,12 +30,38 @@ High level steps:
 		
 ## Excalibur Server installation
 
-Type of installation deployment:
-
-- Single-node deployment
-- High Availability deployment
-
 ### Requirements
+- Single-node deployment - bla bla bla
+<div align="center">
+  <table>
+    <tr>
+			<th></th>
+			<th>primary</th>
+		</tr>
+		<tr align="center">
+			<td align="left">CPU cores</td>
+			<td>8</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM (min.)</td>
+			<td>8GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>100GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Docker</td>
+			<td colspan="2">>= 20.10.x</td>
+		</tr>
+  </table>
+</div>
+
+- High Availability deployment - bla bla bla
 <div align="center">
   <table>
     <tr>
@@ -71,12 +94,6 @@ Type of installation deployment:
 		</tr>
   </table>
 </div>
-
-!!! note ""
-    For Single node variant uses `primary` configuration.
-
-!!! important
-    Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
 ### Installation package content
 - :open_file_folder: **config/** - directory with application configuration/customization
@@ -266,13 +283,13 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 1. [Excalibur Facade component installation](#excalibur-facade-component-installation)
 
 2. Very first administrator registration
-	-   Load the Excalibur Dashboard on the browser
-	-   Fill Active Directory username and administrator password to the shown registration form
-	-   Install the mobile app to the administrator's phone [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md).
-	-   Scan the schown registration QR from the Excalibur Dasboard screen and finish the registration
+	1. Load the Excalibur Dashboard on the browser
+	1. Fill Active Directory username and administrator password to the shown registration form
+	1. Install the mobile app to the administrator's phone [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md).
+	1. Scan the schown registration QR from the Excalibur Dasboard screen and finish the registration
 
-		!!! Warning
-				The registered administrator is automatically the Excalibur system administrator with the highest rights in the Dashboard console.
+	!!! Warning
+		The registered administrator is automatically the Excalibur system administrator with the highest rights in the Dashboard console.
 				
 3. [Excalibur Client component installation](#excalibur-client-component-installation)
 
@@ -365,6 +382,15 @@ Installation under gMSA account:
 ### Automated installation:
 
 -   There is also a fully autonomous installer that can be deployed using automated tools.
+
+## Excalibur TRESK component installation
+
+### TRESK-VM
+- requirements
+
+### Installation steps
+1. step 1
+2. step 2
 
 ## Further materials
 
