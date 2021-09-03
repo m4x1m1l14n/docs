@@ -19,21 +19,19 @@
 #### Single-node deployment
 #### High Availability deployment
 
-### Content of installation deployment package
+### Content of deployment package
 
 - :package: excalibur-<customer\>-<version\>.zip
 
-	- :file_folder: **Server** - installation files for Excalibur Server component 
-
-		- [directory content](#installation-package-content)
+	- :file_folder: **Server** - [installation files](#installation-package-content) for Excalibur Server component 
 
 	- :file_folder: **Facade** - installation binaries for Excalibur Facade component
-
-		- :package: *excalibur-ad-facade-<version\>-<x86|x64\>-<customer\>-<type\>.msi*
+		- :package: *excalibur-ad-facade-<version\>-x86-<customer\>-<type\>.msi*
+		- :package: *excalibur-ad-facade-<version\>-x64-<customer\>-<type\>.msi*
 
 	- :file_folder: **Client** - installation binaries for Excalibur Client component
-
-		- :package: *excalibur-client-<version\>-<x86|x64\>-<customer\>-<type\>.msi*
+		- :package: *excalibur-client-<version\>-x86-<customer\>-<type\>.msi*
+		- :package: *excalibur-client-<version\>-x64-<customer\>-<type\>.msi*
 
 ### Excalibur Server installation
 
@@ -78,11 +76,25 @@
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
 #### Installation package content
-- **excalibur.sh** - installation and control script
-- **excalibur-stack.yml** - Excalibur Server service definition
-- **excalibur-stack-ha.yml** - HA extra stack configuration
-- **excalibur-stack-logging.yml** - Syslog/Siem logging extra options
-- **config/** - directory with application configuration/customization
+- :open_file_folder: **config/** - directory with application configuration/customization
+	- :open_file_folder: **certificates**
+		- :file_folder: **push** - push messages certificates/keys
+		- :file_folder: **ssl** - placeholder directory for TLS certificates
+		- :file_folder: **xclbr** - certificates for Excalibur components
+	- :file_folder: **conf.d** - granulated main configuration *(optional)*
+	- :page_facing_up: **excalibur.json** - server`s main configuration file
+	- :page_facing_up: **logger.json** - server`s logger configuration file
+	- :page_facing_up: **mongodb.json** - storage service configuration
+	- :page_facing_up: **db_root_password** - root/failover password for database(s)
+	- :page_facing_up: **logo.png** - company logo
+	- :page_facing_up: **push.yml** - push messages (gorush) configuration file
+- :gear: **excalibur.sh** - main installation and maintenance script
+- :page_facing_up: **excalibur-stack.yml** - Excalibur Server service definition
+- :page_facing_up: **excalibur-stack-ha.yml** - HA extra stack configuration *(HA variant)*
+- :page_facing_up: **excalibur-stack-logging.yml** - Syslog/Siem logging extra options *(optional)*
+
+!!! important
+	Do not remove **config/** directory or any **.yml** file during or after installation process. Those files are crucial for correct startup and running of Excalibur Server services.
 
 #### Installation with two phases
 -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
@@ -106,6 +118,9 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	``` bash
 	./excalibur.sh install -o
 	```
+	
+	!!! note
+		After this step, **certs/** directory is created which contains all certificates and cryptography files.
 
 2. Update TLS/SSL (Dashboard) certificate and private key. *(recomended)*
 
@@ -115,7 +130,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	```
 
 	!!! note
-		krok sa da preskocit a spravit neskor, odkaz na administratorsku prirucku a tam na prislusnu sekciu
+		This step is optional but highly recommended. If you decide to do it later, than follow appropriate steps from Administration manual.
 
 3. Adjust main (server) configuration. *(optional)*
 
@@ -124,7 +139,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	```
 
 	!!! note
-		popis configuracnych opsnov bude v administratorskej prirucke
+		You can find full description of configuration options in Administration manual. 
 
 4. Deploy (updated) stack configuration into local Docker Swarm:
 
@@ -234,6 +249,21 @@ Copy the installation package to the server and unpackage it. Precondition for a
 		./excalibur.sh ha mongo -s
 		```
 
+#### **Post-installation steps**
+
+1. [Excalibur Facade component installation](#excalibur-facade-component-installation)
+
+2. Very first administrator registration
+	-   Load the Excalibur Dashboard on the browser
+	-   Fill Active Directory username and administrator password to the shown registration form
+	-   Install the mobile app to the administrator's phone [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md).
+	-   Scan the schown registration QR from the Excalibur Dasboard screen and finish the registration
+
+		!!! Warning
+				The registered administrator is automatically the Excalibur system administrator with the highest rights in the Dashboard console.
+				
+3. [Excalibur Client component installation](#excalibur-client-component-installation)
+
 #### **Additional configuration options**
 
 If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service` and restart docker service.
@@ -320,16 +350,6 @@ Installation under gMSA account:
 
 !!! note
     Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
-
-### Administrator registration - Dashboard
-
--   Load the Excalibur Dashboard on the browser.
--   Fill Active Directory username and administrator password to the shown registration form
--   Install the mobile app to the administrator's phone [Excalibur User Manual](../../getting-started/excalibur-user-manual/README.md).
--   Scan the schown registration QR from the Excalibur Dasboard screen and finish the registration
-
-!!! Note
-        The registered administrator is automatically the Excalibur system administrator with the highest rights in the Dashboard console.
 
 ### Excalibur Client component installation
 
