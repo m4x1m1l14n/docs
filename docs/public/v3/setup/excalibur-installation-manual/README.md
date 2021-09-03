@@ -39,7 +39,7 @@
 <div align="center">
   <table>
     <tr>
-			<th></th>
+		<th></th>
 			<th>primary, secondary</th>
 			<th>arbiter</th>
 		</tr>
@@ -326,11 +326,23 @@ volumes:
   <table>
 	      	<tr>
 			<th></th>
-			<th>client</th>
+			<th>facade</th>
 		</tr>
 		<tr align="center">
 			<td align="left">OS</td>
 			<td>Microsoft Windows Server 2008 R2 and higher</td>
+		</tr>
+	  	<tr align="center">
+			<td align="left">CPU</td>
+			<td>2 GHz or faster</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM<td>
+			<td>2 GB or greater</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>5MB + <b><i>*log files</i></b></td>
 		</tr>
 		<tr align="center">
 			<td align="left">Services</td>
@@ -338,6 +350,8 @@ volumes:
 		</tr>
   </table>
 </div>
+
+***\*log files - depends on usage & debug level***
 
 Installation under gMSA account:
 
