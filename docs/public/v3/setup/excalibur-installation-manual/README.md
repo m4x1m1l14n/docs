@@ -65,7 +65,7 @@ High level steps:
 <div align="center">
   <table>
     <tr>
-			<th></th>
+		<th></th>
 			<th>primary, secondary</th>
 			<th>arbiter</th>
 		</tr>
@@ -94,6 +94,7 @@ High level steps:
 		</tr>
   </table>
 </div>
+
 
 ### Installation package content
 - :open_file_folder: **config/** - directory with application configuration/customization
@@ -350,9 +351,37 @@ volumes:
 
 ## Excalibur Facade component installation
 
--   Requirements:
-    -   OS: Microsoft Windows Server 2008 R2 alebo novší
-    -   gMSA, alebo ADDC
+#### Requirements
+<div align="center">
+  <table>
+	      	<tr>
+			<th></th>
+			<th>facade</th>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td>Microsoft Windows Server 2008 R2 and higher</td>
+		</tr>
+	  	<tr align="center">
+			<td align="left">CPU</td>
+			<td>2 GHz or faster</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM</td>
+			<td>2 GB or greater</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>5MB + <b><i>*log files</i></b></td>
+		</tr>
+		<tr align="center">
+			<td align="left">Services</td>
+			<td colspan="2">gMSA or ADDC</td>
+		</tr>
+  </table>
+</div>
+
+***\*log files - depends on usage & debug level***
 
 Installation under gMSA account:
 
@@ -368,13 +397,35 @@ Installation under gMSA account:
 
 ## Excalibur Client component installation
 
--   Requirements:
-    -   OS: Windows 7 Service Pack 1 (SP1) and higher
-    -   RAM: min 1GB for 32bit version, 2GB for 64bit version
-    -   HDD: 20MB disc space + log files (depends on usage & debug level)
-    -   Internet Explorer 9 and higher
+#### Requirements
+<div align="center">
+  <table>
+	      	<tr>
+			<th></th>
+			<th>client</th>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td>Windows 7 Service Pack 1 (SP1) and higher</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM (min.)</td>
+			<td>1GB for 32bit version, 2GB for 64bit version</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space</td>
+			<td>20MB + <b><i>*log files</i></b></td>
+		</tr>
+		<tr align="center">
+			<td align="left">Software</td>
+			<td colspan="2">Internet Explorer 9 and higher</td>
+		</tr>
+  </table>
+</div>
 
-#### Manual installation:
+***\*log files - depends on usage & debug level***
+
+#### Manual installation:
 
 -   Run the supplied msi client installation package and follow the instructions of the installation program. 
 -   After successful installation, the client is ready for subsequent login (Lock/Logout of the computer is needed).
