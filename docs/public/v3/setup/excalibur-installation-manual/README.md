@@ -70,7 +70,7 @@
 </div>
 
 !!! note ""
-    For Single node variant uses `primary` configuration.
+    For Single node variant use `primary` configuration.
 
 !!! important
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
@@ -337,7 +337,7 @@ volumes:
 			<td>2 GHz or faster</td>
 		</tr>
 		<tr align="center">
-			<td align="left">RAM<td>
+			<td align="left">RAM</td>
 			<td>2 GB or greater</td>
 		</tr>
 		<tr align="center">
