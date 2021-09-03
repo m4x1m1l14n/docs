@@ -6,7 +6,7 @@
 
 You can find general information, technical description and deployment considerations about Excalibur components in [deployment documentation](../excalibur-deployment-documentation).
 
-High level steps:
+Excalibur Enterprise installation process:
 
 1. Excalibur Server installation *(required)*
 2. Excalibur Facade installation  *(required)*
@@ -21,7 +21,6 @@ High level steps:
 	- :file_folder: **Server** - [installation files](#installation-package-content) for Excalibur Server component 
 
 	- :file_folder: **Facade** - installation binaries for Excalibur Facade component
-		- :package: *excalibur-ad-facade-<version\>-x86-<customer\>-<type\>.msi*
 		- :package: *excalibur-ad-facade-<version\>-x64-<customer\>-<type\>.msi*
 
 	- :file_folder: **Client** - installation binaries for Excalibur Client component
@@ -31,7 +30,7 @@ High level steps:
 ## Excalibur Server installation
 
 ### Requirements
-- Single-node deployment - bla bla bla
+- Single-node deployment - consists of one node with full service stack.
 <div align="center">
   <table>
     <tr>
@@ -61,7 +60,7 @@ High level steps:
   </table>
 </div>
 
-- High Availability deployment - bla bla bla
+- High Availability deployment - consists of a cluster of at least 3 nodes. Where a pair of nodes (primary, secondary) take over the role of execution and control nodes, the other node (arbiter) is used only for the management of the swarm services.
 <div align="center">
   <table>
     <tr>
@@ -130,7 +129,7 @@ High level steps:
 	./excalibur.sh update -r
 	```
 
-### **Installation steps - Single node variant**
+### Installation steps - Single node variant
 
 Copy the installation package to the server and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
@@ -176,7 +175,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	
 6. Follow server`s [post installation steps](#post-installation-steps)
 
-### **Installation steps - HA variant**
+### Installation steps - HA variant
 
 Copy the installation package to **all** nodes on **same** path and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
@@ -192,7 +191,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 			During installation you must provide ip address of ha1 node!
 			Script generates swarm join token for installation on other HA nodes.
 
-	2. Update tls certs. *(recomended)*
+	2. Update TLS certs. *(recomended)*
 
 		!!! note
 			This step is optional but highly recommended. If you decide to do it later, than follow appropriate steps from Administration manual.
@@ -211,7 +210,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		./excalibur.sh install -sr secondary
 		```
 
-		!!! note ""
+		!!! note
 			During installation you must provide ip address of ha1 (primary) node and swarm join token!
 
 3. System installation steps on arbiter node - **ha3**
@@ -222,7 +221,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		./excalibur.sh install -sr arbiter
 		```
 
-		!!! note ""
+		!!! note
 			During installation you must provide ip address of ha1 (primary) node and swarm join token!
 
 4. Database replication steps on secondary node - **ha2**
@@ -279,7 +278,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 
 7. Follow server`s [post installation steps](#post-installation-steps)
 
-### **Post-installation steps**
+### Post-installation steps
 
 1. [Excalibur Facade component installation](#excalibur-facade-component-installation)
 
@@ -294,7 +293,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 				
 3. [Excalibur Client component installation](#excalibur-client-component-installation)
 
-### **Additional configuration options**
+### Additional configuration options
 
 If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service` and restart docker service.
 ```
@@ -351,70 +350,75 @@ volumes:
 
 ## Excalibur Facade component installation
 
-#### Requirements
+### Requirements
 <div align="center">
   <table>
-	      	<tr>
+		<tr>
 			<th></th>
-			<th>facade</th>
+			<th>Excalibur Facade</th>
 		</tr>
 		<tr align="center">
 			<td align="left">OS</td>
 			<td>Microsoft Windows Server 2008 R2 and higher</td>
 		</tr>
-	  	<tr align="center">
-			<td align="left">CPU</td>
-			<td>2 GHz or faster</td>
+		<tr align="center">
+			<td align="left">CPU (min.)</td>
+			<td>2 GHz</td>
 		</tr>
 		<tr align="center">
-			<td align="left">RAM</td>
-			<td>2 GB or greater</td>
+			<td align="left">RAM (min.)</td>
+			<td>2 GB</td>
 		</tr>
 		<tr align="center">
 			<td align="left">Disc space (min.)</td>
-			<td>5MB + <b><i>*log files</i></b></td>
+			<td>5 MB</td>
 		</tr>
 		<tr align="center">
 			<td align="left">Services</td>
-			<td colspan="2">gMSA or ADDC</td>
+			<td>gMSA or ADDC</td>
 		</tr>
   </table>
 </div>
 
-***\*log files - depends on usage & debug level***
+!!! note
+	Used disk space depends on Excalibur Facade usage and debug level.
 
-Installation under gMSA account:
+### Installation steps (gMSA account)
 
--   Install gMSA to the computer, which is domain controller.
--   Install AD modul for Windows PowerShell.
--   Create a gMSA account on AD.
--   Assign the appropriate rights to the created account [Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md).
--   Configure created account to the target computer (AD).
--   Install delivered installation package to the AD domain controller.
+1.  Install gMSA to the computer, which is domain controller.
+2.  Install AD modul for Windows PowerShell.
+3.  Create a gMSA account on AD.
+4.  Assign the appropriate rights to the created account [Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md).
+5.  Configure created account to the target computer (AD).
+6.  Install delivered installation package to the AD domain controller.
 
 !!! note
     Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
 
 ## Excalibur Client component installation
 
-#### Requirements
+### Requirements
 <div align="center">
   <table>
-	      	<tr>
+		<tr>
 			<th></th>
-			<th>client</th>
+			<th>x86</th>
+			<th>x64</th>
 		</tr>
 		<tr align="center">
-			<td align="left">OS</td>
-			<td>Windows 7 Service Pack 1 (SP1) and higher</td>
+			<td align="left">OS (min.)</td>
+			<td>Windows 7 (SP1) x86</td>
+			<td>Windows 7 (SP1) x64</td>
 		</tr>
 		<tr align="center">
 			<td align="left">RAM (min.)</td>
-			<td>1GB for 32bit version, 2GB for 64bit version</td>
+			<td>1 GB</td>
+			<td>2 GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space</td>
-			<td>20MB + <b><i>*log files</i></b></td>
+			<td align="left">Disc space (min.)</td>
+			<td>20 MB</td>
+			<td>20 MB</td>
 		</tr>
 		<tr align="center">
 			<td align="left">Software</td>
@@ -423,25 +427,59 @@ Installation under gMSA account:
   </table>
 </div>
 
-***\*log files - depends on usage & debug level***
+!!! note
+	Used disk space depends on Excalibur Client usage and debug level.
 
-#### Manual installation:
+### Installation steps
 
--   Run the supplied msi client installation package and follow the instructions of the installation program. 
--   After successful installation, the client is ready for subsequent login (Lock/Logout of the computer is needed).
+1. Run the supplied [msi](#content-of-deployment-package) installation package
+2. Follow the instructions of the installation program
+3. Start using Excalibur Client after logout current session.
 
-### Automated installation:
+!!! note
+	After successful installation it is recommended to perform [online login](../../getting-started/excalibur-user-manual/#online-login) to test Excalibur Client functionality and to generate offline tokens for future [OTP logins](../../getting-started/excalibur-user-manual/#otp-login)
 
--   There is also a fully autonomous installer that can be deployed using automated tools.
+!!! important
+	Excalibur Client can be fully installed using automated tools.
 
 ## Excalibur TRESK component installation
 
-### TRESK-VM
-- requirements
+### Overview
+
+### Requirements
+<div align="center">
+  <table>
+		<tr>
+			<th></th>
+			<th>Excalibur TRESK-VM</th>
+		</tr>
+		<tr align="center">
+			<td align="left">OS</td>
+			<td>Ubuntu</td>
+		</tr>
+		<tr align="center">
+			<td align="left">CPU (min.)</td>
+			<td>2 GHz</td>
+		</tr>
+		<tr align="center">
+			<td align="left">RAM (min.)</td>
+			<td>2 GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Disc space (min.)</td>
+			<td>10 GB</td>
+		</tr>
+		<tr align="center">
+			<td align="left">Services</td>
+			<td>Docker</td>
+		</tr>
+  </table>
+</div>
 
 ### Installation steps
-1. step 1
-2. step 2
+1. Generate run script
+2. Execute run script on TRESK-VM
+3. ...
 
 ## Further materials
 
