@@ -4,24 +4,22 @@
 
 ## Installation summary
 
-### High level architecture of system
+Info about ... [Deployment documentation](../excalibur-deployment-documentation)
 
-<p>
-  <div class="lightgallery" style="text-align:center;" >
-      <a href="images/image1.png">
-      <img alt="!Description" src="images/image1.png" width="75%"/>
-    </a>
-      </div>
-</p>
+High level steps:
 
-### Type of installation deployment
+- Required:
+	- Excalibur Server installation
+	- Excalibur Facade installation 
+	- Admin registration
 
-#### Single-node deployment
-#### High Availability deployment
+- Optional:
+	- Excalibur Client(s) registration
+	- Excalibur TRESK installation
 
 ### Content of deployment package
 
-- :package: excalibur-<customer\>-<version\>.zip
+- :package: **excalibur-<customer\>-<version\>.zip***
 
 	- :file_folder: **Server** - [installation files](#installation-package-content) for Excalibur Server component 
 
@@ -32,10 +30,15 @@
 	- :file_folder: **Client** - installation binaries for Excalibur Client component
 		- :package: *excalibur-client-<version\>-x86-<customer\>-<type\>.msi*
 		- :package: *excalibur-client-<version\>-x64-<customer\>-<type\>.msi*
+		
+## Excalibur Server installation
 
-### Excalibur Server installation
+Type of installation deployment:
 
-#### Requirements
+- Single-node deployment
+- High Availability deployment
+
+### Requirements
 <div align="center">
   <table>
     <tr>
@@ -75,7 +78,7 @@
 !!! important
     Installation of fully functional Excalibur Server without cooperation with Excalibur or its implementation partners is almost impossible. Please contact developers or partners to plan and support installation process.
 
-#### Installation package content
+### Installation package content
 - :open_file_folder: **config/** - directory with application configuration/customization
 	- :open_file_folder: **certificates**
 		- :file_folder: **push** - push messages certificates/keys
@@ -96,7 +99,7 @@
 !!! important
 	Do not remove **config/** directory or any **.yml** file during or after installation process. Those files are crucial for correct startup and running of Excalibur Server services.
 
-#### Installation with two phases
+### Installation with two phases
 -  First phase (-o) consist of Docker swarm initialization and appropriate certificate generation, but no docker deploy is done.
 
 	``` bash
@@ -109,9 +112,9 @@
 	./excalibur.sh update -r
 	```
 
-#### **Installation steps - Single node variant**
+### **Installation steps - Single node variant**
 
-Copy the installation package to the server and unpackage it. Precondition for all installation steps are, that your working directory/path is set to directory where you unpack deployment package. 
+Copy the installation package to the server and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
 1. Generate application certificates and create local Docker swarm:
 
@@ -130,7 +133,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	```
 
 	!!! note
-		This step is optional but highly recommended. If you decide to do it later, than follow appropriate steps from Administration manual.
+		This step is optional but highly recommended. If you decide to do it later, than follow appropriate steps from [Administration manual](../excalibur-administrator-manual).
 
 3. Adjust main (server) configuration. *(optional)*
 
@@ -139,7 +142,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	```
 
 	!!! note
-		You can find full description of configuration options in Administration manual. 
+		You can find full description of configuration options in [Administration manual](../excalibur-administrator-manual). 
 
 4. Deploy (updated) stack configuration into local Docker Swarm:
 
@@ -152,8 +155,12 @@ Copy the installation package to the server and unpackage it. Precondition for a
 	``` bash
 	./excalibur.sh status
 	```
+	
+6. Follow server`s [post installation steps](#post-installation-steps)
 
-#### **Installation steps - HA variant**
+### **Installation steps - HA variant**
+
+Copy the installation package to **all** nodes on **same** path and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
 1. System installation steps on primary node - **ha1**
 
@@ -168,6 +175,9 @@ Copy the installation package to the server and unpackage it. Precondition for a
 			Script generates swarm join token for installation on other HA nodes.
 
 	2. Update tls certs. *(recomended)*
+
+		!!! note
+			This step is optional but highly recommended. If you decide to do it later, than follow appropriate steps from Administration manual.
 
 	3. Deploy (updated) stack configuration into Docker Swarm:
 
@@ -249,7 +259,9 @@ Copy the installation package to the server and unpackage it. Precondition for a
 		./excalibur.sh ha mongo -s
 		```
 
-#### **Post-installation steps**
+7. Follow server`s [post installation steps](#post-installation-steps)
+
+### **Post-installation steps**
 
 1. [Excalibur Facade component installation](#excalibur-facade-component-installation)
 
@@ -264,7 +276,7 @@ Copy the installation package to the server and unpackage it. Precondition for a
 				
 3. [Excalibur Client component installation](#excalibur-client-component-installation)
 
-#### **Additional configuration options**
+### **Additional configuration options**
 
 If Docker operates behind proxy update docker service file located at `/lib/systemd/system/docker.service` and restart docker service.
 ```
@@ -319,7 +331,7 @@ volumes:
       device: /my-custom-location
 ```
 
-### Excalibur Facade component installation
+## Excalibur Facade component installation
 
 -   Requirements:
     -   OS: Microsoft Windows Server 2008 R2 alebo novší
@@ -337,7 +349,7 @@ Installation under gMSA account:
 !!! note
     Installation via Active Directory Domain Controller (ADDC) is recommended, as this simplifies the installation and subsequent updates of the component. 
 
-### Excalibur Client component installation
+## Excalibur Client component installation
 
 -   Requirements:
     -   OS: Windows 7 Service Pack 1 (SP1) and higher
@@ -350,7 +362,7 @@ Installation under gMSA account:
 -   Run the supplied msi client installation package and follow the instructions of the installation program. 
 -   After successful installation, the client is ready for subsequent login (Lock/Logout of the computer is needed).
 
-#### Automated installation:
+### Automated installation:
 
 -   There is also a fully autonomous installer that can be deployed using automated tools.
 
