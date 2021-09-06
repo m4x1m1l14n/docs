@@ -363,7 +363,7 @@ At this moment, when installation was successful, Excalibur AD Facade is install
 </p> 
 
 ##  How to uninstall Excalibur AD Facade
-To uninstall Excalibur AD Facade is no special step. Go to Apps / Programs in your system and uninstall facade by clicking on it and confirm uninstall.
+To uninstall Excalibur AD Facade there is no special step needed. Go to Apps / Programs in your system and uninstall facade by clicking on it and confirm uninstall.
 
 <p>
   <div class="lightgallery" style="text-align:center;">
