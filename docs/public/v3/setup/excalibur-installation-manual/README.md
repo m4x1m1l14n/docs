@@ -436,12 +436,15 @@ volumes:
 !!! note
 	Used disk space depends on Excalibur Facade usage and debug level.
 
+!!! important
+	For further information please see the detailed documentation [AD Facade Manual](../../setup/excalibur-ad-facade-manual/README.md).
+
 ### Installation steps (gMSA account)
 
 1.  Install gMSA to the computer, which is domain controller.
 2.  Install AD modul for Windows PowerShell.
 3.  Create a gMSA account on AD.
-4.  Assign the appropriate rights to the created account [Excalibur AD Facade manual](../../setup/excalibur-ad-facade-manual/README.md).
+4.  Assign the appropriate rights to the created account [AD Facade Manual](../../setup/excalibur-ad-facade-manual/README.md).
 5.  Configure created account to the target computer (AD).
 6.  Install delivered installation package to the AD domain controller.
 
@@ -482,6 +485,9 @@ volumes:
 
 !!! note
 	Used disk space depends on Excalibur Client usage and debug level.
+
+!!! important
+	For further information please see the detailed documentation [Client Manual](../../setup/excalibur-client-manual/README.md).
 
 ### Installation steps
 
