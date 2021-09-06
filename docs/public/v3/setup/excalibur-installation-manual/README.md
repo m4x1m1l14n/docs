@@ -394,7 +394,7 @@ volumes:
 
 ### Uninstall - manual cleanup (In case of automatic uninstall failure)
 
-1. Uninstall steps is same for all nodes
+- Uninstall steps are same for all nodes and instalation types
 
 	1. Leave Docker Swarm:
 
