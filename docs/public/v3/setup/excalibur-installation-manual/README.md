@@ -401,6 +401,25 @@ volumes:
 		!!! note 
 			In case of failure
 
+### Uninstall - manual cleanup (In case of automatic uninstall failure)
+
+1. Uninstall steps is same for all nodes
+
+	1. Leave Docker Swarm:
+
+		``` bash
+		docker swarm leave --force
+		```
+
+	2. Clean all volumes, containers, images and networks
+
+		``` bash
+		docker system prune --all --volumes --force
+		```
+		
+	3. Remove remaining persistent storage data or instalation specific files manually from the host file system
+
+
 ## Excalibur Facade component installation
 
 ### Requirements
