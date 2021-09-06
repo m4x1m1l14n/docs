@@ -376,9 +376,6 @@ volumes:
 		./excalibur.sh uninstall
 		```
 
-		!!! note 
-			In case of failure
-
 2. Uninstall steps on primary node - **node \#2**
 
 	1. Uninstall application files on secondary node and leave Docker Swarm:
@@ -387,9 +384,6 @@ volumes:
 		./excalibur.sh uninstall
 		```
 
-		!!! note 
-			In case of failure
-
 3. Uninstall steps on primary node - **node \#1**
 
 	1. Uninstall application files on primary node, remove application stack and leave Docker Swarm:
@@ -397,9 +391,6 @@ volumes:
 		``` bash
 		./excalibur.sh uninstall
 		```
-
-		!!! note 
-			In case of failure
 
 ### Uninstall - manual cleanup (In case of automatic uninstall failure)
 
