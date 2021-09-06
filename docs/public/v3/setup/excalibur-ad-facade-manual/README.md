@@ -362,6 +362,17 @@ At this moment, when installation was successful, Excalibur AD Facade is install
      </div>
 </p> 
 
+##  How to uninstall Excalibur AD Facade
+To uninstall Excalibur AD Facade is no special step. Go to Apps / Programs in your system and uninstall facade by clicking on it and confirm uninstall.
+
+<p>
+  <div class="lightgallery" style="text-align:center;">
+      <a href="images/image8.png">
+      <img alt="!Description" src="images/image36.png" />
+    </a>
+    </div>
+</p>
+
 ### Facade runs but doesn’t connect 
 
 Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. To resolve this problem, reboot the facade.

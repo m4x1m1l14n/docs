@@ -6,7 +6,7 @@ This section contains documents that describes setting up Excalibur's features.
 
 **AD Facade Manual** provides guide to install facade on Windows Server machine.
 
-**Client Installation Manual** provides guide to install Excalibur Client on computer as well as how to disable Windows Hello.
+**Client Manual** provides guide to install Excalibur Client on computer as well as how to disable Windows Hello.
 
 **Roles Description** describes roles in Excalibur as well as a guide hov to set roles.
 
