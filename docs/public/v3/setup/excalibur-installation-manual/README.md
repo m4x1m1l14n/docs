@@ -10,7 +10,7 @@ Excalibur Enterprise installation process:
 
 1. Excalibur Server installation *(required)*
 2. Excalibur Facade installation  *(required)*
-3. Admin registration *(required)*
+3. Excalibur Dashboard administrator registration *(required)*
 4. Excalibur Client(s) registration *(optional)*
 5. Excalibur TRESK installation *(optional)*
 
@@ -129,7 +129,7 @@ Excalibur Enterprise installation process:
 	./excalibur.sh update -r
 	```
 
-### Installation steps - Single node variant
+### Installation steps - single node variant
 
 Copy the installation package to the server and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
@@ -177,9 +177,17 @@ Copy the installation package to the server and unpackage it. Precondition for a
 
 ### Installation steps - HA variant
 
+<p>
+  <div class="lightgallery" style="text-align:center;">
+    <a href="../excalibur-deployment-documentation/images/image2.png">
+      <img alt="!Description" src="../excalibur-deployment-documentation/images/image2.png" />
+    </a>
+  </div>
+</p>
+
 Copy the installation package to **all** nodes on **same** path and unpackage it. Precondition for all installation steps is that your working directory/path is set to directory where you unpack deployment package. 
 
-1. System installation steps on primary node - **ha1**
+1. System installation steps on primary node - **node \#1**
 
 	1. Generate application certificates and create Docker swarm:
 
@@ -188,7 +196,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		```
 
 		!!! note 
-			During installation you must provide ip address of ha1 node!
+			During installation you must provide ip address of node \#1 node!
 			Script generates swarm join token for installation on other HA nodes.
 
 	2. Update TLS certs. *(recomended)*
@@ -202,7 +210,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		./excalibur.sh update -lsr
 		```
 
-2. System installation steps on secondary node - **ha2**
+2. System installation steps on secondary node - **node \#2**
 
 	1. Join node into already created swarm as secondary role:
 
@@ -211,9 +219,9 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		```
 
 		!!! note
-			During installation you must provide ip address of ha1 (primary) node and swarm join token!
+			During installation you must provide ip address of node \#1 (primary) node and swarm join token!
 
-3. System installation steps on arbiter node - **ha3**
+3. System installation steps on arbiter node - **node \#3**
 
 	1. Join node into already created swarm as arbiter role:
 
@@ -222,9 +230,9 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		```
 
 		!!! note
-			During installation you must provide ip address of ha1 (primary) node and swarm join token!
+			During installation you must provide ip address of node \#1 (primary) node and swarm join token!
 
-4. Database replication steps on secondary node - **ha2**
+4. Database replication steps on secondary node - **node \#2**
 
 	1. Dump database from primary node
 
@@ -244,7 +252,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		./excalibur.sh ha db -A
 		```
 
-5. Database replication steps on primary node - **ha1**
+5. Database replication steps on primary node - **node \#1**
 
 	1. Enable database master-master replication
 
@@ -262,7 +270,7 @@ Copy the installation package to **all** nodes on **same** path and unpackage it
 		./excalibur.sh ha db -s
 		```
 
-6. Recordings storage replication steps on primary node - **ha1**
+6. Recordings storage replication steps on primary node - **node \#1**
 
 	1. Enable recordings storage master-master replication
 
@@ -347,6 +355,51 @@ volumes:
       o: bind
       device: /my-custom-location
 ```
+
+## Excalibur Server uninstall
+
+### Uninstall - single node variant
+
+1. Uninstall application files, remove application stack and leave Docker Swarm:
+
+	``` bash
+	./excalibur.sh uninstall
+	```
+
+### Uninstall - HA variant
+
+1. Uninstall steps on primary node - **node \#3**
+
+	1. Uninstall application files on arbiter node and leave Docker Swarm:
+
+		``` bash
+		./excalibur.sh uninstall
+		```
+
+		!!! note 
+			In case of failure
+
+2. Uninstall steps on primary node - **node \#2**
+
+	1. Uninstall application files on secondary node and leave Docker Swarm:
+
+		``` bash
+		./excalibur.sh uninstall
+		```
+
+		!!! note 
+			In case of failure
+
+3. Uninstall steps on primary node - **node \#1**
+
+	1. Uninstall application files on primary node, remove application stack and leave Docker Swarm:
+
+		``` bash
+		./excalibur.sh uninstall
+		```
+
+		!!! note 
+			In case of failure
 
 ## Excalibur Facade component installation
 
