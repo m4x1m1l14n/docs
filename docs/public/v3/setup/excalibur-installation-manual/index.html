@@ -682,6 +682,13 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#uninstall-manual-cleanup-in-case-of-automatic-uninstall-failure" class="md-nav__link">
+    Uninstall - manual cleanup (In case of automatic uninstall failure)
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1199,10 +1206,6 @@ Script generates swarm join token for installation on other HA nodes.</p>
 <p>Uninstall application files on arbiter node and leave Docker Swarm:</p>
 <div class="highlight"><pre><span></span><code>./excalibur.sh uninstall
 </code></pre></div>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>In case of failure</p>
-</div>
 </li>
 </ol>
 </li>
@@ -1213,10 +1216,6 @@ Script generates swarm join token for installation on other HA nodes.</p>
 <p>Uninstall application files on secondary node and leave Docker Swarm:</p>
 <div class="highlight"><pre><span></span><code>./excalibur.sh uninstall
 </code></pre></div>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>In case of failure</p>
-</div>
 </li>
 </ol>
 </li>
@@ -1227,14 +1226,31 @@ Script generates swarm join token for installation on other HA nodes.</p>
 <p>Uninstall application files on primary node, remove application stack and leave Docker Swarm:</p>
 <div class="highlight"><pre><span></span><code>./excalibur.sh uninstall
 </code></pre></div>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>In case of failure</p>
-</div>
 </li>
 </ol>
 </li>
 </ol>
+<h3 id="uninstall-manual-cleanup-in-case-of-automatic-uninstall-failure">Uninstall - manual cleanup (In case of automatic uninstall failure)<a class="headerlink" href="#uninstall-manual-cleanup-in-case-of-automatic-uninstall-failure" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Uninstall steps are same for all nodes and instalation types</p>
+<ol>
+<li>
+<p>Leave Docker Swarm:</p>
+<div class="highlight"><pre><span></span><code>docker swarm leave --force
+</code></pre></div>
+</li>
+<li>
+<p>Clean all volumes, containers, images and networks</p>
+<div class="highlight"><pre><span></span><code>docker system prune --all --volumes --force
+</code></pre></div>
+</li>
+<li>
+<p>Remove remaining persistent storage data or instalation specific files manually from the host file system</p>
+</li>
+</ol>
+</li>
+</ul>
 <h2 id="excalibur-facade-component-installation">Excalibur Facade component installation<a class="headerlink" href="#excalibur-facade-component-installation" title="Permanent link">&para;</a></h2>
 <h3 id="requirements_1">Requirements<a class="headerlink" href="#requirements_1" title="Permanent link">&para;</a></h3>
 <div align="center">
