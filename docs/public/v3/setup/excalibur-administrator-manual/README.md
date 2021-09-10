@@ -298,7 +298,7 @@ Excalibur uses its own solution for application logging which allows to generate
 #### Log format
 Each record contains the following fields which are separated with configurable separator (generally ‘|’).
 
-TIMESTAMP | HOSTNAME APP[PROCESS]: EXC-LEVEL | EXC-USER | EXC-ACTION | EXC-SERVICE | EXC-SOURCE | EXC-MESSAGE
+TIMESTAMP HOSTNAME APP[PROCESS]: EXC-LEVEL | EXC-USER | EXC-ACTION | EXC-SERVICE | EXC-SOURCE | EXC-MESSAGE
 
 -  TIMESTAMP - YYYY-MM-DDThh:mm:ss.fff-Z (2020-04-30T20:49:01.768-02:00)
 -  HOSTNAME - node host name
