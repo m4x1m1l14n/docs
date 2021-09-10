@@ -293,12 +293,25 @@ The status of individual clients can also be monitored in the Dashboard administ
 
 In addition to the standard application logging, in the case of the Excalibur Enterprise system there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. Logs from the Token can be sent to vendor to analyze the causes of previously undetected bugs and deficiencies.
 
-#### Application logs
+Excalibur uses its own solution for application logging which allows to generate logs from all components in a uniform way. Format of logs as well as their final destination (file, stream, stdout …) is fully configurable. We can transform and stream logs to various destination systems, e.g. Syslog, Splunk, Elasticsearch, Datadog and many more. 
 
-**Excalibur Server** - Excalibur Server - by default it writes its log records to two basic files. Their configuration can be found in `/opt/excalibur/config/logger.json` under the *filte* r-> *level attribute*.
+#### Log format
+Each record contains the following fields which are separated with configurable separator (generally ‘|’).
 
--   :file_folder: `/var/log/excalibur/notice.log` - high level logs of all actions.
--   :file_folder: `/var/log/excalibur/error.log` - error logs for log level 0 to 4.
+TIMESTAMP | HOSTNAME APP[PROCESS]: EXC-LEVEL | EXC-USER | EXC-ACTION | EXC-SERVICE | EXC-SOURCE | EXC-MESSAGE
+
+-  TIMESTAMP - YYYY-MM-DDThh:mm:ss.fff-Z (2020-04-30T20:49:01.768-02:00)
+-  HOSTNAME - node host name
+-  APP - application
+-  PROCESS - process id 
+-  EXC-LEVEL - text representation of excalibur log level (see. Log levels)
+-  EXC-USER - excalibur user identification
+-  EXC-ACTION - text representation of excalibur action
+   -  authentication, authorization, registration, verification, show password ...
+-  EXC-SERVICE - text representation of excalibur microservice component
+   -  token, client, ca, database, pam, router, repository ...
+-  EXC-SOURCE - origin of log record in following format filename:line:column
+-  EXC-MESSAGE - combined log varargs into single line string
 
 Description of log levels:
 
@@ -314,8 +327,24 @@ Description of log levels:
 8 devel       // development messages
 ```
 
+Depending on the available context during record creation it is not possible to fill some fields therefore they are replaced with “?”.
+
+#### Application logs
+
+**Excalibur Server** - Excalibur Server - by default it writes its log records to two basic files. Their configuration can be found in `/opt/excalibur/config/logger.json` under the *filte* r-> *level attribute*.
+
+-   :file_folder: `/var/log/excalibur/notice.log` - high level logs of all actions.
+-   :file_folder: `/var/log/excalibur/error.log` - error logs for log level 0 to 4.
+
 !!! warning
     **A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full!**
+
+#### Log Example
+```
+Sep  9 11:40:02 localhost excalibur-pam[1544]: debug | Refresh | Tresk | ? | Refresh tresk data failed -- ENOENT: no such file or directory, open '/opt/excalibur/pam/treskvm.json'
+
+Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delete by expiration | ? | Delete by expiration 1631180510 of collection PAM_TEXT_RECORDINGS
+```
 
 **Excalibur Facade** - application logs from the facade run are continuously stored in the `c: \ Program Files \ Excalibur Enterprise AD Facade \ logs` folder. If the facade is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the *Overview* section in the *Server* tab.
 
