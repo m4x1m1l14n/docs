@@ -196,6 +196,7 @@ Stop by SCM*:
 
 ## Procedures for determining the status of the application
 
+
 ### Excalibur Server
 
 The current status of the Excalibur Server can be obtained in several ways. The most relevant way is to get the status **directly on the server** where it is installed. Status information is also propagated to other system components, but may be distorted, e.g. due to a loss of connection to the server.
@@ -235,7 +236,7 @@ Excalibur cumulative memory usage is 11.6 percent
   </div>
 </p>
 
-#### Excalibur Facade
+### Excalibur Facade
 
 The current status of Excalibur Facade can be obtained in several ways. The most relevant way is to get the status **directly to the Active Directory Domain Controller (ADDC)** where it is installed. Status information is also propagated to other system components, but may be distorted, e.g. due to a loss of connection to the server.
 
@@ -270,7 +271,7 @@ WAIT_HINT          : 0x0
   </div>
 </p>
 
-#### Excalibur Client
+### Excalibur Client
 
 From the point of view of the operating system, Excalibur Client is a standard system service, the current status of which can be obtained either by using the system Task Manager or by entering a query on the Service Control Manager.:
 
@@ -289,64 +290,80 @@ WAIT_HINT          : 0x0
 
 The status of individual clients can also be monitored in the Dashboard administration console in the *Computers* section. However, these statuses are updated continuously, and in the event of a connection failure, the information may be temporarily out of date.
 
-### Logging
+## Logging
 
-In addition to the standard application logging, in the case of the Excalibur Enterprise system there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. Logs from the Token can be sent to vendor to analyze the causes of previously undetected bugs and deficiencies.
+### Application logs
 
-Excalibur uses its own solution for application logging which allows to generate logs from all components in a uniform way. Format of logs as well as their final destination (file, stream, stdout …) is fully configurable. We can transform and stream logs to various destination systems, e.g. Syslog, Splunk, Elasticsearch, Datadog and many more. 
+#### Excalibur Server
 
-#### Log format
-Each record contains the following fields which are separated with configurable separator (generally ‘|’).
+Excalibur Server (and all of it\`s internal components) by default writes all runtime log records on standard output and those logs are processed with [Docker logging drivers](https://docs.docker.com/config/containers/logging/configure/). Based on [deployment logging configuration](), runtime logs can be redirected to local syslog server and by default stored into following files to further processing (eg. SIEM agents):
 
-TIMESTAMP HOSTNAME APP[PROCESS]: EXC-LEVEL | EXC-USER | EXC-ACTION | EXC-SERVICE | EXC-SOURCE | EXC-MESSAGE
+- :file_folder: `/var/log/excalibur.log` - logs which origin are Excalibur\`s application services.
+- :file_folder: `/var/log/excalibur-system.log` - logs which origin are Excalibur\`s system services.
 
--  TIMESTAMP - YYYY-MM-DDThh:mm:ss.fff-Z (2020-04-30T20:49:01.768-02:00)
--  HOSTNAME - node host name
--  APP - application
--  PROCESS - process id 
--  EXC-LEVEL - text representation of excalibur log level (see. Log levels)
--  EXC-USER - excalibur user identification
--  EXC-ACTION - text representation of excalibur action
-   -  authentication, authorization, registration, verification, show password ...
--  EXC-SERVICE - text representation of excalibur microservice component
-   -  token, client, ca, database, pam, router, repository ...
--  EXC-SOURCE - origin of log record in following format filename:line:column
--  EXC-MESSAGE - combined log varargs into single line string
+In addition to the standard runtime logging there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. More information about Excalibur Logger and flow logs can be found in [Excalibur Logger documentation]().
 
-Description of log levels:
+##### Log format
 
-```
-0 emergency   // system is unusable
-1 alert       // action must be taken immediately
-2 critical    // critical conditions
-3 error       // error conditions
-4 warning     // warning conditions
-5 notice      // normal but significant condition
-6 info        // informational messages
-7 debug       // debug-level messages
-8 devel       // development messages
-```
+Server runtime application log records in general has following format:
 
-Depending on the available context during record creation it is not possible to fill some fields therefore they are replaced with “?”.
+	SYSLOG-HEADER: SYSLOG-MSG
 
-#### Application logs
+- **SYSLOG-HEADER** - header defined by local syslog server.
 
-**Excalibur Server** - Excalibur Server - by default it writes its log records to two basic files. Their configuration can be found in `/opt/excalibur/config/logger.json` under the *filte* r-> *level attribute*.
+		TIMESTAMP HOSTNAME APP[PROCESS]
 
--   :file_folder: `/var/log/excalibur/notice.log` - high level logs of all actions.
--   :file_folder: `/var/log/excalibur/error.log` - error logs for log level 0 to 4.
+	- TIMESTAMP - local timestamp format (eg. 2020-04-30T20:49:01.768-02:00)
+	- HOSTNAME - node host name
+	- APP - application name
+	- PROCESS - application process ID
+
+	!!! note
+		Header format may vary, depending on local syslog server configuration.
+
+- **SYSLOG-MSG** - each record contains the following (standardized) fields which are separated with separator ‘|’.
+
+		EXC-LEVEL | EXC-SUBSYSTEM | EXC-ACTION | EXC-ENTITY | EXC-MESSAGE
+
+	- EXC-LEVEL - text representation of Excalibur log level (see. [Log levels](#log-levels))
+	- EXC-SUBSYSTEM - text representation of Excalibur`s subsystem or module
+	- EXC-ACTION - text representation of action within subsystem or module
+	- EXC-ENTITY - action entity (user, client, component...) identification
+	- EXC-MESSAGE - combined log varargs into single line message string
+
+    !!! note
+		Depending on the available context during log record creation it is sometimes not possible to fill all fields therefore they are replaced with “?”.
+
+##### Log levels
+
+- **emergency** - system is unusable
+- **alert** - action must be taken immediately
+- **critical** - critical conditions
+- **error** - error conditions
+- **warning** - warning conditions
+- **notice** - normal but significant condition
+- **info** - informational messages
+- **debug** - debug-level messages
+- **devel** - development messages
 
 !!! warning
-    **A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full!**
+    A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full!
 
-#### Log Example
-```
-Sep  9 11:40:02 localhost excalibur-pam[1544]: debug | Refresh | Tresk | ? | Refresh tresk data failed -- ENOENT: no such file or directory, open '/opt/excalibur/pam/treskvm.json'
+##### Log examples
 
-Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delete by expiration | ? | Delete by expiration 1631180510 of collection PAM_TEXT_RECORDINGS
-```
+	Sep  9 11:40:02 localhost excalibur-pam[1544]: debug | Refresh | Tresk | ? | Refresh tresk data failed -- ENOENT: no such file or directory, open '/opt/excalibur/pam/treskvm.json'
+	Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delete by expiration | ? | Delete by expiration 1631180510 of collection PAM_TEXT_RECORDINGS
+	
+##### Logging configuration
 
-**Excalibur Facade** - application logs from the facade run are continuously stored in the `c: \ Program Files \ Excalibur Enterprise AD Facade \ logs` folder. If the facade is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the *Overview* section in the *Server* tab.
+Their configuration can be found in `/opt/excalibur/config/logger.json` under the *filte* r-> *level attribute*.
+- v dashboarde
+- odkaza na dokumentaciu
+- zmena sa prejavuje hned
+
+#### Excalibur Facade
+
+Logs from the Excalibur Facade run are continuously stored in the `c:\Program Files\Excalibur Enterprise AD Facade\logs` folder. If the facade is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the *Overview* section in the *Server* tab.
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -356,7 +373,9 @@ Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delet
   </div>
 </p>
 
-**Excalibur Client** - application logs from the client run are continuously stored in the `c: \ Program Files \ Excalibur Enterprise \ logs` folder. If a specific client is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the Computers section in detail for a specific client.
+#### Excalibur Client
+
+Logs from the Excalibur client run are continuously stored in the `c:\Program Files\Excalibur Enterprise\logs` folder. If a specific client is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the Computers section in detail for a specific client.
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -368,13 +387,11 @@ Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delet
 
 The client code also includes the Excalibur Logger client, which collects and then sends flow logs for individual performed actions during the application run.
 
-**Excalibur Token** - part of the token code is the Excalibur Logger client, which collects and then sends flow logs for individual performed actions during the running of the mobile application. By default, sending of logs is disabled. User can enable it in application settings.
+#### Excalibur Token
 
-#### System logs
+Part of the token code is the Excalibur Logger client, which collects and then sends flow logs for individual performed actions during the running of the mobile application.
 
-None of the components of the Excalibur Enterprise system generate log entries into standard system logs. In case of component crash, it is possible to find a mention of this event in the Syslog (in case of Excalibur Server), or Windows Events Viewer (in case of Exclaibur Client / Facade).
-
-#### Audit logs
+### Audit logs
 
 Audit logs are written directly to the database server and are available via the Dashbhoard administration interface in the *Audit* section for the Administrator and Auditor user roles.
 
@@ -389,31 +406,11 @@ Audit logs are written directly to the database server and are available via the
   </div>
 </p>
 
-### Instructions on how to test the functionality of the application
+## Monitoring
 
-The basic test for verifying the functionality of the entire Excalibur Enterprise system is to log in to the Excalibur Client online using the Excalibur Token (online login):
+### Application monitoring
 
-1.  **Scan** the login QR mobile application Excalibur.
-2.  **Enter** authentication factors (PIN, fingerprint or Face ID).
-3.  Your computer should **automatically log** you in.
-
-For more information on using the mobile application, see the [User Manual](../../getting-started/excalibur-user-manual/README.md)
-
-<p>
-  <div class="lightgallery" style="text-align:center;" >
-      <a href="images/image6a.png">
-      <img alt="!Description" src="images/image6a.png" width="30%"/>
-    </a>
-      <a href="images/image6b.png">
-      <img alt="!Description" src="images/image6b.png" width="30%"/>
-    </a>
-      <a href="images/image6c.png">
-      <img alt="!Description" src="images/image6c.png" width="30%" />
-    </a>
-  </div>
-</p>
-
-#### Monitoring
+#### Health check
 
 The Excalibur Enterprise system also includes its own application monitoring, which is available within the Dasboard administration console in the Overview section [2]. Currently monitored parameters are:
 
@@ -432,6 +429,34 @@ The Excalibur Enterprise system also includes its own application monitoring, wh
   <div class="lightgallery" style="text-align:center;" >
       <a href="images/image1.png">
       <img alt="!Description" src="images/image1.png" />
+    </a>
+  </div>
+</p>
+
+#### Components status
+
+### System monitoring
+
+## Instructions on how to test the functionality of the application
+
+The basic test for verifying the functionality of the entire Excalibur Enterprise system is to log in to the Excalibur Client online using the Excalibur Token (online login):
+
+1. **Scan** the login QR mobile application Excalibur.
+2. **Enter** authentication factors (PIN, fingerprint or Face ID).
+3. Your computer should **automatically log** you in.
+
+For more information on using the mobile application, see the [User Manual](../../getting-started/excalibur-user-manual/README.md)
+
+<p>
+  <div class="lightgallery" style="text-align:center;" >
+      <a href="images/image6a.png">
+      <img alt="!Description" src="images/image6a.png" width="30%"/>
+    </a>
+      <a href="images/image6b.png">
+      <img alt="!Description" src="images/image6b.png" width="30%"/>
+    </a>
+      <a href="images/image6c.png">
+      <img alt="!Description" src="images/image6c.png" width="30%" />
     </a>
   </div>
 </p>
