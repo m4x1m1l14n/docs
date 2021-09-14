@@ -296,10 +296,10 @@ The status of individual clients can also be monitored in the Dashboard administ
 
 #### Excalibur Server
 
-Excalibur Server (and all of it\`s internal components) by default writes all runtime log records on standard output and those logs are processed with [Docker logging drivers](https://docs.docker.com/config/containers/logging/configure/). Based on [deployment logging configuration](), runtime logs can be redirected to local syslog server and by default stored into following files to further processing (eg. SIEM agents):
+Excalibur Server (and all of it\`s internal components) by default writes all runtime log records to standard output and those logs are processed with [Docker logging drivers](https://docs.docker.com/config/containers/logging/configure/). Based on [deployment logging configuration](../excalibur-installation-manual/#additional-configuration-options), runtime logs can be redirected to local syslog server and by default stored into following files to further processing (eg. SIEM agents):
 
-- :file_folder: `/var/log/excalibur.log` - logs which origin are Excalibur\`s application services.
-- :file_folder: `/var/log/excalibur-system.log` - logs which origin are Excalibur\`s system services.
+- :file_folder: `/var/log/excalibur.log` - logs which origin are Excalibur's application services.
+- :file_folder: `/var/log/excalibur-system.log` - logs which origin are Excalibur's system services.
 
 In addition to the standard runtime logging there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. More information about Excalibur Logger and flow logs can be found in [Excalibur Logger documentation]().
 
@@ -347,20 +347,13 @@ Server runtime application log records in general has following format:
 - **devel** - development messages
 
 !!! warning
-    A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full!
+    A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full! We recommend to configure proper [rotation of logs]().
 
 ##### Log examples
 
 	Sep  9 11:40:02 localhost excalibur-pam[1544]: debug | Refresh | Tresk | ? | Refresh tresk data failed -- ENOENT: no such file or directory, open '/opt/excalibur/pam/treskvm.json'
 	Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delete by expiration | ? | Delete by expiration 1631180510 of collection PAM_TEXT_RECORDINGS
 	
-##### Logging configuration
-
-Their configuration can be found in `/opt/excalibur/config/logger.json` under the *filte* r-> *level attribute*.
-- v dashboarde
-- odkaza na dokumentaciu
-- zmena sa prejavuje hned
-
 #### Excalibur Facade
 
 Logs from the Excalibur Facade run are continuously stored in the `c:\Program Files\Excalibur Enterprise AD Facade\logs` folder. If the facade is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the *Overview* section in the *Server* tab.
