@@ -4,13 +4,13 @@
 
 ## Description
 
-Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication.
+Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user-friendly multi-factor authentication.
 
 One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy.
 
-Excalibur supports all main platforms and authentication protocols - due this fact the company can use an old applications which reguire own integration. To deal with such situations, Excalibur supports an operating mode in which the password does not change automatically (Static mode).
+Excalibur supports all main platforms and authentication protocols - due to this fact the company can use old applications which require additional integration. To deal with such situations, Excalibur supports an operating mode in which the password does not change automatically (Static mode).
 
-This allows a heterogeneous implementation - e.g. - Login with Excalibur to the Windows , or login with password to old applications which are not the part of SSO Excalibur system
+This allows a heterogeneous implementation - e.g. - Login with Excalibur to Windows, or login with a password to old applications which are not the part of SSO Excalibur system
 
 Static \ Dynamic mode can be configured for selected or all users by the needs of the company.
 
@@ -28,15 +28,15 @@ In static password mode, deployments develop easily and pose no risk to the orga
 
 ### Client part
 
-**Excalibur Token** - Excalibur uses the smartphone as a security token, that is why we call the smartphone with Excalibur application the Excalibur Token. It is used for interaction with the User - entering authentication factors, showing session history and providing capability to remotely lock / terminate active sessions. Excalibur Token utilizes phone-based biometry and hardware-backed secure element whenever possible. 
+**Excalibur Token** - Excalibur uses the smartphone as a security token, that is why we call the smartphone with the Excalibur application the Excalibur Token. It is used for interaction with the User - entering authentication factors, showing session history, and providing the capability to remotely lock/terminate active sessions. Excalibur Token utilizes phone-based biometry and hardware-backed secure element whenever possible.
 
-**Excalibur Client** - in the context of Excalibur - Client is any end-point which requires login or authorization of the user  via its Token. Client also provides an Excalibur login screen - Excalibur Credential Provider (CP​) which is in case of login into OS launched on main screen. Clients also mean integration into endpoint SW points, such as integration into VPNs or websites. 
+**Excalibur Client** - in the context of Excalibur - Client is an end-point that requires login or authorization of the user via its Token. The client also provides an Excalibur login screen - Excalibur Credential Provider (CP​) which is in case of login into OS launched on the main screen. Clients also mean integration into endpoint SW points, such as integration into VPNs or websites.
 
 ### Server part
 
 **Excalibur Server** (application) - provides a persistent network & storage central point, must be reachable by all components, also provides the Management Interface - Dashboard as well as WebSDK​ which takes care of communication and operations with integration components.
 
-**Excalibur Facade** - Active Directory integration component, must be installed on at least one Active Directory server, runs as a system service and integrates with AD via Directory Replication Service (DRS) Remote Protocol with fallback to LDAP. User does not communicate with this component.
+**Excalibur Facade** - Active Directory integration component, must be installed on at least one Active Directory server, runs as a system service, and integrates with AD via Directory Replication Service (DRS) Remote Protocol with fallback to LDAP. The user does not communicate with this component.
 
 **Excalibur CA** (cloud) - The Excalibur Certificate Authority manages intermediate (company) certificates for companies that use the Excalibur Enterprise system. It also issues (user) certificates for Excalibur Enterprise system components in these companies upon request (Certificate signing request). The existence of Excalibur CA in the system architecture is conditioned by two aspects:
 
@@ -47,16 +47,16 @@ In static password mode, deployments develop easily and pose no risk to the orga
 
 User roles in Excalibur Enterprise system- Dashboard.
 
-**User** - is the end-user who is using Excalibur to Authenticate, Authorize against the company client by using an own token and manage a sessions if client allows it. or Verify. The user can also authenticate their colleagues (if allowed and required), change their authentication factors and also change the expired password on the client (if necessary). Each user can also log in to the Excalibur Dashboard, where a regular user can only see their account details, their own actions and sessions.
+**User** - is the end-user who is using Excalibur to Authenticate, Authorize or Verify against the company client by using their token and manages its sessions if the client allows it. The user can also authenticate their colleagues (if allowed and required), change their authentication factors, and also change the expired password on the client (if necessary). Each user can also log in to the Excalibur Dashboard, where a regular user can only see their account details, actions, and sessions.
 
-**Manager** - In addition to user privileges, the manager has access in the DAasboard to other data related to his account, as well as to the accounts of users he / she manages and also has the ability to remotely terminate their sessions. The manager cannot change security rules (he can only view them) and also does not have access to multiple parts of the Dashboard, such as groups, roles, security policies or auditing. A manager is a role that routinely verifies sensitive actions or actions with incidents of his subordinates.
+**Manager** - In addition to user privileges, the manager has access in the Dashboard to other data related to his account, as well as to the accounts of users he/she manages, and also has the ability to remotely terminate their sessions. The manager cannot change security rules (he can only view them) and also does not have access to multiple parts of the Dashboard, such as groups, roles, security policies, or auditing. A manager is a role that routinely verifies sensitive actions or actions with incidents of his subordinates.
 
-**Administrator** - in addition to Manager privileges, the administrator has access to all data available in the Dashboard, he also has the right to change security policies, geofences, groups and other settings for anyone. The Administrator is also the person in the company designated to install and configure Excalibur, as well as the person responsible for configuring the company's environment in accordance with Excalibur's requirements. It is the highest user role in Excalibur as well as in the Dashboard.
+**Administrator** - in addition to Manager privileges, the administrator has access to all data available in the Dashboard, he also has the right to change security policies, geofences, groups, and other settings for anyone. The Administrator is also the person in the company designated to install and configure Excalibur, as well as the person responsible for configuring the company's environment following Excalibur's requirements. It is the highest user role in Excalibur as well as in the Dashboard.
 
 There are also user roles with specific permissions in the Dashboard, such as **Service Desk** or **Auditor**.
 
 !!! Warning
-    It is important to note that even the administrator is not able to edit the history of Excalibure events, such as the event log, timeline, sessions, incidents or verifications, and errors as they occur in the event sequence.
+It is important to note that even the administrator is not able to edit the history of Excalibur events, such as the event log, timeline, sessions, incidents or verifications, and errors as they occur in the event sequence.
 
 ## Activities and procedures
 
@@ -64,23 +64,23 @@ There are also user roles with specific permissions in the Dashboard, such as **
 
 #### Excalibur Facade
 
--   Installation and update of service system. 
+-   Installation and update of service system.
 -   Restart/\Stop in case of crash service.
--   Obtaining and sending logs / dumps for debugging purposes
+-   Obtaining and sending logs/dumps for debugging purposes
 
 #### Excalibur Server
 
--   Installation and update of application server.
--   Change the configuration parameters of application server (certificates, ports, log levels...).
+-   Installation and update of the application server.
+-   Change the configuration parameters of the application server (certificates, ports, log levels...).
 -   Obtaining and sending logs from clients and facades for debugging purposes
 -   Monitoring the operation of the Excalibur system via application monitoring.
--   Adding (WebSDK) components, changing security policies, group administration… 
+-   Adding (WebSDK) components, changing security policies, group administration…
 
 #### Excalibur Client
 
--   Installation and update of service system. 
+-   Installation and update of service system.
 -   Restart/\Stop in case of crash service.
--   Obtaining and sending logs / dumps for debugging purposes
+-   Obtaining and sending logs/dumps for debugging purposes
 
 ### List of parameters and configuration files
 
@@ -89,7 +89,7 @@ There are also user roles with specific permissions in the Dashboard, such as **
 **Directory structure** - `/opt/excalibur`
 
 -   :file_folder: `3.2.1*` - folder with Excalibur Server aplication files. *( * Number of current installed version of Excalibur Server)*
--   :file_folder: `config` - folder contains the configuration files  for the server and individual subsystems. 
+-   :file_folder: `config` - folder contains the configuration files  for the server and individual subsystems.
 -   :file_folder: `excalibur.sh` - script to start server.
 -   :file_folder: `gorush.sh` - script to start gorush server (push messaging).
 
@@ -104,24 +104,24 @@ There are also user roles with specific permissions in the Dashboard, such as **
 -   `oracle` - host, password, connectString.
 
 !!! Warning
-    Changes in the main configuration will not take effect until the server is restarted!
+Changes in the main configuration will not take effect until the server is restarted!
 
 **/opt/excalibur/config/logger.json** - logging configuration (e.g. levels).
 
-**/etc/logrotate.d/excalibur** - configuration of rotation of logged records. 
+**/etc/logrotate.d/excalibur** - configuration of rotation of logged records.
 
 **/etc/cron.d/excalibur** - crontab for archivation folder with application logs.
 
 !!! Note
-    The server is periodically restarted every 8 hours to prevent the freeing of allocated system resources. Night mode allows to process manual and zombie sessions. 
+The server is periodically restarted every 8 hours to prevent the freeing of allocated system resources. Night mode allows processing manual and zombie sessions.
 
 #### Excalibur Client
 
-Clients (currently) do not have any editable configuration and are delivered preconfigured for a specific company as part of the installation delivery. 
+Clients (currently) do not have any editable configuration and are delivered preconfigured for a specific company as part of the installation delivery.
 
 **Directory structure** - `C:\Program Files\Excalibur Enterprise`
 
--   :file_folder: `cache` - unsent, temporarily stored application (flow) actions logs. 
+-   :file_folder: `cache` - unsent, temporarily stored application (flow) actions logs.
 -   :file_folder: `data` - static data of the application.
 -   :file_folder: `dumps` - memory dumps in case of application crash.
 -   :file_folder: `logs` - logs from the running application.
@@ -130,11 +130,11 @@ Clients (currently) do not have any editable configuration and are delivered pre
 -   :file_folder: `ExcaliburCredentialProviderUI.exe` - executable file for Credential Provider.
 
 !!! note
-    Excalibur Client uses its own entries in the system registry under the key `HKEY_LOCAL_MACHINE \ SOFTWARE \ Excalibur Enterprise \ Excalibur`, which **must not be edited / deleted**, as this would have a direct impact on the client's functionality.
+Excalibur Client uses its entries in the system registry under the key `HKEY_LOCAL_MACHINE \ SOFTWARE \ Excalibur Enterprise \ Excalibur`, which **must not be edited/deleted**, as this would have a direct impact on the client's functionality.
 
 #### Excalibur Facade
 
-The facade (currently) does not have any editable configuration and is delivered preconfigured for a specific company as part of the installation delivery.
+The facade (currently) does not have any editable configuration and is delivered pre-configured for a specific company as part of the installation delivery.
 
 **Directory structure** - `C:\Program Files\Excalibur Enterprise AD Facade`
 
@@ -144,23 +144,23 @@ The facade (currently) does not have any editable configuration and is delivered
 -   :file_folder: `ExcaliburADFacade.exe` - executable file (service) of facade.
 
 !!! note
-    Excalibur Facade uses its own entries in the system registry under the key `HKEY_LOCAL_MACHINE \ SOFTWARE \ Excalibur Enterprise \ Excalibur AD Facade`, which **must not be edited / erased**, as this would have a direct impact on the functionality of the entire system.
+Excalibur Facade uses its entries in the system registry under the key `HKEY_LOCAL_MACHINE \ SOFTWARE \ Excalibur Enterprise \ Excalibur AD Facade`, which **must not be edited/erased**, as this would have a direct impact on the functionality of the entire system.
 
 ### Start, stop of all application
 
-In the case of the Excalibur Enterprise system, it is not possible to talk about starting / tracking the entire application, as several components are involved in its operation. However, shutting down the Excalibur Server component can be considered a proper system shutdown. Correct launch is the launch of the Excalibur Server and Excalibur Facade components.
+In the case of the Excalibur Enterprise system, it is not possible to talk about starting/tracking the entire application, as several components are involved in its operation. However, shutting down the Excalibur Server component can be considered a proper system shutdown. The correct launch is the launch of the Excalibur Server and Excalibur Facade components.
 
-### Start, stop of individual moduls
+### Start, stop of individual modules
 
 #### Excalibur Server
 
-From the point of view of the operating system, Excalibur Server is a classic daemon running in the background, which is primarily controlled using the `init.d` script (`/etc/init.d/excalibur`) directly on the server where it is installed. It is started automatically at boot of the operating system and stopped correctly when shutting down / restarting the operating system.
+From the point of view of the operating system, Excalibur Server is a classic daemon running in the background, which is primarily controlled using the `init.d` script (`/etc/init.d/excalibur`) directly on the server where it is installed. It is started automatically at the boot of the operating system and stopped correctly when shutting down / restarting the operating system.
 
-Start: `$ sudo /etc/init.d/excalibur start` 
+Start: `$ sudo /etc/init.d/excalibur start`
 
 Stop: `$ sudo /etc/init.d/excalibur stop`
 
-In the administration console (Dashboard) it is possible to restart the server by clicking in the Overview section and the Server tab.
+In the administration console (Dashboard) it is possible to restart the server by clicking on the Overview section and the Server tab.
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -172,7 +172,7 @@ In the administration console (Dashboard) it is possible to restart the server b
 
 #### Excalibur Facade
 
-From the point of view of the operating system, Excalibur Facade is a standard system service, the start / stop of which can be performed either by means of the system Task Manager or by entering a query on the Service Control Manager.
+From the point of view of the operating system, Excalibur Facade is a standard system service, the start/stop of which can be performed either utilizing the system Task Manager or by entering a query on the Service Control Manager.
 
 Start by SCM*:
 `> sc start ExcaliburADFacade`
@@ -184,12 +184,12 @@ Stop by SCM*:
 
 #### Excalibur Client
 
-From the point of view of the operating system, Excalibur Client is a standard system service, the start / stop of which can be performed either by means of the system Task Manager or by entering a query on the Service Control Manager.
+From the point of view of the operating system, Excalibur Client is a standard system service, the start/stop of which can be performed either utilizing the system Task Manager or by entering a query on the Service Control Manager.
 
-Start by SCM*:	
+Start by SCM*:
 `> sc start ExcaliburClient`
 
-Stop by SCM*:	
+Stop by SCM*:
 `> sc stop ExcaliburClient`
 
 *(* execute with administrator privileges)*
@@ -199,7 +199,7 @@ Stop by SCM*:
 
 ### Excalibur Server
 
-The current status of the Excalibur Server can be obtained in several ways. The most relevant way is to get the status **directly on the server** where it is installed. Status information is also propagated to other system components, but may be distorted, e.g. due to a loss of connection to the server.
+The current status of the Excalibur Server can be obtained in several ways. The most relevant way is to get the status **directly on the server** where it is installed. Status information is also propagated to other system components but may be distorted, e.g. due to a loss of connection to the server.
 
 **Server** - with direct access to the server, the status of the application server is determined using the following command, which summarizes and prints status information:
 
@@ -208,12 +208,12 @@ $ sudo /etc/init.d/excalibur status
  
 Excalibur is running 6 processes
 Excalibur is listening on 4 sockets
-Disk usage is 46 percent
-Excalibur cumulative CPU usage is 0 percent
-Excalibur cumulative memory usage is 11.6 percent
+Disk usage is 46 percentage
+Excalibur cumulative CPU usage is 0 percentage
+Excalibur cumulative memory usage is 11.6 percentage
 ```
 
-**Dashboard** - information about the server status, current version, and utilization of associated processes (workers / threads) can be found in the Overview section on the Admin Console and on the *Server* tab.
+**Dashboard** - information about the server status, current version, and utilization of associated processes (workers/threads) can be found in the Overview section in the Admin Console and in the *Server* tab.
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -238,7 +238,7 @@ Excalibur cumulative memory usage is 11.6 percent
 
 ### Excalibur Facade
 
-The current status of Excalibur Facade can be obtained in several ways. The most relevant way is to get the status **directly to the Active Directory Domain Controller (ADDC)** where it is installed. Status information is also propagated to other system components, but may be distorted, e.g. due to a loss of connection to the server.
+The current status of the Excalibur Facade can be obtained in several ways. The most relevant way is to get the status **directly to the Active Directory Domain Controller (ADDC)** where it is installed. Status information is also propagated to other system components but may be distorted, e.g. due to a loss of connection to the server.
 
 **ADDC** - the current status can be obtained either by using the system Task Manager or by entering a query on the Service Control Manager:
 
@@ -255,7 +255,7 @@ CHECKPOINT         : 0x0
 WAIT_HINT          : 0x0
 ```
 
-**Dashboard** - Information on the status of facades, their IP addresses, versions, occupancy can be found in the *Overview* section on the Admin Console and on the *Server* tab. We distinguish these states: 
+**Dashboard** - Information on the status of facades, their IP addresses, versions, occupancy can be found in the *Overview* section on the Admin Console and in the *Server* tab. We distinguish these states:
 
 <ul>
   <li><text style="color:green">connected (active)</text> - the facade is connected and processes all requirements at a given moment.</li>
@@ -296,43 +296,43 @@ The status of individual clients can also be monitored in the Dashboard administ
 
 #### Excalibur Server
 
-Excalibur Server (and all of it\`s internal components) by default writes all runtime log records to standard output and those logs are processed with [Docker logging drivers](https://docs.docker.com/config/containers/logging/configure/). Based on [deployment logging configuration](../excalibur-installation-manual/#additional-configuration-options), runtime logs can be redirected to local syslog server and by default stored into following files to further processing (eg. SIEM agents):
+Excalibur Server (and all of it\`s internal components) by default writes all runtime log records to standard output and those logs are processed with [Docker logging drivers](https://docs.docker.com/config/containers/logging/configure/). Based on [deployment logging configuration](../excalibur-installation-manual/#additional-configuration-options), runtime logs can be redirected to the local Syslog server and by default stored into the following files for further processing (eg. SIEM agents):
 
 - :file_folder: `/var/log/excalibur.log` - logs which origin are Excalibur's application services.
 - :file_folder: `/var/log/excalibur-system.log` - logs which origin are Excalibur's system services.
 
-In addition to the standard runtime logging there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. More information about Excalibur Logger and flow logs can be found in [Excalibur Logger documentation]().
+In addition to the standard runtime logging, there is the possibility of detailed anonymized logging of specific actions (flows). These logs can be viewed on the Dashboard console in the Logger section. More information about Excalibur Logger and flow logs can be found in [Excalibur Logger documentation]().
 
 ##### Log format
 
-Server runtime application log records in general has following format:
+Server runtime application log records, in general, has the following format:
 
 	SYSLOG-HEADER: SYSLOG-MSG
 
-- **SYSLOG-HEADER** - header defined by local syslog server.
+- **SYSLOG-HEADER** - header defined by the local Syslog server.
 
-		TIMESTAMP HOSTNAME APP[PROCESS]
+  	TIMESTAMP HOSTNAME APP[PROCESS]
 
 	- TIMESTAMP - local timestamp format (eg. 2020-04-30T20:49:01.768-02:00)
 	- HOSTNAME - node host name
 	- APP - application name
 	- PROCESS - application process ID
 
-	!!! note
-		Header format may vary, depending on local syslog server configuration.
+  !!! note
+  Header format may vary, depending on the local Syslog server configuration.
 
 - **SYSLOG-MSG** - each record contains the following (standardized) fields which are separated with separator ‘|’.
 
-		EXC-LEVEL | EXC-SUBSYSTEM | EXC-ACTION | EXC-ENTITY | EXC-MESSAGE
+  	EXC-LEVEL | EXC-SUBSYSTEM | EXC-ACTION | EXC-ENTITY | EXC-MESSAGE
 
 	- EXC-LEVEL - text representation of Excalibur log level (see. [Log levels](#log-levels))
 	- EXC-SUBSYSTEM - text representation of Excalibur`s subsystem or module
 	- EXC-ACTION - text representation of action within subsystem or module
 	- EXC-ENTITY - action entity (user, client, component...) identification
-	- EXC-MESSAGE - combined log varargs into single line message string
+	- EXC-MESSAGE - combined log varargs into the single-line message string
 
-    !!! note
-		Depending on the available context during log record creation it is sometimes not possible to fill all fields therefore they are replaced with “?”.
+  !!! note
+  Depending on the available context during log record creation it is sometimes not possible to fill all fields therefore they are replaced with “?”.
 
 ##### Log levels
 
@@ -347,13 +347,13 @@ Server runtime application log records in general has following format:
 - **devel** - development messages
 
 !!! warning
-    A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full! We recommend to configure proper [rotation of logs]().
+A high logging level (5 and more) generates a large number of logs, which can cause disk space on the server to become full! We recommend configuring proper [rotation of logs]().
 
 ##### Log examples
 
 	Sep  9 11:40:02 localhost excalibur-pam[1544]: debug | Refresh | Tresk | ? | Refresh tresk data failed -- ENOENT: no such file or directory, open '/opt/excalibur/pam/treskvm.json'
 	Sep  9 11:41:49 localhost excalibur-pam[1544]: notice | MongodbConnector | Delete by expiration | ? | Delete by expiration 1631180510 of collection PAM_TEXT_RECORDINGS
-	
+
 #### Excalibur Facade
 
 Logs from the Excalibur Facade run are continuously stored in the `c:\Program Files\Excalibur Enterprise AD Facade\logs` folder. If the facade is active and connected to the Excalibur Server, then it is possible to download these logs via a click in the *Overview* section in the *Server* tab.
@@ -386,7 +386,7 @@ Part of the token code is the Excalibur Logger client, which collects and then s
 
 ### Audit logs
 
-Audit logs are written directly to the database server and are available via the Dashbhoard administration interface in the *Audit* section for the Administrator and Auditor user roles.
+Audit logs are written directly to the database server and are available via the Dashboard administration interface in the *Audit* section for the Administrator and Auditor user roles.
 
 <p>
   <div class="lightgallery" style="text-align:center;" >
@@ -405,7 +405,7 @@ Audit logs are written directly to the database server and are available via the
 
 #### Health check
 
-The Excalibur Enterprise system also includes its own application monitoring, which is available within the Dasboard administration console in the Overview section [2]. Currently monitored parameters are:
+The Excalibur Enterprise system also includes its application monitoring, which is available within the Dashboard administration console in the Overview section [2]. Currently monitored parameters are:
 
 - users - number
 - sessions - type, number
@@ -435,7 +435,7 @@ The Excalibur Enterprise system also includes its own application monitoring, wh
 The basic test for verifying the functionality of the entire Excalibur Enterprise system is to log in to the Excalibur Client online using the Excalibur Token (online login):
 
 1. **Scan** the login QR mobile application Excalibur.
-2. **Enter** authentication factors (PIN, fingerprint or Face ID).
+2. **Enter** authentication factors (PIN, fingerprint, or Face ID).
 3. Your computer should **automatically log** you in.
 
 For more information on using the mobile application, see the [User Manual](../../getting-started/excalibur-user-manual/README.md)
