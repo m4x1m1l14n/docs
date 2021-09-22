@@ -35,7 +35,7 @@ Excalibur Enterprise installation process:
   <table>
     <tr>
 			<th></th>
-			<th>primary</th>
+			<th><div align="center">primary</div></th>
 		</tr>
 		<tr align="center">
 			<td align="left">CPU cores</td>
@@ -50,12 +50,12 @@ Excalibur Enterprise installation process:
 			<td>100GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">OS</td>
-			<td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+			<td align="left">OS (recomended)</td>
+			<td colspan="2">Latest Ubuntu LTS<br/>Latest RHEL (min. Maintenance Support)</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Docker</td>
-			<td colspan="2">>= 20.10.x</td>
+			<td align="left">Docker (recomended)</td>
+			<td colspan="2">Latest</td>
 		</tr>
   </table>
 </div>
@@ -65,8 +65,8 @@ Excalibur Enterprise installation process:
   <table>
     <tr>
 		<th></th>
-			<th>primary, secondary</th>
-			<th>arbiter</th>
+			<th><div align="center">primary, secondary</div></th>
+			<th><div align="center">arbiter</div></th>
 		</tr>
 		<tr align="center">
 			<td align="left">CPU cores</td>
@@ -84,16 +84,19 @@ Excalibur Enterprise installation process:
 			<td>20GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">OS</td>
-			<td colspan="2">Ubuntu 18.06, RHEL 7.x</td>
+			<td align="left">OS (recomended)</td>
+			<td colspan="2">Latest Ubuntu LTS<br/>Latest RHEL (min. Maintenance Support)</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Docker</td>
-			<td colspan="2">>= 20.10.x</td>
+			<td align="left">Docker (recomended)</td>
+			<td colspan="2">Latest</td>
 		</tr>
   </table>
 </div>
 
+!!! note "Docker installation"
+	Installation instructions for [Ubuntu](https://docs.docker.com/engine/install/ubuntu/) and [RHEL](https://docs.docker.com/engine/install/rhel/) can be found in the Docker documentation.
+	The documentation contains all the necessary information about the currently supported operating systems.
 
 ### Installation package content
 - :open_file_folder: **config/** - directory with application configuration/customization
