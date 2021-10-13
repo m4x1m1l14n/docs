@@ -46,7 +46,7 @@ Excalibur Enterprise installation process:
 			<td>8GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space (min.)</td>
+			<td align="left">Disk space (min.)</td>
 			<td>100GB</td>
 		</tr>
 		<tr align="center">
@@ -79,7 +79,7 @@ Excalibur Enterprise installation process:
 			<td>4GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space (min.)</td>
+			<td align="left">Disk space (min.)</td>
 			<td>100GB</td>
 			<td>20GB</td>
 		</tr>
@@ -436,7 +436,7 @@ volumes:
 			<td>2 GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space (min.)</td>
+			<td align="left">Disk space (min.)</td>
 			<td>5 MB</td>
 		</tr>
 		<tr align="center">
@@ -485,7 +485,7 @@ volumes:
 			<td>2 GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space (min.)</td>
+			<td align="left">Disk space (min.)</td>
 			<td>20 MB</td>
 			<td>20 MB</td>
 		</tr>
@@ -538,7 +538,7 @@ volumes:
 			<td>2 GB</td>
 		</tr>
 		<tr align="center">
-			<td align="left">Disc space (min.)</td>
+			<td align="left">Disk space (min.)</td>
 			<td>10 GB</td>
 		</tr>
 		<tr align="center">
