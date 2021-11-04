@@ -1033,6 +1033,7 @@ If something is not right, outdated, or you need our help, you can contact us at
 <li><a href="#alliance-web-platform-swift">Alliance Web Platform (SWIFT)</a></li>
 <li><a href="#rsa-saml-test-service-provider-configuration">RSA SAML Test Service Provider configuration</a></li>
 <li><a href="#office-365">Office 365</a></li>
+<li><a href="#citrix-storefront">Citrix StoreFront</a></li>
 <li><a href="#google">Google</a></li>
 </ul>
 <h3 id="fortigate-configuration">Fortigate configuration<a class="headerlink" href="#fortigate-configuration" title="Permanent link">&para;</a></h3>
@@ -1358,15 +1359,33 @@ $cert=&quot;&lt;MII..&gt;&quot;
 - SAML overrides Explicit and Pass-through authentication.
 - SAML in StoreFront without Citrix ADC seems to work in Workspace app and Receiver Self-Service for Windows.</p>
 <p>Before adding a SAML as authentication method to the Citrix StoreFront you have to <a href="#get-excalibur-idp-certificates">download Excalibur SAML signing certificate</a>.</p>
-<p><strong>Adding a new Authentication Method to the Citrix StoreFront:</strong>
-1. In StoreFront 3.9 or newer console, right-click a Store, and click Manage Authentication Methods
-2. Check the box next to SAML Authentication. If you don’t see this option (because you upgraded from an older version), click the Advanced button on the bottom of the window, and install the authentication method.
-3. On the right, click the gear icon for SAML, and click Identity Provider.
-4. Change the SAML Binding to the <code>Post</code>
-5. Enter <strong>ID of your Excalibur deployment</strong>, it can be found in the <a href="#get-excalibur-idp-metadata">Excalibur IDP Metadata</a>
-6. Click <strong>import</strong>.
-7. Import Excalibur certificate exported in the first step.
-8. Download Citrix StoreFront metadata. There is a little <a href="#citrix-storefront-saml-service-provider-information">snippet for the powerShell</a> to get information about Citrix StoreFront SAML Service Provider.</p>
+<p><strong>Adding a new Authentication Method to the Citrix StoreFront:</strong></p>
+<ol>
+<li>
+<p>In StoreFront 3.9 or newer console, right-click a Store, and click Manage Authentication Methods</p>
+</li>
+<li>
+<p>Check the box next to SAML Authentication. If you don’t see this option (because you upgraded from an older version), click the Advanced button on the bottom of the window, and install the authentication method.</p>
+</li>
+<li>
+<p>On the right, click the gear icon for SAML, and click Identity Provider.</p>
+</li>
+<li>
+<p>Change the SAML Binding to the <code>Post</code></p>
+</li>
+<li>
+<p>Enter <strong>ID of your Excalibur deployment</strong>, it can be found in the <a href="#get-excalibur-idp-metadata">Excalibur IDP Metadata</a></p>
+</li>
+<li>
+<p>Click <strong>import</strong>.</p>
+</li>
+<li>
+<p>Import Excalibur certificate exported in the first step.</p>
+</li>
+<li>
+<p>Download Citrix StoreFront metadata. There is a little <a href="#citrix-storefront-saml-service-provider-information">snippet for the powerShell</a> to get information about Citrix StoreFront SAML Service Provider.</p>
+</li>
+</ol>
 <p>Last step is to <a href="#add-a-saml-idp">import Citrix SAML SP Metadata to the Excalibur</a>.</p>
 <h4 id="citrix-storefront-saml-service-provider-information">Citrix StoreFront SAML Service Provider information<a class="headerlink" href="#citrix-storefront-saml-service-provider-information" title="Permanent link">&para;</a></h4>
 <div class="highlight"><pre><span></span><code>asnp citrix*
