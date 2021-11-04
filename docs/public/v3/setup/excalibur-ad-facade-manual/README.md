@@ -32,6 +32,20 @@ Excalibur AD Facade connects to Excalibur Server via secure mutually authenticat
 
 Excalibur AD Facade provides ability to query basic information about AD Users, Computers and their Groups for Excalibur. Facade does not manipulate data in AD in any way. No create, modify or delete operations are possible. Facade performs verification of information received in requests against AD (such as user / computer name, Sid, objectGUID etc.) and finally - performs cryptographic (PKI multi-signature) operations essential for Excalibur to work properly, guaranteeing overall system soundness and integrity.
 
+!!! example "Active Directory Attributes used"
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-objectguid  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-displayname  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-givenname  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-samaccountname  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-mail  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-useraccountcontrol  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-manager  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-primarygroupid  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-memberof  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-operatingsystem  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-operatingsystemversion  
+    https://docs.microsoft.com/en-us/windows/win32/adschema/a-member  
+
 ## Excalibur AD Facade installation
 
 Excalibur AD Facade is shipped as signed Windows installer package (\*.msi), which is preconfigured for each company. When installing Excalibur AD Facade installer package must be run under account with elevated privileges (domain Administrator) and on a computer, that is domain joined.
