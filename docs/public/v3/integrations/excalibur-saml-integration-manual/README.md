@@ -489,7 +489,9 @@ Test Page: $samlTest "
 ```
 
 Resources:
+
 - https://support.citrix.com/article/CTX220638
+ 
 - https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#samlstorefront
 
 ### Google
