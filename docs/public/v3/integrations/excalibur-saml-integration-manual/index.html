@@ -846,6 +846,26 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#citrix-storefront" class="md-nav__link">
+    Citrix Storefront
+  </a>
+  
+    <nav class="md-nav" aria-label="Citrix Storefront">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#citrix-storefront-saml-service-provider-information" class="md-nav__link">
+    Citrix StoreFront SAML Service Provider information
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#google" class="md-nav__link">
     Google
   </a>
@@ -1333,6 +1353,45 @@ $cert=&quot;&lt;MII..&gt;&quot;
 <li>Once Domain Authentication is set it needs to be changed to <code>Managed</code> prior to any changes.</li>
 </ul>
 </div>
+<h3 id="citrix-storefront">Citrix Storefront<a class="headerlink" href="#citrix-storefront" title="Permanent link">&para;</a></h3>
+<p>StoreFront 3.9 and newer have native support for SAML Authentication without Citrix ADC. Notes:
+- SAML overrides Explicit and Pass-through authentication.
+- SAML in StoreFront without Citrix ADC seems to work in Workspace app and Receiver Self-Service for Windows.</p>
+<p>Before adding a SAML as authentication method to the Citrix StoreFront you have to <a href="#get-excalibur-idp-certificates">download Excalibur SAML signing certificate</a>.</p>
+<p><strong>Adding a new Authentication Method to the Citrix StoreFront:</strong>
+1. In StoreFront 3.9 or newer console, right-click a Store, and click Manage Authentication Methods
+2. Check the box next to SAML Authentication. If you don’t see this option (because you upgraded from an older version), click the Advanced button on the bottom of the window, and install the authentication method.
+3. On the right, click the gear icon for SAML, and click Identity Provider.
+4. Change the SAML Binding to the <code>Post</code>
+5. Enter <strong>ID of your Excalibur deployment</strong>, it can be found in the <a href="#get-excalibur-idp-metadata">Excalibur IDP Metadata</a>
+6. Click <strong>import</strong>.
+7. Import Excalibur certificate exported in the first step.
+8. Download Citrix StoreFront metadata. There is a little <a href="#citrix-storefront-saml-service-provider-information">snippet for the powerShell</a> to get information about Citrix StoreFront SAML Service Provider.</p>
+<p>Last step is to <a href="#add-a-saml-idp">import Citrix SAML SP Metadata to the Excalibur</a>.</p>
+<h4 id="citrix-storefront-saml-service-provider-information">Citrix StoreFront SAML Service Provider information<a class="headerlink" href="#citrix-storefront-saml-service-provider-information" title="Permanent link">&para;</a></h4>
+<div class="highlight"><pre><span></span><code>asnp citrix*
+
+<span class="nv">$StoreVirtualPath</span> <span class="o">=</span> <span class="s2">&quot;/Citrix/Store&quot;</span>
+
+<span class="nv">$store</span> <span class="o">=</span> Get-STFStoreService -VirtualPath <span class="nv">$StoreVirtualPath</span>
+
+<span class="nv">$auth</span> <span class="o">=</span> Get-STFAuthenticationService -StoreService <span class="nv">$store</span>
+
+<span class="nv">$acs</span> <span class="o">=</span> New-Object System.Uri <span class="nv">$auth</span>.Routing.HostbaseUrl, <span class="o">(</span><span class="nv">$auth</span>.VirtualPath + <span class="s2">&quot;/SamlForms/AssertionConsumerService&quot;</span><span class="o">)</span>
+
+<span class="nv">$md</span> <span class="o">=</span> New-Object System.Uri <span class="nv">$auth</span>.Routing.HostbaseUrl, <span class="o">(</span><span class="nv">$auth</span>.VirtualPath + <span class="s2">&quot;/SamlForms/ServiceProvider/Metadata&quot;</span><span class="o">)</span>
+
+<span class="nv">$samlTest</span> <span class="o">=</span> New-Object System.Uri <span class="nv">$auth</span>.Routing.HostbaseUrl, <span class="o">(</span><span class="nv">$auth</span>.VirtualPath + <span class="s2">&quot;/SamlTest&quot;</span><span class="o">)</span>
+
+Write-Host <span class="s2">&quot;SAML Service Provider information:</span>
+<span class="s2">Service Provider ID: </span><span class="nv">$spId</span><span class="s2"></span>
+<span class="s2">Assertion Consumer Service: </span><span class="nv">$acs</span><span class="s2"></span>
+<span class="s2">Metadata: </span><span class="nv">$md</span><span class="s2"></span>
+<span class="s2">Test Page: </span><span class="nv">$samlTest</span><span class="s2"> &quot;</span>
+</code></pre></div>
+<p>Resources:
+- <a href="https://support.citrix.com/article/CTX220638">https://support.citrix.com/article/CTX220638</a>
+- <a href="https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#samlstorefront">https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#samlstorefront</a></p>
 <h3 id="google">Google<a class="headerlink" href="#google" title="Permanent link">&para;</a></h3>
 <p>TODO:
 To be added.</p>
