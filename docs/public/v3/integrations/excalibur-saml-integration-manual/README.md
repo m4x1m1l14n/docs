@@ -436,6 +436,53 @@ Office configuration needs to be done in Windows Powershell
     - Once Domain Authentication is set it needs to be changed to `Managed` prior to any changes.
 
 
+### Citrix Storefront
+StoreFront 3.9 and newer have native support for SAML Authentication without Citrix ADC. Notes:
+- SAML overrides Explicit and Pass-through authentication.
+- SAML in StoreFront without Citrix ADC seems to work in Workspace app and Receiver Self-Service for Windows.
+
+Before adding a SAML as authentication method to the Citrix StoreFront you have to [download Excalibur SAML signing certificate](#get-excalibur-idp-certificates).
+
+**Adding a new Authentication Method to the Citrix StoreFront:**
+1. In StoreFront 3.9 or newer console, right-click a Store, and click Manage Authentication Methods
+2. Check the box next to SAML Authentication. If you don’t see this option (because you upgraded from an older version), click the Advanced button on the bottom of the window, and install the authentication method.
+3. On the right, click the gear icon for SAML, and click Identity Provider.
+4. Change the SAML Binding to the `Post`
+5. Enter **ID of your Excalibur deployment**, it can be found in the [Excalibur IDP Metadata](#get-excalibur-idp-metadata)
+6. Click **import**.
+7. Import Excalibur certificate exported in the first step.
+8. Download Citrix StoreFront metadata. There is a little [snippet for the powerShell](#citrix-storefront-saml-service-provider-information) to get information about Citrix StoreFront SAML Service Provider.
+
+Last step is to [import Citrix SAML SP Metadata to the Excalibur](#add-a-saml-idp).
+
+
+#### Citrix StoreFront SAML Service Provider information
+```shell
+asnp citrix*
+
+$StoreVirtualPath = "/Citrix/Store"
+
+$store = Get-STFStoreService -VirtualPath $StoreVirtualPath
+
+$auth = Get-STFAuthenticationService -StoreService $store
+
+$acs = New-Object System.Uri $auth.Routing.HostbaseUrl, ($auth.VirtualPath + "/SamlForms/AssertionConsumerService")
+
+$md = New-Object System.Uri $auth.Routing.HostbaseUrl, ($auth.VirtualPath + "/SamlForms/ServiceProvider/Metadata")
+
+$samlTest = New-Object System.Uri $auth.Routing.HostbaseUrl, ($auth.VirtualPath + "/SamlTest")
+
+Write-Host "SAML Service Provider information:
+Service Provider ID: $spId
+Assertion Consumer Service: $acs
+Metadata: $md
+Test Page: $samlTest "
+```
+
+Resources:
+- https://support.citrix.com/article/CTX220638
+- https://www.carlstalhood.com/citrix-federated-authentication-service-saml/#samlstorefront
+
 ### Google
 TODO:
 To be added.
