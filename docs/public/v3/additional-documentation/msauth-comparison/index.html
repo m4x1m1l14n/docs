@@ -590,12 +590,9 @@
                 <h1 id="excalibur-vs-ms-authenticator-comparison">Excalibur vs. MS Authenticator Comparison<a class="headerlink" href="#excalibur-vs-ms-authenticator-comparison" title="Permanent link">&para;</a></h1>
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <style>
-.md-typeset__scrollwrap {
-    text-align: center;
-}
-td {
-    text-align: center;
-}
+  .md-typeset__scrollwrap { text-align: center; }
+  .hide { display: none; }
+  td {  text-align: center; }
 </style>
 <script>
 function toggleDiv(div) {
@@ -674,7 +671,7 @@ function toggleDiv(div) {
 </table>
 <p>The following procedure demonstrates the obscure process of registering an account into MS Authenticator and Windows 10. Azure Active Directory Premium P2 Subscription was used as Identity and Access Management (IAM). Setting up such an environment is beyond the scope of this document. </p>
 <p><button onClick='toggleDiv("setup-token")' class="md-button">Setup Token (Authenticator app)</button></p>
-<div id="setup-token">
+<div id="setup-token" class="hide">
         <table>
         <tr>
             <td>
@@ -1024,7 +1021,7 @@ function toggleDiv(div) {
 </div>
 
 <p><button onClick='toggleDiv("setup-client")' class="md-button">Setup client device (Windows 10 PC)</button></p>
-<div id="setup-client">
+<div id="setup-client" class="hide">
 <table>
 <tr>
   <td>
