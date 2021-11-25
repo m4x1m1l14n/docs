@@ -3,7 +3,6 @@
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 <style>
   .md-typeset__scrollwrap { text-align: center; }
-  .hide { display: none; }
   td { 	text-align: center; }
 </style>
 <script>
@@ -26,16 +25,16 @@ The following table lists other features of the Excalibur system compared to the
 
 |                              | Excalibur (Token)    | MS Authenticator     |
 | ---------------------------- | :------------------: | :------------------: |
-| Straightforward onboarding   | :material-checkbox-marked-circle-outline: | :material-circle-slice-4: |
-| Authenticate every logon     | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Active Directory integration | :material-checkbox-marked-circle-outline: | :material-checkbox-marked-circle-outline: |
-| PKI [^2]                     | :material-checkbox-marked-circle-outline: | :material-checkbox-marked-circle-outline: |
-| OTP / TOTP (Windows)         | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Lock Session                 | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Logout Session               | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Session history [^3]         | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Geofence                     | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
-| Cryptographically signed auditability of every action | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Straightforward onboarding](/v3/getting-started/excalibur-user-manual/#self-registration-from-the-pc-login-screen)   | :material-checkbox-marked-circle-outline: | :material-circle-slice-4: |
+| [Authenticate every logon](/v3/getting-started/excalibur-user-manual/#login) | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Active Directory integration](/v3/setup/excalibur-ad-facade-manual/#active-directory-facade-manual) | :material-checkbox-marked-circle-outline: | :material-checkbox-marked-circle-outline: |
+| [PKI](/v3/whitepapers/excalibur-whitepaper/#excalibur-design) | :material-checkbox-marked-circle-outline: | :material-checkbox-marked-circle-outline:[^2] |
+| [OTP / TOTP (Windows)](/v3/getting-started/excalibur-user-manual/#otp-login) | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Lock/Logout Session](/v3/getting-started/excalibur-user-manual/#session-termination-locklogout)                 | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Session history](/v3/getting-started/excalibur-user-manual/#sessions-history) | :material-checkbox-marked-circle-outline: | :material-circle-outline:[^3]|
+| [Geofence](/v3/getting-started/excalibur-user-manual/#home-locations) | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Verifying co-workers](/v3/getting-started/excalibur-user-manual/#verifying-co-workers) |:material-checkbox-marked-circle-outline: | :material-circle-outline: |
+| [Cryptographically signed auditability of every action](/v3/whitepapers/excalibur-whitepaper/#cryptographic-operations) | :material-checkbox-marked-circle-outline: | :material-circle-outline: |
 
 
 [^1]: OTP, TOPT capability is not available for Windows logon
@@ -45,7 +44,7 @@ The following table lists other features of the Excalibur system compared to the
 The following procedure demonstrates the obscure process of registering an account into MS Authenticator and Windows 10. Azure Active Directory Premium P2 Subscription was used as Identity and Access Management (IAM). Setting up such an environment is beyond the scope of this document. 
 
 <button onClick='toggleDiv("setup-token")' class="md-button">Setup Token (Authenticator app)</button>
-<div id="setup-token" class="hide">
+<div id="setup-token" style="display: none;">
 		<table>
 		<tr>
 			<td>
@@ -395,7 +394,7 @@ The following procedure demonstrates the obscure process of registering an accou
 </div>
 
 <button onClick='toggleDiv("setup-client")' class="md-button">Setup client device (Windows 10 PC)</button>
-<div id="setup-client" class="hide">
+<div id="setup-client" style="display: none;">
 <table>
 <tr>
   <td>
