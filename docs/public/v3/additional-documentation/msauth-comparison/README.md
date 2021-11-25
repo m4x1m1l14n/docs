@@ -1,21 +1,5 @@
 # Excalibur vs. MS Authenticator Comparison
 
-<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
-<style>
-  .md-typeset__scrollwrap { text-align: center; }
-  td { 	text-align: center; }
-</style>
-<script>
-function toggleDiv(div) {
-  var x = document.getElementById(div);
-  if (x.style.display === "none") {
-    x.style.display = "block";
-  } else {
-    x.style.display = "none";
-  }
-}
-</script>
-
 Multi-factor authentication (MFA) is a process where a user is prompted during a sign-in event for additional forms of identification. This prompt could be to enter a code on their smartphone or to provide a fingerprint scan. When you require a second form of authentication, security is increased as this additional factor isn't something that's easy for an attacker to obtain or duplicate.  
 
 It is very difficult to compare two technologies that have different approaches to MFA. MS Authenticator (MSA) is only used for account two-factor verification in the onboarding (register or join devices) phase. For further logging into the Windows, the Hello system factors are then utilized, such as PIN, password, shape or finger biometrics. In contrast, the Excalibur solution requires Excalibur Token-mediated factors for each logon to Windows. Excalibur also extends the set of standard factors such as PIN, finger print, shape biometrics with precise geolocation, time window, IP address and other factors. In case of unavailable connectivity, Excalibur system also allows logging in with OTP, which is not possible in case of MS Authenticator [^1], as well as it is not possible to log in to the system in case the user forgets the PIN and tries to login with a passwordless account.  
@@ -46,6 +30,7 @@ The following procedure demonstrates the obscure process of registering an accou
 <button onClick='toggleDiv("setup-token")' class="md-button">Setup Token (Authenticator app)</button>
 <div id="setup-token" style="display: none;">
 		<table>
+		<col width="50%">
 		<tr>
 			<td>
 			Login to <a href="https://myaccount.microsoft.com">https://myaccount.microsoft.com</a>
@@ -396,6 +381,7 @@ The following procedure demonstrates the obscure process of registering an accou
 <button onClick='toggleDiv("setup-client")' class="md-button">Setup client device (Windows 10 PC)</button>
 <div id="setup-client" style="display: none;">
 <table>
+<col width="50%">
 <tr>
   <td>
 	Now login to PC as <b>Administrator</b>, go to <b>Settings → Accounts → Access work or school</b> and click <b>➕</b><br>
@@ -589,3 +575,18 @@ If the device does not have connectivity it is <b>not possible</b> to log in wit
 </table>
 </div>
 
+<link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
+<style>
+  .md-typeset__scrollwrap { text-align: center; }
+  td { 	text-align: center; }
+</style>
+<script>
+function toggleDiv(div) {
+  var x = document.getElementById(div);
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
