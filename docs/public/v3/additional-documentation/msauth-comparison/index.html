@@ -572,28 +572,6 @@
     
   
   
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#setup-token-authenticator-app" class="md-nav__link">
-    Setup Token (Authenticator app)
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#setup-client-device-windows-10-pc" class="md-nav__link">
-    Setup client device (Windows 10 PC)
-  </a>
-  
-</li>
-      
-    </ul>
-  
 </nav>
                   </div>
                 </div>
@@ -611,6 +589,25 @@
                 
                 <h1 id="excalibur-vs-ms-authenticator-comparison">Excalibur vs. MS Authenticator Comparison<a class="headerlink" href="#excalibur-vs-ms-authenticator-comparison" title="Permanent link">&para;</a></h1>
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
+<style>
+.md-typeset__scrollwrap {
+    text-align: center;
+}
+td {
+    text-align: center;
+}
+</style>
+<script>
+function toggleDiv(div) {
+  var x = document.getElementById(div);
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
 <p>Multi-factor authentication (MFA) is a process where a user is prompted during a sign-in event for additional forms of identification. This prompt could be to enter a code on their smartphone or to provide a fingerprint scan. When you require a second form of authentication, security is increased as this additional factor isn't something that's easy for an attacker to obtain or duplicate.  </p>
 <p>It is very difficult to compare two technologies that have different approaches to MFA. MS Authenticator (MSA) is only used for account two-factor verification in the onboarding (register or join devices) phase. For further logging into the Windows, the Hello system factors are then utilized, such as PIN, password, shape or finger biometrics. In contrast, the Excalibur solution requires Excalibur Token-mediated factors for each logon to Windows. Excalibur also extends the set of standard factors such as PIN, finger print, shape biometrics with precise geolocation, time window, IP address and other factors. In case of unavailable connectivity, Excalibur system also allows logging in with OTP, which is not possible in case of MS Authenticator <sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup>, as well as it is not possible to log in to the system in case the user forgets the PIN and tries to login with a passwordless account.  </p>
 <p>The following table lists other features of the Excalibur system compared to the capabilities of the MS Authenticator.</p>
@@ -639,12 +636,12 @@
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8c.76 0 1.5.11 2.2.31l1.57-1.57A9.822 9.822 0 0 0 12 2 10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10M7.91 10.08 6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17l-3.09-3.09z"/></svg></span></td>
 </tr>
 <tr>
-<td>PKI</td>
+<td>PKI <sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8c.76 0 1.5.11 2.2.31l1.57-1.57A9.822 9.822 0 0 0 12 2 10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10M7.91 10.08 6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17l-3.09-3.09z"/></svg></span></td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8c.76 0 1.5.11 2.2.31l1.57-1.57A9.822 9.822 0 0 0 12 2 10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10M7.91 10.08 6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17l-3.09-3.09z"/></svg></span></td>
 </tr>
 <tr>
-<td>OTP / TOTP</td>
+<td>OTP / TOTP (Windows)</td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8c.76 0 1.5.11 2.2.31l1.57-1.57A9.822 9.822 0 0 0 12 2 10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10M7.91 10.08 6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17l-3.09-3.09z"/></svg></span></td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 1-8-8 8 8 0 0 1 8-8 8 8 0 0 1 8 8 8 8 0 0 1-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2z"/></svg></span></td>
 </tr>
@@ -659,7 +656,7 @@
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 1-8-8 8 8 0 0 1 8-8 8 8 0 0 1 8 8 8 8 0 0 1-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2z"/></svg></span></td>
 </tr>
 <tr>
-<td>Session history</td>
+<td>Session history <sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup></td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-8 8 8 8 0 0 1-8-8 8 8 0 0 1 8-8c.76 0 1.5.11 2.2.31l1.57-1.57A9.822 9.822 0 0 0 12 2 10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10M7.91 10.08 6.5 11.5 11 16 21 6l-1.41-1.42L11 13.17l-3.09-3.09z"/></svg></span></td>
 <td align="center"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 1-8-8 8 8 0 0 1 8-8 8 8 0 0 1 8 8 8 8 0 0 1-8 8m0-18A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2z"/></svg></span></td>
 </tr>
@@ -676,357 +673,358 @@
 </tbody>
 </table>
 <p>The following procedure demonstrates the obscure process of registering an account into MS Authenticator and Windows 10. Azure Active Directory Premium P2 Subscription was used as Identity and Access Management (IAM). Setting up such an environment is beyond the scope of this document. </p>
-<h2 id="setup-token-authenticator-app">Setup Token (Authenticator app)<a class="headerlink" href="#setup-token-authenticator-app" title="Permanent link">&para;</a></h2>
-<table>
-<tr>
-  <td>
-    Login to <a href="https://myaccount.microsoft.com">https://myaccount.microsoft.com</a>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/1.png">
-      <img alt="!Description" src="images/1.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    If MFA on your account is enabled, you need to validate it by the next factor. Since MS Authenticator is not yet active, you have to authenticate by SMS <br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/2.png">
-      <img alt="!Description" src="images/2.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Enter phone number to validate your identity.<br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/3.png">
-      <img alt="!Description" src="images/3.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Retype code from SMS.<br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/4.png">
-      <img alt="!Description" src="images/4.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    If everything went ok, you should see a similar screen.<br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/5.png">
-      <img alt="!Description" src="images/5.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Create application password. Type app name. This step is optional, and depends on the setup of organization policy.<br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/6.png">
-      <img alt="!Description" src="images/6.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/7.png">
-      <img alt="!Description" src="images/7.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Now you have successfully set up security info.<br>
-Click <b>Done</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/8.png">
-      <img alt="!Description" src="images/8.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Now add a new Authentication method.<br>
-Click <d>Add method<b> and select <b>Authentication app<b> from dropdown menu.
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/9.png">
-      <img alt="!Description" src="images/9.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Install <b>Microsoft Authenticator</b> app on your phone <a href="https://aka.ms/getMicrosoftAuthenticator">https://aka.ms/getMicrosoftAuthenticator</a><br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/10.png">
-      <img alt="!Description" src="images/10.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/11.png">
-      <img alt="!Description" src="images/11.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/12.png">
-      <img alt="!Description" src="images/12.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Now open the <b>MS Authenticator</b> app on your phone, add a new account and select <b>Work or school account</b>.<br>
-Tap <b>Scan QR code</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/13a.png">
-      <img alt="!Description" src="images/13a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Scan QR code from screen.
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/14a.png">
-      <img alt="!Description" src="images/14a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    A dialogue appears, waiting for confirmation on your phone.
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/15.png">
-      <img alt="!Description" src="images/15.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Approve sign-in.<br>
-Tap <b>Approve</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/16a.png">
-      <img alt="!Description" src="images/16a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    If you approved, then this dialog appears.<br>
-Click <b>Next</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/17.png">
-      <img alt="!Description" src="images/17.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    In the list of accounts open the details of the account you just added, you should see a similar screen.<br>
-Tap <b>Enable phone sign-in</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/18a.png">
-      <img alt="!Description" src="images/18a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    On the next screen<br>
-Tap <b>Continue<b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/19a.png">
-      <img alt="!Description" src="images/19a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Enter your account password.<br>
-Tap <b>Sign in</b> 
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/20a.png">
-      <img alt="!Description" src="images/20a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Select method for identity verification.<br>
-Tap <b>Approve a request on my Microsoft Authenticator app</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/21a.png">
-      <img alt="!Description" src="images/21a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    On next screen<br>
-Tap <b>Approve</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/22a.png">
-      <img alt="!Description" src="images/22a.png" />
-    </a>
-   </div>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/23a.png">
-      <img alt="!Description" src="images/23a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Final step of the MS Authenticator setup is registration of your device.<br>
-Tap <b>Register</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/24a.png">
-      <img alt="!Description" src="images/24a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    After successful registration you will see the following screen which will automatically switch to the account detail after a while
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/25a.png">
-      <img alt="!Description" src="images/25a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Now is your MS Authenticator set up, and you can see <b>Passwordless sign-in enabled</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/26a.png">
-      <img alt="!Description" src="images/26a.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    In <b>Security info</b> you can see all authentication methods are set up.
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/27.png">
-      <img alt="!Description" src="images/27.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-<tr>
-  <td>
-    Change default sign-in method to <b>Microsoft Authenticator</b>
-    </td>
-    <td>
-     <div class="lightgallery" style="text-align:center;">
-    <a href="images/28.png">
-      <img alt="!Description" src="images/28.png" />
-    </a>
-   </div>
-    </td>
-</tr>
-</table>
+<p><button onClick='toggleDiv("setup-token")' class="md-button">Setup Token (Authenticator app)</button></p>
+<div id="setup-token">
+        <table>
+        <tr>
+            <td>
+            Login to <a href="https://myaccount.microsoft.com">https://myaccount.microsoft.com</a>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/1.png">
+                    <img alt="!Description" src="images/1.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            If MFA on your account is enabled, you need to validate it by the next factor. Since MS Authenticator is not yet active, you have to authenticate by SMS <br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/2.png">
+                    <img alt="!Description" src="images/2.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Enter phone number to validate your identity.<br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/3.png">
+                    <img alt="!Description" src="images/3.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Retype code from SMS.<br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/4.png">
+                    <img alt="!Description" src="images/4.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            If everything went ok, you should see a similar screen.<br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/5.png">
+                    <img alt="!Description" src="images/5.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Create application password. Type app name. This step is optional, and depends on the setup of organization policy.<br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/6.png">
+                    <img alt="!Description" src="images/6.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/7.png">
+                    <img alt="!Description" src="images/7.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Now you have successfully set up security info.<br>
+        Click <b>Done</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/8.png">
+                    <img alt="!Description" src="images/8.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Now add a new Authentication method.<br>
+        Click <d>Add method<b> and select <b>Authentication app<b> from dropdown menu.
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/9.png">
+                    <img alt="!Description" src="images/9.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Install <b>Microsoft Authenticator</b> app on your phone <a href="https://aka.ms/getMicrosoftAuthenticator">https://aka.ms/getMicrosoftAuthenticator</a><br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/10.png">
+                    <img alt="!Description" src="images/10.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/11.png">
+                    <img alt="!Description" src="images/11.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/12.png">
+                    <img alt="!Description" src="images/12.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Now open the <b>MS Authenticator</b> app on your phone, add a new account and select <b>Work or school account</b>.<br>
+        Tap <b>Scan QR code</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/13a.png">
+                    <img alt="!Description" src="images/13a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Scan QR code from screen.
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/14a.png">
+                    <img alt="!Description" src="images/14a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            A dialogue appears, waiting for confirmation on your phone.
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/15.png">
+                    <img alt="!Description" src="images/15.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Approve sign-in.<br>
+        Tap <b>Approve</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/16a.png">
+                    <img alt="!Description" src="images/16a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            If you approved, then this dialog appears.<br>
+        Click <b>Next</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/17.png">
+                    <img alt="!Description" src="images/17.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            In the list of accounts open the details of the account you just added, you should see a similar screen.<br>
+        Tap <b>Enable phone sign-in</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/18a.png">
+                    <img alt="!Description" src="images/18a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            On the next screen<br>
+        Tap <b>Continue<b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/19a.png">
+                    <img alt="!Description" src="images/19a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Enter your account password.<br>
+        Tap <b>Sign in</b> 
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/20a.png">
+                    <img alt="!Description" src="images/20a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Select method for identity verification.<br>
+        Tap <b>Approve a request on my Microsoft Authenticator app</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/21a.png">
+                    <img alt="!Description" src="images/21a.png" width="50%" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            On next screen<br>
+        Tap <b>Approve</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/22a.png">
+                    <img alt="!Description" src="images/22a.png" width="45%" />
+                </a>
+                <a href="images/23a.png">
+                    <img alt="!Description" src="images/23a.png" width="45%" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Final step of the MS Authenticator setup is registration of your device.<br>
+        Tap <b>Register</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/24a.png">
+                    <img alt="!Description" src="images/24a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            After successful registration you will see the following screen which will automatically switch to the account detail after a while
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/25a.png">
+                    <img alt="!Description" src="images/25a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Now is your MS Authenticator set up, and you can see <b>Passwordless sign-in enabled</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/26a.png">
+                    <img alt="!Description" src="images/26a.png" width="50%"/>
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            In <b>Security info</b> you can see all authentication methods are set up.
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/27.png">
+                    <img alt="!Description" src="images/27.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            Change default sign-in method to <b>Microsoft Authenticator</b>
+            </td>
+            <td>
+            <div class="lightgallery" style="text-align:center;">
+                <a href="images/28.png">
+                    <img alt="!Description" src="images/28.png" />
+                </a>
+            </div>
+            </td>
+        </tr>
+        </table>
+</div>
 
-<h2 id="setup-client-device-windows-10-pc">Setup client device (Windows 10 PC)<a class="headerlink" href="#setup-client-device-windows-10-pc" title="Permanent link">&para;</a></h2>
+<p><button onClick='toggleDiv("setup-client")' class="md-button">Setup client device (Windows 10 PC)</button></p>
+<div id="setup-client">
 <table>
 <tr>
   <td>
@@ -1074,7 +1072,7 @@ Tap <b>Yes</b>
     <td>
      <div class="lightgallery" style="text-align:center;">
     <a href="images/32a.png">
-      <img alt="!Description" src="images/32a.png" />
+      <img alt="!Description" src="images/32a.png" width="50%"/>
     </a>
    </div>
     </td>
@@ -1162,7 +1160,7 @@ Tap <b>Approve</b>
     <td>
      <div class="lightgallery" style="text-align:center;">
     <a href="images/39a.png">
-      <img alt="!Description" src="images/39a.png" />
+      <img alt="!Description" src="images/39a.png" width="50%"/>
     </a>
    </div>
     </td>
@@ -1219,12 +1217,19 @@ If the device does not have connectivity it is <b>not possible</b> to log in wit
     </td>
 </tr>
 </table>
+</div>
 
 <div class="footnote">
 <hr />
 <ol>
 <li id="fn:1">
 <p>OTP, TOPT capability is not available for Windows logon&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://docs.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-overview#comparing-key-based-and-certificate-based-authentication">https://docs.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-overview#comparing-key-based-and-certificate-based-authentication</a>&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>MS Authenticator displays Windows Sign In history only when registering a device, normal user logins do not.&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
