@@ -32,6 +32,7 @@
 	* [Are Excalibur PAM sessions recorded?](#AreExcaliburPAMsessionsrecorded)
 	* [Can I transfer files via PAM?](#CanItransferfilesviaPAM)
 	* [Facade runs but doesn’t connect](#Facaderunsbutdoesntconnect)
+	* [Facade unable to create secure LDAP connection](#FacadeunabletocreatesecureLDAPconnection)
 	* [How to check client port listening](#Howtocheckclientportlistening)
 	* [How to disable Windows Hello Biometrics in Settings](#HowtodisableWindowsHelloBiometricsinSettings)
 	* [How to disable Windows Hello Biometrics in Local Group Policy Editor](#HowtodisableWindowsHelloBiometricsinLocalGroupPolicyEditor)
@@ -294,6 +295,25 @@ For further information read: [Excalibur PAM Manual](../../getting-started/excal
 ### <a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect
 
 Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. **To resolve this problem, reboot the facade**.
+
+### <a name='FacadeunabletocreatesecureLDAPconnection'></a>Facade unable to create secure LDAP connection
+
+In case the Facade can't establish a secure LDAP connection you can see a similar message in the log
+
+```
+[WARNING] Unable to create default secure LDAP connector for domain "SECURE".
+ldap_connect() failed (81) Server Down
+(LdapWrapper::GetConnectorAsync::<lambda_1>::()::<lambda_1>::()::<lambda_1>::operator ()) [LdapWrapper.h: 435]
+```
+
+The most likely cause of this behavior may be a non-existent AD certificate. In this case we recommend run the following powershell script on the domain controller.  
+
+[self-signed_LDAPS.zip](files/self-signed_LDAPS.zip)  
+
+The script will create and deploy a self-signed certificate. After successful deployment it is necessary to restart the domain controller.
+
+!!! tip
+    In some cases if the LDAPS service does not start correctly, the server must be restarted.
 
 ### <a name='Howtocheckclientportlistening'></a>How to check client port listening
 
