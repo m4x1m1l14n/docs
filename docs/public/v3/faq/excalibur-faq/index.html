@@ -795,6 +795,13 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#facade-unable-to-create-secure-ldap-connection" class="md-nav__link">
+    Facade unable to create secure LDAP connection
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#how-to-check-client-port-listening" class="md-nav__link">
     How to check client port listening
   </a>
@@ -1014,6 +1021,7 @@
 <li><a href="#AreExcaliburPAMsessionsrecorded">Are Excalibur PAM sessions recorded?</a></li>
 <li><a href="#CanItransferfilesviaPAM">Can I transfer files via PAM?</a></li>
 <li><a href="#Facaderunsbutdoesntconnect">Facade runs but doesn’t connect</a></li>
+<li><a href="#FacadeunabletocreatesecureLDAPconnection">Facade unable to create secure LDAP connection</a></li>
 <li><a href="#Howtocheckclientportlistening">How to check client port listening</a></li>
 <li><a href="#HowtodisableWindowsHelloBiometricsinSettings">How to disable Windows Hello Biometrics in Settings</a></li>
 <li><a href="#HowtodisableWindowsHelloBiometricsinLocalGroupPolicyEditor">How to disable Windows Hello Biometrics in Local Group Policy Editor</a></li>
@@ -1180,6 +1188,19 @@
 <p>For further information read: <a href="../../getting-started/excalibur-pam-manual/">Excalibur PAM Manual</a></p>
 <h3 id="facade-runs-but-doesnt-connect"><a name='Facaderunsbutdoesntconnect'></a>Facade runs but doesn’t connect<a class="headerlink" href="#facade-runs-but-doesnt-connect" title="Permanent link">&para;</a></h3>
 <p>Facade starts under gMSA and sometimes is launched earlier than Active Directory. SCM tries to launch service, but can’t verify service account (event viewer shows that account has not been found) and doesn’t allow it. <strong>To resolve this problem, reboot the facade</strong>.</p>
+<h3 id="facade-unable-to-create-secure-ldap-connection"><a name='FacadeunabletocreatesecureLDAPconnection'></a>Facade unable to create secure LDAP connection<a class="headerlink" href="#facade-unable-to-create-secure-ldap-connection" title="Permanent link">&para;</a></h3>
+<p>In case the Facade can't establish a secure LDAP connection you can see a similar message in the log</p>
+<div class="highlight"><pre><span></span><code>[WARNING] Unable to create default secure LDAP connector for domain &quot;SECURE&quot;.
+ldap_connect() failed (81) Server Down
+(LdapWrapper::GetConnectorAsync::&lt;lambda_1&gt;::()::&lt;lambda_1&gt;::()::&lt;lambda_1&gt;::operator ()) [LdapWrapper.h: 435]
+</code></pre></div>
+<p>The most likely cause of this behavior may be a non-existent AD certificate. In this case we recommend run the following powershell script on the domain controller.  </p>
+<p><a href="files/self-signed_LDAPS.zip">self-signed_LDAPS.zip</a>  </p>
+<p>The script will create and deploy a self-signed certificate. After successful deployment it is necessary to restart the domain controller.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>In some cases if the LDAPS service does not start correctly, the server must be restarted.</p>
+</div>
 <h3 id="how-to-check-client-port-listening"><a name='Howtocheckclientportlistening'></a>How to check client port listening<a class="headerlink" href="#how-to-check-client-port-listening" title="Permanent link">&para;</a></h3>
 <p>Excalibur Client should be listening on port 6000. If you have problem with connection to server, please check the port with following commands in PowerShell command prompt.  </p>
 <div class="highlight"><pre><span></span><code>Test-NetConnection -Port 6000 -ComputerName 127.0.0.1
