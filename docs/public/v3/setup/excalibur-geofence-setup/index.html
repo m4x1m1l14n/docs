@@ -641,7 +641,20 @@
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <p>Excalibur allows to set Location / Geofence from where user can execute actions. To set a required location/geofence is necessary to have a rules in Set Geofence policy. Default policy has disabled rules for Set Geofence. </p>
 <p>Fore more information about Security policy please see : <a href="../excalibur-security-policies-management/">Excalibur Security Policies Management</a></p>
-<p>List of geofences:</p>
+<p>There are several types of geofence location providers</p>
+<table class="center">
+<col width="20%">
+<tr><th>Provider</th><th>Type / Scope</th><th>Description</th></tr>
+<tr><td><b>Dashboard</b></td><td>Global, Home, Temporary</td><td>Location / Geofence are entered manually via specific <a href="#how-to-create-home-temporary-location">sections</a> in the Excalibur Dashboard</td></tr>
+<tr><td><b>Excalibur Facade (AD)</b></td><td>Home</td><td>Facade keeps track of <a href="../excalibur-ad-facade-manual/#custom-ad-attributes">custom attributes</a> above each user and sends them via the existing communication channel with the Facade component to the server when they are changed, where they are processed</td></tr>
+<tr><td><b>API</b></td><td>Global, Home, Temporary</td><td>REST API for Location / Geofence management</td></tr>
+</table>
+
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Only one provider for a specific Type/Scope can be activated at a time!  </p>
+</div>
+<p>List of geofence types:</p>
 <table class="center">
 <col width="20%">
 <tr><th>Geofence</th><th>Description</th></tr>
