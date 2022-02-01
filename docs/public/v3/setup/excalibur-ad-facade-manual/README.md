@@ -46,6 +46,47 @@ Excalibur AD Facade provides ability to query basic information about AD Users, 
     https://docs.microsoft.com/en-us/windows/win32/adschema/a-operatingsystemversion  
     https://docs.microsoft.com/en-us/windows/win32/adschema/a-member  
 
+## Custom AD Attributes
+
+In case you want to use the Facade AD Location Provider it is necessary to define new attributes on the `User` object.  
+
+List of custom attributes:
+
+<table class="center">
+<tr><th>Common Name (Syntax)</th><th>Value Format</th><th>Description</th></tr>
+<tr>
+<td>locationPrimary<br/>(Unicode String)<br/><br/>locationSecondary<br/>(Unicode String)<br/></td><td><i>lat: ±DDD.DDDD; lon: ±DDD.DDDD; rad: DDDD</i></td>
+<td>
+lat,lon are decimal numbers where the separator is a <b>dot</b> with max. 8 decimal places<br/>lat is the value in the interval <b>-90 to 90</b></br>
+lon is a value in the interval <b>-180 to 180</b><br/>extra white characters are ignored</br>the value of rad is represented by a (non-negative) natural number in <b>metres</b>
+</td>
+</tr>
+<tr><td colspan="3">OID: 1.2.840.113556.1.8000.2554.2594.21481.27187.18846.44608.13674462.9647146<br/>
+OID: 1.2.840.113556.1.8000.2554.5811.15531.31011.17471.47224.359266.11202200</td></tr>
+<tr>
+<tr>
+<td>locationMode<br/>(Unicode String)</td>
+<td><i>loose | normal</i></td>
+<td>
+<b>loose</b> - Location factor is checked during authentication, but its not used as policy rule. Appropriate warning is shown on users token.
+<br/><b>normal</b> - Authentication is fully driven by security policies defined within Excalibur Enterprise
+</td>
+</tr>
+<tr><td colspan="3">OID: 1.2.840.113556.1.8000.2554.58213.64550.40158.19983.40270.3342522.15868327</td></tr>
+<tr>
+<td>workhoursStart<br/>(Unicode String)<br/><br/>locationEnd<br/>(Unicode String)<br/></td>
+<td><i>DDDDD</i></td>
+<td>
+seconds since start of a day (min. 1, max. 86399)
+</td>
+</tr>
+<tr><td colspan="3">
+OID: 1.2.840.113556.1.8000.2554.64687.12565.46512.19020.36020.6997764.12726307<br/>
+OID: 1.2.840.113556.1.8000.2554.2679.41895.37028.17578.39270.1189619.14017112
+</td></tr>
+
+</table>
+
 ## Excalibur AD Facade installation
 
 Excalibur AD Facade is shipped as signed Windows installer package (\*.msi), which is preconfigured for each company. When installing Excalibur AD Facade installer package must be run under account with elevated privileges (domain Administrator) and on a computer, that is domain joined.

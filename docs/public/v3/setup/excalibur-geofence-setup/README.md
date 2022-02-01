@@ -6,7 +6,19 @@ Excalibur allows to set Location / Geofence from where user can execute actions.
 
 Fore more information about Security policy please see : [Excalibur Security Policies Management](../../setup/excalibur-security-policies-management/README.md)
 
-List of geofences:
+There are several types of geofence location providers
+<table class="center">
+<col width="20%">
+<tr><th>Provider</th><th>Type / Scope</th><th>Description</th></tr>
+<tr><td><b>Dashboard</b></td><td>Global, Home, Temporary</td><td>Location / Geofence are entered manually via specific <a href="#how-to-create-home-temporary-location">sections</a> in the Excalibur Dashboard</td></tr>
+<tr><td><b>Excalibur Facade (AD)</b></td><td>Home</td><td>Facade keeps track of <a href="../excalibur-ad-facade-manual/#custom-ad-attributes">custom attributes</a> above each user and sends them via the existing communication channel with the Facade component to the server when they are changed, where they are processed</td></tr>
+<tr><td><b>API</b></td><td>Global, Home, Temporary</td><td>REST API for Location / Geofence management</td></tr>
+</table>
+
+!!! note 
+    Only one provider for a specific Type/Scope can be activated at a time!  
+
+List of geofence types:
 
 <table class="center">
 <col width="20%">
