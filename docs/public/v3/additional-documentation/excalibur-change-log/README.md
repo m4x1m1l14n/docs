@@ -4,7 +4,98 @@
 
 ## Excalibur Server
 
-### test
+### 3.3.5 
+
+Date of release: 03.05.2022
+
+!!! attention "Changes"
+    -   
+
+!!! tip "Features"
+    -   TRESK
+        -   Supports multiple instances for single deployment
+
+    -   Virtual Browser (VB)
+        -   TODO ADD SOME VB DESCRIPTION HERE
+        -   PAM component integration
+        -   Cloud service architecture
+
+
+    -   Dashboard
+        - Configurable charts autoload
+        - Configurable tokens per user
+        - incidents stats on login (Admin interface)
+
+
+!!! done "Fixes"
+    -   
+
+
+### 3.3.7
+
+Date of release: 07.09.2021
+
+!!! attention "Changes"
+    -   HA architecture support
+        -   Multi-node deployment support
+        -   MariaDB database cluster setup
+        -   MongoDB database cluster setup
+        -   Sessions cache moved to database
+
+    -   System incidents
+        -   Added new incident types:
+            -   Components connection
+            -   PAM watcher events
+            -   Server maintenance events
+    
+    -   Crypto
+        - Improved crypto for SAML and WebSDK client
+
+!!! tip "Features"
+    -   Syslog (application logging)
+        -   SIEM output stream support
+        -   Customizable structured logging
+        -   Multiple formatters support
+        -   Printing error stack
+        -   Enhanced logger configuration
+
+    -   Night routines
+        -   Disable inactive clients
+        -   disable inactive tokens
+
+    -   Document database storage (MongoDB)
+        -   Encrypted cloud storage engine
+        -   PAM recordings
+        -   HA architecture
+    
+    -   PAM features
+        -   vKeyboard
+        -   Mosaic view
+
+    -   Clickable login QR
+
+!!! done "Fixes"
+    -   Expired dashboard login QR fix
+    -   System overview stats fix
+    -   Minor SAML login bug fixes
+    -   Instant syncing of PAM sessions
+    -   Expired credentials handling for PAM targets fix
+
+### 3.3.6 
+
+Date of release: 22.03.2021
+
+!!! attention "Changes"
+    -   SAML interface refactored
+    -   WebSDK interface refactored
+
+!!! tip "Features"
+    -   HTTP Proxy
+        -   Unique PAM application serves as reverse proxy HTTP interface
+        -   Supports live session recording and replaying
+
+    -   Dashboard enhancement
+        -   PAM player enhancement
 
 ### 3.3.5 
 
