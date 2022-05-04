@@ -9,7 +9,35 @@
 Date of release: 03.05.2022
 
 !!! attention "Changes"
-    -   
+    -   Optimization of Dashboard
+        -   DB requests
+
+    -   NodeJS
+        -   updated critical dependencies
+
+    -   WebSDK
+        -   Small performance improvements
+        -   Added cache stats
+
+    -   Dashboard
+        -   Added captcha for registration screen
+        -   Sessions cache bypass global switch
+        -   Added search based on userID
+
+    -   Syslog
+        -   Improved logging
+
+    -   Database
+        -   Small ERD changes and optimization
+        -   Oracle init scripts update
+
+    -   IPC
+        -   Improved (IPC) thread call and port matching regexp
+        -   RPC kind-of subsystem between processes thru IPC
+        -   New call for inner cluster RCE (processes)
+
+    -   Facade worker refactored
+    -   Added global configuration for work hours
 
 !!! tip "Features"
     -   TRESK
@@ -20,16 +48,32 @@ Date of release: 03.05.2022
         -   PAM component integration
         -   Cloud service architecture
 
+    -   User activities reports
+        -   Added new admin interface
+        -   Customizable time-period settings
+        -   Multiple report data types
+        -   Applicable to particular users and groups
+        -   Automated daily data-gathering background process
 
     -   Dashboard
-        - Configurable charts autoload
-        - Configurable tokens per user
-        - incidents stats on login (Admin interface)
+        -   Configurable charts autoload
+        -   Configurable tokens per user
+        -   incidents stats on login (Admin interface)
+
+    -   Superagent service
+        -   Moving monitoring tools to separate service
+        -   Dashboard overview enhancements
+
+    -   Location providers
+        -   TODO ADD SOME DESCRIPTION HERE
+        -   Improved locationMode for authentication
 
 
 !!! done "Fixes"
-    -   
-
+    -   Facade (SAML ) connectivity issues fixed
+    -   Small interface optimizations (SAML)
+    -   Audit overview issues fixed
+    -   Audit location issues fixed
 
 ### 3.3.7
 
