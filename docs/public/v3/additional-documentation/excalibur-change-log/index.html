@@ -587,6 +587,27 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
+  <a href="#338" class="md-nav__link">
+    3.3.8
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#337" class="md-nav__link">
+    3.3.7
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#336" class="md-nav__link">
+    3.3.6
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#335" class="md-nav__link">
     3.3.5
   </a>
@@ -1657,12 +1678,226 @@
                 <h1 id="excalibur-change-logs">Excalibur Change Logs<a class="headerlink" href="#excalibur-change-logs" title="Permanent link">&para;</a></h1>
 <p><link rel="stylesheet" type="text/css" media="all" href="/v3/format.css"></p>
 <h2 id="excalibur-server">Excalibur Server<a class="headerlink" href="#excalibur-server" title="Permanent link">&para;</a></h2>
+<h3 id="338">3.3.8<a class="headerlink" href="#338" title="Permanent link">&para;</a></h3>
+<p>Date of release: 03.05.2022</p>
+<div class="admonition attention">
+<p class="admonition-title">Changes</p>
+<ul>
+<li>
+<p>NodeJS</p>
+<ul>
+<li>Updated critical dependencies</li>
+</ul>
+</li>
+<li>
+<p>WebSDK</p>
+<ul>
+<li>Small performance improvements</li>
+<li>Added cache stats</li>
+</ul>
+</li>
+<li>
+<p>Dashboard</p>
+<ul>
+<li>Added captcha for registration screen</li>
+<li>Sessions cache bypass global switch</li>
+<li>Added search based on userID</li>
+</ul>
+</li>
+<li>
+<p>Syslog</p>
+<ul>
+<li>Improved and refactored logs</li>
+</ul>
+</li>
+<li>
+<p>Database</p>
+<ul>
+<li>Optimizations for Dashboard DB requests</li>
+<li>Small ERD changes and optimization</li>
+<li>Oracle init scripts update</li>
+</ul>
+</li>
+<li>
+<p>Facade worker refactored</p>
+</li>
+<li>Added global configuration for work hours</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Features</p>
+<ul>
+<li>
+<p>TRESK</p>
+<ul>
+<li>MultiTresk - support for multiple instance (HA)</li>
+</ul>
+</li>
+<li>
+<p>User activities reports</p>
+<ul>
+<li>Added new admin interface</li>
+<li>Customizable time-period settings</li>
+<li>Multiple report data types</li>
+<li>Applicable to particular users and groups</li>
+<li>Automated daily data-gathering background process (Night Routine)</li>
+</ul>
+</li>
+<li>
+<p>Dashboard</p>
+<ul>
+<li>Configurable auto-loading for charts</li>
+<li>Configurable active tokens per user</li>
+</ul>
+</li>
+<li>
+<p>Superagent service</p>
+<ul>
+<li>Monitoring tools moved to separate service</li>
+<li>Dashboard overview enhancements</li>
+</ul>
+</li>
+<li>
+<p>Location providers</p>
+<ul>
+<li>Refactored geofence/location subsystem</li>
+<li>Integrated new Active Directory source of user geofences</li>
+<li>Improved locationMode for authentication</li>
+</ul>
+</li>
+<li>
+<p>Inspector</p>
+<ul>
+<li>Custom (IPC) thread calls to start and stop node inspector on demand</li>
+<li>Improved deployment configuration to support remote attachment to inspector</li>
+<li>Added new dashboard controls on overview page</li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="admonition done">
+<p class="admonition-title">Fixes</p>
+<ul>
+<li>Facade query issues fixed</li>
+<li>Small worker optimizations (SAML)</li>
+<li>Audit overview issues fixed</li>
+<li>Audit location issues fixed</li>
+</ul>
+</div>
+<h3 id="337">3.3.7<a class="headerlink" href="#337" title="Permanent link">&para;</a></h3>
+<p>Date of release: 07.09.2021</p>
+<div class="admonition attention">
+<p class="admonition-title">Changes</p>
+<ul>
+<li>
+<p>Deploymnet </p>
+<ul>
+<li>HA multi-node architecture support (MariaDB cluster, MongoDB cluster)</li>
+<li>Sessions cache moved to database</li>
+</ul>
+</li>
+<li>
+<p>System incidents</p>
+<ul>
+<li>Added new incident types:<ul>
+<li>Main components connection events</li>
+<li>Server maintenance events</li>
+<li>PAM watcher events</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>Crypto</p>
+<ul>
+<li>Improved crypto for SAML and WebSDK client</li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Features</p>
+<ul>
+<li>
+<p>Syslog (application logging)</p>
+<ul>
+<li>Changed output stream format to support better SIEM processing of logs</li>
+<li>Customizable structured logging</li>
+<li>Multiple formatters support</li>
+<li>Printing error stack</li>
+<li>Enhanced logger configuration</li>
+</ul>
+</li>
+<li>
+<p>Night routines</p>
+<ul>
+<li>Disabling inactive Excalibur Clients</li>
+<li>Disabling inactive Excalibur Tokens</li>
+</ul>
+</li>
+<li>
+<p>Document database storage (MongoDB)</p>
+<ul>
+<li>Encrypted cloud storage engine</li>
+<li>Used for PAM recordings</li>
+<li>HA architecture</li>
+</ul>
+</li>
+<li>
+<p>PAM</p>
+<ul>
+<li>Support for onscreen keyboard</li>
+<li>Mosaic view</li>
+</ul>
+</li>
+<li>
+<p>Clickable login QR</p>
+</li>
+</ul>
+</div>
+<div class="admonition done">
+<p class="admonition-title">Fixes</p>
+<ul>
+<li>Expired dashboard login QR fix</li>
+<li>System overview stats fix</li>
+<li>Minor SAML login bug fixes</li>
+<li>Instant syncing of PAM sessions</li>
+<li>Expired credentials handling for PAM targets fix</li>
+</ul>
+</div>
+<h3 id="336">3.3.6<a class="headerlink" href="#336" title="Permanent link">&para;</a></h3>
+<p>Date of release: 22.03.2021</p>
+<div class="admonition attention">
+<p class="admonition-title">Changes</p>
+<ul>
+<li>SAML worker refactored</li>
+<li>WebSDK worker refactored</li>
+</ul>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Features</p>
+<ul>
+<li>
+<p>PAM</p>
+<ul>
+<li>HTTP Proxy - new PAM application type (serves as reverse proxy HTTP interface)</li>
+<li>Support for live session recording and replaying</li>
+</ul>
+</li>
+<li>
+<p>Dashboard</p>
+<ul>
+<li>PAM player improvements</li>
+</ul>
+</li>
+</ul>
+</div>
 <h3 id="335">3.3.5<a class="headerlink" href="#335" title="Permanent link">&para;</a></h3>
 <p>Date of release: 24.11.2020</p>
 <div class="admonition attention">
 <p class="admonition-title">Changes</p>
 <ul>
-<li>Update NodeJS to v.14.13.1</li>
+<li>Update NodeJS to v14.13.1</li>
 <li>
 <p>Update Oracle DB subsystem:</p>
 <ul>
