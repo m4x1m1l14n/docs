@@ -9,9 +9,6 @@
 Date of release: 03.05.2022
 
 !!! attention "Changes"
-    -   Optimization of Dashboard
-        -   DB requests
-
     -   NodeJS
         -   updated critical dependencies
 
@@ -25,53 +22,49 @@ Date of release: 03.05.2022
         -   Added search based on userID
 
     -   Syslog
-        -   Improved logging
+        -   Improved and refactored logs
 
     -   Database
+        -   Optimizations for Dashboard DB requests
         -   Small ERD changes and optimization
         -   Oracle init scripts update
-
-    -   IPC
-        -   Improved (IPC) thread call and port matching regexp
-        -   RPC kind-of subsystem between processes thru IPC
-        -   New call for inner cluster RCE (processes)
 
     -   Facade worker refactored
     -   Added global configuration for work hours
 
 !!! tip "Features"
     -   TRESK
-        -   Supports multiple instances for single deployment
-
-    -   Virtual Browser (VB)
-        -   TODO ADD SOME VB DESCRIPTION HERE
-        -   PAM component integration
-        -   Cloud service architecture
+        -   MultiTresk - support for multiple instance (HA)
 
     -   User activities reports
         -   Added new admin interface
         -   Customizable time-period settings
         -   Multiple report data types
         -   Applicable to particular users and groups
-        -   Automated daily data-gathering background process
+        -   Automated daily data-gathering background process (Night Routine)
 
     -   Dashboard
         -   Configurable charts autoload
-        -   Configurable tokens per user
-        -   incidents stats on login (Admin interface)
+        -   Configurable active tokens per user
 
     -   Superagent service
-        -   Moving monitoring tools to separate service
+        -   Moved monitoring tools to separate service
         -   Dashboard overview enhancements
 
     -   Location providers
-        -   TODO ADD SOME DESCRIPTION HERE
+		-   Refactored geofence/location subsystem
+		-   Integrated new Active Directory source of user geofences
         -   Improved locationMode for authentication
+		
+	-   Inspector
+        -   Custom (IPC) thread calls to start and stop node inspector on demand
+		-   Improved deployment configuration to support remote attachment to inspector
+		-   Added new dashboard controls on overview page
 
 
 !!! done "Fixes"
-    -   Facade (SAML ) connectivity issues fixed
-    -   Small interface optimizations (SAML)
+    -   Facade query issues fixed
+    -   Small worker optimizations (SAML)
     -   Audit overview issues fixed
     -   Audit location issues fixed
 
@@ -80,40 +73,38 @@ Date of release: 03.05.2022
 Date of release: 07.09.2021
 
 !!! attention "Changes"
-    -   HA architecture support
-        -   Multi-node deployment support
-        -   MariaDB database cluster setup
-        -   MongoDB database cluster setup
+    -   Deploymnet 
+		-   HA multi-node architecture support (MariaDB cluster, MongoDB cluster)
         -   Sessions cache moved to database
 
     -   System incidents
         -   Added new incident types:
-            -   Components connection
-            -   PAM watcher events
+            -   Main components connection events
             -   Server maintenance events
+            -   PAM watcher events
     
     -   Crypto
         - Improved crypto for SAML and WebSDK client
 
 !!! tip "Features"
     -   Syslog (application logging)
-        -   SIEM output stream support
+        -   Changed output stream format to support better SIEM processing of logs
         -   Customizable structured logging
         -   Multiple formatters support
         -   Printing error stack
         -   Enhanced logger configuration
 
     -   Night routines
-        -   Disable inactive clients
-        -   disable inactive tokens
+        -   Disabling inactive Excalibur Clients
+        -   Disabling inactive Excalibur Tokens
 
     -   Document database storage (MongoDB)
         -   Encrypted cloud storage engine
-        -   PAM recordings
+        -   Used for PAM recordings
         -   HA architecture
     
-    -   PAM features
-        -   vKeyboard
+    -   PAM
+        -   Support for onscreen keyboard
         -   Mosaic view
 
     -   Clickable login QR
@@ -130,16 +121,16 @@ Date of release: 07.09.2021
 Date of release: 22.03.2021
 
 !!! attention "Changes"
-    -   SAML interface refactored
-    -   WebSDK interface refactored
+    -   SAML worker refactored
+    -   WebSDK worker refactored
 
 !!! tip "Features"
-    -   HTTP Proxy
-        -   Unique PAM application serves as reverse proxy HTTP interface
-        -   Supports live session recording and replaying
+    - PAM
+        -   HTTP Proxy - new PAM application type (serves as reverse proxy HTTP interface)
+        -   Support for live session recording and replaying
 
-    -   Dashboard enhancement
-        -   PAM player enhancement
+    -   Dashboard
+        -   PAM player improvements
 
 ### 3.3.5 
 
