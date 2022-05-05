@@ -10,7 +10,7 @@ Date of release: 03.05.2022
 
 !!! attention "Changes"
     -   NodeJS
-        -   updated critical dependencies
+        -   Updated critical dependencies
 
     -   WebSDK
         -   Small performance improvements
@@ -44,11 +44,11 @@ Date of release: 03.05.2022
         -   Automated daily data-gathering background process (Night Routine)
 
     -   Dashboard
-        -   Configurable charts autoload
+        -   Configurable auto-loading for charts
         -   Configurable active tokens per user
 
     -   Superagent service
-        -   Moved monitoring tools to separate service
+        -   Monitoring tools moved to separate service
         -   Dashboard overview enhancements
 
     -   Location providers
@@ -60,7 +60,6 @@ Date of release: 03.05.2022
         -   Custom (IPC) thread calls to start and stop node inspector on demand
 		-   Improved deployment configuration to support remote attachment to inspector
 		-   Added new dashboard controls on overview page
-
 
 !!! done "Fixes"
     -   Facade query issues fixed
@@ -137,7 +136,7 @@ Date of release: 22.03.2021
 Date of release: 24.11.2020
 
 !!! attention "Changes"
-    -   Update NodeJS to v.14.13.1
+    -   Update NodeJS to v14.13.1
     -   Update Oracle DB subsystem:
         -   Instant client 19.8
         -   Node-Oracle connector 5.0
