@@ -4,12 +4,139 @@
 
 ## Excalibur Server
 
+### 3.3.8 
+
+Date of release: 03.05.2022
+
+!!! attention "Changes"
+    -   NodeJS
+        -   Updated critical dependencies
+
+    -   WebSDK
+        -   Small performance improvements
+        -   Added cache stats
+
+    -   Dashboard
+        -   Added captcha for registration screen
+        -   Sessions cache bypass global switch
+        -   Added search based on userID
+
+    -   Syslog
+        -   Improved and refactored logs
+
+    -   Database
+        -   Optimizations for Dashboard DB requests
+        -   Small ERD changes and optimization
+        -   Oracle init scripts update
+
+    -   Facade worker refactored
+    -   Added global configuration for work hours
+
+!!! tip "Features"
+    -   TRESK
+        -   MultiTresk - support for multiple instance (HA)
+
+    -   User activities reports
+        -   Added new admin interface
+        -   Customizable time-period settings
+        -   Multiple report data types
+        -   Applicable to particular users and groups
+        -   Automated daily data-gathering background process (Night Routine)
+
+    -   Dashboard
+        -   Configurable auto-loading for charts
+        -   Configurable active tokens per user
+
+    -   Superagent service
+        -   Monitoring tools moved to separate service
+        -   Dashboard overview enhancements
+
+    -   Location providers
+		-   Refactored geofence/location subsystem
+		-   Integrated new Active Directory source of user geofences
+        -   Improved locationMode for authentication
+		
+	-   Inspector
+        -   Custom (IPC) thread calls to start and stop node inspector on demand
+		-   Improved deployment configuration to support remote attachment to inspector
+		-   Added new dashboard controls on overview page
+
+!!! done "Fixes"
+    -   Facade query issues fixed
+    -   Small worker optimizations (SAML)
+    -   Audit overview issues fixed
+    -   Audit location issues fixed
+
+### 3.3.7
+
+Date of release: 07.09.2021
+
+!!! attention "Changes"
+    -   Deploymnet 
+		-   HA multi-node architecture support (MariaDB cluster, MongoDB cluster)
+        -   Sessions cache moved to database
+
+    -   System incidents
+        -   Added new incident types:
+            -   Main components connection events
+            -   Server maintenance events
+            -   PAM watcher events
+    
+    -   Crypto
+        - Improved crypto for SAML and WebSDK client
+
+!!! tip "Features"
+    -   Syslog (application logging)
+        -   Changed output stream format to support better SIEM processing of logs
+        -   Customizable structured logging
+        -   Multiple formatters support
+        -   Printing error stack
+        -   Enhanced logger configuration
+
+    -   Night routines
+        -   Disabling inactive Excalibur Clients
+        -   Disabling inactive Excalibur Tokens
+
+    -   Document database storage (MongoDB)
+        -   Encrypted cloud storage engine
+        -   Used for PAM recordings
+        -   HA architecture
+    
+    -   PAM
+        -   Support for onscreen keyboard
+        -   Mosaic view
+
+    -   Clickable login QR
+
+!!! done "Fixes"
+    -   Expired dashboard login QR fix
+    -   System overview stats fix
+    -   Minor SAML login bug fixes
+    -   Instant syncing of PAM sessions
+    -   Expired credentials handling for PAM targets fix
+
+### 3.3.6 
+
+Date of release: 22.03.2021
+
+!!! attention "Changes"
+    -   SAML worker refactored
+    -   WebSDK worker refactored
+
+!!! tip "Features"
+    - PAM
+        -   HTTP Proxy - new PAM application type (serves as reverse proxy HTTP interface)
+        -   Support for live session recording and replaying
+
+    -   Dashboard
+        -   PAM player improvements
+
 ### 3.3.5 
 
 Date of release: 24.11.2020
 
 !!! attention "Changes"
-    -   Update NodeJS to v.14.13.1
+    -   Update NodeJS to v14.13.1
     -   Update Oracle DB subsystem:
         -   Instant client 19.8
         -   Node-Oracle connector 5.0
