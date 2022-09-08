@@ -270,6 +270,13 @@ Date of release: 20.09.2019
 
 ## Active Directory Facade 
 
+### 3.4.1
+
+Date of release: 31.08.2022
+
+!!! done "Fixes"
+    -   LDAP connector removed from pool in case non-recoverable LDAP error occurs
+
 ### 3.4.0
 
 Date of release: 16.12.2021
