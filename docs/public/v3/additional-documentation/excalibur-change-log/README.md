@@ -270,6 +270,14 @@ Date of release: 20.09.2019
 
 ## Active Directory Facade 
 
+### 3.4.2
+
+Date of release: 12.09.2022
+
+!!! info "Improvements"
+    -   Improved registration & authentication flow logs
+    -   Added Excalibur logo to service binary to better identify running excalibur services in task manager
+
 ### 3.4.1
 
 Date of release: 31.08.2022
