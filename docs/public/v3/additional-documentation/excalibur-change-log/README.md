@@ -203,6 +203,27 @@ Date of release: 24.11.2020
 
 ## PC Service
 
+### 3.3.9
+
+Date of release: 3.2.2023
+
+!!! done "Fixes"
+    -   Fixed (RDP/ICA) client session IP address querying
+
+### 3.3.8
+
+Date of release: 1.2.2023
+
+!!! done "Fixes"
+    -   Platform toolset changed to v143
+
+### 3.3.7
+
+Date of release: 22.7.2022
+
+!!! done "Fixes"
+    -   Fixing user interface configuration loading behavior. Credential provider UI window initial state (minimized / maximized) was not loaded properly, thus ignored.
+
 ### 3.3.6
 
 Date of release: 20.8.2021
