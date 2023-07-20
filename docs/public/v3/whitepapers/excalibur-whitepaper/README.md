@@ -4,9 +4,11 @@
 
 ## Introduction
 
-Excalibur utilizes the user’s smartphone to act as a secure hardware token for any and all authentication and authorization needs. The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur's unique value is in providing backward compatibility with all the applications, Operating Systems (OS) and services used today thus creating a bridge between the password-based present and password-free future.
+**Excalibur utilizes** the user’s **smartphone** to act **as a secure hardware token for** any and all **authentication and authorization** needs.
 
-One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy.
+The ultimate goal is to move all forms of authentication and authorization away from passwords, replace them seamlessly with smartphone-based strong but user friendly multi-factor authentication. Excalibur's unique value is in providing backward compatibility with all the applications, Operating Systems (OS) and services used today thus creating a bridge between the password-based present and password-free future.
+
+One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy. In case user needs to know his current password for any reason, he can use the 'Show Password' feature in the Excalibur application. This feature will display their current password after providing the required authentication factors.
 
 Clearly for such a scheme to work - compatibility is the decisive factor. Excalibur supports all major platforms and authentication protocols – yet there always might be some legacy apps that require custom integration. To deal with such situations and allow for a gradual rollout - Excalibur supports on-demand displaying of a randomly generated password after successful authentication. This means even if there are systems not supported by Excalibur, the user will just need to retype a OTP password which will be changed after use.
 
@@ -28,17 +30,17 @@ Excalibur was designed to overcome limitations of existing authentication system
 -   **Physical security and peer-verification** – by “freeing” authentication from passwords, unique novel authentication / authorization flows are possible – colleagues / managers are able to verify directly from their mobile phone that you are really you instead of having to wait for IT Security to react in case of any security incident / policy violation thus allowing for stricter policies, yet dynamically adjusting to real life needs.
 
 -   **Avoiding a single point of failure** – the system must be fail-safe from both reliability and security perspectives even in worst case situations.
-    -   **Reliability perspective** – Users must always be able to login in any online or offline situation even if any / all Excalibur components fail.
-    -   **Security perspective** – even if any single Excalibur component is fully compromised, the system function must not be affected, this is accomplished by distributed storage of credentials (an XOR random scheme, protecting data at rest) and a distributed PKI scheme providing means to verify authenticity of each action and event in a distributed manner, where every action has to be signed and verified by multiple separate components - meaning that even if Excalibur Server would be totally compromised attacker would not be able to gain access to any Client or impersonate any Token.
-    
+-   **Reliability perspective** – Users must always be able to login in any online or offline situation even if any / all Excalibur components fail.
+-   **Security perspective** – even if any single Excalibur component is fully compromised, the system function must not be affected, this is accomplished by distributed storage of credentials (an XOR random scheme, protecting data at rest) and a distributed PKI scheme providing means to verify authenticity of each action and event in a distributed manner, where every action has to be signed and verified by multiple separate components - meaning that even if Excalibur Server would be totally compromised attacker would not be able to gain access to any Client or impersonate any Token.
+
 
 ## Excalibur Components
 
-1.  **CA** - Excalibur Certificate Authority issues certificates to other Excalibur components, for security reasons - Excalibur provides CA as a cloud service, in specific cases can be deployed on-premise.
-2.  **Server** - provides a persistent network & storage central point, must be reachable by all components, also provides the Management Interface - Dashboard.
+1.  **CA** - Excalibur Certificate Authority issues certificates to other Excalibur components, for security reasons - Excalibur provides CA as a high available cloud service with automatic failover. Excalibur CA is used also for licensing purposes thus cannot be deployed on-premise.
+2.  **Server** - provides a persistent network & storage central point, must be reachable by all components, also provides the Management Interface - Dashboard. In Excalibur scheme server acts as a Intermediate CA for issuing certificates to Clients and Tokens.
 3.  **Token** - Excalibur uses the smartphone as a security token, that is why we call the smartphone with Excalibur application the Excalibur Token. It is used for interaction with the User - entering authentication factors, showing session history and providing capability to remotely lock / terminate active sessions. Excalibur Token utilizes phone-based biometry and hardware-backed secure element whenever possible.
-4.  **Client** - in the context of Excalibur - Client is any end-point where the User logs into utilizing the Token. 
-5.  **Facade** - Active Directory integration component, must be installed on at least one Active Directory server, runs as a system service and integrates with AD via Directory Replication Service (DRS) Remote Protocol with fallback to LDAP.
+4.  **Client** - in the context of Excalibur - Client is any end-point where the User logs into utilizing the Token.
+5.  **Facade** - Active Directory (AD) integration component, which integrates with AD via Microsoft Directory Replication Service Remote Protocol (MS-DRSR) with fallback to LDAP v3. This component must be installed on at least one Active Directory Domain Controler (ADDC), running under system service or on any Microsoft Windows server joined to domain under group Managed Service Account (gMSA) with sufficient privileges.
 6.  **Company** - means organization in which all the components (Server, Token, Client, Facade) are deployed.
 7.  **User** - is the end-user which is using Excalibur to Authenticate, Authorize or Verify.
 
@@ -57,33 +59,30 @@ Excalibur was designed to overcome limitations of existing authentication system
 Excalibur utilizes TLS over TCP. **Server** listens on the following ports:
 
 1.  **Application server port - 6632/TCP** - must be reachable by all clients and tokens, thus ideally reachable from public Internet.
-2.  **Facade port - 65321/TCP** - must be reachable only from the Active Directory Server on which **Facade** component is installed. **Facade** connects to the Excalibur **Server** on this port.
-3.  **Dashboard port - 443/TCP** - web (HTTPS) management dashboard must be reachable from management LAN only, used only by Administrators.
-4.  **Static web content port - 8443/TCP** - used to serve static components necessary for integration to web-based systems such as ADFS, Citrix etc, the visibility of this port should match the visibility of the systems that will load the static content, thus if for example, ADFS is reachable from public Internet, this port must be reachable from the Internet too.
+2.  **Facade port - 65321/TCP** - must be reachable only from the machine hosting **Facade** component. **Facade** connects to the Excalibur **Server** on this port.
+3.  **HTTPS port - 443/TCP** - used to serve Web management dashboard and static components necessary for integration to web-based systems such as ADFS, Citrix etc.
 
-Specified port numbers are default port numbers and can be changed.
+Specified port numbers are default port numbers and can be subject to change.
 
 **Excalibur connects to push notification servers** to send push notifications to registered Tokens. Firewall must be configured to allow this Excalibur Server outgoing communication.
 
-Excalibur can use built-in MySQL database or it can use any of the following database engines:
+Excalibur uses built-in MariaDB database for storing all the data.
 
-1.  MS SQL
-2.  Oracle SQL
-3.  MySQL / MariaDB
+Excalibur Server runs always on the latest stable **Node.js** release at the time of deployment. Excalibur ships with static build of Node.js and with all the required packages pre-packaged - as all packages used are inspected by hand.
 
-**MySQL / MariaDB is the preferred DB** option. Firewall must be configured to allow this Excalibur Server outgoing communication.
-
-Excalibur Server runs on **Node.js**, always on the latest stable Node.js release at the time of deployment. Excalibur ships with static build of Node.js and with all the required packages pre-packaged - as all packages used are inspected by hand.
-
-The preferred **Excalibur Server Operating System** is the latest **Ubuntu Server LTS** at the time of deployment. Excalibur can ship as a virtual machine, container or it can be deployed from sources on a pre-configured machine. Other Linux distributions can also be used with prior notice before deployment for compatibility testing.
+Excalibur is shipped as docker swarm stack, thus it is recommended to deploy it on a docker swarm cluster. Excalibur can be deployed on a single node as well, but it is not recommended for production use. Excalibur is designed to be highly available and resilient to failures, thus it is recommended to deploy it on a cluster of at least 3 nodes.
 
 **Pilot deployment HW requirements for the Excalibur Server are**:
 
--   4 CPU cores
--   4 GB of RAM
--   20 GB of disk for OS / application / internal DB use.
+| | |
+|---|---|
+| CPU cores | 8 |
+| RAM | 8 GB |
+| Disk space | 100 GB |
+| OS | Ubuntu LTS / RHEL LTS (min. Maintenance support) |
+| Docker runtime | Latest stable release |
 
-**Facade** must be installed on an Active Directory Server in the domain where the pilot users are and pilot machines are domain-joined. **Facade** does perform cryptographic operations for which the AD Server should have sufficient CPU capacity to accommodate. The AD Server on which **Facade** is installed can be any **Windows Server 2008R2 and newer**. **Facade** is 64 bit only.
+**Facade** must be installed on an Active Directory Server in the domain where the pilot users are and pilot machines are domain-joined. **Facade** does perform cryptographic operations for which the AD Server should have sufficient CPU capacity to accommodate. The AD Server on which **Facade** is installed can be any **Windows Server 2008R2 and newer**. **Facade** is 64 bit only.
 
 Windows is the preferred Client OS.
 
@@ -100,7 +99,7 @@ Windows is the preferred Client OS.
 
 1.  **Server certificate**
     1.  issued by **CA**, included in the installation package
-    2.  different for each company
+    2.  unique for each company
     3.  privateKey is known only to **Server**
     4.  used for mutually authenticated TLS and for **Signing the DB entries** 
     5.  publicKey can be obtained by any authenticated component from **Server**
@@ -125,17 +124,11 @@ Windows is the preferred Client OS.
     5.  both built-in and issued certificate privateKeys are known only to **Client**
 
 5. **User certificates**
-    1.  **userCompany** certificate
-        -   issued by **CA** during registration
-        -   privateKey is known only to **Token**
-        -   used for **Signing the DB entries**
-        -   publicKey can be obtained by any authenticated component from **Server**
-
-    2.  **userClient** certificate
-        -   issued by ***CA*** during registration
-        -   privateKey is known only to **Token**
-        -   used for **Signing the DB entries and User Intents**
-        -   **publicKey is only shared with paired clients**
+    1. **userCompany** certificate
+    2. issued by **CA** during registration
+    3. privateKey is known only to **Token**
+    4. used for **Signing the DB entries**
+    5. publicKey can be obtained by any authenticated component from **Server**
 
 ### Cryptographic operations
 
@@ -145,7 +138,9 @@ Windows is the preferred Client OS.
 
 Signatures can be chained creating a signature chain so each entry can be signed by multiple parties.
 
-**Verification of the DB entry signature** means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain. Each certificate used is verified against the CA chain.
+**Verification of the DB entry signature** means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
+
+**Each certificate** used **is verified against** the **CA chain**.
 
 **Encryption / Decryption using RSA** - in Excalibur context, data being encrypted is never longer than the key, thus RSA can be used to encrypt the whole data. **Optimal Asymmetric Encryption Padding (OAEP)** is used as the padding scheme. By default, all RSA operations use 2048 bit key length.
 
@@ -155,71 +150,82 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 ### Token TLS certificate initialization
 
-1.  **Token** establishes a mutually authenticated TLS connection (verified by built-in CA chain) to the **Server** using a built-in certificate issued by **CA**.
-2.  **Server** verifies the **Token** based on defined policy (for example Token must be connecting to the Server from the Internal network).
-3.  **Token** generates private key and certificate signing requests (CSR) containing L=companyID, OU=token, CN=tokenID and sends them to the **CA**.
-4.  **CA** issues certificates from CSR`s and sends them back to the **token**.
+#### Certificate issue flow
 
-    <table class="center">
-    <col width="20%">
-    <col width="10%">
-    <col width="70%">
-    <tr><th>Token DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>tokenID</td><td>uint64</td><td>random id generated by Server</td></tr>
-    <tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
-    <tr><td>name</td><td>string</td><td>token name</td></tr>
-    <tr><td>platform</td><td>string</td><td>Android, iOS, WindowsPhone</td></tr>
-    <tr><td>certificate</td><td>string</td><td>tokenPublicKey certificate used for TLS connection</td></tr>
-    <tr><td>active</td><td>unit</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Server Signature of the Token DB entry</td></tr>
-    </table>
+[![](https://mermaid.ink/img/pako:eNqNVMtu20AM_BVC18bIXSgMpDFSBGh7sNz24gu1S9lbS7vuPpIKQf69pB6R_Ahan2TtcDicHfElU05TlmeBfieyilYGdx6brQX-YYrOpqYkv7X9myP6aJQ5oo0QAQNs3IGGs9L9gYL8E3kIRtNlQZCCHnF5qFBOH20k35A26Fu4v7uE6VJgK4xYYrjSo5LjB1Q4CiCrR_FxsVzGHD6TJY-RAqyLOzh688R_4EAtoNVwX6wn9IeQQ7P5UsBPKgunDsQ6nbWkonEWUjB297H0t8symToujAVFLKUyihl7liAsVQ5r8TewaeIXi4omtqA8oTD10Iqh1Vxej03WcCk8rkQed4PbZVfHgGB2lvSAW30SWt_2kGcT9y7FS0HVgtsseK5iXtwLmklWeK55xgQmhERTowHRS5wcVMhMQnQ-0oyqs6_j4Go2MKTyF9v7RjCI3ZzXnbr7_ahF1om5HemV8TuTf5Dn12-ChhLxE2Pyw2gyzGh16jpocPYdH0fAdT91ycDoPF09F6Y4Dsk-XJc-xLdHBSELJ5dSOc_pbPgzaMVJEwO3Ub49iqzaKay7KtzRrC8T3tdOgnw141NnnvQbPf_X19ClQ79zW-LEA0U1hqZsh5ufj3KSAl3-M7LWcVFNVQRXAQO_ppiwrlvZYHsBqu5uJrVT7AaywAulNmFP3bbIbrKG9xAazavxRXpsMyZqaJvl_KjRH7bZ1r4yTnZk0VqV5dEnusn6HAxrNMsrrAO9_gWDddeE?type=png)](https://mermaid.live/edit#pako:eNqNVMtu20AM_BVC18bIXSgMpDFSBGh7sNz24gu1S9lbS7vuPpIKQf69pB6R_Ahan2TtcDicHfElU05TlmeBfieyilYGdx6brQX-YYrOpqYkv7X9myP6aJQ5oo0QAQNs3IGGs9L9gYL8E3kIRtNlQZCCHnF5qFBOH20k35A26Fu4v7uE6VJgK4xYYrjSo5LjB1Q4CiCrR_FxsVzGHD6TJY-RAqyLOzh688R_4EAtoNVwX6wn9IeQQ7P5UsBPKgunDsQ6nbWkonEWUjB297H0t8symToujAVFLKUyihl7liAsVQ5r8TewaeIXi4omtqA8oTD10Iqh1Vxej03WcCk8rkQed4PbZVfHgGB2lvSAW30SWt_2kGcT9y7FS0HVgtsseK5iXtwLmklWeK55xgQmhERTowHRS5wcVMhMQnQ-0oyqs6_j4Go2MKTyF9v7RjCI3ZzXnbr7_ahF1om5HemV8TuTf5Dn12-ChhLxE2Pyw2gyzGh16jpocPYdH0fAdT91ycDoPF09F6Y4Dsk-XJc-xLdHBSELJ5dSOc_pbPgzaMVJEwO3Ub49iqzaKay7KtzRrC8T3tdOgnw141NnnvQbPf_X19ClQ79zW-LEA0U1hqZsh5ufj3KSAl3-M7LWcVFNVQRXAQO_ppiwrlvZYHsBqu5uJrVT7AaywAulNmFP3bbIbrKG9xAazavxRXpsMyZqaJvl_KjRH7bZ1r4yTnZk0VqV5dEnusn6HAxrNMsrrAO9_gWDddeE)
 
-5.  **Token** reconnects using a newly issued certificate and **Server** authenticates it.
+1. **Token** generates RSA key pair for TLS connection and generates certificate signing request (CSR).
+2. **Token** connects to **Server** using built-in token certificate issued by **CA** over mutually authenticated TLS (mTLS) Websocket connection and sends CSR with token information (name, udid, system, version, ...) to the **Server**.
+3. **Server** sends token information to **Facade** and requests token entry creation.
+4. **Facade** generates unique random token ID, creates token DB entry and signs it with **Facade private key**.
+5. **Facade** sends signed token DB entry to **Server**.
+6. **Server** requests certificate issue from **Intermediate CA** using token ID and CSR.
+7. **Intermediate CA** issues certificate from CSR and sends it back to the **Server**. Token ID is used as a unique identifier for the certificate and is stored in the certificate subject.
+8. **Intermediate CA** sends issued certificate to the **Server**.
+9. **Server** requests from **Facade** token entry update with issued certificate.
+10. **Facade** verifies token entry signature, updates token DB entry with issued certificate and signs it with **Facade private key**.
+11. **Facade** sends signed updated token DB entry to **Server**.
+12. **Server** stores token DB entry in database with its signature.
+13. **Server** sends issued certificate and token ID to the **Token**.
+14. **Token** stores issued certificate for company in local storage.
+15. **Server** gracefully closes the connection with the **Token**.
+16. **Token** reconnects to the **Server** using issued certificate.
+17. **Server** gets token ID from subject of authenticated Websocket connection certificate subject and requests token DB entry from database.
+18. **Database** returns token DB entry and connection with **Token** is successfully established.
 
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image7.png">
-      <img alt="!Description" src="images/image7.png" />
-    </a>
-     </div>
-</p>
+#### Database entry
+
+| Column | Value | Description |
+|---|---|---|
+| tokenID | uint64 | Random ID generated by Server |
+| uid | string | Unique device identifier (This identifier does not identifies device, but installed application) |
+| name | string | Token name |
+| platform | string | Android, iOS, ~~Windows phone~~ |
+| certificate | string | Certificate used for TLS connection |
+| active | uint | Active status ( 0 / 1 ) |
+| signature | string | Facade signature of the Token DB entry |
 
 ### Client TLS certificate initialization
 
-1.  **Client** establishes a mutually authenticated TLS connection to the **Server** using a built-in certificate issued by **CA**, generates new private key and certificate signing request (CSR) for L=*companyID*, OU=*client*, CN=*clientID*. This CSR  is sent with its *name, udid, objectGUID, objectSID* ** to the **server**.
-2.  **Server** verifies the **Client** based on defined policy (for example Client must be connecting to the Server from the Internal network) and that data from CSR are valid.
-3.  Server forwards the received data to the **Facade**.
-4.  **Facade** verifies that such client (name, uid, objectGUID, objectSID) is known to ActiveDirectory domain, generates Client DB entry to be stored in *DB* and **signs the DB entry** with **facadePrivateKey** and sends it to the **Server**.
+#### Certificate issue flow
 
-    <table class="center">
-    <col width="20%">
-    <col width="10%">
-    <col width="70%">
-    <tr><th>Client DB Entry</th><th>Value</th><th>Description</th></tr>
-    <tr><td>clientID</td><td>uint64</td><td>random id generated by Facade</td></tr>
-    <tr><td>uid</td><td>string</td><td>unique identifier</td></tr>
-    <tr><td>name</td><td>string</td><td>client name</td></tr>
-    <tr><td>type</td><td>string</td><td>client type ( workstation / web / ... )</td></tr>
-    <tr><td>data</td><td>string</td><td>additional json encoded data ( domain, objectGUID, ... )</td></tr>
-    <tr><td>certificate</td><td>string</td><td>clientPublicKey certificate used for TLS connection</td></tr>
-    <tr><td>active</td><td>uint</td><td>active status ( 0 / 1 )</td></tr>
-    <tr><td>signature</td><td>string</td><td>Facade Signature of the Client DB entry</td></tr>
-    </table>
+[![](https://mermaid.ink/img/pako:eNqNVdtu2zAM_RVBTxuWtE3i5mIMAboELQpse6jXDRjyIkt0otWWMklu5xX991G-NPacYAuQIBbJw8NDUn6mXAugIbXwMwfFYS3Z1rBsowh-WO60yrMYzEZVJ3tmnORyz5QjnDBLVqkE5fpG640RmEcf24tk3nqrHJgMhGSmIKurvpuIvduaORYzC3174s3XjDNxxMiEt15xJx-BrKUB7rQpKr_qlw-Xy3dMhHUNxAATlkhniX5SRMc_MIQkRmcnUJgYIsKQvwLUIU_S7cib6uHm_nZNmBK1LZLi7SE5Rt6AAsMcWHIXXZG9kY_4QB6gKINW0V2Lqg1J9uVjRL5BHGn-AKijVgpRpVYkt1Jt38fmfBnnMnVDqQgHVCORHBErFOtRkpDc-V5bDK9o41e6gnCs30OVIC36gx73pBHuGhzfIXfeqb8tmWgkK1E7uiV_6XbATtq61Ni5kkiaVGoiGDlfloTRw8qtAtE4rj_4gsqE6ON7oXPX1yIpOaCkUSe60qIlF2c9vVpYRFqbwyFV41I3_dA_5tvNjtTVAislKlEwHPtn85YuiFATXvUCu9293wvPrNvcilxfhFLsr2Dw-MCpjvG6Mpebuj5fUCN5XubAqVYn5GwcTsgqYvTEsYDjDt21QjWO0693qHazHs92upNogzuS4X1QeEH9auMdZ4q9p5ZqztIyim2hlblE1H6djm7aITVW-xme_msnyzERJ3rmxSg3qREjLuoJaNfSmQYR_3t8lcaoFBLcr4Sg56fc5SxNC3-r77wjrzr0yvcwfw2axZs3lXYHwt__dEAzvLCZFPi-ePZJNhSRMtjQEP8KZh42dKNe0M-_OKJCcRo6k8OAVuNQv1tomLDU4in25bvWnWcaPtNfNBzOpmcXl9PpZHwxnoxGwXwxoAUeTxZn4_k0WATj6SgYzRajlwH9XUKMziYX4_nldBbMZ5NZEASXL38AtABLqA?type=png)](https://mermaid.live/edit#pako:eNqNVdtu2zAM_RVBTxuWtE3i5mIMAboELQpse6jXDRjyIkt0otWWMklu5xX991G-NPacYAuQIBbJw8NDUn6mXAugIbXwMwfFYS3Z1rBsowh-WO60yrMYzEZVJ3tmnORyz5QjnDBLVqkE5fpG640RmEcf24tk3nqrHJgMhGSmIKurvpuIvduaORYzC3174s3XjDNxxMiEt15xJx-BrKUB7rQpKr_qlw-Xy3dMhHUNxAATlkhniX5SRMc_MIQkRmcnUJgYIsKQvwLUIU_S7cib6uHm_nZNmBK1LZLi7SE5Rt6AAsMcWHIXXZG9kY_4QB6gKINW0V2Lqg1J9uVjRL5BHGn-AKijVgpRpVYkt1Jt38fmfBnnMnVDqQgHVCORHBErFOtRkpDc-V5bDK9o41e6gnCs30OVIC36gx73pBHuGhzfIXfeqb8tmWgkK1E7uiV_6XbATtq61Ni5kkiaVGoiGDlfloTRw8qtAtE4rj_4gsqE6ON7oXPX1yIpOaCkUSe60qIlF2c9vVpYRFqbwyFV41I3_dA_5tvNjtTVAislKlEwHPtn85YuiFATXvUCu9293wvPrNvcilxfhFLsr2Dw-MCpjvG6Mpebuj5fUCN5XubAqVYn5GwcTsgqYvTEsYDjDt21QjWO0693qHazHs92upNogzuS4X1QeEH9auMdZ4q9p5ZqztIyim2hlblE1H6djm7aITVW-xme_msnyzERJ3rmxSg3qREjLuoJaNfSmQYR_3t8lcaoFBLcr4Sg56fc5SxNC3-r77wjrzr0yvcwfw2axZs3lXYHwt__dEAzvLCZFPi-ePZJNhSRMtjQEP8KZh42dKNe0M-_OKJCcRo6k8OAVuNQv1tomLDU4in25bvWnWcaPtNfNBzOpmcXl9PpZHwxnoxGwXwxoAUeTxZn4_k0WATj6SgYzRajlwH9XUKMziYX4_nldBbMZ5NZEASXL38AtABLqA)
 
-5.  **Server** verifies the Client DB entry signature using **facadePublicKey**, stores the entry in **DB** and issues certificate from CSR using **serverPrivateKey** *** and sends it back to the Client.
-6.  **Client** reconnects using the issued client certificate and Server authenticates it.
+1. **Client** fetches its object from **Active Directory**. Object contains computer information and also objectGUID and objectSid. Computers joined in domain has read access to its object with computer account. Combination of objectGUID and objectSid is unique for each computer and is used to identify computer connected to the **Server**.
+2. **Active Directory** returns object to the **Client**.
+3. **Client** generates RSA key pair for TLS connection and generates certificate signing request (CSR).
+4. **Client** connects to **Server** using built-in client certificate issued by **CA** over mutually authenticated TLS (mTLS) Websocket connection and sends CSR with client information (name, uid, objectGUID, objectSid, ...) to the **Server**.
+5. **Server** sends client information to **Facade** and requests client entry creation.
+6. **Facade** fetches client object from **Active Directory** using objectGUID, objectSid and verifies that object exists and that matches the client information from the **Server**.
+7. **Active directory** returns client object to the **Facade**.
+8. **Facade** generates unique random client ID, creates client DB entry and signs it with **Facade private key**.
+9. **Facade** sends signed client DB entry to **Server**.
+10. **Server** requests certificate issue from **Intermediate CA** using client ID and CSR.
+11. **Intermediate CA** issues certificate from CSR and sends it back to the **Server**. Client ID is used as a unique identifier for the certificate and is stored in the certificate subject.
+12. **Intermediate CA** sends issued certificate to the **Server**.
+13. **Server** requests from **Facade** client entry update with issued certificate.
+14. **Facade** verifies client entry signature, updates client DB entry with issued certificate and signs it with **Facade private key**.
+15. **Facade** sends signed updated client DB entry to **Server**.
+16. **Server** stores client DB entry in database with its signature.
+17. **Server** sends issued certificate and client ID to the **Client**.
+18. **Client** stores issued certificate for company in local storage. Clients use Windows registry as local storage. Data is encrypted using built-in windows encryption, that ensures that only user who encrypted the data can decrypt it.
+19. **Server** gracefully closes the connection with the **Client**.
+20. **Client** reconnects to the **Server** using issued certificate.
+21. **Server** gets client ID from subject of authenticated Websocket connection certificate subject and requests client DB entry from database.
+22. **Database** returns client DB entry and connection with **Client** is successfully established.
 
-** *Assigned to the client when joining into the domain*
+#### Database entry
 
-*** *Server acts as intermediate CA*
-
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image10.png">
-      <img alt="!Description" src="images/image10.png" />
-    </a>
-     </div>
-</p>
+| Column | Value | Description |
+|---|---|---|
+| clientID | uint64 | Random ID generated by Server |
+| uid | string | Unique identifier |
+| name | string | Client name |
+| type | string | Client type ( workstation / web / ... ) |
+| data | string | Additional json encoded data ( domain, objectGUID, ... ) |
+| certificate | string | Certificate used for TLS connection |
+| active | uint | Active status ( 0 / 1 ) |
+| signature | string | Facade signature of the Client DB entry |
 
 ## Policies and Factors
 
