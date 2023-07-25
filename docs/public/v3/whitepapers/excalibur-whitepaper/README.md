@@ -2,6 +2,39 @@
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
+## Document Revision History
+
+| Date              | Version | Description          | Author |
+|-------------------|---------|----------------------|--------|
+| 01. október 2021   | 1.0     | Initial release       | Tomáš Korenko   |
+| 15. október 2021 | 1.1     | Revision  | Ing. Ivan Klimek   |
+| 01. november 2021  | 2.0     | Updated authentication| Ing. Patrik Šepental & Ing. Ivan Klimer   |
+
+## Table of Contents
+
+- [Glossary](#glossary)
+- [Introduction](#introduction)
+- [Excalibur Design](#excalibur-design)
+- [Excalibur Components](#excalibur-components)
+- [Excalibur Topology](#excalibur-topology)
+- [Deployment considerations](#deployment-considerations)
+- [Certificates](#certificates)
+- [Token TLS certificate initialization](#token-tls-certificate-initialization)
+- [Client TLS certificate initialization](#client-tls-certificate-initialization)
+- [Policies and Factors](#policies-and-factors)
+- [Excalibur Actions](#excalibur-actions)
+- [Registration](#registration)
+- [Authentication](#authentication)
+- [Authorization](#authorization)
+- [Verification](#verification)
+- [Factor Reset](#factor-reset)
+
+## Glossary
+
+| Term | Definition |
+|---|---|
+| Peer | PPeers are co-workers who share the same manager as the user. |
+
 ## Introduction
 
 **Excalibur utilizes** the user’s **smartphone** to act **as a secure hardware token for** any and all **authentication and authorization** needs.
@@ -90,45 +123,45 @@ Windows is the preferred Client OS.
 
 **Token support considerations**:
 
-1.  Android 5.0 is the oldest supported version
-2.  Android 6 and newer are preferred due to native fingerprint support
-3.  iOS 10 and newer
-4.  Hardware biometric sensor is strongly preferred on all devices
+1. Android 5.0 is the oldest supported version
+2. Android 6 and newer are preferred due to native fingerprint support
+3. iOS 10 and newer
+4. Hardware biometric sensor is strongly preferred on all devices
 
 ## Certificates
 
-1.  **Server certificate**
-    1.  issued by **CA**, included in the installation package
-    2.  unique for each company
-    3.  privateKey is known only to **Server**
-    4.  used for mutually authenticated TLS and for **Signing the DB entries** 
-    5.  publicKey can be obtained by any authenticated component from **Server**
+### **Server certificate**
 
-2.  **Facade certificate**
-    1.  issued by **CA**, included in the installation package
-    2.  different for each company
-    3.  privateKey is known only to **Facade**
-    4.  used for mutually authenticated TLS and for **Signing the DB entries**
-    5.  publicKey can be obtained by any authenticated component from **Server**
+* server certificate is issued by **CA** and is included in the installation package
+* unique for each company
+* private key is known only to **server**
+* used for mutually authenticated TLS and for **signing the DB entries** 
+* public key can be obtained by any authenticated component from **server**
 
-3.  **Token certificate**
-    1.  built-in - used for **first** TLS connection to **Server**
-    2.  issued - issued by **Server**, used for all consecutive TLS connections to **Server**
-    3.  both built-in and issued certificate private keys are known only to **Token**
+### **Facade certificate**
+* issued by **CA**, included in the installation package
+* different for each company
+* privateKey is known only to **Facade**
+* used for mutually authenticated TLS and for **Signing the DB entries**
+* publicKey can be obtained by any authenticated component from **Server**
+
+3. **Token certificate**
+    1. built-in - used for **first** TLS connection to **Server**
+    2. issued - issued by **Server**, used for all consecutive TLS connections to **Server**
+    3. both built-in and issued certificate private keys are known only to **Token**
 
 4.  **Client certificate**
-    1.  built-in - used for **first** TLS connection to **Server**
+    1.  built-in - used for **first** TLS connection to **server**
     2.  issued - issued by **Server**, used for all consecutive TLS connections to **Server**
     3.  Used for encrypting / decrypting Token cryptopart
     4.  publicKey can be obtained by any authenticated component from **Server**
     5.  both built-in and issued certificate privateKeys are known only to **Client**
 
-5. **User certificates**
-    1. **userCompany** certificate
-    2. issued by **CA** during registration
-    3. privateKey is known only to **Token**
-    4. used for **Signing the DB entries**
-    5. publicKey can be obtained by any authenticated component from **Server**
+5. **User certificate**
+    1. issued by **CA** during registration
+    2. privateKey is known only to **token**
+    3. used for **signing the DB entries**
+    4. public key can be obtained by any authenticated component from **Server**
 
 ### Cryptographic operations
 
@@ -175,7 +208,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 17. **Server** gets token ID from subject of authenticated Websocket connection certificate subject and requests token DB entry from database.
 18. **Database** returns token DB entry and connection with **Token** is successfully established.
 
-#### Database entry
+#### Client database entry
 
 | Column | Value | Description |
 |---|---|---|
@@ -218,7 +251,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 21. **Server** gets client ID from subject of authenticated Websocket connection certificate subject and requests client DB entry from database.
 22. **Database** returns client DB entry and connection with **Client** is successfully established.
 
-#### Database entry
+#### Token database entry
 
 | Column | Value | Description |
 |---|---|---|
@@ -233,23 +266,23 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 ## Policies and Factors
 
-Policy is a set of rules specified for an action performed by Excalibur User which needs to be fulfilled to allow the action. Policy can specify which factors need to be provided by the user, allows the action to be performed just on some subset of clients, inside specified sets of geofences, and / or at the right time and day of a week.
+**Policy is a set of rules** specified for an action performed by Excalibur User **which needs to be fulfilled** to allow the action. Policy can specify which factors need to be provided by the user, allows the action to be performed just on some subset of clients, inside specified sets of geofences, and / or at the right time and day of a week.
 
 Policies can contain any of the following rules and their combinations:
 
-1.  Factors
-    1.  Fingerprint
-    2.  PIN
-    3.  Face recognition
-2.  Geofences - subset of geofences where user must be physically located to perform the action
-3.  Clients - subset of clients on which the action is allowed to be performed
-4.  Time of day
-5.  Day of week
-6.  IP address of the client
-7.  IP address for the token
-8.  Additional verification by manager / admin / support center
+1. Factors
+    1. Fingerprint
+    2. PIN
+    3. Face recognition
+2. Geofences - subset of geofences where user must be physically located to perform the action
+3. Clients - subset of clients on which the action is allowed to be performed
+4. Time of day
+5. Day of week
+6. IP address of the client
+7. IP address for the token
+8. Additional verification by manager / admin / support center or by peer
 
-When registering, **Token** generates **privateKey, publicKey** pairs for each factor it supports using HW-backed secure enclave, **publicKey** is then signed by **Token** with **userCompanyPrivateKey** and sent to the **Server** to be stored for **Factor Verification**.
+When registering, **Token** generates private / public key pairs for each supported factor using HW-backed secure enclave. **Public key** is then signed by **Token** with **userCompanyPrivateKey** and sent to the **Server** to be stored for **Factor Verification**.
 
 Fingerprint **private-public Key** pair is generated in such a way that every future signing of the data with a private key requires a fingerprint to be provided to unlock it.
 
@@ -295,11 +328,15 @@ Policy together with the signed intent and factor signatures of the intent can b
 
 ### Registration
 
-#### Self Registration using password
+#### Creating registration
 
-1.  **User** begins self-registration by entering his credentials on any **Client** connected to the **Server. Client** verifies the credentials using system methods, on success sends the registration request containing the domain, username and password encrypted by **facadePublicKey** to the **Server**.
-2.  **Server** forwards the received data to the **Facade**.
-3.  **Facade** decrypts the password using its **facadePrivateKey**, verifies the credentials for the account against Active Directory, generates the **Account DB Entry**, **Registration DB Entry**, signs them with **facadePrivateKey** and sends them back to the **Server**.
+![img](./images/create-registration.png)
+
+[Live diagram](https://mermaid.live/edit#pako:eNptU8GOmzAQ_ZWRT1uVpCEhJEFVpG1RT91K3VV7WHEx9pBaBZvaJt1klX_fMRA1VcIJ5r15M-9hvzJhJLKMOfzToRaYK76zvCk00MM7b3TXlGgLPVRK8wI_HFpwSuJQarn1SqiWaw8dcNfj15AI0OdaofYDiFpequYPz3CXY6Nq5blVR5RwNBrfXSu5oPSEdn9rjCwDmnPPS-7w5qSv99-u-6rQ9oULfssWlwG9F17tEXJlUXhjD1fi3WS7fS-yISDyidaBNA1XGoRFSRXFazdwReC6jHxoeYmCN-B6bx9L-2F713Ln_horSU_YQ-spls4pvRt3hbYrayXgNx7GpFwQrjJ4DD_U-aBH8twjWNwp5y33yowLV8Qlao69tCNlWvw88UwhDpcZ_ESrKoUj6cpPkJoEP2qn-x3RRsCFMF3IjzxeTof8U8jHktx5aWqXJbVTsDRjBEEF6j9fExF8Xeh8f4RwfikqoKz2vFYSKmMhXkKjdOfRUSosYg1a-g2SzvlrUCuY_4UNFiyjV4kV72pfsEKfiBrO_NNBC5Z522HEulZSeOO1YFlFjqlKx-LZmP--WfbKXlg2WaXT2TJNF_PZfBHHyXoTsQOVF5vpfJ0mm2Sexkm82sSniB17iXi6mM3Xy3SVrFeLVZIky4ihVJTEw3A3-yt6egPXQDNZ)
+
+1. **User** begins self-registration by entering his credentials into Excalibur UI on any **Client** connected to the **Server. Client** verifies the credentials using system methods, on success sends the registration request containing the domain, username and password encrypted by **facadePublicKey** to the **Server**.
+2. **Server** forwards the received data to the **Facade**.
+3. **Facade** decrypts the password using its **facadePrivateKey**, verifies the credentials for the account against Active Directory, generates the **Account DB Entry**, **Registration DB Entry**, signs them with **facadePrivateKey** and sends them back to the **Server**.
 
     <table class="center">
     <col width="20%">
@@ -384,14 +421,6 @@ Policy together with the signed intent and factor signatures of the intent can b
     <tr><td>signature</td><td>string</td><td>Facade Signature of UserCompany Signature of the UserAccount DB entry</td></tr>
     </table>
 
-#### Registration by Admin, Manager or Service Desk Operator
-
-<ol style="color:#0070c0;padding-left:25px" >
-    <li><b>Administrator, Manager</b> or <b>Service Desk Operator</b> (<i>initiator</i>) begins registration by selecting the user via Excalibur Dashboard. <b>Server</b> verifies the permissions of the <i>initiator</i> to perform the registration and then sends the registration request containing the <i>domain</i>, <i>username</i> and <i>initiator’s UserAccount</i> entry signed by <b>serverPrivateKey</b> to the <b>Facade</b>.</li>
-    <li><b>Facade</b> verifies signature of the <i>initiator’s UserAccount</i> entry after that verifies permissions to perform the registration for the user. On success generates the <b>Account DB Entry, Registration DB Entry</b> with creator equal to <i>initiator</i> (see step 3 of <u>Self Registration using password</u>) and sends them back to the <b>Server</b>.</li>
-    <li><b>Server</b> verifies the signatures and stores the Account DB entry and <b>Registration DB entry</b>, generates <b>Registration QR Code</b> containing encrypted payload consisting of <i>companyID</i>, <i>registrationID</i> and <i>server IP address</i> which is then sent to user’s email address or rendered in Excalibur Dashboard / on <i>Initiator’s token</i>.</li>
-    <li><b>User</b> using his Token scans the <b>Registration QR Code</b> and continues in step 6 of <b><u>Self Registration using password</u></b>.</li>
-</ol>
 <p>
   <div class="lightgallery" style="text-align:center;">
       <a href="images/image2.png">
@@ -405,7 +434,7 @@ Policy together with the signed intent and factor signatures of the intent can b
 1.  Each **Client** generates a new **Authentication QR** containing *companyID, clientID, authenticationToken* and *pairingToken* by default every 15 seconds, with 90 seconds validity. *AuthenticationToken* and *pairingToken* are random 64-bit unsigned integers.
 2.  **User** begins the authentication procedure by scanning the generated **Authentication QR** with his registered **Token**. **Token** then sends an authentication request containing clientID to the **Server**.
 3.  **Server** then retrieves each linked account that can be used to perform authentication at the Client (clientID) for the user from DB and sends them back to the **Token**.
-4.  **User** then selects which account (accountID) will be used for the authentication procedure (if there is only one account it is automatically selected) and replies to the **Server** with **userClientPrivateKey** signed authentication intent for selected account and token cryptopart T encrypted with **facadePublicKey**. 
+4.  **User** then selects which account (accountID) will be used for the authentication procedure (if there is only one account it is automatically selected) and replies to the **Server** with **userClientPrivateKey** signed authentication intent for selected account and token cryptopart T encrypted with **facadePublicKey**.
 5.  **Server** verifies the authentication intent, performs **factors verification** against matching authentication policy and if successful, sends server cryptopart S fetched from DB, token cryptopart T encrypted with **facadePublicKey**, the client DB entry and the authentication intent to the **Facade**.
 6.  **Facade** verifies the authentication intent - signature, and data, on success verifies the signature of the client DB entry, on success decrypts token cryptopart T using **facadePrivateKey**, performs XOR operation on cryptoparts S and T to get P (P = S ⊕ T), verifies against Active Directory that P for the given user is correct, on success generates random passphrase R, and sends AESencrypt(R, P) together with R encrypted using **clientPublicKey** fetched from client DB entry to the **Server**.
 
@@ -435,7 +464,7 @@ Policy together with the signed intent and factor signatures of the intent can b
         <li value="83"><b>Token</b> retrieves the pairingToken corresponding to the <i>authenticationToken</i> and sends <b>AES Encrypted userCompanyPublicKey</b> and <b>userClientPublicKey</b> with <i>phairingToken</i> as passphrase back to the <b>Server</b>.</li>
         <li value="84">As pairingToken is only known to the <b>Token</b> and the <b>Client</b>, <b>Server</b> is unable to decrypt the certificates, it just forwards them <b>AES Encrypted</b> to the <b>Client</b>.</li>
         <li value="85"><b>Client</b> then uses corresponding <i>pairingToken</i> as passphrase <b>AESDecrypts</b> the <b>userCompanyPublicKey</b> and <b>userClientPublicKey</b>, and securely stores them.</li>
-    </ol> 
+    </ol>
 </p>
 
 Using the **userCompanyPublicKey Client** verifies the authentication intent, then verifies the **Account DB Entry** and using the **clientPrivateKey** decrypts passphrase R, AES Decrypts using R and gets password P. P is then used to log into the account.
