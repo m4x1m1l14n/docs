@@ -105,8 +105,8 @@ Excalibur was designed to overcome limitations of existing authentication system
 
 <p>
   <div class="lightgallery" style="text-align:center;">
-      <a href="images/image3.png">
-      <img alt="!Description" src="images/image3.png" />
+      <a href="images/topology.png">
+      <img alt="!Description" src="images/topology.png" />
     </a>
      </div>
 </p>
