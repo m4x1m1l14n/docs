@@ -348,9 +348,13 @@ Policy together with the signed intent and factor signatures of the intent can b
 
 ![img](./images/create-registration.png)
 
-[Live diagram](https://mermaid.live/edit#pako:eNptU8GOmzAQ_ZWRT1uVpCEhJEFVpG1RT91K3VV7WHEx9pBaBZvaJt1klX_fMRA1VcIJ5r15M-9hvzJhJLKMOfzToRaYK76zvCk00MM7b3TXlGgLPVRK8wI_HFpwSuJQarn1SqiWaw8dcNfj15AI0OdaofYDiFpequYPz3CXY6Nq5blVR5RwNBrfXSu5oPSEdn9rjCwDmnPPS-7w5qSv99-u-6rQ9oULfssWlwG9F17tEXJlUXhjD1fi3WS7fS-yISDyidaBNA1XGoRFSRXFazdwReC6jHxoeYmCN-B6bx9L-2F713Ln_horSU_YQ-spls4pvRt3hbYrayXgNx7GpFwQrjJ4DD_U-aBH8twjWNwp5y33yowLV8Qlao69tCNlWvw88UwhDpcZ_ESrKoUj6cpPkJoEP2qn-x3RRsCFMF3IjzxeTof8U8jHktx5aWqXJbVTsDRjBEEF6j9fExF8Xeh8f4RwfikqoKz2vFYSKmMhXkKjdOfRUSosYg1a-g2SzvlrUCuY_4UNFiyjV4kV72pfsEKfiBrO_NNBC5Z522HEulZSeOO1YFlFjqlKx-LZmP--WfbKXlg2WaXT2TJNF_PZfBHHyXoTsQOVF5vpfJ0mm2Sexkm82sSniB17iXi6mM3Xy3SVrFeLVZIky4ihVJTEw3A3-yt6egPXQDNZ)
+[Live diagram](https://mermaid.live/edit#pako:eNq1VE2P2jAQ_SuWT4saKIEQIKqQUKM9dSt1V-1hxcWxJ6zbxKa2QxcQ_73jJBTYcNhLc0BhPt7MezOZA-VaAE2ohd8VKA6pZGvDypUi-LDKaVWVGZiVaiyZfiXfLRhipYDGtGHGSS43TDlSEWZrf9fFvetzIUG5xglKXKKmD8_kLoVSFtIxI_cgyF4r6HWRrEd6ArO9VUZk3psyxzJm4WalL8uv3bzcp90zzm7RYsJ7l9zJLZBUGuBOm10HvOovFh940giEPMFYInTJpCLcgECLZIVtYrmPtQnyUOLSS5wmtub2KTMfF3cbZu0fbQTicbPbOJSlslKt217JpsoKyckv2LVKNb_Ww-cJefRjtc6jYhHmAAe3VjVI0-OJRu4TmEjIPTj-ArYJ0NlP5Epyo0uyTNulEH2M7ectzybkBOI9nlW3yDv7YpzrCiX_3629qfPO7gyspXWGOalVk4pTIjimS1WZuoaXYHtnJgj_A4zM0YpwHHClxCmsThVQD7qleZr_BQsvxT-IOqizXW_Zdvs-U8ZIkWEkrjTitUTahpod9DWCE6XgCqx3Fq7PvXAXdb49En9cWoW2rJCC5NqQcEJKqSpXy0IDWoLBb0TgETp4tBV1L1DCiib4KiBnVeFWdKWOGOoP0tNOcZo4U0FAq43A6bQ3iyY5CoBW_Gaftb76T5MDfaVJfxoPhpM4Ho-Go3EYRrN5QHdoHs8Ho1kczaNRHEbhdB4eA7qvIcLBeDiaTeJpNJuOp1EUTQIKQqJYD83hrO_n8S_Wl7zf)
 
-1. **User** begins self-registration by entering his credentials into Excalibur UI on any **Client** connected to the **Server. Client** verifies the credentials using system methods, on success sends the registration request containing the domain, username and password encrypted by **facadePublicKey** to the **Server**.
+1. **User** begins registration by entering his domain credentials into **Excalibur UI** on any **Client** connected to the **Server**.
+2. **Client** encrypts user password using **Facade public key** and forwards credentials to **Server**.
+3. **Server** forwards the received data to the **Facade** and requests creation of registration entry
+
+
 2. **Server** forwards the received data to the **Facade**.
 3. **Facade** decrypts the password using its **facadePrivateKey**, verifies the credentials for the account against Active Directory, generates the **Account DB Entry**, **Registration DB Entry**, signs them with **facadePrivateKey** and sends them back to the **Server**.
 
