@@ -8,32 +8,56 @@
 |-------------------|---------|----------------------|--------|
 | 01. október 2021   | 1.0     | Initial release       | Tomáš Korenko   |
 | 15. október 2021 | 1.1     | Revision  | Ing. Ivan Klimek   |
-| 01. november 2021  | 2.0     | Updated authentication| Ing. Patrik Šepental & Ing. Ivan Klimer   |
+| 01. november 2021  | 2.0     | Updated authentication| Ing. Patrik Šepental & Ing. Ivan Klimek   |
 
 ## Table of Contents
 
-- [Glossary](#glossary)
-- [Introduction](#introduction)
-- [Excalibur Design](#excalibur-design)
-- [Excalibur Components](#excalibur-components)
-- [Excalibur Topology](#excalibur-topology)
-- [Deployment considerations](#deployment-considerations)
-- [Certificates](#certificates)
-- [Token TLS certificate initialization](#token-tls-certificate-initialization)
-- [Client TLS certificate initialization](#client-tls-certificate-initialization)
-- [Policies and Factors](#policies-and-factors)
-- [Excalibur Actions](#excalibur-actions)
-- [Registration](#registration)
-- [Authentication](#authentication)
-- [Authorization](#authorization)
-- [Verification](#verification)
-- [Factor Reset](#factor-reset)
+- [Excalibur Whitepaper](#excalibur-whitepaper)
+  - [Document Revision History](#document-revision-history)
+  - [Table of Contents](#table-of-contents)
+  - [Glossary](#glossary)
+  - [Introduction](#introduction)
+  - [Excalibur Design](#excalibur-design)
+  - [Excalibur Components](#excalibur-components)
+  - [Excalibur Topology](#excalibur-topology)
+  - [Deployment considerations](#deployment-considerations)
+  - [Certificates](#certificates)
+    - [Server certificate](#server-certificate)
+    - [Facade certificate](#facade-certificate)
+    - [Token certificates](#token-certificates)
+      - [Built-in certificate](#built-in-certificate)
+      - [Issued certificate](#issued-certificate)
+    - [Client certificates](#client-certificates)
+      - [Built-in certificate](#built-in-certificate-1)
+      - [Issued certificate](#issued-certificate-1)
+    - [User certificate](#user-certificate)
+  - [Cryptographic operations](#cryptographicoperations)
+    - [Signing entries](#signing-entries)
+    - [Signature verification](#signature-verification)
+    - [Token TLS certificate initialization](#token-tls-certificate-initialization)
+      - [Certificate issue flow](#certificate-issue-flow)
+      - [Client database entry](#client-database-entry)
+    - [Client TLS certificate initialization](#client-tls-certificate-initialization)
+      - [Certificate issue flow](#certificate-issue-flow-1)
+      - [Token database entry](#token-database-entry)
+  - [Policies and Factors](#policies-and-factors)
+    - [Factor Verification](#factor-verification)
+  - [Excalibur Actions](#excalibur-actions)
+    - [Registration](#registration)
+      - [Creating registration](#creating-registration)
+    - [Authentication](#authentication)
+      - [Getting/Setting Credentials](#gettingsetting-credentials)
+      - [Dynamic Passwords](#dynamic-passwords)
+    - [Authorization](#authorization)
+    - [Verification](#verification)
+    - [Factor reset](#factor-reset)
+  - [Further materials](#further-materials)
 
 ## Glossary
 
 | Term | Definition |
 |---|---|
-| Peer | PPeers are co-workers who share the same manager as the user. |
+| Peer | Peers are co-workers who share the same manager as the user. |
 
 ## Introduction
 
@@ -179,15 +203,24 @@ Windows is the preferred Client OS.
 * Certificate is **used for signing the DB entries**
 * Public key can be obtained by any authenticated component from **server**
 
-### Cryptographic operations
+## Cryptographic operations
 
-**Signing the DB entry** means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then RSA encrypting it with a private key.
+### Signing entries
 
-**Signature = RSA_Private_Encrypt**(privateKey, **SHA512(JSONsort** (DB entry)))
+Signing database entry means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then RSA encrypting it with a private key.
+
+```
+Sorted = JSONsort(DB entry)
+Hash = SHA512(Sorted)
+
+Signature = RSA_Private_Encrypt(privateKey, Hash)
+```
 
 Signatures can be chained creating a signature chain so each entry can be signed by multiple parties.
 
-**Verification of the DB entry signature** means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
+### Signature verification
+
+Verification of the database entry signature means converting the databaee entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
 
 **Each certificate** used **is verified against** the **CA chain**.
 
