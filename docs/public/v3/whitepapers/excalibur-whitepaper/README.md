@@ -123,45 +123,61 @@ Windows is the preferred Client OS.
 
 **Token support considerations**:
 
-1. Android 5.0 is the oldest supported version
-2. Android 6 and newer are preferred due to native fingerprint support
-3. iOS 10 and newer
-4. Hardware biometric sensor is strongly preferred on all devices
+* Android 5.0 is the oldest supported version
+* Android 6 and newer are preferred due to native fingerprint support
+* iOS 10 and newer
+* Hardware biometric sensor is strongly preferred on all devices
 
 ## Certificates
 
-### **Server certificate**
+### Server certificate
 
-* server certificate is issued by **CA** and is included in the installation package
-* unique for each company
-* private key is known only to **server**
-* used for mutually authenticated TLS and for **signing the DB entries** 
-* public key can be obtained by any authenticated component from **server**
+* Server certificate is unique for each deployment and is issued by **CA**
+* Private key is generated during installation package build process, embedded in the installation package and is known only to **server**. Application vendor does not store the private key in any form.
+* Certificate is used for **mutually authenticated TLS, signing the DB entries** and for issuing **token** and **client** certificates, thus acts as an Intermediate CA
+* Certificate is accessible to all authenticated components from **server**
 
-### **Facade certificate**
-* issued by **CA**, included in the installation package
-* different for each company
-* privateKey is known only to **Facade**
-* used for mutually authenticated TLS and for **Signing the DB entries**
-* publicKey can be obtained by any authenticated component from **Server**
+### Facade certificate
 
-3. **Token certificate**
-    1. built-in - used for **first** TLS connection to **Server**
-    2. issued - issued by **Server**, used for all consecutive TLS connections to **Server**
-    3. both built-in and issued certificate private keys are known only to **Token**
+* Facade certificate is unique for each deployment and is issued by **CA**
+* Private key is generated during installation package build process, embedded obfuscated in the *.msi installation package and is known only to **facade**. Application vendor does not store the private key in any form.
+* Certificate is used for **mutually authenticated TLS** and for **signing the DB entries**
+* Certificate is accessible to all authenticated components from **server**
 
-4.  **Client certificate**
-    1.  built-in - used for **first** TLS connection to **server**
-    2.  issued - issued by **Server**, used for all consecutive TLS connections to **Server**
-    3.  Used for encrypting / decrypting Token cryptopart
-    4.  publicKey can be obtained by any authenticated component from **Server**
-    5.  both built-in and issued certificate privateKeys are known only to **Client**
+### Token certificates
 
-5. **User certificate**
-    1. issued by **CA** during registration
-    2. privateKey is known only to **token**
-    3. used for **signing the DB entries**
-    4. public key can be obtained by any authenticated component from **Server**
+#### Built-in certificate
+
+* Built-in token certificate is common for all tokens, is issued by **CA** and is embedded in the mobile application package
+* Certificate is **used** only for **first TLS connection** to **server**
+
+#### Issued certificate
+
+* Issued token certificate is unique for each token, is issued by **server** and is stored in the local storage of the mobile application
+* Certificate is **used** for **all consecutive TLS connections** to **server**
+* Certificate is accessible to all authenticated components from **server**
+* Private key is generated during the first mTLS connection to **server** and is known only to **token**
+
+### Client certificates
+
+#### Built-in certificate
+
+* Built-in client certificate is common for all clients, is issued by **CA** and is embedded in the client *.msi installation package
+* Certificate is **used** only for **first TLS connection** to **server**
+
+#### Issued certificate
+
+* Issued client certificate is unique for each client, is issued by **server** and is stored in the local storage of the client
+* Certificate is **used for all consecutive TLS connections** to **server and to encrypt user credentials** during authentication
+* Certificate is accessible to all authenticated components from **server**
+* Private key is generated during the first mTLS connection to **server** and is known only to **client**
+
+### User certificate
+
+* User certificate is unique for each user, is issued by **CA** during registration and is stored in the local storage of the token
+* Private key is known only to **token** and is HW-backed by secure enclave
+* Certificate is **used for signing the DB entries**
+* Public key can be obtained by any authenticated component from **server**
 
 ### Cryptographic operations
 
