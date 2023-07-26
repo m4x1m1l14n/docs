@@ -209,11 +209,21 @@ Windows is the preferred Client OS.
 
 Signing database entry means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then RSA encrypting it with a private key.
 
-```
-Sorted = JSONsort(DB entry)
-Hash = SHA512(Sorted)
+```js
+// Convert the database entry to JSON format
+json_entry = convert_to_json(database_entry)
 
-Signature = RSA_Private_Encrypt(privateKey, Hash)
+// Sort the keys alphabetically
+sorted_json_entry = sort_keys_alphabetically(json_entry)
+
+// Generate SHA512 hash from the JSON string
+hash = generate_sha512_hash(sorted_json_entry)
+
+// Encrypt the hash with the private key
+signature = encrypt_with_private_key(hash, private_key)
+
+// Return the signature
+return signature
 ```
 
 Signatures can be chained creating a signature chain so each entry can be signed by multiple parties.
@@ -222,13 +232,32 @@ Signatures can be chained creating a signature chain so each entry can be signed
 
 Verification of the database entry signature means converting the databaee entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
 
+```js
+// Convert the database entry to JSON format
+json_entry = convert_to_json(database_entry)
+
+// Sort the keys alphabetically
+sorted_json_entry = sort_keys_alphabetically(json_entry)
+
+// Generate SHA512 hash from the JSON string
+hash = generate_sha512_hash(sorted_json_entry)
+
+decrypted_signature = decrypt_with_public_key(signature, public_key)
+
+// Compare the decrypted signature with the generated hash
+if decrypted_signature == hash:
+    // Signature is valid
+    return true
+
+// Not a valid signature
+return false
+```
+
 **Each certificate** used **is verified against** the **CA chain**.
 
-**Encryption / Decryption using RSA** - in Excalibur context, data being encrypted is never longer than the key, thus RSA can be used to encrypt the whole data. **Optimal Asymmetric Encryption Padding (OAEP)** is used as the padding scheme. By default, all RSA operations use 2048 bit key length.
+### Encryption / Decryption using RSA
 
-All certificates are issued utilizing **Certificate Signing Requests** (CSR).
-
-**AES** is utilized with 256 bits key size.
+In Excalibur context, data being encrypted is never longer than the key, thus RSA can be used to encrypt the whole data. **Optimal Asymmetric Encryption Padding (OAEP)** is used as the padding scheme. By default, all RSA operations use 2048 bit key length and **AES** is utilized with 256 bits key size.
 
 ### Token TLS certificate initialization
 
@@ -238,7 +267,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 [Live diagram](https://mermaid.live/edit#pako:eNqNVMtu2zAQ_BWC19pJbCt-CIWB1EaKAE0PUdoChS4UubLZSKTLRxLVyL93KcmxHDtodZLI2dnZ2dVuKdcCaEwt_PagOCwlWxlWporgw7zTypcZmFQ1JxtmnORyw5QjjjBL7vUDtHeZfiYJmEcwxEoBxwE2BDSI40vOwu2NcmBKEJKZiiyujmEiC7Alcyxj9kSOPFxfM852AkCJnXjXn89dTD6DAsMcWHKXXJGNkY_4QR6gIkwJskju9ugPNibl_ZeE_IAs0fwBUKdWCriTWhFvpVp9zMz5PPOycH2pCAeUkkuOjA2LDSx5TO6CvxZNC36hKCddRbgBFpgaaI7QvCuvwXolMZTcLIM8zEbO53UcAqxcKRAtbvkp0JqqgTxJt9beHQvK-5imj3Ul3eBGUEcyZ281d5iItNbDPlGLaCTuHeQMmQLR25I6VLV9NQdGo4HWZ7_Q3leCVuz927hDd79tRJB1YG5NeqL82uTvYPD4VVAbEvxkzpu2tFDMzmpfZxBEq3d83AFO-ykyBDpt4OR9YHK7ItGH09Lb8W1QNpDZg6bk2uB0lvgbVMFJ6Sym4abaBFmF5qyoo9gKOnmRcFHoMMgnZ3yfGSv9Ck__9TfU0yHe6VZw4hoc3w1NVrWd75ZyMAUi--fIKo1BBeSO6Jwg8NY7z4qiChtsHYC87s1e7X7sWjKLC6WQdg31tkgV7dESNxGTApfjNmRJKVKVkNIYXwXkzBcupal6QWhYlEmlOI2d8dCjzTC0u5TGOSssnmJnfmp98E3jLX2mcX8yPru4HI9Hw4vhaDCIprMerfB4NDsbTsfRLBqOB9FgMhu89OifmmJwNroYTi_Hk2g6GU2iKLrsUVyb2N_bZqHXe_3lL1WM-BU)
 
-1. **Token** generates RSA key pair for TLS connection and generates certificate signing request (CSR).
+1. **Token** generates RSA key pair of 2048 bits length for TLS connection and generates certificate signing request (CSR).
 2. **Token** connects to **Server** using built-in token certificate issued by **CA** over mutually authenticated TLS (mTLS) Websocket connection and sends CSR with token information (name, udid, system, version, ...) to the **Server**.
 3. **Server** sends token information to **Facade** and requests token entry creation.
 4. **Facade** generates unique random token ID, creates token DB entry and signs it with **Facade private key**.
@@ -279,7 +308,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 1. **Client** fetches its object from **Active Directory**. Object contains computer information and also objectGUID and objectSid. Computers joined in domain has read access to its object with computer account. Combination of objectGUID and objectSid is unique for each computer and is used to identify computer connected to the **Server**.
 2. **Active Directory** returns object to the **Client**.
-3. **Client** generates RSA key pair for TLS connection and generates certificate signing request (CSR).
+3. **Client** generates RSA key pair of 2048 bits length for TLS connection and generates certificate signing request (CSR).
 4. **Client** connects to **Server** using built-in client certificate issued by **CA** over mutually authenticated TLS (mTLS) Websocket connection and sends CSR with client information (name, uid, objectGUID, objectSid, ...) to the **Server**.
 5. **Server** sends client information to **Facade** and requests client entry creation.
 6. **Facade** fetches client object from **Active Directory** using objectGUID, objectSid and verifies that object exists and that matches the client information from the **Server**.
