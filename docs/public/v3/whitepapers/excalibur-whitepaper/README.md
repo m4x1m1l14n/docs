@@ -21,6 +21,7 @@
   - [Excalibur Components](#excalibur-components)
   - [Excalibur Topology](#excalibur-topology)
   - [Deployment considerations](#deployment-considerations)
+    - [Ports](#ports)
   - [Certificates](#certificates)
     - [Server certificate](#server-certificate)
     - [Facade certificate](#facade-certificate)
@@ -34,6 +35,7 @@
   - [Cryptographic operations](#cryptographicoperations)
     - [Signing entries](#signing-entries)
     - [Signature verification](#signature-verification)
+    - [Encryption / Decryption using RSA](#encryption--decryption-using-rsa)
     - [Token TLS certificate initialization](#token-tls-certificate-initialization)
       - [Certificate issue flow](#certificate-issue-flow)
       - [Client database entry](#client-database-entry)
@@ -44,7 +46,14 @@
     - [Factor Verification](#factor-verification)
   - [Excalibur Actions](#excalibur-actions)
     - [Registration](#registration)
-      - [Creating registration](#creating-registration)
+      - [Creating registration QR code](#creating-registration-qr-code)
+        - [Sequence diagram](#sequence-diagram)
+      - [User database entry](#user-database-entry)
+      - [Account database entry](#account-database-entry)
+      - [Registration database entry](#registration-database-entry)
+      - [User registration](#user-registration)
+      - [Registration Intent](#registration-intent)
+      - [UserAccount database Entry](#useraccount-database-entry)
     - [Authentication](#authentication)
       - [Getting/Setting Credentials](#gettingsetting-credentials)
       - [Dynamic Passwords](#dynamic-passwords)
@@ -479,37 +488,39 @@ Policy together with the signed intent and factor signatures of the intent can b
 
 #### User registration
 
-##### User registration flow
+![img](./images/user-registration.png)
 
+[Live diagram](https://mermaid.live/edit#pako:eNp9Vu9v0zAQ_VcsfwKRbv1F10Zo0rQymAQI1g0kVAk59mW11tjBdsayaf87ZzvtkrbQL-vsu3fv3btL-kS5FkBTauF3BYrDXLJbw4qlIvhhldOqKjIwSxVPMv1AbiwYYqWAJog7bUhFmA038bBkxkkuS6Yccf7qWt-B2r_j_u58LUG5eAlKtGvNP_8kr-ZQyLV0zMhHEORRK3i9j2Q90gLM_SEKIvO3c-ZYxiwcrPTp7Mt-Xu7TLhhn4nDS-wfO1jKrDGrQlTigjwWBZ3vZrnd6-oanTTM5U5YYuJXWGeakVuTbFfHOxGDew-ieS8lVO0SgnHeZOT59JUVCLr7NvyTkHumIG-XkummR0g6IxqYQl9g02oDISgF3ljgd8kiODroVkFwai4bJAghTgkglnUTERwh1rj8tCAcUl0vOHNiWEuu54QRZt6NDqlxHku3jy3lDz_pkkaXkAhxfdVMNrLGKwK45IzfVRBZ6gfU6gAmpsJEJDiPXlXIJKkOh2yJN-y60-cOM6FKMqUFvk92tWPls1ziFncMeFV2E3T505LvtaNuDLgaisUO4f6YuvWTP6HIeOHkzrGNFSf5It0ICBQ5WTUoj77E75A7q10lI7_TOK6hfeGHRD6DAeNfIxx-9jPE7LIPJOK0yir_dBpwvrtpDylLy8fr664Ics1IexzJgIuWGzuU86XoXVCUeqfGAs436s_cL0lXaHqqoJa5c55ycN8r3gj1gyawtVwaXu4XdbViVrSXvWrWdh3_zCa15Qd9x8mYn-gXeblZb3iqENf8aivZ-Ekz6qpFlTfBA5vWmF_4By1fA72w4uQz5m1lsLVK-3cJOwWjVzoJ0V6Dxa1d9Y16O4Ij93ZPCvdjsRxDHXGUg8ropRZifgBImsLHgBbATF4rGkDjwm2q9sOCL2LoqRG8fAwGh6arP-tVe2ro9PdHxlrfhr_aP50jD0_xPUMtr_4RaoAuwy6YVsxmH_yIuFU1oAaZgUuBb98nnLyk-egtY0hS_CshZtXZLulTPGOrfwItacZo6U0FCY_nmJU3TnK0tnuKA_9S68z9Nn-gDTXsnk6P-28lkNOwPR4PBeDpLaI3Ho9nRcDoZz8bDyWA8OJkNnhP6GCAGR6P-cPp2Mu0PZ-P-aDI9SSgIieI_x18K4QfD81-i_MpU)
 
+1. **User** using his **Token** scans the generated **registration QR code** from the **client** user interface.
+2. **Token** decodes scanned QR code. Registration QR code contains **companyID, registrationID** and **server FQDN**. **Token** establishes connection to the **server** using **server FQDN** as described in [Client TLS certificate initialization](#client-tls-certificate-initialization).
+3. **Token** sends registration ID to the **server** to retrieve registration related database entries.
+4. **Server** retrieves stored **registration, user** and **account database entries** using registration ID and also retrieves **token database entry** using token ID of connected **Token**.
+5. **Database** returns **registration, user, account** and **token database entries** to the **server**.
+6. **Server** forwards **registration, user** and **account database entries** to the **token**.
+7. **Token** verifies received entries signatures, displays registration information to the **user** and asks him to confirm the registration.
+8. **Token** creates registration intent and sends it to the **server**.
+9. **Server** creates registration token, which is JSON object containing **userID** and server **timestamp**. This object is signed with **server private key** and sent back to the **token** along with **registration** database entry.
+    ```js
+    registration_token = {
+        "userID": userID,
+        "timestamp": current_timestamp_in_ms()
+    }
 
-
-
-
-
-
-
-
-
-
-
-
-6.  **User** using his **Token** scans the generated **Registration QR code**, decrypts it and proceeds with setting / verifying his factors (*face, fingerprint, pin, location*). After successful factor verification / setup -  registrationID is sent to the *Server*.
-7.  **Server** retrieves stored **Registration DB Entry** using *registrationID*, verifies its signature and generates *registrationToken* = *{userID: userID, timestamp: currentTimestamp, accountID: accountID}*) which is signed with **serverPrivateKey** and sent back to the **Token** together with **serverPrivateKey** signed **Registration DB Entry**.
-8.  **Token** generates private key and certificate signing requests (CSR) for **userCompany** and **userClient** certificates containing L=*companyID*, OU=*user*, CN=*userID*. Signed **Registration DB Entry** together with RegistrationToken, **userCompany** and **userClient** CSR`s are forwarded to the **CA**.
-9.  **CA** verifies signatures of **Registration DB entry** proving that both **Server** and **Facade** signed it, verifies signature of the *registrationToken* with *serverPublicKey*, verifies that it matches data in **Registration DB entry** proving its authenticity, checks *timestamp*, verifies data in the CSR`s and on success issues **userCompany** and **userClient** certificates. Both certificates are then sent back to the **Token**.
-10. **Token** stores **userCompany** and **userClient** certificates, creates **Registration Intent** and **UserAccount DB Entry** and signes them with **userCompanyPrivateKey**. The signed **Registration Intent**, **UserAccount DB Entry** together with **userCompanyPublic Certificate** are sent to **Server**.
-11. **Server** verifies that the **userCompanyPublic** certificate was issued by the **CA**, on success uses it to verify the signature of **User Account DB entry**, verifies that information in the issued certificate match Registration / User Account DB entries then forwards **userCompanyPublic Certificate** and **UserAccount DB Entry** to the Facade.
-12. **Facade** verifies that the **userCompanyPublic** certificate was issued by the **CA**, on success uses it to verify the signature of **User Account DB**, verifies that information in the issued certificate match Registration / **User Account DB** entries, signs the signature of **User Account DB** entry with its **facadePrivateKey** and sends the updated signature back to the **Server**.
-13. **Server** may perform additional signing of the **UserAccount DB Entry** based on security policies (for example additional verification by Administrator, Manager or Service Desk operator may follow with each party further signing the signature with its **userCompanyPrivateKey**). Then, it stores the updated **UserAccount DB Entry** to the DB and informs the **Token** about successful registration.
-
-
-
-
-
-
-
-
+    stringified = json_stringify(registration_token)
+    encrypted_token = encrypt(stringified, server_private_key)
+    ```
+10. **Token** generates private / public key pair using HW-backed secure enclave and generates certificate signing request (CSR).
+11. **Token** creates HTTPS REST API request to the **CA** containing **company ID, registration token** and **CSR**.
+12. **CA** verifies **registration token** signature with **server public key** belonging to company specified by **company ID** and also verifies received **registration database entry** with **facade public key** belonging to same company. Using received timestamp in **registration token** and current timestamp, **CA** verifies that registration is still valid. On success, **CA** issues **user** certificate with **user ID** from **registration token** and stores it in the database under **company and user ID**. User ID is also stored in issued certificate subject. **CA** generates random AES password and encrypts user certificate with it. Password used to encrypt user certificate is encrypted with company public key. Both encrypted user certificate and encrypted password are sent back to the **token** along with **company** and **facade** certificates.
+13. **Token** forwards **user certificate** and **encrypted password** to the **server**.
+14. **Server** decrypts received AES password with **server private key**, using decrypted password decrypts **user certificate** and sends it back to the **token**.
+15. **Token** stores **user certificate** under **company ID** in local storage. Signs **registration intent** with **user private key** and sends it back to the **server**. Policy and factor verification is performed as described in [Factor Verification](#factor-verification).
+16. **Server** verifies received **registration intent** and requests registration from the **facade**. **Server** sends stored **user, account, registration, token and user certificate** to the **facade**.
+17. **Facade** verifies received **user, account, registration and token** entries signatures and verifies that **user certificate** was issued by the **CA**. On success, **facade** updates **user** database entry with received **user certificate**, updates **token** database entry with **user ID** and creates **user_account** database entry signed with **facade private key** which creates link between **user** and **account**
+18. **Facade** sends updated and signed **user, registration, token and user_account** database entries back to the **server**. **Facade** also sends user password to the **server** in form of two crypto-parts. First part is encrypted with **facade public key**, stored in database and second part is encrypted with **user public key** and sent to the **server**. Password is product od XOR operation of both parts.
+19. **Server** verifies received **user, registration, token, user_account** entries signatures and stores them in the database also with password crypto-part encrypted with **facade public key**.
+20. **Server** sends **password crypto-part** encrypted with **user public key** to the **token**, where it is stored in local storage
 
 #### Registration Intent
 
@@ -521,9 +532,9 @@ Policy together with the signed intent and factor signatures of the intent can b
 | action           | string  | "registration"                                         |
 | actionToken      | uint64  | Registration ID                                        |
 | targetID         | uint64  | Registration ID                                        |
-| targetSignature  | string  | userCompany signature of the Registration DB entry     |
+| targetSignature  | string  | User signature of the Registration DB entry            |
 | timestamp        | uint64  | Current timestamp                                      |
-| signature        | string  | userCompany signature of the registration intent       |
+| signature        | string  | User signature of the registration intent              |
 
 #### UserAccount database Entry
 
@@ -533,14 +544,6 @@ Policy together with the signed intent and factor signatures of the intent can b
 | accountID  | uint64 | Account ID from registration                      |
 | active     | uint   | Active status (0 / 1)                             |
 | signature  | string | UserCompany signature of the UserAccount DB entry |
-
-<p>
-  <div class="lightgallery" style="text-align:center;">
-      <a href="images/image2.png">
-      <img alt="!Description" src="images/image2.png" />
-    </a>
-     </div>
-</p>
 
 ### Authentication
 
