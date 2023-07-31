@@ -224,7 +224,7 @@ All certificates are issued utilizing **Certificate Signing Requests** (CSR).
 
 ### Signing entries
 
-Signing database entry means converting the DB entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then RSA encrypting it with a private key.
+Signing database entry means converting the DB entry to JSON format, sorting keys alphabetically, generating SHA512 hash from the JSON string and then RSA encrypting it with a private key.
 
 ```js
 // Convert the database entry to JSON format
@@ -247,7 +247,7 @@ Signatures can be chained creating a signature chain so each entry can be signed
 
 ### Signature verification
 
-Verification of the database entry signature means converting the databaee entry to JSON format (sorting keys alphabetically), generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
+Verification of the database entry signature means converting the database entry to JSON format, sorting keys alphabetically, generating SHA512 hash from the JSON string and then comparing it to the RSA decrypted signature with known public key of the signatory for each of the signatures from the signature chain.
 
 ```js
 // Convert the database entry to JSON format
