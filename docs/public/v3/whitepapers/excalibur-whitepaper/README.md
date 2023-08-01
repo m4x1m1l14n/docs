@@ -2,18 +2,9 @@
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
-## Document Revision History
-
-| Date              | Version | Description          | Author |
-|-------------------|---------|----------------------|--------|
-| 01. október 2021   | 1.0     | Initial release       | Tomáš Korenko   |
-| 15. október 2021 | 1.1     | Revision  | Ing. Ivan Klimek   |
-| 01. november 2021  | 2.0     | Updated authentication| Ing. Patrik Šepental & Ing. Ivan Klimek   |
-
 ## Table of Contents
 
 - [Excalibur Whitepaper](#excalibur-whitepaper)
-  - [Document Revision History](#document-revision-history)
   - [Table of Contents](#table-of-contents)
   - [Glossary](#glossary)
   - [Introduction](#introduction)
@@ -63,7 +54,32 @@
 
 | Term | Definition |
 |---|---|
+| Manager | Manager is the user's direct superior. |
 | Peer | Peers are co-workers who share the same manager as the user. |
+| Company | Company is an organization in which all the components (Server, Token, Client, Facade) are deployed. |
+| User | User is the end-user which is using Excalibur to Authenticate, Authorize, Verify etc. |
+| Account | Account is a set of credentials (username, password) used to authenticate the User. |
+| Token | Token is the smartphone with Excalibur mobile application installed. |
+| Client | Client is any end-point where the User logs into utilizing the Token. |
+| Facade | Facade is Active Directory (AD) integration component |
+| Server | Server provides a persistent network & storage central point |
+| CA | Cloud-based Excailbur Certificate Authority |
+| Intermediate CA | Each Excalibur Server acts as an Intermediate CA for issuing certificates to its Clients and Tokens |
+| Dashboard | Dashboard is a web-based management interface for Excalibur |
+| Factor | Factor is a method of authentication, such as fingerprint, PIN, face recognition etc. |
+| Policy | Policy is a set of rules specified for an action performed by Excalibur User which needs to be fulfilled to allow the action. |
+| Intent | Intent is a DB entry which represents an action performed by Excalibur User. |
+| OTP | One-time password |
+| mTLS | Mutually authenticated TLS |
+| CSR | Certificate Signing Request |
+| AD | Active Directory |
+| ADDC | Active Directory Domain Controller |
+| gMSA | Group Managed Service Account |
+| SAML | Security Assertion Markup Language |
+| ADFS | Active Directory Federation Services |
+| LDAP | Lightweight Directory Access Protocol |
+| Crypto-parts | Crypto-parts are parts of account password which are stored separately on different components and are used to generate the password when needed which is product of XOR operation of the two. |
+
 
 ## Introduction
 
@@ -76,7 +92,6 @@ One of the core innovations of Excalibur is its ability to defeat all attacks on
 Clearly for such a scheme to work - compatibility is the decisive factor. Excalibur supports all major platforms and authentication protocols – yet there always might be some legacy apps that require custom integration. To deal with such situations and allow for a gradual rollout - Excalibur supports on-demand displaying of a randomly generated password after successful authentication. This means even if there are systems not supported by Excalibur, the user will just need to retype a OTP password which will be changed after use.
 
 There are several ways how Excalibur is able to handle on-boarding, either via sending a registration QR via email or if password based authentication is still used self-registration can be performed.</p>
-
 
 During self-registration, the user is asked to provide the current password. This password is used for a purpose of authenticating the user – at the moment when initialization is performed – the user is still using password based authentication. Passwords are verified – and changed automatically.
 
