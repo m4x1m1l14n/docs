@@ -700,7 +700,7 @@ Every Excalibur Authorization is push notification based, for example, VPN-login
 
 <p style="color:#0070c0">Supported components can also communicate with the <b>Server</b> instead of <b>Facade</b>. In that case, some steps in the flow change as follows:
 
-<ol style="color:#0070c0"><li><b>Authorization</b> starts by any supported component (for example RADIUS integration component) requesting access on behalf of <b>User’s</b> account. <b>Server</b> receives the authorization request, generates <i>authorizationToken<i>, associates it with received account and component info, and proceeds with the regular step 2.</li></ol>
+<ol style="color:#0070c0"><li><b>Authorization</b> starts by any supported component (for example RADIUS integration component) requesting access on behalf of <b>User’s</b> account. <b>Server</b> receives the authorization request, generates <i>authorizationToken</i>, associates it with received account and component info, and proceeds with the regular step 2.</li></ol>
 
 <ol start="5" style="color:#0070c0"><li><b>Facade</b> again verifies the intent and then sends Access-Granted reply to the <b>Server</b>.</li>
 <li><b>Server</b> forwards Access-Granted to the Component.</li></ol>
