@@ -170,8 +170,7 @@ Windows is the preferred Client OS.
 
 **Token support considerations**:
 
-* Android 5.0 is the oldest supported version
-* Android 6 and newer are preferred due to native fingerprint support
+* Android 6 and newer due to native fingerprint support
 * iOS 10 and newer
 * Hardware biometric sensor is strongly preferred on all devices
 
