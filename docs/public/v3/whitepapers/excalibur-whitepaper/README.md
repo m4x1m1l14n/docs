@@ -279,9 +279,9 @@ return false
 
 **Each certificate** used **is verified against** the **CA chain**.
 
-### RSA / AES parameters
+### Cryptographic parameters
 
-In Excalibur context, data being encrypted is never longer than the key, thus RSA can be used to encrypt the whole data. **Optimal Asymmetric Encryption Padding (OAEP)** is used as the padding scheme for encryption and Probabilistic Signature Scheme (PSS) for signatures. By default, all RSA operations use 2048 bit key length and **AES** is utilized with 256 bits key size in GCM mode.
+In Excalibur context, data being encrypted is never longer than the key, thus RSA can be used to encrypt the whole data. **Optimal Asymmetric Encryption Padding (OAEP)** is used as the padding scheme for encryption and **Probabilistic Signature Scheme (PSS)** for signatures. By default, all RSA operations use 2048 bit key length and **AES** is utilized with 256 bits key size in **GCM mode**. Where applicable ECC cryptography is used (apple devices), curves used: secp521r1:secp384r1. Default TLS ciphersuites: ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-AES256-GCM-SHA384. TLS versions used: 1.2, 1.3.
 
 ### Token TLS certificate initialization
 
