@@ -56,7 +56,7 @@
 |---|---|
 | Manager | Manager is the user's direct superior. |
 | Peer | Peers are co-workers who share the same manager as the user. |
-| Company | Company is an organization in which all the components (Server, Token, Client, Facade) are deployed. |
+| Company | Company is an organization / entity / unit of organizational structure common for a group of users. |
 | User | User is the end-user which is using Excalibur to Authenticate, Authorize, Verify etc. |
 | Account | Account is a set of credentials (username, password) used to authenticate the User. |
 | Token | Token is the smartphone with Excalibur mobile application installed. |
@@ -85,7 +85,7 @@
 
 **Excalibur utilizes** the user’s **smartphone** to act **as a secure hardware token for** any and all **authentication and authorization** needs.
 
-The ultimate goal is to move all forms of **authentication** and **authorization** away from **passwords**, replace them seamlessly with **smartphone-based strong but user friendly multi-factor authentication**. **Excalibur's** unique value is in providing **backward compatibility** with all the applications, **Operating Systems (OS)** and services used today thus creating a bridge between the **password-based present** and **password-free future**.
+The ultimate goal is to move all forms of **authentication** and **authorization** away from **passwords**, replace them seamlessly with **smartphone-based strong but user friendly multi-factor authentication**. **Excalibur's** unique value is in providing **backward compatibility** with all the applications, **Operating Systems (OS)** and services used today thus creating a bridge between the **password-based present** and **password-less future**.
 
 One of the core innovations of Excalibur is its ability to defeat all attacks on credentials as Excalibur is able to automatically change a password on each login. In the Excalibur user flow – the password is no longer entered by the user – the user never even knows the password, it is just a random string used in the background, seamlessly injected into the login process by Excalibur. The user instead just interacts with the smartphone – using it to provide various authentication factors as required by the defined security policy. In case user needs to know his current password for any reason, he can use the 'Show Password' feature in the Excalibur application. This feature will display their current password after providing the required authentication factors.
 
@@ -109,7 +109,7 @@ Excalibur was designed to overcome limitations of existing authentication system
 
 -   **Avoiding a single point of failure** – the system must be fail-safe from both reliability and security perspectives even in worst case situations.
 -   **Reliability perspective** – Users must always be able to login in any online or offline situation even if any / all Excalibur components fail.
--   **Security perspective** – even if any single Excalibur component is fully compromised, the system function must not be affected, this is accomplished by distributed storage of credentials (an XOR random scheme, protecting data at rest) and a distributed PKI scheme providing means to verify authenticity of each action and event in a distributed manner, where every action has to be signed and verified by multiple separate components - meaning that even if Excalibur Server would be totally compromised attacker would not be able to gain access to any Client or impersonate any Token.
+-   **Security perspective** – even if any single Excalibur component is fully compromised, the system function must not be affected, this is accomplished by distributed storage of credentials (an XOR random scheme, protecting data at rest) and a distributed PKI scheme providing means to verify authenticity of each action and event in a distributed manner, where every action has to be signed and verified by multiple separate components - meaning that even if Excalibur Server would be totally compromised attacker would not be able to gain access to any Client or impersonate any Token. (security assumptions apply - Facade is isolated, connects to server via a defined / intentionally limited protocol; current scheme is limited in scenarios where multiple components are compromised)
 
 
 ## Excalibur Components
@@ -119,10 +119,8 @@ Excalibur was designed to overcome limitations of existing authentication system
 3.  **Token** - Excalibur uses the smartphone as a security token, that is why we call the smartphone with Excalibur application the Excalibur Token. It is used for interaction with the User - entering authentication factors, showing session history and providing capability to remotely lock / terminate active sessions. Excalibur Token utilizes phone-based biometry and hardware-backed secure element whenever possible.
 4.  **Client** - in the context of Excalibur - Client is any end-point where the User logs into utilizing the Token.
 5.  **Facade** - Active Directory (AD) integration component, which integrates with AD via Microsoft Directory Replication Service Remote Protocol (MS-DRSR) with fallback to LDAP v3. This component must be installed on at least one Active Directory Domain Controler (ADDC), running under system service or on any Microsoft Windows server joined to domain under group Managed Service Account (gMSA) with sufficient privileges.
-6.  **Company** - means organization in which all the components (Server, Token, Client, Facade) are deployed.
-7.  **User** - is the end-user which is using Excalibur to Authenticate, Authorize or Verify.
 
-## Excalibur Topology
+## Excalibur Topology for On-premise deployment
 
 <p>
   <div class="lightgallery" style="text-align:center;">
@@ -164,7 +162,7 @@ Excalibur is shipped as docker swarm stack, thus it is recommended to deploy it 
 | OS | Ubuntu LTS / RHEL LTS (min. Maintenance support) |
 | Docker runtime | Latest stable release |
 
-**Facade** must be installed on an Active Directory Server in the domain where the pilot users are and pilot machines are domain-joined. **Facade** does perform cryptographic operations for which the AD Server should have sufficient CPU capacity to accommodate. The AD Server on which **Facade** is installed can be any **Windows Server 2008R2 and newer**. **Facade** is 64 bit only.
+**Facade** must be installed on an AD joined server (can be Active Directory server but that is not required) in the domain where the pilot users are and pilot machines are domain-joined. **Facade** does perform cryptographic operations for which the AD Server should have sufficient CPU capacity to accommodate. The AD Server on which **Facade** is installed can be any **Windows Server 2008R2 and newer**. **Facade** is 64 bit only.
 
 Windows is the preferred Client OS.
 
@@ -417,7 +415,7 @@ Policy together with the signed intent and factor signatures of the intent can b
 
 ### Registration
 
-Registration is first action which User needs to perform to be able to perform any other action using Excalibur. During first registration, user certificate is issued and private / public key pairs for factors are created and set for the **Token**. Result of registration are signed user, account, token and factors entries stored in the database creating undisputable bond between this entries.
+Registration is first action which User needs to perform to be able to perform any other action using Excalibur. During first registration, user certificate is issued and private / public key pairs for factors are created and set for the **Token**. Result of registration are signed user, account, token and factors entries stored in the database creating undisputable bond between these entries.
 
 #### Registration QR code
 
