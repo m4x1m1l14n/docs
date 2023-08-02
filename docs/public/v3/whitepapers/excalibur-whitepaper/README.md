@@ -61,23 +61,23 @@
 | Account | Account is a set of credentials (username, password) used to authenticate the User. |
 | Token | Token is the smartphone with Excalibur mobile application installed. |
 | Client | Client is any end-point where the User logs into utilizing the Token. |
-| Facade | Facade is Active Directory (AD) integration component |
-| Server | Server provides a persistent network & storage central point |
-| CA | Cloud-based Excailbur Certificate Authority |
-| Intermediate CA | Each Excalibur Server acts as an Intermediate CA for issuing certificates to its Clients and Tokens |
-| Dashboard | Dashboard is a web-based management interface for Excalibur |
+| Facade | Facade is Active Directory (AD) integration component. |
+| Server | Server provides a persistent network & storage central point. |
+| CA | Cloud-based Excailbur Certificate Authority. |
+| Intermediate CA | Each Excalibur Server acts as an Intermediate CA for issuing certificates to its Clients and Tokens. |
+| Dashboard | Dashboard is a web-based management interface for Excalibur. |
 | Factor | Factor is a method of authentication, such as fingerprint, PIN, face recognition etc. |
 | Policy | Policy is a set of rules specified for an action performed by Excalibur User which needs to be fulfilled to allow the action. |
 | Intent | Intent is a DB entry which represents an action performed by Excalibur User. |
-| OTP | One-time password |
-| mTLS | Mutually authenticated TLS |
-| CSR | Certificate Signing Request |
-| AD | Active Directory |
-| ADDC | Active Directory Domain Controller |
-| gMSA | Group Managed Service Account |
-| SAML | Security Assertion Markup Language |
-| ADFS | Active Directory Federation Services |
-| LDAP | Lightweight Directory Access Protocol |
+| OTP | One-time password. |
+| mTLS | Mutually authenticated TLS. |
+| CSR | Certificate Signing Request. |
+| AD | Active Directory. |
+| ADDC | Active Directory Domain Controller. |
+| gMSA | Group Managed Service Account. |
+| SAML | Security Assertion Markup Language. |
+| ADFS | Active Directory Federation Services. |
+| LDAP | Lightweight Directory Access Protocol. |
 | Crypto-parts | Crypto-parts are parts of account password which are stored separately on different components and are used to generate the password when needed which is product of XOR operation of the two. |
 
 
