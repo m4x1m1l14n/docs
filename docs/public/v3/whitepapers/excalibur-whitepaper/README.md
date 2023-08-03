@@ -2,55 +2,6 @@
 
 <link rel="stylesheet" type="text/css" media="all" href="/v3/format.css">
 
-## Table of Contents
-
-- [Excalibur Whitepaper](#excalibur-whitepaper)
-  - [Table of Contents](#table-of-contents)
-  - [Glossary](#glossary)
-  - [Introduction](#introduction)
-  - [Excalibur Design](#excalibur-design)
-  - [Excalibur Components](#excalibur-components)
-  - [Excalibur Topology for On-premise deployment](#excalibur-topology-for-on-premise-deployment)
-  - [Deployment considerations](#deployment-considerations)
-    - [Ports](#ports)
-  - [Certificates](#certificates)
-    - [Server certificate](#server-certificate)
-    - [Facade certificate](#facade-certificate)
-    - [Token certificates](#token-certificates)
-      - [Built-in certificate](#built-in-certificate)
-      - [Issued certificate](#issued-certificate)
-    - [Client certificates](#client-certificates)
-      - [Built-in certificate](#built-in-certificate-1)
-      - [Issued certificate](#issued-certificate-1)
-    - [User certificate](#user-certificate)
-  - [Cryptographic operations](#cryptographicoperations)
-    - [Signing entries](#signing-entries)
-    - [Signature verification](#signature-verification)
-    - [Cryptographic parameters](#cryptographic-parameters)
-    - [Token TLS certificate initialization](#token-tls-certificate-initialization)
-    - [Client TLS certificate initialization](#client-tls-certificate-initialization)
-  - [Policies and Factors](#policies-and-factors)
-    - [Factor Verification](#factor-verification)
-  - [Excalibur Actions](#excalibur-actions)
-    - [Registration](#registration)
-      - [Registration QR code](#registration-qr-code)
-      - [User registration](#user-registration)
-    - [Authentication](#authentication)
-    - [Authentication (Dashboard / WebSDK)](#authentication-dashboard--websdk)
-      - [Dashboard authentication QR code generation](#dashboard-authentication-qr-code-generation)
-        - [Authentication not-fulfilled](#authentication-not-fulfilled)
-        - [Authentication fulfilled](#authentication-fulfilled)
-      - [Authenticating user to Dashboard / WebSDK](#authenticating-user-to-dashboard--websdk)
-    - [Authentication (PC client)](#authentication-pc-client)
-      - [PC client authentication QR code generation](#pc-client-authentication-qr-code-generation)
-      - [Authenticating user to PC client](#authenticating-user-to-pc-client)
-      - [Authenticating user to PC client (offline)](#authenticating-user-to-pc-client-offline)
-      - [Dynamic Passwords](#dynamic-passwords)
-    - [Authorization](#authorization)
-    - [Verification](#verification)
-    - [Factor reset](#factor-reset)
-  - [Further materials](#further-materials)
-
 ## Glossary
 
 | Term | Definition |
@@ -80,7 +31,6 @@
 | ADFS | Active Directory Federation Services. |
 | LDAP | Lightweight Directory Access Protocol. |
 | Crypto-parts | Crypto-parts are parts of account password which are stored separately on different components and are used to generate the password when needed which is product of XOR operation of the two. |
-
 
 ## Introduction
 
