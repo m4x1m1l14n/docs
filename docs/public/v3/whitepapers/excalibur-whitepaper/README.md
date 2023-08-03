@@ -288,7 +288,7 @@ In Excalibur context, data being encrypted is never longer than the key, thus RS
 
 ![img](./images/token-tls-initialization.png)
 
-[Live diagram](https://mermaid.live/edit#pako:eNqNVMtu2zAQ_BWC19pJbCt-CIWB1EaKAE0PUdoChS4UubLZSKTLRxLVyL93KcmxHDtodZLI2dnZ2dVuKdcCaEwt_PagOCwlWxlWporgw7zTypcZmFQ1JxtmnORyw5QjjjBL7vUDtHeZfiYJmEcwxEoBxwE2BDSI40vOwu2NcmBKEJKZiiyujmEiC7Alcyxj9kSOPFxfM852AkCJnXjXn89dTD6DAsMcWHKXXJGNkY_4QR6gIkwJskju9ugPNibl_ZeE_IAs0fwBUKdWCriTWhFvpVp9zMz5PPOycH2pCAeUkkuOjA2LDSx5TO6CvxZNC36hKCddRbgBFpgaaI7QvCuvwXolMZTcLIM8zEbO53UcAqxcKRAtbvkp0JqqgTxJt9beHQvK-5imj3Ul3eBGUEcyZ281d5iItNbDPlGLaCTuHeQMmQLR25I6VLV9NQdGo4HWZ7_Q3leCVuz927hDd79tRJB1YG5NeqL82uTvYPD4VVAbEvxkzpu2tFDMzmpfZxBEq3d83AFO-ykyBDpt4OR9YHK7ItGH09Lb8W1QNpDZg6bk2uB0lvgbVMFJ6Sym4abaBFmF5qyoo9gKOnmRcFHoMMgnZ3yfGSv9Ck__9TfU0yHe6VZw4hoc3w1NVrWd75ZyMAUi--fIKo1BBeSO6Jwg8NY7z4qiChtsHYC87s1e7X7sWjKLC6WQdg31tkgV7dESNxGTApfjNmRJKVKVkNIYXwXkzBcupal6QWhYlEmlOI2d8dCjzTC0u5TGOSssnmJnfmp98E3jLX2mcX8yPru4HI9Hw4vhaDCIprMerfB4NDsbTsfRLBqOB9FgMhu89OifmmJwNroYTi_Hk2g6GU2iKLrsUVyb2N_bZqHXe_3lL1WM-BU)
+[Live diagram](https://mermaid.live/edit#pako:eNqNVNtO20AQ_ZXVPrVqAiQxuVhVJEpEhVT6gGkrVX5Z747DFns33QvgIv69s74QJwS1frJ3zpw5c3Y8T5RrATSmFn57UBxWkq0NK1NF8GHeaeXLDEyqmpMNM05yuWHKEUeYJTf6DtpYph9JAuYeDLFSwOsEGxIaxOsgZyF6qRyYEoRkpiLnZ69hIguwFXMsY_ZAjTyELxhnnQBQohPvhsuli8lnUGCYA0uukzOyMfIeP8gdVIQpQc6T6y36g41JefMlIT8gSzS_A9SplQLupFbEW6nWHzNzvMy8LNxQKsIBpeSSI2MdeId0JJw3WSi1KjQT75sSNpTIY3IdzLfoaDATFTtsnhtgoUqDzBGZ96U3UK8kZpLLVZCOBcnxss5DgJVrBaLFrT41rA3kQbpb7V1fbFcFywyx56SfXGf2BHO2r7hHRKS1HrZ1WkSjcGsuZ8gUiPY72jew5sBs9ND67Bd6-ELQar3Zz9v19ttGBFl9a2vOA83XFn8Hg8cvepqMYCZz3rSNhVY6n33NL4hWb5jYAQ6aKTLEOW3gUDjwuK5B9OCw7naqG5QNXHbnQnJtcPxK_Duq4KJ0FqtwU22CqEJzVtRZbA29ukh4Xugw3wdHf1sZ-_wKD__1k9STId64qWDEBTjeDUxWtbfeb2VnAkT2r2lVGnMKyB3ROUHclXeeFUUV9tot4mpS0RO7nbiWy-KaKaS9hXqHpIoOaIn7iUmBK_MpVEkpUpWQ0hhfBeTMFy6lqXpGaFifSaU4jZ3xMKDNJLQblsY5Kyye4sX81Hrnm8ZP9JHGw9n06OR0Op2MT8aT0SiaLwa0wuPJ4mg8n0aLaDwdRaPZYvQ8oH9qitHR5GQ8P53OovlsMoui6HRAcZni9V41a77e9s9_AZO8_uk)
 
 1. **Token** generates RSA key pair of 2048 bits length for TLS connection and generates certificate signing request (CSR).
 2. **Token** connects to **Server** using built-in token certificate issued by **CA** over mutually authenticated TLS (mTLS) Websocket connection and sends CSR with token information (name, udid, system, version, ...) to the **Server**.
@@ -322,7 +322,7 @@ In Excalibur context, data being encrypted is never longer than the key, thus RS
 
 ![img](./images/client-tls-initialization.png)
 
-[Live diagram](https://mermaid.live/edit#pako:eNqNVW1v0zAQ_iuWP4Fot7XN-hKhSqPVpknAh4WBhPrFsS-tWeIU29kI0_47ZydZE9IKKrWqfXePn3vuzn6mPBdAQ2rgZwGKw1qyrWbZRhH8sMLmqshi0BtV7eyZtpLLPVOWcMIMWaUSlO0bjTNGoB9dbC-SOeutsqAzEJLpkqyu-m4idm5rZlnMDPTtiTNfM87EESMTznrFrXwEspYauM11WflVv3y4XL5jIqxzIBqYMERaQ_InRfL4B4aQROfZCRQmhogw5K8AdciTtDvyplrc3N-uCVOitkVSvD0cjpE3oEAzC4bcRVdkr-UjLsgDlD5oFd21qJqQZF8-RuQbxFHOHwB1zJVCVJkrUhiptu9jfb6MC5naoVSEA6qRSI6IFYpxKElI7lytDYZXtPErbUk45u-gPEiL_qDHPWmEuwbLd8idd_JvSyYayTxqR7fkL90O2Elblxq7UBJJk0pNBCPnS08YPYzcKhCN4_qDS8gfiD6uFnlh-1okngNKGnWiKy1acnHW06uFRaQxBRyOalzqoh_qx1y52ZG8WmBeIo-C4Vg_U7R0QYSa8KoX2K3u_V44Zt3iVuT6Inixv4LG7QOnOsbpymyh6_xcQo3khT8Du1qdkLNxOCGriNET2wKOO3THCtU4Tr-eodrNODzTqU6Sa5yRDO-D0gnqRhvvOF3uHbU05yz1UWwLrZM9Yu7G6eikHY7GbD_D03_NpG8TcaJmTgw_SY0YcVl3QDuXTjeI-N_tq3KMSiHB-UoIen4qbMHStHS3-s458qpCr3wP_degGbx5U2l2INz9Twc0wwubSYHvxbM7ZEMRKYMNDfGvgIQVqd3QjXpBV_d2RKXiNLS6gAGtOqJ-XmiYsNTgLpbme5531jR8pr9oOJxNzy4up9PJ-GI8GY2C-WJAS9yeLM7G82mwCMbTUTCaLUYvA_rbQ4zOJhfj-eV0Fsxnk1kQBJcDiq8LFvhT9cb5p-7lDxjaU4A)
+[Live diagram](hhttps://mermaid.live/edit#pako:eNqNVdtu2zAM_RVBTx2WtM2luRhDgC5BiwLrHup1A4a8yBKdaLWlTJLbeUX_fZQvs12n2AIkiETykDwkxWfKtQAaUAs_M1AcNpLtDEu3iuCHZU6rLI3AbFV5c2DGSS4PTDnCCbNknUhQri-0XhiCefS2PUvmpTfKgUlBSGZysr7sq4nIq22YYxGz0JfHXnzFOBNHhEx46SV38hHIRhrgTpu81Ct_-XC1es9EUOVADDBhiXSW6CdFdPQDTUhsdPoGChNDRBjyvwCVyZN0e3JSHq7vbzaEKVHJQineNc7R8hoUGObAkrvwkhyMfMQDeYC8MFqHd61QbUDSL59C8g2iUPMHQB61UogqtSKZlWr3ITJnqyiTiRtKRTggG7HkiFgIThCO-PvSCtnKE83qgKx3EQfkzjeCRewyJ_xidThy492UOE1qg15ecU3qFTi-x7x4h5s2naKms0DtcBq_4rTBjtucVdiZkhgzKZlGMHK2KgJGDSt3CkStuPlY5lPq-DrpzLV5qv34GJDusGNdmLbI4qzHVguKSGszaDzVKlU_NKVlvhPYkbRe169AQXMsoc1atCBCFe-6Z9it7f1B-Mg6pS1j61NQUP0VDF43IZUmnlTmMlNl59Op-c4KD9ju6g0ua4XjnIoIFbEl4Ki8O23IxPHYq9Gq1KyHs53KxNrgEKT4TOSeTD_x-PSZ_OADSzRnSWHFdtDyXCBqP2VHB7Bxjbl-hqf_GtWiRcQb9fJcFENUcxHlVfXbuXQ6QUT_7Fyl0SiBGCcrJqh4m7mMJUnu3_o96hWoohVu03o1mMX3OJF2D8JvBTqgKT7jTArcIs_eyZYiUgpbGuBfATHLErelW_WCqn6jhLniNHAmgwEt26FaOjSIWWLxFivzXevOmQbP9BcNhvPZ6fnFbDYZn48no9F0sRzQHK8ny9PxYjZdTsez0XQ0X45eBvR3ATE6nZyPFxez-XQxn8yn0-nFgOLOwfrelpuvWIAvfwA6HFpU)
 
 1. **Client** fetches its object from **Active Directory**. Object contains computer information and also objectGUID and objectSid. Computers joined in domain has read access to its object with computer account. Combination of objectGUID and objectSid is unique for each computer and is used to identify computer connected to the **Server**.
 2. **Active Directory** returns object to the **Client**.
@@ -526,7 +526,7 @@ Registration is first action which User needs to perform to be able to perform a
 
 ### Authentication
 
-Every Excalibur Authentication is intent-based, where the User intent is performed by scanning the dynamically changing (by default every 15 seconds, with 90 seconds validity) QR code from the display of the device where he wishes to login to. The QR code contains *companyID, clientID, authenticationToken* and *pairingToken* and by its dynamic nature provides a proximity feature - the user must be physically at the device to be able to scan it as it has limited time validity. After authentication factors are successfully verified - password is securely reconstructed at the **Client** and injected into the login process.
+Every Excalibur Authentication is intent-based, where the User intent is performed by scanning the dynamically changing (by default every 15 seconds, with 90 seconds validity) QR code from the display of the device where he wishes to login to. The QR code contains *companyID, clientID, authenticationToken* and *pairingToken* and by its dynamic nature provides a proximity feature - the user must be physically at the device to be able to scan it as it has limited time validity. As each QR code has validity of 90 seconds and every client generates new QR code after 15 seconds, every client holds FIFO queue of maximum 90/15 = 6 QR codes, thus 6 authentication / pairing token pairs. After authentication factors are successfully verified - password is securely reconstructed at the **Client** and injected into the login process.
 
 ### Authentication (Dashboard / WebSDK)
 
@@ -549,7 +549,7 @@ Authentication to Dashboard and WebSDK components (ADFS, SAML, ...) shares the s
 6. **Server** subscribe to cache events and waits for user successful authentication. Server waits for 15 seconds for subscription to be triggered.
 7. Request times out after 15 seconds
 8. **Server** generate new **authentication** and **pairing tokens**
-9. **Server** push generated token pait to memory cache under **client** session ID. Maximum number of token pairs stored per session is 6. Token cache acts as a FIFO queue. In case cache already contains 6 token pairs, the oldest one is removed and replaced with the new one, thus invalidating the oldest **authentication QR code**.
+9. **Server** push generated token pair to memory cache under **client** session ID. Maximum number of token pairs stored per session is 6. Token cache acts as a FIFO queue. In case cache already contains 6 token pairs, the oldest one is removed and replaced with the new one, thus invalidating the oldest **authentication QR code**.
 10. **Server** generates new **authentication QR code** containing **companyID, clientID, authenticationToken** and **pairingToken** and sends it back to the **client**.
 
 ##### Authentication fullfilled
@@ -590,7 +590,7 @@ Authentication to Dashboard and WebSDK components (ADFS, SAML, ...) shares the s
 12. **Facade** verifies received **user, account, user_account, token and client** database entries signatures with its **private key**. Verifies **authentication intent** signature with **user public key** stored in **user** database entry. Verifies **target signature** is valid signature of **client** database entry signed with **user private key** and also verifies **targetID** in authentication intent is equal to **clientID** from **client** database entry.
 13. **Facade** decrypts both received **server and token cryptoparts** using its **facade private key** and XORs them together to get **password** for the account. Verifies that the **user exists** in Active Directory, authenticates their credentials, and checks to ensure the user account is not disabled.
 14. After successful verification, JWT token with user information is created and signed with **facade private key**. JWS is then sent back to the **server**.
-15. **Server** lookup for **authentication token** in its cache and publishes received JWT token to the **client** via cache as described in [Authentication fullfilled](#authentication-fullfilled).
+15. **Server** looks up the **authentication token** in its cache and publishes received JWT token to the **client** via cache as described in [Authentication fullfilled](#authentication-fullfilled).
 16. **Server** propagates authentication result to the **token**.
 
 ### Authentication (PC client)
@@ -615,9 +615,9 @@ The reason why in this case **authentication QR code** is generated on the PC a
 2. **User** using his **Token** scans the generated **authentication QR code** from the **client** screen.
 3. **Token** decodes scanned QR code. **Authentication QR code** contains **companyID, clientID, authenticationToken** and **pairingToken**.
 4. **Token** requests authentication from **server**.
-5. By connected token, server fetches **user** token belongs to and associated **accounts** from the database.
-6. **Database** returns **user** and **accounts** to the **server**.
-7. **Server** forwards **accounts** to the **Token**.
+5. Based on connected token and its ID, server fetches **user** entry, token belongs to and also user associated **account** entries from the database.
+6. **Database** returns **user** and **accounts** entries to the **server**.
+7. **Server** forwards **accounts** entries to the **Token**.
 8. **User** selects account he wishes to use for authentication.
 9. **Token** creates **authentication intent** and sends it to the **server**. Intent is signed with **user private key**.
 10. **Token** also sends **token cryptopart** encrypted with **facade public key** and authentication secret (random 64-bit unsigned integer) AES encrypted with **pairing token** to the **server**.
@@ -628,7 +628,7 @@ The reason why in this case **authentication QR code** is generated on the PC a
 15. **Facade** verifies **user** exists in Active Directory, verifies his credentials and checks if user is not disabled.
 16. After successful verification, **facade** decrypts both received **server and token cryptoparts** using its **facade private key** and XORs them together to get **password** for the account. Password is then encrypted with **client public key** and sent back to the **server**.
 17. **Server** forwards all authentication related database entries, password encrypted with **client public key** and **authentication secret** to the **client**.
-18. **Client** lookup for **pairing token** in its queue of 6 authentication / pairing token pairs by **authentication token** received in signed **authentication intent**. Uses **pairing token** to AES decrypt received **authentication secret**. Secret is then stored in encrypted local storage under user ID. This secret is used to performa offline (OTP) authentication in case **server** is not available. For offline authentication to work, successfull online authentication must be performed first.
+18. **Client** looks up the **pairing token** in its queue of 6 authentication / pairing token pairs by **authentication token** received in signed **authentication intent**. Uses **pairing token** to AES decrypt received **authentication secret**. Secret is then stored in encrypted local storage under user ID. This secret is used to perform offline (OTP) authentication in case **server** is not available. For offline authentication to work, successfull online authentication must be performed first.
 19. Client as every other Excalibur component verifies received database entries signatures, on success decrypts received password with its **private key** and injects credentials into OS authentication subsystem.
 
 ####  Authenticating user to PC client (offline)
@@ -648,7 +648,7 @@ In case PC client or token is not connected to the server for some reason, Excal
 5. In case of successful authentication, token generates OTP code of required length and displays it on the screen. OTP code is generated as follows. Selected **account ID** is XORed with stored **authentication secret** and result is XORed again with **authentication token**. Resulting value is then shortened and base 60 encoded for better readability. OTP code is then displayed on token screen.
 6. **User** enters displayed OTP code into the **client** and submits authentication.
 7. As described in [Authenticating user to PC client](#authenticating-user-to-pc-client), **client** during online authentication stores account credentials in its secure local storage. After OTP is entered, client iterates over all stored credentials and all generated authentication / pairing token pairs and generates OTP codes same way as **token**. In case no match is found, client remembers failed OTP attempt and increases retry timeout, before entering OTP code again. This failed attempts also increases the length of OTP code, which is generated by the token. Failed attemps are remembered in hour intervals, and are reset after 24 hours.
-8. If generated OTP code matches entered OTP code, **client** injects credentials into OS authentication subsystem and user is logged in.
+8. If generated OTP code matches entered OTP code, **client** decrypts account password stored in its secure local storage and injects credentials into OS authentication subsystem and user is logged in.
 
 
 <!-- #### Getting/Setting Credentials
