@@ -543,7 +543,7 @@ Authentication to Dashboard and WebSDK components (ADFS, SAML, ...) shares the s
 3. **Server** stores generated tokens in the memory cache with 15 seconds validity under session ID generated for the **client**.
 4. **Server** generates **authentication QR code** containing **companyID, clientID, authenticationToken** and **pairingToken** and sends it back to the **client**. Session information is also sent back to the **client** as cookie.
 
-##### Authentication not-fulfilled
+##### Authentication not-fulfilled / timeout
 
 5. **Client** makes subsequent requests to `/auth/login` **server's** REST API endpoint now with session information stored in the cookie.
 6. **Server** subscribe to cache events and waits for user successful authentication. Server waits for 15 seconds for subscription to be triggered.
